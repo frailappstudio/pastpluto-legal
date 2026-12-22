@@ -92,7 +92,7 @@
   "prompts/nut.json": "71253f4cc26c739aa79f1b135e9e714d4e2b83896c4cc830c0e83326ef1cd42a",
   "prompts/olympic-host.json": "677bae3487b497d655e65a97a257168397ef297e707597dd10d93442e133e29f",
   "prompts/olympic-sport.json": "632f9fca1da9ce9dc11f64d52a757befa8bb1a4af84bf7aea753d1f7ab592c49",
-  "prompts/painter.json": "233e54dbc6b389973d02e5809341f4e293950f0f223221134983f51297f49bb6",
+  "prompts/painter.json": "8d96174bd8c54a4bafb9f0cd313bf6caa711410796486bd507804bc4efc20941",
   "prompts/pasta-shape.json": "1be3e141b2e34102a68ac1a83740a094c7ba92fb86c474dce7764065e5b80c08",
   "prompts/pixar-film.json": "e0ae0cfc54b0e98268595bb475221f7a7151e17567e62f3d35cbca2501cb9458",
   "prompts/pizza-topping.json": "f4fe603402509b59868ad53fd58b7648115d5952dbfb5a3bcc7bc1d546bc1b4f",
@@ -134,5 +134,5 @@
   "schedule.json": "0470094b8a04a8908df6ee682758bd1c8ed83fc3448222e6bcb3c63dddc10651"
  },
  "schemaVersion": 1,
- "version": 4
+ "version": 5
 }
