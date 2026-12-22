@@ -1,0 +1,781 @@
+{
+ "id": "ice-cream-flavour",
+ "prompt": "Name an ice cream flavour",
+ "answers": [
+  {
+   "id": "w:Vanilla",
+   "name": "Vanilla",
+   "title": "Vanilla",
+   "tier": "common",
+   "accept": [
+    "vanilla"
+   ]
+  },
+  {
+   "id": "w:Chocolate",
+   "name": "Chocolate",
+   "title": "Chocolate",
+   "tier": "common",
+   "accept": [
+    "choc",
+    "chocolate"
+   ]
+  },
+  {
+   "id": "w:Strawberry",
+   "name": "Strawberry",
+   "title": "Strawberry",
+   "tier": "common",
+   "accept": [
+    "strawberry"
+   ]
+  },
+  {
+   "id": "w:Mint chocolate chip",
+   "name": "Mint chocolate chip",
+   "title": "Mint chocolate chip",
+   "tier": "common",
+   "accept": [
+    "mint",
+    "mint choc",
+    "mint choc chip",
+    "mint chocolate",
+    "mint chocolate chip"
+   ]
+  },
+  {
+   "id": "w:Cookies and cream",
+   "name": "Cookies and cream",
+   "title": "Cookies and cream",
+   "tier": "common",
+   "accept": [
+    "cookies and cream",
+    "cookies n cream"
+   ]
+  },
+  {
+   "id": "w:Cookie dough",
+   "name": "Cookie dough",
+   "title": "Cookie dough",
+   "tier": "common",
+   "accept": [
+    "cookie dough"
+   ]
+  },
+  {
+   "id": "w:Butter pecan",
+   "name": "Butter pecan",
+   "title": "Butter pecan",
+   "tier": "common",
+   "accept": [
+    "butter pecan",
+    "pecan"
+   ]
+  },
+  {
+   "id": "w:Pistachio",
+   "name": "Pistachio",
+   "title": "Pistachio",
+   "tier": "common",
+   "accept": [
+    "pistachio"
+   ]
+  },
+  {
+   "id": "w:Mango",
+   "name": "Mango",
+   "title": "Mango",
+   "tier": "common",
+   "accept": [
+    "mango"
+   ]
+  },
+  {
+   "id": "w:Rocky road",
+   "name": "Rocky road",
+   "title": "Rocky road",
+   "tier": "known",
+   "accept": [
+    "rocky road"
+   ]
+  },
+  {
+   "id": "w:Coffee",
+   "name": "Coffee",
+   "title": "Coffee",
+   "tier": "known",
+   "accept": [
+    "coffee"
+   ]
+  },
+  {
+   "id": "w:Caramel",
+   "name": "Caramel",
+   "title": "Caramel",
+   "tier": "known",
+   "accept": [
+    "caramel"
+   ]
+  },
+  {
+   "id": "w:Salted caramel",
+   "name": "Salted caramel",
+   "title": "Salted caramel",
+   "tier": "known",
+   "accept": [
+    "salted caramel"
+   ]
+  },
+  {
+   "id": "w:Coconut",
+   "name": "Coconut",
+   "title": "Coconut",
+   "tier": "known",
+   "accept": [
+    "coconut"
+   ]
+  },
+  {
+   "id": "w:Banana",
+   "name": "Banana",
+   "title": "Banana",
+   "tier": "known",
+   "accept": [
+    "banana"
+   ]
+  },
+  {
+   "id": "w:Neapolitan",
+   "name": "Neapolitan",
+   "title": "Neapolitan",
+   "tier": "known",
+   "accept": [
+    "neapolitan",
+    "neopolitan"
+   ]
+  },
+  {
+   "id": "w:Raspberry",
+   "name": "Raspberry",
+   "title": "Raspberry",
+   "tier": "known",
+   "accept": [
+    "raspberry"
+   ]
+  },
+  {
+   "id": "w:Lemon",
+   "name": "Lemon",
+   "title": "Lemon",
+   "tier": "known",
+   "accept": [
+    "lemon"
+   ]
+  },
+  {
+   "id": "w:Cherry",
+   "name": "Cherry",
+   "title": "Cherry",
+   "tier": "known",
+   "accept": [
+    "cherry"
+   ]
+  },
+  {
+   "id": "w:Peach",
+   "name": "Peach",
+   "title": "Peach",
+   "tier": "known",
+   "accept": [
+    "peach"
+   ]
+  },
+  {
+   "id": "w:Blueberry",
+   "name": "Blueberry",
+   "title": "Blueberry",
+   "tier": "known",
+   "accept": [
+    "blueberry"
+   ]
+  },
+  {
+   "id": "w:Hazelnut",
+   "name": "Hazelnut",
+   "title": "Hazelnut",
+   "tier": "known",
+   "accept": [
+    "hazelnut"
+   ]
+  },
+  {
+   "id": "w:Birthday cake",
+   "name": "Birthday cake",
+   "title": "Birthday cake",
+   "tier": "known",
+   "accept": [
+    "birthday cake"
+   ]
+  },
+  {
+   "id": "w:Peanut butter",
+   "name": "Peanut butter",
+   "title": "Peanut butter",
+   "tier": "known",
+   "accept": [
+    "peanut butter"
+   ]
+  },
+  {
+   "id": "w:Praline",
+   "name": "Praline",
+   "title": "Praline",
+   "tier": "known",
+   "accept": [
+    "praline"
+   ]
+  },
+  {
+   "id": "w:Rum raisin",
+   "name": "Rum raisin",
+   "title": "Rum raisin",
+   "tier": "known",
+   "accept": [
+    "rum raisin"
+   ]
+  },
+  {
+   "id": "w:Tutti frutti",
+   "name": "Tutti frutti",
+   "title": "Tutti frutti",
+   "tier": "uncommon",
+   "accept": [
+    "tutti fruity",
+    "tutti frutti"
+   ]
+  },
+  {
+   "id": "w:Sherbet",
+   "name": "Sherbet",
+   "title": "Sherbet",
+   "tier": "uncommon",
+   "accept": [
+    "sherbet",
+    "sorbet"
+   ]
+  },
+  {
+   "id": "w:Spumoni",
+   "name": "Spumoni",
+   "title": "Spumoni",
+   "tier": "uncommon",
+   "accept": [
+    "spumoni"
+   ]
+  },
+  {
+   "id": "w:Stracciatella",
+   "name": "Stracciatella",
+   "title": "Stracciatella",
+   "tier": "uncommon",
+   "accept": [
+    "stracciatella"
+   ]
+  },
+  {
+   "id": "w:Tiramisu",
+   "name": "Tiramisu",
+   "title": "Tiramisu",
+   "tier": "uncommon",
+   "accept": [
+    "tiramisu"
+   ]
+  },
+  {
+   "id": "w:Green tea",
+   "name": "Green tea",
+   "title": "Green tea",
+   "tier": "uncommon",
+   "accept": [
+    "green tea"
+   ]
+  },
+  {
+   "id": "w:Matcha",
+   "name": "Matcha",
+   "title": "Matcha",
+   "tier": "uncommon",
+   "accept": [
+    "matcha"
+   ]
+  },
+  {
+   "id": "w:Maple walnut",
+   "name": "Maple walnut",
+   "title": "Maple walnut",
+   "tier": "uncommon",
+   "accept": [
+    "maple walnut"
+   ]
+  },
+  {
+   "id": "w:Pumpkin",
+   "name": "Pumpkin",
+   "title": "Pumpkin",
+   "tier": "uncommon",
+   "accept": [
+    "pumpkin"
+   ]
+  },
+  {
+   "id": "w:Cinnamon",
+   "name": "Cinnamon",
+   "title": "Cinnamon",
+   "tier": "uncommon",
+   "accept": [
+    "cinnamon"
+   ]
+  },
+  {
+   "id": "w:Honey",
+   "name": "Honey",
+   "title": "Honey",
+   "tier": "uncommon",
+   "accept": [
+    "honey"
+   ]
+  },
+  {
+   "id": "w:Lavender",
+   "name": "Lavender",
+   "title": "Lavender",
+   "tier": "uncommon",
+   "accept": [
+    "lavender"
+   ]
+  },
+  {
+   "id": "w:Orange",
+   "name": "Orange",
+   "title": "Orange",
+   "tier": "uncommon",
+   "accept": [
+    "orange"
+   ]
+  },
+  {
+   "id": "w:Pineapple",
+   "name": "Pineapple",
+   "title": "Pineapple",
+   "tier": "uncommon",
+   "accept": [
+    "pineapple"
+   ]
+  },
+  {
+   "id": "w:Watermelon",
+   "name": "Watermelon",
+   "title": "Watermelon",
+   "tier": "uncommon",
+   "accept": [
+    "watermelon"
+   ]
+  },
+  {
+   "id": "w:Cotton candy",
+   "name": "Cotton candy",
+   "title": "Cotton candy",
+   "tier": "uncommon",
+   "accept": [
+    "cotton candy"
+   ]
+  },
+  {
+   "id": "w:Bubblegum",
+   "name": "Bubblegum",
+   "title": "Bubblegum",
+   "tier": "uncommon",
+   "accept": [
+    "bubblegum"
+   ]
+  },
+  {
+   "id": "w:Toffee",
+   "name": "Toffee",
+   "title": "Toffee",
+   "tier": "uncommon",
+   "accept": [
+    "toffee"
+   ]
+  },
+  {
+   "id": "w:Fudge",
+   "name": "Fudge",
+   "title": "Fudge",
+   "tier": "uncommon",
+   "accept": [
+    "fudge"
+   ]
+  },
+  {
+   "id": "w:Mocha",
+   "name": "Mocha",
+   "title": "Mocha",
+   "tier": "uncommon",
+   "accept": [
+    "mocha"
+   ]
+  },
+  {
+   "id": "w:Dulce de leche",
+   "name": "Dulce de leche",
+   "title": "Dulce de leche",
+   "tier": "uncommon",
+   "accept": [
+    "dulce de leche"
+   ]
+  },
+  {
+   "id": "w:Cheesecake",
+   "name": "Cheesecake",
+   "title": "Cheesecake",
+   "tier": "uncommon",
+   "accept": [
+    "cheesecake"
+   ]
+  },
+  {
+   "id": "w:Kulfi",
+   "name": "Kulfi",
+   "title": "Kulfi",
+   "tier": "uncommon",
+   "accept": [
+    "kulfi"
+   ]
+  },
+  {
+   "id": "w:Falooda",
+   "name": "Falooda",
+   "title": "Falooda",
+   "tier": "uncommon",
+   "accept": [
+    "falooda"
+   ]
+  },
+  {
+   "id": "w:Black sesame",
+   "name": "Black sesame",
+   "title": "Black sesame",
+   "tier": "rare",
+   "accept": [
+    "black sesame"
+   ]
+  },
+  {
+   "id": "w:Red bean",
+   "name": "Red bean",
+   "title": "Red bean",
+   "tier": "rare",
+   "accept": [
+    "red bean"
+   ]
+  },
+  {
+   "id": "w:Ube",
+   "name": "Ube",
+   "title": "Ube",
+   "tier": "rare",
+   "accept": [
+    "ube"
+   ]
+  },
+  {
+   "id": "w:Taro",
+   "name": "Taro",
+   "title": "Taro",
+   "tier": "rare",
+   "accept": [
+    "taro"
+   ]
+  },
+  {
+   "id": "w:Durian",
+   "name": "Durian",
+   "title": "Durian",
+   "tier": "rare",
+   "accept": [
+    "durian"
+   ]
+  },
+  {
+   "id": "w:Jackfruit",
+   "name": "Jackfruit",
+   "title": "Jackfruit",
+   "tier": "rare",
+   "accept": [
+    "jackfruit"
+   ]
+  },
+  {
+   "id": "w:Lychee",
+   "name": "Lychee",
+   "title": "Lychee",
+   "tier": "rare",
+   "accept": [
+    "lychee"
+   ]
+  },
+  {
+   "id": "w:Guava",
+   "name": "Guava",
+   "title": "Guava",
+   "tier": "rare",
+   "accept": [
+    "guava"
+   ]
+  },
+  {
+   "id": "w:Passionfruit",
+   "name": "Passionfruit",
+   "title": "Passionfruit",
+   "tier": "rare",
+   "accept": [
+    "passionfruit"
+   ]
+  },
+  {
+   "id": "w:Cardamom",
+   "name": "Cardamom",
+   "title": "Cardamom",
+   "tier": "rare",
+   "accept": [
+    "cardamom"
+   ]
+  },
+  {
+   "id": "w:Saffron",
+   "name": "Saffron",
+   "title": "Saffron",
+   "tier": "rare",
+   "accept": [
+    "saffron"
+   ]
+  },
+  {
+   "id": "w:Rose",
+   "name": "Rose",
+   "title": "Rose",
+   "tier": "rare",
+   "accept": [
+    "rose"
+   ]
+  },
+  {
+   "id": "w:Pandan",
+   "name": "Pandan",
+   "title": "Pandan",
+   "tier": "rare",
+   "accept": [
+    "pandan"
+   ]
+  },
+  {
+   "id": "w:Chai",
+   "name": "Chai",
+   "title": "Chai",
+   "tier": "rare",
+   "accept": [
+    "chai"
+   ]
+  },
+  {
+   "id": "w:Earl Grey",
+   "name": "Earl Grey",
+   "title": "Earl Grey",
+   "tier": "rare",
+   "accept": [
+    "earl grey"
+   ]
+  },
+  {
+   "id": "w:Nocciola",
+   "name": "Nocciola",
+   "title": "Nocciola",
+   "tier": "rare",
+   "accept": [
+    "nocciola"
+   ]
+  },
+  {
+   "id": "w:Olive oil",
+   "name": "Olive oil",
+   "title": "Olive oil",
+   "tier": "buried",
+   "accept": [
+    "olive oil"
+   ]
+  },
+  {
+   "id": "w:Avocado",
+   "name": "Avocado",
+   "title": "Avocado",
+   "tier": "buried",
+   "accept": [
+    "avocado"
+   ]
+  },
+  {
+   "id": "w:Corn",
+   "name": "Corn",
+   "title": "Corn",
+   "tier": "buried",
+   "accept": [
+    "corn"
+   ]
+  },
+  {
+   "id": "w:Sweet potato",
+   "name": "Sweet potato",
+   "title": "Sweet potato",
+   "tier": "buried",
+   "accept": [
+    "sweet potato"
+   ]
+  },
+  {
+   "id": "w:Goat cheese",
+   "name": "Goat cheese",
+   "title": "Goat cheese",
+   "tier": "buried",
+   "accept": [
+    "goat cheese"
+   ]
+  },
+  {
+   "id": "w:Basil",
+   "name": "Basil",
+   "title": "Basil",
+   "tier": "buried",
+   "accept": [
+    "basil"
+   ]
+  },
+  {
+   "id": "w:Black pepper",
+   "name": "Black pepper",
+   "title": "Black pepper",
+   "tier": "buried",
+   "accept": [
+    "black pepper"
+   ]
+  },
+  {
+   "id": "w:Salted licorice",
+   "name": "Salted licorice",
+   "title": "Salted licorice",
+   "tier": "buried",
+   "accept": [
+    "salted licorice"
+   ]
+  },
+  {
+   "id": "w:Whiskey",
+   "name": "Whiskey",
+   "title": "Whiskey",
+   "tier": "buried",
+   "accept": [
+    "whiskey"
+   ]
+  },
+  {
+   "id": "w:Beer",
+   "name": "Beer",
+   "title": "Beer",
+   "tier": "buried",
+   "accept": [
+    "beer"
+   ]
+  },
+  {
+   "id": "w:Garlic",
+   "name": "Garlic",
+   "title": "Garlic",
+   "tier": "buried",
+   "accept": [
+    "garlic"
+   ]
+  },
+  {
+   "id": "w:Wasabi",
+   "name": "Wasabi",
+   "title": "Wasabi",
+   "tier": "buried",
+   "accept": [
+    "wasabi"
+   ]
+  },
+  {
+   "id": "w:Tomato",
+   "name": "Tomato",
+   "title": "Tomato",
+   "tier": "buried",
+   "accept": [
+    "tomato"
+   ]
+  },
+  {
+   "id": "w:Bacon",
+   "name": "Bacon",
+   "title": "Bacon",
+   "tier": "gem",
+   "accept": [
+    "bacon"
+   ]
+  },
+  {
+   "id": "w:Pickle",
+   "name": "Pickle",
+   "title": "Pickle",
+   "tier": "gem",
+   "accept": [
+    "pickle"
+   ]
+  },
+  {
+   "id": "w:Curry",
+   "name": "Curry",
+   "title": "Curry",
+   "tier": "gem",
+   "accept": [
+    "curry"
+   ]
+  },
+  {
+   "id": "w:Blue cheese",
+   "name": "Blue cheese",
+   "title": "Blue cheese",
+   "tier": "gem",
+   "accept": [
+    "blue cheese"
+   ]
+  },
+  {
+   "id": "w:Mushroom",
+   "name": "Mushroom",
+   "title": "Mushroom",
+   "tier": "gem",
+   "accept": [
+    "mushroom"
+   ]
+  },
+  {
+   "id": "w:Oyster",
+   "name": "Oyster",
+   "title": "Oyster",
+   "tier": "gem",
+   "accept": [
+    "oyster"
+   ]
+  }
+ ]
+}

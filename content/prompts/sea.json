@@ -1,0 +1,999 @@
+{
+ "id": "sea",
+ "prompt": "Name a sea",
+ "answers": [
+  {
+   "id": "w:Mediterranean Sea",
+   "name": "Mediterranean Sea",
+   "title": "Mediterranean Sea",
+   "tier": "common",
+   "accept": [
+    "med",
+    "mediterranean",
+    "mediterranean sea"
+   ]
+  },
+  {
+   "id": "w:Red Sea",
+   "name": "Red Sea",
+   "title": "Red Sea",
+   "tier": "common",
+   "accept": [
+    "red",
+    "red sea"
+   ]
+  },
+  {
+   "id": "w:Dead Sea",
+   "name": "Dead Sea",
+   "title": "Dead Sea",
+   "tier": "common",
+   "accept": [
+    "dead",
+    "dead sea"
+   ]
+  },
+  {
+   "id": "w:Black Sea",
+   "name": "Black Sea",
+   "title": "Black Sea",
+   "tier": "common",
+   "accept": [
+    "black",
+    "black sea"
+   ]
+  },
+  {
+   "id": "w:Caribbean Sea",
+   "name": "Caribbean Sea",
+   "title": "Caribbean Sea",
+   "tier": "common",
+   "accept": [
+    "caribbean",
+    "caribbean sea"
+   ]
+  },
+  {
+   "id": "w:Baltic Sea",
+   "name": "Baltic Sea",
+   "title": "Baltic Sea",
+   "tier": "known",
+   "accept": [
+    "baltic",
+    "baltic sea"
+   ]
+  },
+  {
+   "id": "w:North Sea",
+   "name": "North Sea",
+   "title": "North Sea",
+   "tier": "known",
+   "accept": [
+    "north",
+    "north sea"
+   ]
+  },
+  {
+   "id": "w:Arabian Sea",
+   "name": "Arabian Sea",
+   "title": "Arabian Sea",
+   "tier": "known",
+   "accept": [
+    "arabian",
+    "arabian sea"
+   ]
+  },
+  {
+   "id": "w:Caspian Sea",
+   "name": "Caspian Sea",
+   "title": "Caspian Sea",
+   "tier": "known",
+   "accept": [
+    "caspian",
+    "caspian sea"
+   ]
+  },
+  {
+   "id": "w:South China Sea",
+   "name": "South China Sea",
+   "title": "South China Sea",
+   "tier": "known",
+   "accept": [
+    "south china",
+    "south china sea"
+   ]
+  },
+  {
+   "id": "w:Sea of Japan",
+   "name": "Sea of Japan",
+   "title": "Sea of Japan",
+   "tier": "known",
+   "accept": [
+    "sea of japan"
+   ]
+  },
+  {
+   "id": "w:Adriatic Sea",
+   "name": "Adriatic Sea",
+   "title": "Adriatic Sea",
+   "tier": "known",
+   "accept": [
+    "adriatic",
+    "adriatic sea"
+   ]
+  },
+  {
+   "id": "w:Irish Sea",
+   "name": "Irish Sea",
+   "title": "Irish Sea",
+   "tier": "known",
+   "accept": [
+    "irish",
+    "irish sea"
+   ]
+  },
+  {
+   "id": "w:Aegean Sea",
+   "name": "Aegean Sea",
+   "title": "Aegean Sea",
+   "tier": "known",
+   "accept": [
+    "aegean",
+    "aegean sea"
+   ]
+  },
+  {
+   "id": "w:Yellow Sea",
+   "name": "Yellow Sea",
+   "title": "Yellow Sea",
+   "tier": "known",
+   "accept": [
+    "yellow",
+    "yellow sea"
+   ]
+  },
+  {
+   "id": "w:Coral Sea",
+   "name": "Coral Sea",
+   "title": "Coral Sea",
+   "tier": "known",
+   "accept": [
+    "coral",
+    "coral sea"
+   ]
+  },
+  {
+   "id": "w:Bering Sea",
+   "name": "Bering Sea",
+   "title": "Bering Sea",
+   "tier": "uncommon",
+   "accept": [
+    "bering",
+    "bering sea"
+   ]
+  },
+  {
+   "id": "w:Tasman Sea",
+   "name": "Tasman Sea",
+   "title": "Tasman Sea",
+   "tier": "uncommon",
+   "accept": [
+    "tasman",
+    "tasman sea"
+   ]
+  },
+  {
+   "id": "w:Ionian Sea",
+   "name": "Ionian Sea",
+   "title": "Ionian Sea",
+   "tier": "uncommon",
+   "accept": [
+    "ionian",
+    "ionian sea"
+   ]
+  },
+  {
+   "id": "w:Celtic Sea",
+   "name": "Celtic Sea",
+   "title": "Celtic Sea",
+   "tier": "uncommon",
+   "accept": [
+    "celtic",
+    "celtic sea"
+   ]
+  },
+  {
+   "id": "w:East China Sea",
+   "name": "East China Sea",
+   "title": "East China Sea",
+   "tier": "uncommon",
+   "accept": [
+    "east china",
+    "east china sea"
+   ]
+  },
+  {
+   "id": "w:Norwegian Sea",
+   "name": "Norwegian Sea",
+   "title": "Norwegian Sea",
+   "tier": "uncommon",
+   "accept": [
+    "norwegian",
+    "norwegian sea"
+   ]
+  },
+  {
+   "id": "w:Barents Sea",
+   "name": "Barents Sea",
+   "title": "Barents Sea",
+   "tier": "uncommon",
+   "accept": [
+    "barents",
+    "barents sea"
+   ]
+  },
+  {
+   "id": "w:Java Sea",
+   "name": "Java Sea",
+   "title": "Java Sea",
+   "tier": "uncommon",
+   "accept": [
+    "java",
+    "java sea"
+   ]
+  },
+  {
+   "id": "w:Sea of Galilee",
+   "name": "Sea of Galilee",
+   "title": "Sea of Galilee",
+   "tier": "uncommon",
+   "accept": [
+    "galilee",
+    "sea of galilee"
+   ]
+  },
+  {
+   "id": "w:Tyrrhenian Sea",
+   "name": "Tyrrhenian Sea",
+   "title": "Tyrrhenian Sea",
+   "tier": "uncommon",
+   "accept": [
+    "tyrrhenian",
+    "tyrrhenian sea"
+   ]
+  },
+  {
+   "id": "w:Philippine Sea",
+   "name": "Philippine Sea",
+   "title": "Philippine Sea",
+   "tier": "uncommon",
+   "accept": [
+    "philippine",
+    "philippine sea"
+   ]
+  },
+  {
+   "id": "w:White Sea",
+   "name": "White Sea",
+   "title": "White Sea",
+   "tier": "rare",
+   "accept": [
+    "white",
+    "white sea"
+   ]
+  },
+  {
+   "id": "w:Aral Sea",
+   "name": "Aral Sea",
+   "title": "Aral Sea",
+   "tier": "rare",
+   "accept": [
+    "aral",
+    "aral sea"
+   ]
+  },
+  {
+   "id": "w:Sea of Marmara",
+   "name": "Sea of Marmara",
+   "title": "Sea of Marmara",
+   "tier": "rare",
+   "accept": [
+    "sea of marmara"
+   ]
+  },
+  {
+   "id": "w:Andaman Sea",
+   "name": "Andaman Sea",
+   "title": "Andaman Sea",
+   "tier": "rare",
+   "accept": [
+    "andaman",
+    "andaman sea"
+   ]
+  },
+  {
+   "id": "w:Sargasso Sea",
+   "name": "Sargasso Sea",
+   "title": "Sargasso Sea",
+   "tier": "rare",
+   "accept": [
+    "sargasso",
+    "sargasso sea"
+   ]
+  },
+  {
+   "id": "w:Greenland Sea",
+   "name": "Greenland Sea",
+   "title": "Greenland Sea",
+   "tier": "rare",
+   "accept": [
+    "greenland",
+    "greenland sea"
+   ]
+  },
+  {
+   "id": "w:Sea of Okhotsk",
+   "name": "Sea of Okhotsk",
+   "title": "Sea of Okhotsk",
+   "tier": "rare",
+   "accept": [
+    "sea of okhotsk"
+   ]
+  },
+  {
+   "id": "w:Timor Sea",
+   "name": "Timor Sea",
+   "title": "Timor Sea",
+   "tier": "rare",
+   "accept": [
+    "timor",
+    "timor sea"
+   ]
+  },
+  {
+   "id": "w:Celebes Sea",
+   "name": "Celebes Sea",
+   "title": "Celebes Sea",
+   "tier": "rare",
+   "accept": [
+    "celebes",
+    "celebes sea"
+   ]
+  },
+  {
+   "id": "w:Beaufort Sea",
+   "name": "Beaufort Sea",
+   "title": "Beaufort Sea",
+   "tier": "rare",
+   "accept": [
+    "beaufort",
+    "beaufort sea"
+   ]
+  },
+  {
+   "id": "w:Kara Sea",
+   "name": "Kara Sea",
+   "title": "Kara Sea",
+   "tier": "rare",
+   "accept": [
+    "kara",
+    "kara sea"
+   ]
+  },
+  {
+   "id": "w:Wadden Sea",
+   "name": "Wadden Sea",
+   "title": "Wadden Sea",
+   "tier": "rare",
+   "accept": [
+    "wadden",
+    "wadden sea"
+   ]
+  },
+  {
+   "id": "w:Sea of Azov",
+   "name": "Sea of Azov",
+   "title": "Sea of Azov",
+   "tier": "rare",
+   "accept": [
+    "sea of azov"
+   ]
+  },
+  {
+   "id": "w:Weddell Sea",
+   "name": "Weddell Sea",
+   "title": "Weddell Sea",
+   "tier": "rare",
+   "accept": [
+    "weddell",
+    "weddell sea"
+   ]
+  },
+  {
+   "id": "w:Ross Sea",
+   "name": "Ross Sea",
+   "title": "Ross Sea",
+   "tier": "rare",
+   "accept": [
+    "ross",
+    "ross sea"
+   ]
+  },
+  {
+   "id": "w:Balearic Sea",
+   "name": "Balearic Sea",
+   "title": "Balearic Sea",
+   "tier": "rare",
+   "accept": [
+    "balearic",
+    "balearic sea"
+   ]
+  },
+  {
+   "id": "w:Ligurian Sea",
+   "name": "Ligurian Sea",
+   "title": "Ligurian Sea",
+   "tier": "rare",
+   "accept": [
+    "ligurian",
+    "ligurian sea"
+   ]
+  },
+  {
+   "id": "w:Labrador Sea",
+   "name": "Labrador Sea",
+   "title": "Labrador Sea",
+   "tier": "rare",
+   "accept": [
+    "labrador",
+    "labrador sea"
+   ]
+  },
+  {
+   "id": "w:Salton Sea",
+   "name": "Salton Sea",
+   "title": "Salton Sea",
+   "tier": "rare",
+   "accept": [
+    "salton",
+    "salton sea"
+   ]
+  },
+  {
+   "id": "w:Arafura Sea",
+   "name": "Arafura Sea",
+   "title": "Arafura Sea",
+   "tier": "rare",
+   "accept": [
+    "arafura",
+    "arafura sea"
+   ]
+  },
+  {
+   "id": "w:East Siberian Sea",
+   "name": "East Siberian Sea",
+   "title": "East Siberian Sea",
+   "tier": "rare",
+   "accept": [
+    "east siberian",
+    "east siberian sea"
+   ]
+  },
+  {
+   "id": "w:Chukchi Sea",
+   "name": "Chukchi Sea",
+   "title": "Chukchi Sea",
+   "tier": "rare",
+   "accept": [
+    "chukchi",
+    "chukchi sea"
+   ]
+  },
+  {
+   "id": "w:Laptev Sea",
+   "name": "Laptev Sea",
+   "title": "Laptev Sea",
+   "tier": "rare",
+   "accept": [
+    "laptev",
+    "laptev sea"
+   ]
+  },
+  {
+   "id": "w:Sulu Sea",
+   "name": "Sulu Sea",
+   "title": "Sulu Sea",
+   "tier": "buried",
+   "accept": [
+    "sulu",
+    "sulu sea"
+   ]
+  },
+  {
+   "id": "w:Banda Sea",
+   "name": "Banda Sea",
+   "title": "Banda Sea",
+   "tier": "buried",
+   "accept": [
+    "banda",
+    "banda sea"
+   ]
+  },
+  {
+   "id": "w:Flores Sea",
+   "name": "Flores Sea",
+   "title": "Flores Sea",
+   "tier": "buried",
+   "accept": [
+    "flores",
+    "flores sea"
+   ]
+  },
+  {
+   "id": "w:Bali Sea",
+   "name": "Bali Sea",
+   "title": "Bali Sea",
+   "tier": "buried",
+   "accept": [
+    "bali",
+    "bali sea"
+   ]
+  },
+  {
+   "id": "w:Solomon Sea",
+   "name": "Solomon Sea",
+   "title": "Solomon Sea",
+   "tier": "buried",
+   "accept": [
+    "solomon",
+    "solomon sea"
+   ]
+  },
+  {
+   "id": "w:Bismarck Sea",
+   "name": "Bismarck Sea",
+   "title": "Bismarck Sea",
+   "tier": "buried",
+   "accept": [
+    "bismarck",
+    "bismarck sea"
+   ]
+  },
+  {
+   "id": "w:Sea of Crete",
+   "name": "Sea of Crete",
+   "title": "Sea of Crete",
+   "tier": "buried",
+   "accept": [
+    "sea of crete"
+   ]
+  },
+  {
+   "id": "w:Alboran Sea",
+   "name": "Alboran Sea",
+   "title": "Alboran Sea",
+   "tier": "buried",
+   "accept": [
+    "alboran",
+    "alboran sea"
+   ]
+  },
+  {
+   "id": "w:Bohai Sea",
+   "name": "Bohai Sea",
+   "title": "Bohai Sea",
+   "tier": "buried",
+   "accept": [
+    "bohai",
+    "bohai sea"
+   ]
+  },
+  {
+   "id": "w:Seto Inland Sea",
+   "name": "Seto Inland Sea",
+   "title": "Seto Inland Sea",
+   "tier": "buried",
+   "accept": [
+    "seto inland",
+    "seto inland sea"
+   ]
+  },
+  {
+   "id": "w:Amundsen Sea",
+   "name": "Amundsen Sea",
+   "title": "Amundsen Sea",
+   "tier": "buried",
+   "accept": [
+    "amundsen",
+    "amundsen sea"
+   ]
+  },
+  {
+   "id": "w:Bellingshausen Sea",
+   "name": "Bellingshausen Sea",
+   "title": "Bellingshausen Sea",
+   "tier": "buried",
+   "accept": [
+    "bellingshausen",
+    "bellingshausen sea"
+   ]
+  },
+  {
+   "id": "w:Scotia Sea",
+   "name": "Scotia Sea",
+   "title": "Scotia Sea",
+   "tier": "buried",
+   "accept": [
+    "scotia",
+    "scotia sea"
+   ]
+  },
+  {
+   "id": "w:Molucca Sea",
+   "name": "Molucca Sea",
+   "title": "Molucca Sea",
+   "tier": "buried",
+   "accept": [
+    "molucca",
+    "molucca sea"
+   ]
+  },
+  {
+   "id": "w:Ceram Sea",
+   "name": "Ceram Sea",
+   "title": "Ceram Sea",
+   "tier": "buried",
+   "accept": [
+    "ceram",
+    "ceram sea"
+   ]
+  },
+  {
+   "id": "w:Gulf of California",
+   "name": "Gulf of California",
+   "title": "Gulf of California",
+   "tier": "buried",
+   "accept": [
+    "gulf of california",
+    "sea of cortez"
+   ]
+  },
+  {
+   "id": "w:Levantine Sea",
+   "name": "Levantine Sea",
+   "title": "Levantine Sea",
+   "tier": "buried",
+   "accept": [
+    "levantine",
+    "levantine sea"
+   ]
+  },
+  {
+   "id": "w:Mar Menor",
+   "name": "Mar Menor",
+   "title": "Mar Menor",
+   "tier": "buried",
+   "accept": [
+    "mar menor"
+   ]
+  },
+  {
+   "id": "w:Lincoln Sea",
+   "name": "Lincoln Sea",
+   "title": "Lincoln Sea",
+   "tier": "buried",
+   "accept": [
+    "lincoln",
+    "lincoln sea"
+   ]
+  },
+  {
+   "id": "w:Laccadive Sea",
+   "name": "Laccadive Sea",
+   "title": "Laccadive Sea",
+   "tier": "buried",
+   "accept": [
+    "laccadive",
+    "laccadive sea"
+   ]
+  },
+  {
+   "id": "w:Irminger Sea",
+   "name": "Irminger Sea",
+   "title": "Irminger Sea",
+   "tier": "buried",
+   "accept": [
+    "irminger",
+    "irminger sea"
+   ]
+  },
+  {
+   "id": "w:Myrtoan Sea",
+   "name": "Myrtoan Sea",
+   "title": "Myrtoan Sea",
+   "tier": "buried",
+   "accept": [
+    "myrtoan",
+    "myrtoan sea"
+   ]
+  },
+  {
+   "id": "w:Libyan Sea",
+   "name": "Libyan Sea",
+   "title": "Libyan Sea",
+   "tier": "buried",
+   "accept": [
+    "libyan",
+    "libyan sea"
+   ]
+  },
+  {
+   "id": "w:Savu Sea",
+   "name": "Savu Sea",
+   "title": "Savu Sea",
+   "tier": "buried",
+   "accept": [
+    "savu",
+    "savu sea"
+   ]
+  },
+  {
+   "id": "w:Halmahera Sea",
+   "name": "Halmahera Sea",
+   "title": "Halmahera Sea",
+   "tier": "buried",
+   "accept": [
+    "halmahera",
+    "halmahera sea"
+   ]
+  },
+  {
+   "id": "w:Salish Sea",
+   "name": "Salish Sea",
+   "title": "Salish Sea",
+   "tier": "buried",
+   "accept": [
+    "salish",
+    "salish sea"
+   ]
+  },
+  {
+   "id": "w:Davis Sea",
+   "name": "Davis Sea",
+   "title": "Davis Sea",
+   "tier": "buried",
+   "accept": [
+    "davis",
+    "davis sea"
+   ]
+  },
+  {
+   "id": "w:Iroise Sea",
+   "name": "Iroise Sea",
+   "title": "Iroise Sea",
+   "tier": "buried",
+   "accept": [
+    "iroise",
+    "iroise sea"
+   ]
+  },
+  {
+   "id": "w:Argentine Sea",
+   "name": "Argentine Sea",
+   "title": "Argentine Sea",
+   "tier": "buried",
+   "accept": [
+    "argentine",
+    "argentine sea"
+   ]
+  },
+  {
+   "id": "w:Pechora Sea",
+   "name": "Pechora Sea",
+   "title": "Pechora Sea",
+   "tier": "buried",
+   "accept": [
+    "pechora",
+    "pechora sea"
+   ]
+  },
+  {
+   "id": "w:Visayan Sea",
+   "name": "Visayan Sea",
+   "title": "Visayan Sea",
+   "tier": "buried",
+   "accept": [
+    "visayan",
+    "visayan sea"
+   ]
+  },
+  {
+   "id": "w:Thracian Sea",
+   "name": "Thracian Sea",
+   "title": "Thracian Sea",
+   "tier": "gem",
+   "accept": [
+    "thracian",
+    "thracian sea"
+   ]
+  },
+  {
+   "id": "w:Icarian Sea",
+   "name": "Icarian Sea",
+   "title": "Icarian Sea",
+   "tier": "gem",
+   "accept": [
+    "icarian",
+    "icarian sea"
+   ]
+  },
+  {
+   "id": "w:Wandel Sea",
+   "name": "Wandel Sea",
+   "title": "Wandel Sea",
+   "tier": "gem",
+   "accept": [
+    "wandel",
+    "wandel sea"
+   ]
+  },
+  {
+   "id": "w:Cosmonauts Sea",
+   "name": "Cosmonauts Sea",
+   "title": "Cosmonauts Sea",
+   "tier": "gem",
+   "accept": [
+    "cosmonauts",
+    "cosmonauts sea"
+   ]
+  },
+  {
+   "id": "w:Mawson Sea",
+   "name": "Mawson Sea",
+   "title": "Mawson Sea",
+   "tier": "gem",
+   "accept": [
+    "mawson",
+    "mawson sea"
+   ]
+  },
+  {
+   "id": "w:D'Urville Sea",
+   "name": "D'Urville Sea",
+   "title": "D'Urville Sea",
+   "tier": "gem",
+   "accept": [
+    "durville",
+    "durville sea"
+   ]
+  },
+  {
+   "id": "w:Koro Sea",
+   "name": "Koro Sea",
+   "title": "Koro Sea",
+   "tier": "gem",
+   "accept": [
+    "koro",
+    "koro sea"
+   ]
+  },
+  {
+   "id": "w:Riiser-Larsen Sea",
+   "name": "Riiser-Larsen Sea",
+   "title": "Riiser-Larsen Sea",
+   "tier": "gem",
+   "accept": [
+    "riiser larsen",
+    "riiser larsen sea"
+   ]
+  },
+  {
+   "id": "w:Lazarev Sea",
+   "name": "Lazarev Sea",
+   "title": "Lazarev Sea",
+   "tier": "gem",
+   "accept": [
+    "lazarev",
+    "lazarev sea"
+   ]
+  },
+  {
+   "id": "w:Cooperation Sea",
+   "name": "Cooperation Sea",
+   "title": "Cooperation Sea",
+   "tier": "gem",
+   "accept": [
+    "cooperation",
+    "cooperation sea"
+   ]
+  },
+  {
+   "id": "w:Somov Sea",
+   "name": "Somov Sea",
+   "title": "Somov Sea",
+   "tier": "gem",
+   "accept": [
+    "somov",
+    "somov sea"
+   ]
+  },
+  {
+   "id": "w:Camotes Sea",
+   "name": "Camotes Sea",
+   "title": "Camotes Sea",
+   "tier": "gem",
+   "accept": [
+    "camotes",
+    "camotes sea"
+   ]
+  },
+  {
+   "id": "w:Sibuyan Sea",
+   "name": "Sibuyan Sea",
+   "title": "Sibuyan Sea",
+   "tier": "gem",
+   "accept": [
+    "sibuyan",
+    "sibuyan sea"
+   ]
+  },
+  {
+   "id": "w:Bohol Sea",
+   "name": "Bohol Sea",
+   "title": "Bohol Sea",
+   "tier": "gem",
+   "accept": [
+    "bohol",
+    "bohol sea"
+   ]
+  },
+  {
+   "id": "w:Sea of Sardinia",
+   "name": "Sea of Sardinia",
+   "title": "Sea of Sardinia",
+   "tier": "gem",
+   "accept": [
+    "sea of sardinia"
+   ]
+  },
+  {
+   "id": "w:Sea of the Hebrides",
+   "name": "Sea of the Hebrides",
+   "title": "Sea of the Hebrides",
+   "tier": "gem",
+   "accept": [
+    "sea of the hebrides"
+   ]
+  },
+  {
+   "id": "w:King Haakon VII Sea",
+   "name": "King Haakon VII Sea",
+   "title": "King Haakon VII Sea",
+   "tier": "gem",
+   "accept": [
+    "king haakon vii",
+    "king haakon vii sea"
+   ]
+  },
+  {
+   "id": "w:Åland Sea",
+   "name": "Åland Sea",
+   "title": "Åland Sea",
+   "tier": "gem",
+   "accept": [
+    "aland",
+    "aland sea"
+   ]
+  },
+  {
+   "id": "w:Archipelago Sea",
+   "name": "Archipelago Sea",
+   "title": "Archipelago Sea",
+   "tier": "gem",
+   "accept": [
+    "archipelago",
+    "archipelago sea"
+   ]
+  }
+ ]
+}

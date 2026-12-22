@@ -1,0 +1,597 @@
+{
+ "id": "disney-animated",
+ "prompt": "Name a Walt Disney Animation Studios film",
+ "answers": [
+  {
+   "id": "w:Frozen (2013 film)",
+   "name": "Frozen",
+   "title": "Frozen (2013 film)",
+   "tier": "common",
+   "accept": [
+    "frozen"
+   ]
+  },
+  {
+   "id": "w:The Lion King",
+   "name": "The Lion King",
+   "title": "The Lion King",
+   "tier": "common",
+   "accept": [
+    "lion king"
+   ]
+  },
+  {
+   "id": "w:Aladdin (1992 Disney film)",
+   "name": "Aladdin",
+   "title": "Aladdin (1992 Disney film)",
+   "tier": "common",
+   "accept": [
+    "aladdin"
+   ]
+  },
+  {
+   "id": "w:The Little Mermaid (1989 film)",
+   "name": "The Little Mermaid",
+   "title": "The Little Mermaid (1989 film)",
+   "tier": "common",
+   "accept": [
+    "little mermaid"
+   ]
+  },
+  {
+   "id": "w:Cinderella (1950 film)",
+   "name": "Cinderella",
+   "title": "Cinderella (1950 film)",
+   "tier": "common",
+   "accept": [
+    "cinderella"
+   ]
+  },
+  {
+   "id": "w:Snow White and the Seven Dwarfs (1937 film)",
+   "name": "Snow White and the Seven Dwarfs",
+   "title": "Snow White and the Seven Dwarfs (1937 film)",
+   "tier": "common",
+   "accept": [
+    "snow white",
+    "snow white and the seven dwarfs"
+   ]
+  },
+  {
+   "id": "w:Beauty and the Beast (1991 film)",
+   "name": "Beauty and the Beast",
+   "title": "Beauty and the Beast (1991 film)",
+   "tier": "common",
+   "accept": [
+    "beauty and the beast"
+   ]
+  },
+  {
+   "id": "w:Moana (2016 film)",
+   "name": "Moana",
+   "title": "Moana (2016 film)",
+   "tier": "common",
+   "accept": [
+    "moana"
+   ]
+  },
+  {
+   "id": "w:Bambi",
+   "name": "Bambi",
+   "title": "Bambi",
+   "tier": "known",
+   "accept": [
+    "bambi"
+   ]
+  },
+  {
+   "id": "w:Pinocchio (1940 film)",
+   "name": "Pinocchio",
+   "title": "Pinocchio (1940 film)",
+   "tier": "known",
+   "accept": [
+    "pinocchio"
+   ]
+  },
+  {
+   "id": "w:Encanto",
+   "name": "Encanto",
+   "title": "Encanto",
+   "tier": "known",
+   "accept": [
+    "encanto"
+   ]
+  },
+  {
+   "id": "w:Dumbo",
+   "name": "Dumbo",
+   "title": "Dumbo",
+   "tier": "known",
+   "accept": [
+    "dumbo"
+   ]
+  },
+  {
+   "id": "w:Tangled",
+   "name": "Tangled",
+   "title": "Tangled",
+   "tier": "known",
+   "accept": [
+    "tangled"
+   ]
+  },
+  {
+   "id": "w:Sleeping Beauty (1959 film)",
+   "name": "Sleeping Beauty",
+   "title": "Sleeping Beauty (1959 film)",
+   "tier": "known",
+   "accept": [
+    "sleeping beauty"
+   ]
+  },
+  {
+   "id": "w:Mulan (1998 film)",
+   "name": "Mulan",
+   "title": "Mulan (1998 film)",
+   "tier": "known",
+   "accept": [
+    "mulan"
+   ]
+  },
+  {
+   "id": "w:Zootopia",
+   "name": "Zootopia",
+   "title": "Zootopia",
+   "tier": "known",
+   "accept": [
+    "zootopia",
+    "zootropolis"
+   ]
+  },
+  {
+   "id": "w:Peter Pan (1953 film)",
+   "name": "Peter Pan",
+   "title": "Peter Pan (1953 film)",
+   "tier": "known",
+   "accept": [
+    "peter pan"
+   ]
+  },
+  {
+   "id": "w:The Jungle Book (1967 film)",
+   "name": "The Jungle Book",
+   "title": "The Jungle Book (1967 film)",
+   "tier": "known",
+   "accept": [
+    "jungle book"
+   ]
+  },
+  {
+   "id": "w:Frozen 2",
+   "name": "Frozen 2",
+   "title": "Frozen 2",
+   "tier": "known",
+   "accept": [
+    "frozen 2",
+    "frozen ii"
+   ]
+  },
+  {
+   "id": "w:Lilo & Stitch",
+   "name": "Lilo & Stitch",
+   "title": "Lilo & Stitch",
+   "tier": "known",
+   "accept": [
+    "lilo and stitch"
+   ]
+  },
+  {
+   "id": "w:One Hundred and One Dalmatians",
+   "name": "One Hundred and One Dalmatians",
+   "title": "One Hundred and One Dalmatians",
+   "tier": "known",
+   "accept": [
+    "101 dalmatians",
+    "one hundred and one dalmatians"
+   ]
+  },
+  {
+   "id": "w:Alice in Wonderland (1951 film)",
+   "name": "Alice in Wonderland",
+   "title": "Alice in Wonderland (1951 film)",
+   "tier": "known",
+   "accept": [
+    "alice in wonderland"
+   ]
+  },
+  {
+   "id": "w:Wreck-It Ralph",
+   "name": "Wreck-It Ralph",
+   "title": "Wreck-It Ralph",
+   "tier": "known",
+   "accept": [
+    "wreck it ralph"
+   ]
+  },
+  {
+   "id": "w:Big Hero 6 (film)",
+   "name": "Big Hero 6",
+   "title": "Big Hero 6 (film)",
+   "tier": "known",
+   "accept": [
+    "big hero 6"
+   ]
+  },
+  {
+   "id": "w:Hercules (1997 film)",
+   "name": "Hercules",
+   "title": "Hercules (1997 film)",
+   "tier": "known",
+   "accept": [
+    "hercules"
+   ]
+  },
+  {
+   "id": "w:Pocahontas (1995 film)",
+   "name": "Pocahontas",
+   "title": "Pocahontas (1995 film)",
+   "tier": "known",
+   "accept": [
+    "pocahontas"
+   ]
+  },
+  {
+   "id": "w:Tarzan (1999 film)",
+   "name": "Tarzan",
+   "title": "Tarzan (1999 film)",
+   "tier": "uncommon",
+   "accept": [
+    "tarzan"
+   ]
+  },
+  {
+   "id": "w:Zootopia 2",
+   "name": "Zootopia 2",
+   "title": "Zootopia 2",
+   "tier": "uncommon",
+   "accept": [
+    "zootopia 2",
+    "zootropolis 2"
+   ]
+  },
+  {
+   "id": "w:Moana 2",
+   "name": "Moana 2",
+   "title": "Moana 2",
+   "tier": "uncommon",
+   "accept": [
+    "moana 2"
+   ]
+  },
+  {
+   "id": "w:The Princess and the Frog",
+   "name": "The Princess and the Frog",
+   "title": "The Princess and the Frog",
+   "tier": "uncommon",
+   "accept": [
+    "princess and the frog"
+   ]
+  },
+  {
+   "id": "w:The Aristocats",
+   "name": "The Aristocats",
+   "title": "The Aristocats",
+   "tier": "uncommon",
+   "accept": [
+    "aristocats"
+   ]
+  },
+  {
+   "id": "w:Robin Hood (1973 film)",
+   "name": "Robin Hood",
+   "title": "Robin Hood (1973 film)",
+   "tier": "uncommon",
+   "accept": [
+    "robin hood"
+   ]
+  },
+  {
+   "id": "w:Lady and the Tramp",
+   "name": "Lady and the Tramp",
+   "title": "Lady and the Tramp",
+   "tier": "uncommon",
+   "accept": [
+    "lady and the tramp"
+   ]
+  },
+  {
+   "id": "w:The Hunchback of Notre Dame (1996 film)",
+   "name": "The Hunchback of Notre Dame",
+   "title": "The Hunchback of Notre Dame (1996 film)",
+   "tier": "uncommon",
+   "accept": [
+    "hunchback of notre dame"
+   ]
+  },
+  {
+   "id": "w:Wish (film)",
+   "name": "Wish",
+   "title": "Wish (film)",
+   "tier": "uncommon",
+   "accept": [
+    "wish"
+   ]
+  },
+  {
+   "id": "w:Raya and the Last Dragon",
+   "name": "Raya and the Last Dragon",
+   "title": "Raya and the Last Dragon",
+   "tier": "uncommon",
+   "accept": [
+    "raya and the last dragon"
+   ]
+  },
+  {
+   "id": "w:Fantasia (1940 film)",
+   "name": "Fantasia",
+   "title": "Fantasia (1940 film)",
+   "tier": "uncommon",
+   "accept": [
+    "fantasia"
+   ]
+  },
+  {
+   "id": "w:The Sword in the Stone (1963 film)",
+   "name": "The Sword in the Stone",
+   "title": "The Sword in the Stone (1963 film)",
+   "tier": "uncommon",
+   "accept": [
+    "sword in the stone"
+   ]
+  },
+  {
+   "id": "w:Brother Bear",
+   "name": "Brother Bear",
+   "title": "Brother Bear",
+   "tier": "uncommon",
+   "accept": [
+    "brother bear"
+   ]
+  },
+  {
+   "id": "w:Bolt (2008 film)",
+   "name": "Bolt",
+   "title": "Bolt (2008 film)",
+   "tier": "uncommon",
+   "accept": [
+    "bolt"
+   ]
+  },
+  {
+   "id": "w:Ralph Breaks the Internet",
+   "name": "Ralph Breaks the Internet",
+   "title": "Ralph Breaks the Internet",
+   "tier": "uncommon",
+   "accept": [
+    "ralph breaks the internet",
+    "wreck it ralph 2"
+   ]
+  },
+  {
+   "id": "w:The Emperor's New Groove",
+   "name": "The Emperor's New Groove",
+   "title": "The Emperor's New Groove",
+   "tier": "uncommon",
+   "accept": [
+    "emperors new groove"
+   ]
+  },
+  {
+   "id": "w:Hexed (film)",
+   "name": "Hexed",
+   "title": "Hexed (film)",
+   "tier": "uncommon",
+   "accept": [
+    "hexed"
+   ]
+  },
+  {
+   "id": "w:Treasure Planet",
+   "name": "Treasure Planet",
+   "title": "Treasure Planet",
+   "tier": "rare",
+   "accept": [
+    "treasure planet"
+   ]
+  },
+  {
+   "id": "w:Atlantis: The Lost Empire",
+   "name": "Atlantis: The Lost Empire",
+   "title": "Atlantis: The Lost Empire",
+   "tier": "rare",
+   "accept": [
+    "atlantis the lost empire"
+   ]
+  },
+  {
+   "id": "w:Chicken Little (2005 film)",
+   "name": "Chicken Little",
+   "title": "Chicken Little (2005 film)",
+   "tier": "rare",
+   "accept": [
+    "chicken little"
+   ]
+  },
+  {
+   "id": "w:The Fox and the Hound",
+   "name": "The Fox and the Hound",
+   "title": "The Fox and the Hound",
+   "tier": "rare",
+   "accept": [
+    "fox and the hound"
+   ]
+  },
+  {
+   "id": "w:Meet the Robinsons",
+   "name": "Meet the Robinsons",
+   "title": "Meet the Robinsons",
+   "tier": "rare",
+   "accept": [
+    "meet the robinsons"
+   ]
+  },
+  {
+   "id": "w:Strange World (film)",
+   "name": "Strange World",
+   "title": "Strange World (film)",
+   "tier": "rare",
+   "accept": [
+    "strange world"
+   ]
+  },
+  {
+   "id": "w:Winnie the Pooh (2011 film)",
+   "name": "Winnie the Pooh",
+   "title": "Winnie the Pooh (2011 film)",
+   "tier": "rare",
+   "accept": [
+    "winnie the pooh"
+   ]
+  },
+  {
+   "id": "w:The Great Mouse Detective",
+   "name": "The Great Mouse Detective",
+   "title": "The Great Mouse Detective",
+   "tier": "rare",
+   "accept": [
+    "great mouse detective"
+   ]
+  },
+  {
+   "id": "w:The Many Adventures of Winnie the Pooh",
+   "name": "The Many Adventures of Winnie the Pooh",
+   "title": "The Many Adventures of Winnie the Pooh",
+   "tier": "rare",
+   "accept": [
+    "many adventures of winnie the pooh"
+   ]
+  },
+  {
+   "id": "w:Oliver & Company",
+   "name": "Oliver & Company",
+   "title": "Oliver & Company",
+   "tier": "rare",
+   "accept": [
+    "oliver and company"
+   ]
+  },
+  {
+   "id": "w:The Rescuers",
+   "name": "The Rescuers",
+   "title": "The Rescuers",
+   "tier": "rare",
+   "accept": [
+    "rescuers"
+   ]
+  },
+  {
+   "id": "w:Dinosaur (2000 film)",
+   "name": "Dinosaur",
+   "title": "Dinosaur (2000 film)",
+   "tier": "rare",
+   "accept": [
+    "dinosaur"
+   ]
+  },
+  {
+   "id": "w:Fantasia 2000",
+   "name": "Fantasia 2000",
+   "title": "Fantasia 2000",
+   "tier": "rare",
+   "accept": [
+    "fantasia 2000"
+   ]
+  },
+  {
+   "id": "w:The Black Cauldron (film)",
+   "name": "The Black Cauldron",
+   "title": "The Black Cauldron (film)",
+   "tier": "rare",
+   "accept": [
+    "black cauldron"
+   ]
+  },
+  {
+   "id": "w:Home on the Range (2004 film)",
+   "name": "Home on the Range",
+   "title": "Home on the Range (2004 film)",
+   "tier": "rare",
+   "accept": [
+    "home on the range"
+   ]
+  },
+  {
+   "id": "w:The Rescuers Down Under",
+   "name": "The Rescuers Down Under",
+   "title": "The Rescuers Down Under",
+   "tier": "buried",
+   "accept": [
+    "rescuers down under"
+   ]
+  },
+  {
+   "id": "w:The Three Caballeros",
+   "name": "The Three Caballeros",
+   "title": "The Three Caballeros",
+   "tier": "buried",
+   "accept": [
+    "three caballeros"
+   ]
+  },
+  {
+   "id": "w:The Adventures of Ichabod and Mr. Toad",
+   "name": "The Adventures of Ichabod and Mr. Toad",
+   "title": "The Adventures of Ichabod and Mr. Toad",
+   "tier": "buried",
+   "accept": [
+    "adventures of ichabod and mr toad"
+   ]
+  },
+  {
+   "id": "w:Saludos Amigos",
+   "name": "Saludos Amigos",
+   "title": "Saludos Amigos",
+   "tier": "buried",
+   "accept": [
+    "saludos amigos"
+   ]
+  },
+  {
+   "id": "w:Fun and Fancy Free",
+   "name": "Fun and Fancy Free",
+   "title": "Fun and Fancy Free",
+   "tier": "buried",
+   "accept": [
+    "fun and fancy free"
+   ]
+  },
+  {
+   "id": "w:Make Mine Music",
+   "name": "Make Mine Music",
+   "title": "Make Mine Music",
+   "tier": "gem",
+   "accept": [
+    "make mine music"
+   ]
+  },
+  {
+   "id": "w:Melody Time",
+   "name": "Melody Time",
+   "title": "Melody Time",
+   "tier": "gem",
+   "accept": [
+    "melody time"
+   ]
+  }
+ ]
+}

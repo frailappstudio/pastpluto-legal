@@ -1,0 +1,804 @@
+{
+ "id": "furniture",
+ "prompt": "Name a piece of furniture",
+ "answers": [
+  {
+   "id": "w:Chair",
+   "name": "Chair",
+   "title": "Chair",
+   "tier": "common",
+   "accept": [
+    "chair",
+    "chairs"
+   ]
+  },
+  {
+   "id": "w:Table",
+   "name": "Table",
+   "title": "Table",
+   "tier": "common",
+   "accept": [
+    "table",
+    "tables"
+   ]
+  },
+  {
+   "id": "w:Bed",
+   "name": "Bed",
+   "title": "Bed",
+   "tier": "common",
+   "accept": [
+    "bed",
+    "beds"
+   ]
+  },
+  {
+   "id": "w:Sofa",
+   "name": "Sofa",
+   "title": "Sofa",
+   "tier": "common",
+   "accept": [
+    "couch",
+    "sofa"
+   ]
+  },
+  {
+   "id": "w:Desk",
+   "name": "Desk",
+   "title": "Desk",
+   "tier": "common",
+   "accept": [
+    "desk",
+    "desks"
+   ]
+  },
+  {
+   "id": "w:Wardrobe",
+   "name": "Wardrobe",
+   "title": "Wardrobe",
+   "tier": "common",
+   "accept": [
+    "armoire",
+    "closet",
+    "wardrobe"
+   ]
+  },
+  {
+   "id": "w:Bookshelf",
+   "name": "Bookshelf",
+   "title": "Bookshelf",
+   "tier": "common",
+   "accept": [
+    "book shelf",
+    "bookcase",
+    "bookshelf",
+    "bookshelves"
+   ]
+  },
+  {
+   "id": "w:Stool",
+   "name": "Stool",
+   "title": "Stool",
+   "tier": "common",
+   "accept": [
+    "stool"
+   ]
+  },
+  {
+   "id": "w:Cupboard",
+   "name": "Cupboard",
+   "title": "Cupboard",
+   "tier": "common",
+   "accept": [
+    "cupboard"
+   ]
+  },
+  {
+   "id": "w:Armchair",
+   "name": "Armchair",
+   "title": "Armchair",
+   "tier": "known",
+   "accept": [
+    "armchair"
+   ]
+  },
+  {
+   "id": "w:Dresser",
+   "name": "Dresser",
+   "title": "Dresser",
+   "tier": "known",
+   "accept": [
+    "chest of drawers",
+    "dresser"
+   ]
+  },
+  {
+   "id": "w:Drawers",
+   "name": "Drawers",
+   "title": "Drawers",
+   "tier": "known",
+   "accept": [
+    "drawer",
+    "drawers"
+   ]
+  },
+  {
+   "id": "w:Bench",
+   "name": "Bench",
+   "title": "Bench",
+   "tier": "known",
+   "accept": [
+    "bench"
+   ]
+  },
+  {
+   "id": "w:Cabinet",
+   "name": "Cabinet",
+   "title": "Cabinet",
+   "tier": "known",
+   "accept": [
+    "cabinet"
+   ]
+  },
+  {
+   "id": "w:Shelf",
+   "name": "Shelf",
+   "title": "Shelf",
+   "tier": "known",
+   "accept": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "w:Coffee table",
+   "name": "Coffee table",
+   "title": "Coffee table",
+   "tier": "known",
+   "accept": [
+    "coffee table"
+   ]
+  },
+  {
+   "id": "w:Dining table",
+   "name": "Dining table",
+   "title": "Dining table",
+   "tier": "known",
+   "accept": [
+    "dining table"
+   ]
+  },
+  {
+   "id": "w:Bunk bed",
+   "name": "Bunk bed",
+   "title": "Bunk bed",
+   "tier": "known",
+   "accept": [
+    "bunk bed"
+   ]
+  },
+  {
+   "id": "w:Nightstand",
+   "name": "Nightstand",
+   "title": "Nightstand",
+   "tier": "known",
+   "accept": [
+    "bedside cabinet",
+    "bedside table",
+    "night stand",
+    "nightstand"
+   ]
+  },
+  {
+   "id": "w:Rocking chair",
+   "name": "Rocking chair",
+   "title": "Rocking chair",
+   "tier": "known",
+   "accept": [
+    "rocking chair"
+   ]
+  },
+  {
+   "id": "w:Recliner",
+   "name": "Recliner",
+   "title": "Recliner",
+   "tier": "known",
+   "accept": [
+    "recliner"
+   ]
+  },
+  {
+   "id": "w:Futon",
+   "name": "Futon",
+   "title": "Futon",
+   "tier": "known",
+   "accept": [
+    "futon"
+   ]
+  },
+  {
+   "id": "w:Ottoman",
+   "name": "Ottoman",
+   "title": "Ottoman",
+   "tier": "known",
+   "accept": [
+    "ottoman"
+   ]
+  },
+  {
+   "id": "w:Footstool",
+   "name": "Footstool",
+   "title": "Footstool",
+   "tier": "known",
+   "accept": [
+    "footstool"
+   ]
+  },
+  {
+   "id": "w:Sideboard",
+   "name": "Sideboard",
+   "title": "Sideboard",
+   "tier": "known",
+   "accept": [
+    "sideboard"
+   ]
+  },
+  {
+   "id": "w:Mirror",
+   "name": "Mirror",
+   "title": "Mirror",
+   "tier": "known",
+   "accept": [
+    "mirror",
+    "mirrors"
+   ]
+  },
+  {
+   "id": "w:Mattress",
+   "name": "Mattress",
+   "title": "Mattress",
+   "tier": "known",
+   "accept": [
+    "mattress"
+   ]
+  },
+  {
+   "id": "w:Crib",
+   "name": "Crib",
+   "title": "Crib",
+   "tier": "known",
+   "accept": [
+    "cot",
+    "crib"
+   ]
+  },
+  {
+   "id": "w:High chair",
+   "name": "High chair",
+   "title": "High chair",
+   "tier": "known",
+   "accept": [
+    "high chair"
+   ]
+  },
+  {
+   "id": "w:TV stand",
+   "name": "TV stand",
+   "title": "TV stand",
+   "tier": "known",
+   "accept": [
+    "tv stand"
+   ]
+  },
+  {
+   "id": "w:Hammock",
+   "name": "Hammock",
+   "title": "Hammock",
+   "tier": "known",
+   "accept": [
+    "hammock"
+   ]
+  },
+  {
+   "id": "w:Wardrobe closet",
+   "name": "Wardrobe closet",
+   "title": "Wardrobe closet",
+   "tier": "known",
+   "accept": [
+    "wardrobe closet"
+   ]
+  },
+  {
+   "id": "w:Filing cabinet",
+   "name": "Filing cabinet",
+   "title": "Filing cabinet",
+   "tier": "known",
+   "accept": [
+    "filing cabinet"
+   ]
+  },
+  {
+   "id": "w:Chaise longue",
+   "name": "Chaise longue",
+   "title": "Chaise longue",
+   "tier": "uncommon",
+   "accept": [
+    "chaise longue"
+   ]
+  },
+  {
+   "id": "w:Chesterfield",
+   "name": "Chesterfield",
+   "title": "Chesterfield",
+   "tier": "uncommon",
+   "accept": [
+    "chesterfield"
+   ]
+  },
+  {
+   "id": "w:Settee",
+   "name": "Settee",
+   "title": "Settee",
+   "tier": "uncommon",
+   "accept": [
+    "settee"
+   ]
+  },
+  {
+   "id": "w:Divan",
+   "name": "Divan",
+   "title": "Divan",
+   "tier": "uncommon",
+   "accept": [
+    "divan"
+   ]
+  },
+  {
+   "id": "w:Loveseat",
+   "name": "Loveseat",
+   "title": "Loveseat",
+   "tier": "uncommon",
+   "accept": [
+    "loveseat"
+   ]
+  },
+  {
+   "id": "w:Credenza",
+   "name": "Credenza",
+   "title": "Credenza",
+   "tier": "uncommon",
+   "accept": [
+    "credenza"
+   ]
+  },
+  {
+   "id": "w:Console table",
+   "name": "Console table",
+   "title": "Console table",
+   "tier": "uncommon",
+   "accept": [
+    "console table"
+   ]
+  },
+  {
+   "id": "w:Vanity",
+   "name": "Vanity",
+   "title": "Vanity",
+   "tier": "uncommon",
+   "accept": [
+    "vanity"
+   ]
+  },
+  {
+   "id": "w:Tallboy",
+   "name": "Tallboy",
+   "title": "Tallboy",
+   "tier": "uncommon",
+   "accept": [
+    "tallboy"
+   ]
+  },
+  {
+   "id": "w:Hat stand",
+   "name": "Hat stand",
+   "title": "Hat stand",
+   "tier": "uncommon",
+   "accept": [
+    "hat stand"
+   ]
+  },
+  {
+   "id": "w:Coat rack",
+   "name": "Coat rack",
+   "title": "Coat rack",
+   "tier": "uncommon",
+   "accept": [
+    "coat rack"
+   ]
+  },
+  {
+   "id": "w:Bar stool",
+   "name": "Bar stool",
+   "title": "Bar stool",
+   "tier": "uncommon",
+   "accept": [
+    "bar stool"
+   ]
+  },
+  {
+   "id": "w:Pouf",
+   "name": "Pouf",
+   "title": "Pouf",
+   "tier": "uncommon",
+   "accept": [
+    "pouf"
+   ]
+  },
+  {
+   "id": "w:Daybed",
+   "name": "Daybed",
+   "title": "Daybed",
+   "tier": "uncommon",
+   "accept": [
+    "daybed"
+   ]
+  },
+  {
+   "id": "w:Four-poster bed",
+   "name": "Four-poster bed",
+   "title": "Four-poster bed",
+   "tier": "uncommon",
+   "accept": [
+    "four poster bed"
+   ]
+  },
+  {
+   "id": "w:Murphy bed",
+   "name": "Murphy bed",
+   "title": "Murphy bed",
+   "tier": "uncommon",
+   "accept": [
+    "murphy bed"
+   ]
+  },
+  {
+   "id": "w:Trundle bed",
+   "name": "Trundle bed",
+   "title": "Trundle bed",
+   "tier": "uncommon",
+   "accept": [
+    "trundle bed"
+   ]
+  },
+  {
+   "id": "w:Hutch",
+   "name": "Hutch",
+   "title": "Hutch",
+   "tier": "uncommon",
+   "accept": [
+    "hutch"
+   ]
+  },
+  {
+   "id": "w:Escritoire",
+   "name": "Escritoire",
+   "title": "Escritoire",
+   "tier": "uncommon",
+   "accept": [
+    "escritoire"
+   ]
+  },
+  {
+   "id": "w:Bureau",
+   "name": "Bureau",
+   "title": "Bureau",
+   "tier": "uncommon",
+   "accept": [
+    "bureau"
+   ]
+  },
+  {
+   "id": "w:Secretaire",
+   "name": "Secretaire",
+   "title": "Secretaire",
+   "tier": "uncommon",
+   "accept": [
+    "secretaire"
+   ]
+  },
+  {
+   "id": "w:Lectern",
+   "name": "Lectern",
+   "title": "Lectern",
+   "tier": "uncommon",
+   "accept": [
+    "lectern",
+    "podium"
+   ]
+  },
+  {
+   "id": "w:Davenport (furniture)",
+   "name": "Davenport",
+   "title": "Davenport (furniture)",
+   "tier": "rare",
+   "accept": [
+    "davenport"
+   ]
+  },
+  {
+   "id": "w:Canterbury (furniture)",
+   "name": "Canterbury",
+   "title": "Canterbury (furniture)",
+   "tier": "rare",
+   "accept": [
+    "canterbury"
+   ]
+  },
+  {
+   "id": "w:Whatnot",
+   "name": "Whatnot",
+   "title": "Whatnot",
+   "tier": "rare",
+   "accept": [
+    "whatnot"
+   ]
+  },
+  {
+   "id": "w:Etagere",
+   "name": "Etagere",
+   "title": "Etagere",
+   "tier": "rare",
+   "accept": [
+    "etagere"
+   ]
+  },
+  {
+   "id": "w:Chiffonier",
+   "name": "Chiffonier",
+   "title": "Chiffonier",
+   "tier": "rare",
+   "accept": [
+    "chiffonier"
+   ]
+  },
+  {
+   "id": "w:Lowboy",
+   "name": "Lowboy",
+   "title": "Lowboy",
+   "tier": "rare",
+   "accept": [
+    "lowboy"
+   ]
+  },
+  {
+   "id": "w:Highboy",
+   "name": "Highboy",
+   "title": "Highboy",
+   "tier": "rare",
+   "accept": [
+    "highboy"
+   ]
+  },
+  {
+   "id": "w:Commode",
+   "name": "Commode",
+   "title": "Commode",
+   "tier": "rare",
+   "accept": [
+    "commode"
+   ]
+  },
+  {
+   "id": "w:Dumbwaiter",
+   "name": "Dumbwaiter",
+   "title": "Dumbwaiter",
+   "tier": "rare",
+   "accept": [
+    "dumbwaiter"
+   ]
+  },
+  {
+   "id": "w:Settle",
+   "name": "Settle",
+   "title": "Settle",
+   "tier": "rare",
+   "accept": [
+    "settle"
+   ]
+  },
+  {
+   "id": "w:Fainting couch",
+   "name": "Fainting couch",
+   "title": "Fainting couch",
+   "tier": "rare",
+   "accept": [
+    "fainting couch"
+   ]
+  },
+  {
+   "id": "w:Tabouret",
+   "name": "Tabouret",
+   "title": "Tabouret",
+   "tier": "rare",
+   "accept": [
+    "tabouret"
+   ]
+  },
+  {
+   "id": "w:Gueridon",
+   "name": "Gueridon",
+   "title": "Gueridon",
+   "tier": "rare",
+   "accept": [
+    "gueridon"
+   ]
+  },
+  {
+   "id": "w:Pier table",
+   "name": "Pier table",
+   "title": "Pier table",
+   "tier": "rare",
+   "accept": [
+    "pier table"
+   ]
+  },
+  {
+   "id": "w:Davenport desk",
+   "name": "Davenport desk",
+   "title": "Davenport desk",
+   "tier": "rare",
+   "accept": [
+    "davenport desk"
+   ]
+  },
+  {
+   "id": "w:Prie-dieu",
+   "name": "Prie-dieu",
+   "title": "Prie-dieu",
+   "tier": "buried",
+   "accept": [
+    "prie dieu"
+   ]
+  },
+  {
+   "id": "w:Cassone",
+   "name": "Cassone",
+   "title": "Cassone",
+   "tier": "buried",
+   "accept": [
+    "cassone"
+   ]
+  },
+  {
+   "id": "w:Bonheur du jour",
+   "name": "Bonheur du jour",
+   "title": "Bonheur du jour",
+   "tier": "buried",
+   "accept": [
+    "bonheur du jour"
+   ]
+  },
+  {
+   "id": "w:Rolltop desk",
+   "name": "Rolltop desk",
+   "title": "Rolltop desk",
+   "tier": "buried",
+   "accept": [
+    "roll top desk",
+    "rolltop desk"
+   ]
+  },
+  {
+   "id": "w:Wing chair",
+   "name": "Wing chair",
+   "title": "Wing chair",
+   "tier": "buried",
+   "accept": [
+    "wing chair",
+    "wingback",
+    "wingback chair"
+   ]
+  },
+  {
+   "id": "w:Windsor chair",
+   "name": "Windsor chair",
+   "title": "Windsor chair",
+   "tier": "buried",
+   "accept": [
+    "windsor chair"
+   ]
+  },
+  {
+   "id": "w:Morris chair",
+   "name": "Morris chair",
+   "title": "Morris chair",
+   "tier": "buried",
+   "accept": [
+    "morris chair"
+   ]
+  },
+  {
+   "id": "w:Barcelona chair",
+   "name": "Barcelona chair",
+   "title": "Barcelona chair",
+   "tier": "buried",
+   "accept": [
+    "barcelona chair"
+   ]
+  },
+  {
+   "id": "w:Eames lounge chair",
+   "name": "Eames lounge chair",
+   "title": "Eames lounge chair",
+   "tier": "buried",
+   "accept": [
+    "eames",
+    "eames chair",
+    "eames lounge chair"
+   ]
+  },
+  {
+   "id": "w:Egg chair",
+   "name": "Egg chair",
+   "title": "Egg chair",
+   "tier": "buried",
+   "accept": [
+    "egg chair"
+   ]
+  },
+  {
+   "id": "w:Wassily Chair",
+   "name": "Wassily Chair",
+   "title": "Wassily Chair",
+   "tier": "buried",
+   "accept": [
+    "wassily",
+    "wassily chair"
+   ]
+  },
+  {
+   "id": "w:Misericord",
+   "name": "Misericord",
+   "title": "Misericord",
+   "tier": "gem",
+   "accept": [
+    "misericord"
+   ]
+  },
+  {
+   "id": "w:Sgabello",
+   "name": "Sgabello",
+   "title": "Sgabello",
+   "tier": "gem",
+   "accept": [
+    "sgabello"
+   ]
+  },
+  {
+   "id": "w:Savonarola chair",
+   "name": "Savonarola chair",
+   "title": "Savonarola chair",
+   "tier": "gem",
+   "accept": [
+    "savonarola chair"
+   ]
+  },
+  {
+   "id": "w:Klismos",
+   "name": "Klismos",
+   "title": "Klismos",
+   "tier": "gem",
+   "accept": [
+    "klismos"
+   ]
+  },
+  {
+   "id": "w:Curule chair",
+   "name": "Curule chair",
+   "title": "Curule chair",
+   "tier": "gem",
+   "accept": [
+    "curule chair"
+   ]
+  }
+ ]
+}

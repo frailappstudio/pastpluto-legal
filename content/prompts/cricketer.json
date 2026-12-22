@@ -1,0 +1,1815 @@
+{
+ "id": "cricketer",
+ "prompt": "Name a cricketer",
+ "answers": [
+  {
+   "id": "w:Sachin Tendulkar",
+   "name": "Sachin Tendulkar",
+   "title": "Sachin Tendulkar",
+   "tier": "common",
+   "accept": [
+    "sachin",
+    "sachin tendulkar",
+    "tendulkar"
+   ]
+  },
+  {
+   "id": "w:Virat Kohli",
+   "name": "Virat Kohli",
+   "title": "Virat Kohli",
+   "tier": "common",
+   "accept": [
+    "kohli",
+    "virat",
+    "virat kohli"
+   ]
+  },
+  {
+   "id": "w:MS Dhoni",
+   "name": "MS Dhoni",
+   "title": "MS Dhoni",
+   "tier": "common",
+   "accept": [
+    "dhoni",
+    "m s dhoni",
+    "mahendra singh dhoni",
+    "ms dhoni"
+   ]
+  },
+  {
+   "id": "w:Babar Azam",
+   "name": "Babar Azam",
+   "title": "Babar Azam",
+   "tier": "common",
+   "accept": [
+    "azam",
+    "babar",
+    "babar azam"
+   ]
+  },
+  {
+   "id": "w:Imran Khan",
+   "name": "Imran Khan",
+   "title": "Imran Khan",
+   "tier": "common",
+   "accept": [
+    "imran",
+    "imran khan"
+   ]
+  },
+  {
+   "id": "w:Shahid Afridi",
+   "name": "Shahid Afridi",
+   "title": "Shahid Afridi",
+   "tier": "common",
+   "accept": [
+    "afridi",
+    "boom boom",
+    "lala",
+    "shahid afridi"
+   ]
+  },
+  {
+   "id": "w:Wasim Akram",
+   "name": "Wasim Akram",
+   "title": "Wasim Akram",
+   "tier": "common",
+   "accept": [
+    "akram",
+    "wasim",
+    "wasim akram"
+   ]
+  },
+  {
+   "id": "w:Shoaib Akhtar",
+   "name": "Shoaib Akhtar",
+   "title": "Shoaib Akhtar",
+   "tier": "common",
+   "accept": [
+    "akhtar",
+    "rawalpindi express",
+    "shoaib",
+    "shoaib akhtar"
+   ]
+  },
+  {
+   "id": "w:Rohit Sharma",
+   "name": "Rohit Sharma",
+   "title": "Rohit Sharma",
+   "tier": "common",
+   "accept": [
+    "rohit sharma",
+    "sharma"
+   ]
+  },
+  {
+   "id": "w:Ben Stokes",
+   "name": "Ben Stokes",
+   "title": "Ben Stokes",
+   "tier": "common",
+   "accept": [
+    "ben stokes",
+    "stokes"
+   ]
+  },
+  {
+   "id": "w:Don Bradman",
+   "name": "Don Bradman",
+   "title": "Don Bradman",
+   "tier": "known",
+   "accept": [
+    "bradman",
+    "don bradman",
+    "donald bradman"
+   ]
+  },
+  {
+   "id": "w:Brian Lara",
+   "name": "Brian Lara",
+   "title": "Brian Lara",
+   "tier": "known",
+   "accept": [
+    "brian lara",
+    "lara"
+   ]
+  },
+  {
+   "id": "w:Ricky Ponting",
+   "name": "Ricky Ponting",
+   "title": "Ricky Ponting",
+   "tier": "known",
+   "accept": [
+    "ponting",
+    "ricky ponting"
+   ]
+  },
+  {
+   "id": "w:Jacques Kallis",
+   "name": "Jacques Kallis",
+   "title": "Jacques Kallis",
+   "tier": "known",
+   "accept": [
+    "jacques kallis",
+    "kallis"
+   ]
+  },
+  {
+   "id": "w:Shane Warne",
+   "name": "Shane Warne",
+   "title": "Shane Warne",
+   "tier": "known",
+   "accept": [
+    "shane warne",
+    "warne"
+   ]
+  },
+  {
+   "id": "w:Muttiah Muralitharan",
+   "name": "Muttiah Muralitharan",
+   "title": "Muttiah Muralitharan",
+   "tier": "known",
+   "accept": [
+    "murali",
+    "muralitharan",
+    "muttiah muralitharan"
+   ]
+  },
+  {
+   "id": "w:Kumar Sangakkara",
+   "name": "Kumar Sangakkara",
+   "title": "Kumar Sangakkara",
+   "tier": "known",
+   "accept": [
+    "kumar sangakkara",
+    "sanga",
+    "sangakkara"
+   ]
+  },
+  {
+   "id": "w:Mahela Jayawardene",
+   "name": "Mahela Jayawardene",
+   "title": "Mahela Jayawardene",
+   "tier": "known",
+   "accept": [
+    "jayawardene",
+    "mahela",
+    "mahela jayawardene"
+   ]
+  },
+  {
+   "id": "w:Rahul Dravid",
+   "name": "Rahul Dravid",
+   "title": "Rahul Dravid",
+   "tier": "known",
+   "accept": [
+    "dravid",
+    "rahul dravid"
+   ]
+  },
+  {
+   "id": "w:Sourav Ganguly",
+   "name": "Sourav Ganguly",
+   "title": "Sourav Ganguly",
+   "tier": "known",
+   "accept": [
+    "dada",
+    "ganguly",
+    "sourav ganguly"
+   ]
+  },
+  {
+   "id": "w:Anil Kumble",
+   "name": "Anil Kumble",
+   "title": "Anil Kumble",
+   "tier": "known",
+   "accept": [
+    "anil kumble",
+    "kumble"
+   ]
+  },
+  {
+   "id": "w:Kapil Dev",
+   "name": "Kapil Dev",
+   "title": "Kapil Dev",
+   "tier": "known",
+   "accept": [
+    "dev",
+    "kapil",
+    "kapil dev"
+   ]
+  },
+  {
+   "id": "w:Sunil Gavaskar",
+   "name": "Sunil Gavaskar",
+   "title": "Sunil Gavaskar",
+   "tier": "known",
+   "accept": [
+    "gavaskar",
+    "sunil gavaskar"
+   ]
+  },
+  {
+   "id": "w:Javed Miandad",
+   "name": "Javed Miandad",
+   "title": "Javed Miandad",
+   "tier": "known",
+   "accept": [
+    "javed miandad",
+    "miandad"
+   ]
+  },
+  {
+   "id": "w:Inzamam-ul-Haq",
+   "name": "Inzamam-ul-Haq",
+   "title": "Inzamam-ul-Haq",
+   "tier": "known",
+   "accept": [
+    "inzamam",
+    "inzamam ul haq",
+    "inzi"
+   ]
+  },
+  {
+   "id": "w:Waqar Younis",
+   "name": "Waqar Younis",
+   "title": "Waqar Younis",
+   "tier": "known",
+   "accept": [
+    "waqar",
+    "waqar younis"
+   ]
+  },
+  {
+   "id": "w:Younis Khan",
+   "name": "Younis Khan",
+   "title": "Younis Khan",
+   "tier": "known",
+   "accept": [
+    "younis",
+    "younis khan"
+   ]
+  },
+  {
+   "id": "w:Misbah-ul-Haq",
+   "name": "Misbah-ul-Haq",
+   "title": "Misbah-ul-Haq",
+   "tier": "known",
+   "accept": [
+    "misbah",
+    "misbah ul haq"
+   ]
+  },
+  {
+   "id": "w:Mohammad Yousuf",
+   "name": "Mohammad Yousuf",
+   "title": "Mohammad Yousuf",
+   "tier": "known",
+   "accept": [
+    "mohammad yousuf",
+    "yousuf"
+   ]
+  },
+  {
+   "id": "w:Saeed Anwar",
+   "name": "Saeed Anwar",
+   "title": "Saeed Anwar",
+   "tier": "known",
+   "accept": [
+    "anwar",
+    "saeed anwar"
+   ]
+  },
+  {
+   "id": "w:Mohammad Rizwan",
+   "name": "Mohammad Rizwan",
+   "title": "Mohammad Rizwan",
+   "tier": "known",
+   "accept": [
+    "mohammad rizwan",
+    "rizwan"
+   ]
+  },
+  {
+   "id": "w:Shaheen Afridi",
+   "name": "Shaheen Afridi",
+   "title": "Shaheen Afridi",
+   "tier": "known",
+   "accept": [
+    "shaheen",
+    "shaheen afridi"
+   ]
+  },
+  {
+   "id": "w:Shadab Khan",
+   "name": "Shadab Khan",
+   "title": "Shadab Khan",
+   "tier": "known",
+   "accept": [
+    "shadab khan"
+   ]
+  },
+  {
+   "id": "w:Mohammad Amir",
+   "name": "Mohammad Amir",
+   "title": "Mohammad Amir",
+   "tier": "known",
+   "accept": [
+    "aamer",
+    "amir",
+    "mohammad aamer",
+    "mohammad amir"
+   ]
+  },
+  {
+   "id": "w:Mohammad Hafeez",
+   "name": "Mohammad Hafeez",
+   "title": "Mohammad Hafeez",
+   "tier": "known",
+   "accept": [
+    "hafeez",
+    "mohammad hafeez"
+   ]
+  },
+  {
+   "id": "w:Shoaib Malik",
+   "name": "Shoaib Malik",
+   "title": "Shoaib Malik",
+   "tier": "known",
+   "accept": [
+    "malik",
+    "shoaib malik"
+   ]
+  },
+  {
+   "id": "w:Saqlain Mushtaq",
+   "name": "Saqlain Mushtaq",
+   "title": "Saqlain Mushtaq",
+   "tier": "known",
+   "accept": [
+    "mushtaq",
+    "saqlain mushtaq"
+   ]
+  },
+  {
+   "id": "w:Abdul Qadir",
+   "name": "Abdul Qadir",
+   "title": "Abdul Qadir",
+   "tier": "known",
+   "accept": [
+    "abdul qadir",
+    "qadir"
+   ]
+  },
+  {
+   "id": "w:Hanif Mohammad",
+   "name": "Hanif Mohammad",
+   "title": "Hanif Mohammad",
+   "tier": "known",
+   "accept": [
+    "hanif mohammad",
+    "mohammad"
+   ]
+  },
+  {
+   "id": "w:Fawad Alam",
+   "name": "Fawad Alam",
+   "title": "Fawad Alam",
+   "tier": "known",
+   "accept": [
+    "alam",
+    "fawad alam"
+   ]
+  },
+  {
+   "id": "w:Fakhar Zaman",
+   "name": "Fakhar Zaman",
+   "title": "Fakhar Zaman",
+   "tier": "known",
+   "accept": [
+    "fakhar zaman",
+    "zaman"
+   ]
+  },
+  {
+   "id": "w:Naseem Shah",
+   "name": "Naseem Shah",
+   "title": "Naseem Shah",
+   "tier": "known",
+   "accept": [
+    "naseem shah",
+    "shah"
+   ]
+  },
+  {
+   "id": "w:Haris Rauf",
+   "name": "Haris Rauf",
+   "title": "Haris Rauf",
+   "tier": "known",
+   "accept": [
+    "haris rauf",
+    "rauf"
+   ]
+  },
+  {
+   "id": "w:Hasan Ali",
+   "name": "Hasan Ali",
+   "title": "Hasan Ali",
+   "tier": "known",
+   "accept": [
+    "ali",
+    "hasan ali"
+   ]
+  },
+  {
+   "id": "w:Sarfaraz Ahmed",
+   "name": "Sarfaraz Ahmed",
+   "title": "Sarfaraz Ahmed",
+   "tier": "known",
+   "accept": [
+    "ahmed",
+    "sarfaraz ahmed"
+   ]
+  },
+  {
+   "id": "w:Umar Gul",
+   "name": "Umar Gul",
+   "title": "Umar Gul",
+   "tier": "known",
+   "accept": [
+    "gul",
+    "umar gul"
+   ]
+  },
+  {
+   "id": "w:Kamran Akmal",
+   "name": "Kamran Akmal",
+   "title": "Kamran Akmal",
+   "tier": "known",
+   "accept": [
+    "akmal",
+    "kamran akmal"
+   ]
+  },
+  {
+   "id": "w:Viv Richards",
+   "name": "Viv Richards",
+   "title": "Viv Richards",
+   "tier": "uncommon",
+   "accept": [
+    "richards",
+    "viv richards",
+    "vivian richards"
+   ]
+  },
+  {
+   "id": "w:Garfield Sobers",
+   "name": "Garfield Sobers",
+   "title": "Garfield Sobers",
+   "tier": "uncommon",
+   "accept": [
+    "garfield sobers",
+    "gary sobers",
+    "sobers"
+   ]
+  },
+  {
+   "id": "w:Clive Lloyd",
+   "name": "Clive Lloyd",
+   "title": "Clive Lloyd",
+   "tier": "uncommon",
+   "accept": [
+    "clive lloyd",
+    "lloyd"
+   ]
+  },
+  {
+   "id": "w:Michael Holding",
+   "name": "Michael Holding",
+   "title": "Michael Holding",
+   "tier": "uncommon",
+   "accept": [
+    "holding",
+    "michael holding"
+   ]
+  },
+  {
+   "id": "w:Curtly Ambrose",
+   "name": "Curtly Ambrose",
+   "title": "Curtly Ambrose",
+   "tier": "uncommon",
+   "accept": [
+    "ambrose",
+    "curtly ambrose"
+   ]
+  },
+  {
+   "id": "w:Courtney Walsh",
+   "name": "Courtney Walsh",
+   "title": "Courtney Walsh",
+   "tier": "uncommon",
+   "accept": [
+    "courtney walsh",
+    "walsh"
+   ]
+  },
+  {
+   "id": "w:Malcolm Marshall",
+   "name": "Malcolm Marshall",
+   "title": "Malcolm Marshall",
+   "tier": "uncommon",
+   "accept": [
+    "malcolm marshall",
+    "marshall"
+   ]
+  },
+  {
+   "id": "w:Chris Gayle",
+   "name": "Chris Gayle",
+   "title": "Chris Gayle",
+   "tier": "uncommon",
+   "accept": [
+    "chris gayle",
+    "gayle"
+   ]
+  },
+  {
+   "id": "w:Andre Russell",
+   "name": "Andre Russell",
+   "title": "Andre Russell",
+   "tier": "uncommon",
+   "accept": [
+    "andre russell",
+    "russell"
+   ]
+  },
+  {
+   "id": "w:Kieron Pollard",
+   "name": "Kieron Pollard",
+   "title": "Kieron Pollard",
+   "tier": "uncommon",
+   "accept": [
+    "kieron pollard",
+    "pollard"
+   ]
+  },
+  {
+   "id": "w:Dwayne Bravo",
+   "name": "Dwayne Bravo",
+   "title": "Dwayne Bravo",
+   "tier": "uncommon",
+   "accept": [
+    "bravo",
+    "dwayne bravo"
+   ]
+  },
+  {
+   "id": "w:Sunil Narine",
+   "name": "Sunil Narine",
+   "title": "Sunil Narine",
+   "tier": "uncommon",
+   "accept": [
+    "narine",
+    "sunil narine"
+   ]
+  },
+  {
+   "id": "w:Jasprit Bumrah",
+   "name": "Jasprit Bumrah",
+   "title": "Jasprit Bumrah",
+   "tier": "uncommon",
+   "accept": [
+    "bumrah",
+    "jasprit bumrah"
+   ]
+  },
+  {
+   "id": "w:Ravindra Jadeja",
+   "name": "Ravindra Jadeja",
+   "title": "Ravindra Jadeja",
+   "tier": "uncommon",
+   "accept": [
+    "jadeja",
+    "ravindra jadeja"
+   ]
+  },
+  {
+   "id": "w:Ravichandran Ashwin",
+   "name": "Ravichandran Ashwin",
+   "title": "Ravichandran Ashwin",
+   "tier": "uncommon",
+   "accept": [
+    "ashwin",
+    "r ashwin",
+    "ravi ashwin",
+    "ravichandran ashwin"
+   ]
+  },
+  {
+   "id": "w:Hardik Pandya",
+   "name": "Hardik Pandya",
+   "title": "Hardik Pandya",
+   "tier": "uncommon",
+   "accept": [
+    "hardik pandya",
+    "pandya"
+   ]
+  },
+  {
+   "id": "w:Rishabh Pant",
+   "name": "Rishabh Pant",
+   "title": "Rishabh Pant",
+   "tier": "uncommon",
+   "accept": [
+    "pant",
+    "rishabh pant"
+   ]
+  },
+  {
+   "id": "w:KL Rahul",
+   "name": "KL Rahul",
+   "title": "KL Rahul",
+   "tier": "uncommon",
+   "accept": [
+    "k l rahul",
+    "kl rahul",
+    "lokesh rahul",
+    "rahul"
+   ]
+  },
+  {
+   "id": "w:Shubman Gill",
+   "name": "Shubman Gill",
+   "title": "Shubman Gill",
+   "tier": "uncommon",
+   "accept": [
+    "gill",
+    "shubman gill"
+   ]
+  },
+  {
+   "id": "w:Yuvraj Singh",
+   "name": "Yuvraj Singh",
+   "title": "Yuvraj Singh",
+   "tier": "uncommon",
+   "accept": [
+    "yuvraj",
+    "yuvraj singh"
+   ]
+  },
+  {
+   "id": "w:Harbhajan Singh",
+   "name": "Harbhajan Singh",
+   "title": "Harbhajan Singh",
+   "tier": "uncommon",
+   "accept": [
+    "harbhajan singh"
+   ]
+  },
+  {
+   "id": "w:Virender Sehwag",
+   "name": "Virender Sehwag",
+   "title": "Virender Sehwag",
+   "tier": "uncommon",
+   "accept": [
+    "sehwag",
+    "virender sehwag"
+   ]
+  },
+  {
+   "id": "w:Zaheer Khan",
+   "name": "Zaheer Khan",
+   "title": "Zaheer Khan",
+   "tier": "uncommon",
+   "accept": [
+    "zaheer khan"
+   ]
+  },
+  {
+   "id": "w:Mohammed Shami",
+   "name": "Mohammed Shami",
+   "title": "Mohammed Shami",
+   "tier": "uncommon",
+   "accept": [
+    "mohammed shami",
+    "shami"
+   ]
+  },
+  {
+   "id": "w:Suresh Raina",
+   "name": "Suresh Raina",
+   "title": "Suresh Raina",
+   "tier": "uncommon",
+   "accept": [
+    "raina",
+    "suresh raina"
+   ]
+  },
+  {
+   "id": "w:Shikhar Dhawan",
+   "name": "Shikhar Dhawan",
+   "title": "Shikhar Dhawan",
+   "tier": "uncommon",
+   "accept": [
+    "dhawan",
+    "shikhar dhawan"
+   ]
+  },
+  {
+   "id": "w:Glenn McGrath",
+   "name": "Glenn McGrath",
+   "title": "Glenn McGrath",
+   "tier": "uncommon",
+   "accept": [
+    "glenn mcgrath",
+    "mcgrath"
+   ]
+  },
+  {
+   "id": "w:Adam Gilchrist",
+   "name": "Adam Gilchrist",
+   "title": "Adam Gilchrist",
+   "tier": "uncommon",
+   "accept": [
+    "adam gilchrist",
+    "gilchrist",
+    "gilly"
+   ]
+  },
+  {
+   "id": "w:Steve Waugh",
+   "name": "Steve Waugh",
+   "title": "Steve Waugh",
+   "tier": "uncommon",
+   "accept": [
+    "steve waugh"
+   ]
+  },
+  {
+   "id": "w:Mark Waugh",
+   "name": "Mark Waugh",
+   "title": "Mark Waugh",
+   "tier": "uncommon",
+   "accept": [
+    "mark waugh"
+   ]
+  },
+  {
+   "id": "w:Allan Border",
+   "name": "Allan Border",
+   "title": "Allan Border",
+   "tier": "uncommon",
+   "accept": [
+    "allan border",
+    "border"
+   ]
+  },
+  {
+   "id": "w:Dennis Lillee",
+   "name": "Dennis Lillee",
+   "title": "Dennis Lillee",
+   "tier": "uncommon",
+   "accept": [
+    "dennis lillee",
+    "lillee"
+   ]
+  },
+  {
+   "id": "w:Jeff Thomson",
+   "name": "Jeff Thomson",
+   "title": "Jeff Thomson",
+   "tier": "uncommon",
+   "accept": [
+    "jeff thomson",
+    "thomson"
+   ]
+  },
+  {
+   "id": "w:Steve Smith",
+   "name": "Steve Smith",
+   "title": "Steve Smith",
+   "tier": "uncommon",
+   "accept": [
+    "smith",
+    "steve smith"
+   ]
+  },
+  {
+   "id": "w:David Warner",
+   "name": "David Warner",
+   "title": "David Warner",
+   "tier": "uncommon",
+   "accept": [
+    "david warner",
+    "warner"
+   ]
+  },
+  {
+   "id": "w:Pat Cummins",
+   "name": "Pat Cummins",
+   "title": "Pat Cummins",
+   "tier": "uncommon",
+   "accept": [
+    "cummins",
+    "pat cummins"
+   ]
+  },
+  {
+   "id": "w:Mitchell Starc",
+   "name": "Mitchell Starc",
+   "title": "Mitchell Starc",
+   "tier": "uncommon",
+   "accept": [
+    "mitchell starc",
+    "starc"
+   ]
+  },
+  {
+   "id": "w:Glenn Maxwell",
+   "name": "Glenn Maxwell",
+   "title": "Glenn Maxwell",
+   "tier": "uncommon",
+   "accept": [
+    "glenn maxwell",
+    "maxwell"
+   ]
+  },
+  {
+   "id": "w:Mitchell Johnson",
+   "name": "Mitchell Johnson",
+   "title": "Mitchell Johnson",
+   "tier": "uncommon",
+   "accept": [
+    "johnson",
+    "mitchell johnson"
+   ]
+  },
+  {
+   "id": "w:Michael Clarke",
+   "name": "Michael Clarke",
+   "title": "Michael Clarke",
+   "tier": "uncommon",
+   "accept": [
+    "clarke",
+    "michael clarke"
+   ]
+  },
+  {
+   "id": "w:Matthew Hayden",
+   "name": "Matthew Hayden",
+   "title": "Matthew Hayden",
+   "tier": "uncommon",
+   "accept": [
+    "hayden",
+    "matthew hayden"
+   ]
+  },
+  {
+   "id": "w:Brett Lee",
+   "name": "Brett Lee",
+   "title": "Brett Lee",
+   "tier": "uncommon",
+   "accept": [
+    "brett lee",
+    "lee"
+   ]
+  },
+  {
+   "id": "w:Ian Botham",
+   "name": "Ian Botham",
+   "title": "Ian Botham",
+   "tier": "rare",
+   "accept": [
+    "beefy",
+    "botham",
+    "ian botham"
+   ]
+  },
+  {
+   "id": "w:Geoffrey Boycott",
+   "name": "Geoffrey Boycott",
+   "title": "Geoffrey Boycott",
+   "tier": "rare",
+   "accept": [
+    "boycott",
+    "geoffrey boycott"
+   ]
+  },
+  {
+   "id": "w:David Gower",
+   "name": "David Gower",
+   "title": "David Gower",
+   "tier": "rare",
+   "accept": [
+    "david gower",
+    "gower"
+   ]
+  },
+  {
+   "id": "w:Graham Gooch",
+   "name": "Graham Gooch",
+   "title": "Graham Gooch",
+   "tier": "rare",
+   "accept": [
+    "gooch",
+    "graham gooch"
+   ]
+  },
+  {
+   "id": "w:Michael Vaughan",
+   "name": "Michael Vaughan",
+   "title": "Michael Vaughan",
+   "tier": "rare",
+   "accept": [
+    "michael vaughan",
+    "vaughan"
+   ]
+  },
+  {
+   "id": "w:Andrew Flintoff",
+   "name": "Andrew Flintoff",
+   "title": "Andrew Flintoff",
+   "tier": "rare",
+   "accept": [
+    "andrew flintoff",
+    "flintoff",
+    "freddie",
+    "freddie flintoff"
+   ]
+  },
+  {
+   "id": "w:Kevin Pietersen",
+   "name": "Kevin Pietersen",
+   "title": "Kevin Pietersen",
+   "tier": "rare",
+   "accept": [
+    "kevin pietersen",
+    "kp",
+    "pietersen"
+   ]
+  },
+  {
+   "id": "w:Alastair Cook",
+   "name": "Alastair Cook",
+   "title": "Alastair Cook",
+   "tier": "rare",
+   "accept": [
+    "alastair cook",
+    "alistair cook",
+    "cook"
+   ]
+  },
+  {
+   "id": "w:Joe Root",
+   "name": "Joe Root",
+   "title": "Joe Root",
+   "tier": "rare",
+   "accept": [
+    "joe root",
+    "root"
+   ]
+  },
+  {
+   "id": "w:Jos Buttler",
+   "name": "Jos Buttler",
+   "title": "Jos Buttler",
+   "tier": "rare",
+   "accept": [
+    "buttler",
+    "jos buttler"
+   ]
+  },
+  {
+   "id": "w:Jimmy Anderson",
+   "name": "Jimmy Anderson",
+   "title": "Jimmy Anderson",
+   "tier": "rare",
+   "accept": [
+    "anderson",
+    "james anderson",
+    "jimmy anderson"
+   ]
+  },
+  {
+   "id": "w:Stuart Broad",
+   "name": "Stuart Broad",
+   "title": "Stuart Broad",
+   "tier": "rare",
+   "accept": [
+    "broad",
+    "stuart broad"
+   ]
+  },
+  {
+   "id": "w:Jofra Archer",
+   "name": "Jofra Archer",
+   "title": "Jofra Archer",
+   "tier": "rare",
+   "accept": [
+    "archer",
+    "jofra archer"
+   ]
+  },
+  {
+   "id": "w:Eoin Morgan",
+   "name": "Eoin Morgan",
+   "title": "Eoin Morgan",
+   "tier": "rare",
+   "accept": [
+    "eoin morgan",
+    "morgan"
+   ]
+  },
+  {
+   "id": "w:Jonny Bairstow",
+   "name": "Jonny Bairstow",
+   "title": "Jonny Bairstow",
+   "tier": "rare",
+   "accept": [
+    "bairstow",
+    "jonny bairstow"
+   ]
+  },
+  {
+   "id": "w:Graeme Swann",
+   "name": "Graeme Swann",
+   "title": "Graeme Swann",
+   "tier": "rare",
+   "accept": [
+    "graeme swann",
+    "swann"
+   ]
+  },
+  {
+   "id": "w:Nasser Hussain",
+   "name": "Nasser Hussain",
+   "title": "Nasser Hussain",
+   "tier": "rare",
+   "accept": [
+    "hussain",
+    "nasser hussain"
+   ]
+  },
+  {
+   "id": "w:Mike Atherton",
+   "name": "Mike Atherton",
+   "title": "Mike Atherton",
+   "tier": "rare",
+   "accept": [
+    "atherton",
+    "mike atherton"
+   ]
+  },
+  {
+   "id": "w:Alec Stewart",
+   "name": "Alec Stewart",
+   "title": "Alec Stewart",
+   "tier": "rare",
+   "accept": [
+    "alec stewart",
+    "stewart"
+   ]
+  },
+  {
+   "id": "w:Jack Hobbs",
+   "name": "Jack Hobbs",
+   "title": "Jack Hobbs",
+   "tier": "rare",
+   "accept": [
+    "hobbs",
+    "jack hobbs"
+   ]
+  },
+  {
+   "id": "w:W. G. Grace",
+   "name": "W. G. Grace",
+   "title": "W. G. Grace",
+   "tier": "rare",
+   "accept": [
+    "grace",
+    "w g grace",
+    "wg grace"
+   ]
+  },
+  {
+   "id": "w:Len Hutton",
+   "name": "Len Hutton",
+   "title": "Len Hutton",
+   "tier": "rare",
+   "accept": [
+    "hutton",
+    "len hutton"
+   ]
+  },
+  {
+   "id": "w:Fred Trueman",
+   "name": "Fred Trueman",
+   "title": "Fred Trueman",
+   "tier": "rare",
+   "accept": [
+    "fred trueman",
+    "trueman"
+   ]
+  },
+  {
+   "id": "w:Harold Larwood",
+   "name": "Harold Larwood",
+   "title": "Harold Larwood",
+   "tier": "rare",
+   "accept": [
+    "harold larwood",
+    "larwood"
+   ]
+  },
+  {
+   "id": "w:Douglas Jardine",
+   "name": "Douglas Jardine",
+   "title": "Douglas Jardine",
+   "tier": "rare",
+   "accept": [
+    "douglas jardine",
+    "jardine"
+   ]
+  },
+  {
+   "id": "w:Wally Hammond",
+   "name": "Wally Hammond",
+   "title": "Wally Hammond",
+   "tier": "rare",
+   "accept": [
+    "hammond",
+    "wally hammond"
+   ]
+  },
+  {
+   "id": "w:Denis Compton",
+   "name": "Denis Compton",
+   "title": "Denis Compton",
+   "tier": "rare",
+   "accept": [
+    "compton",
+    "denis compton"
+   ]
+  },
+  {
+   "id": "w:Colin Cowdrey",
+   "name": "Colin Cowdrey",
+   "title": "Colin Cowdrey",
+   "tier": "rare",
+   "accept": [
+    "colin cowdrey",
+    "cowdrey"
+   ]
+  },
+  {
+   "id": "w:Ted Dexter",
+   "name": "Ted Dexter",
+   "title": "Ted Dexter",
+   "tier": "rare",
+   "accept": [
+    "dexter",
+    "ted dexter"
+   ]
+  },
+  {
+   "id": "w:Tony Greig",
+   "name": "Tony Greig",
+   "title": "Tony Greig",
+   "tier": "rare",
+   "accept": [
+    "greig",
+    "tony greig"
+   ]
+  },
+  {
+   "id": "w:Kane Williamson",
+   "name": "Kane Williamson",
+   "title": "Kane Williamson",
+   "tier": "buried",
+   "accept": [
+    "kane williamson",
+    "williamson"
+   ]
+  },
+  {
+   "id": "w:Brendon McCullum",
+   "name": "Brendon McCullum",
+   "title": "Brendon McCullum",
+   "tier": "buried",
+   "accept": [
+    "brendon mccullum",
+    "mccullum"
+   ]
+  },
+  {
+   "id": "w:Richard Hadlee",
+   "name": "Richard Hadlee",
+   "title": "Richard Hadlee",
+   "tier": "buried",
+   "accept": [
+    "hadlee",
+    "richard hadlee"
+   ]
+  },
+  {
+   "id": "w:Martin Crowe",
+   "name": "Martin Crowe",
+   "title": "Martin Crowe",
+   "tier": "buried",
+   "accept": [
+    "crowe",
+    "martin crowe"
+   ]
+  },
+  {
+   "id": "w:Trent Boult",
+   "name": "Trent Boult",
+   "title": "Trent Boult",
+   "tier": "buried",
+   "accept": [
+    "boult",
+    "trent boult"
+   ]
+  },
+  {
+   "id": "w:Tim Southee",
+   "name": "Tim Southee",
+   "title": "Tim Southee",
+   "tier": "buried",
+   "accept": [
+    "southee",
+    "tim southee"
+   ]
+  },
+  {
+   "id": "w:Daniel Vettori",
+   "name": "Daniel Vettori",
+   "title": "Daniel Vettori",
+   "tier": "buried",
+   "accept": [
+    "daniel vettori",
+    "vettori"
+   ]
+  },
+  {
+   "id": "w:Stephen Fleming",
+   "name": "Stephen Fleming",
+   "title": "Stephen Fleming",
+   "tier": "buried",
+   "accept": [
+    "fleming",
+    "stephen fleming"
+   ]
+  },
+  {
+   "id": "w:Ross Taylor",
+   "name": "Ross Taylor",
+   "title": "Ross Taylor",
+   "tier": "buried",
+   "accept": [
+    "ross taylor",
+    "taylor"
+   ]
+  },
+  {
+   "id": "w:AB de Villiers",
+   "name": "AB de Villiers",
+   "title": "AB de Villiers",
+   "tier": "buried",
+   "accept": [
+    "ab de villiers",
+    "ab devilliers",
+    "abd",
+    "de villiers",
+    "devilliers",
+    "villiers"
+   ]
+  },
+  {
+   "id": "w:Dale Steyn",
+   "name": "Dale Steyn",
+   "title": "Dale Steyn",
+   "tier": "buried",
+   "accept": [
+    "dale steyn",
+    "steyn"
+   ]
+  },
+  {
+   "id": "w:Hashim Amla",
+   "name": "Hashim Amla",
+   "title": "Hashim Amla",
+   "tier": "buried",
+   "accept": [
+    "amla",
+    "hashim amla"
+   ]
+  },
+  {
+   "id": "w:Graeme Smith",
+   "name": "Graeme Smith",
+   "title": "Graeme Smith",
+   "tier": "buried",
+   "accept": [
+    "graeme smith"
+   ]
+  },
+  {
+   "id": "w:Shaun Pollock",
+   "name": "Shaun Pollock",
+   "title": "Shaun Pollock",
+   "tier": "buried",
+   "accept": [
+    "pollock",
+    "shaun pollock"
+   ]
+  },
+  {
+   "id": "w:Allan Donald",
+   "name": "Allan Donald",
+   "title": "Allan Donald",
+   "tier": "buried",
+   "accept": [
+    "allan donald",
+    "donald"
+   ]
+  },
+  {
+   "id": "w:Quinton de Kock",
+   "name": "Quinton de Kock",
+   "title": "Quinton de Kock",
+   "tier": "buried",
+   "accept": [
+    "kock",
+    "quinton de kock"
+   ]
+  },
+  {
+   "id": "w:Faf du Plessis",
+   "name": "Faf du Plessis",
+   "title": "Faf du Plessis",
+   "tier": "buried",
+   "accept": [
+    "faf du plessis",
+    "plessis"
+   ]
+  },
+  {
+   "id": "w:Kagiso Rabada",
+   "name": "Kagiso Rabada",
+   "title": "Kagiso Rabada",
+   "tier": "buried",
+   "accept": [
+    "kagiso rabada",
+    "rabada"
+   ]
+  },
+  {
+   "id": "w:Rashid Khan",
+   "name": "Rashid Khan",
+   "title": "Rashid Khan",
+   "tier": "buried",
+   "accept": [
+    "rashid",
+    "rashid khan"
+   ]
+  },
+  {
+   "id": "w:Mohammad Nabi",
+   "name": "Mohammad Nabi",
+   "title": "Mohammad Nabi",
+   "tier": "buried",
+   "accept": [
+    "mohammad nabi",
+    "nabi"
+   ]
+  },
+  {
+   "id": "w:Shakib Al Hasan",
+   "name": "Shakib Al Hasan",
+   "title": "Shakib Al Hasan",
+   "tier": "buried",
+   "accept": [
+    "hasan",
+    "shakib",
+    "shakib al hasan"
+   ]
+  },
+  {
+   "id": "w:Tamim Iqbal",
+   "name": "Tamim Iqbal",
+   "title": "Tamim Iqbal",
+   "tier": "buried",
+   "accept": [
+    "iqbal",
+    "tamim iqbal"
+   ]
+  },
+  {
+   "id": "w:Mushfiqur Rahim",
+   "name": "Mushfiqur Rahim",
+   "title": "Mushfiqur Rahim",
+   "tier": "buried",
+   "accept": [
+    "mushfiqur rahim",
+    "rahim"
+   ]
+  },
+  {
+   "id": "w:Lasith Malinga",
+   "name": "Lasith Malinga",
+   "title": "Lasith Malinga",
+   "tier": "buried",
+   "accept": [
+    "lasith malinga",
+    "malinga"
+   ]
+  },
+  {
+   "id": "w:Sanath Jayasuriya",
+   "name": "Sanath Jayasuriya",
+   "title": "Sanath Jayasuriya",
+   "tier": "buried",
+   "accept": [
+    "jayasuriya",
+    "sanath jayasuriya"
+   ]
+  },
+  {
+   "id": "w:Aravinda de Silva",
+   "name": "Aravinda de Silva",
+   "title": "Aravinda de Silva",
+   "tier": "buried",
+   "accept": [
+    "aravinda de silva",
+    "silva"
+   ]
+  },
+  {
+   "id": "w:Arjuna Ranatunga",
+   "name": "Arjuna Ranatunga",
+   "title": "Arjuna Ranatunga",
+   "tier": "buried",
+   "accept": [
+    "arjuna ranatunga",
+    "ranatunga"
+   ]
+  },
+  {
+   "id": "w:Chaminda Vaas",
+   "name": "Chaminda Vaas",
+   "title": "Chaminda Vaas",
+   "tier": "buried",
+   "accept": [
+    "chaminda vaas",
+    "vaas"
+   ]
+  },
+  {
+   "id": "w:Angelo Mathews",
+   "name": "Angelo Mathews",
+   "title": "Angelo Mathews",
+   "tier": "buried",
+   "accept": [
+    "angelo mathews",
+    "mathews"
+   ]
+  },
+  {
+   "id": "w:Heath Streak",
+   "name": "Heath Streak",
+   "title": "Heath Streak",
+   "tier": "buried",
+   "accept": [
+    "heath streak",
+    "streak"
+   ]
+  },
+  {
+   "id": "w:Andy Flower",
+   "name": "Andy Flower",
+   "title": "Andy Flower",
+   "tier": "buried",
+   "accept": [
+    "andy flower"
+   ]
+  },
+  {
+   "id": "w:Grant Flower",
+   "name": "Grant Flower",
+   "title": "Grant Flower",
+   "tier": "buried",
+   "accept": [
+    "grant flower"
+   ]
+  },
+  {
+   "id": "w:Learie Constantine",
+   "name": "Learie Constantine",
+   "title": "Learie Constantine",
+   "tier": "gem",
+   "accept": [
+    "constantine",
+    "learie constantine"
+   ]
+  },
+  {
+   "id": "w:George Headley",
+   "name": "George Headley",
+   "title": "George Headley",
+   "tier": "gem",
+   "accept": [
+    "george headley",
+    "headley"
+   ]
+  },
+  {
+   "id": "w:Frank Worrell",
+   "name": "Frank Worrell",
+   "title": "Frank Worrell",
+   "tier": "gem",
+   "accept": [
+    "frank worrell",
+    "worrell"
+   ]
+  },
+  {
+   "id": "w:Everton Weekes",
+   "name": "Everton Weekes",
+   "title": "Everton Weekes",
+   "tier": "gem",
+   "accept": [
+    "everton weekes",
+    "weekes"
+   ]
+  },
+  {
+   "id": "w:Clyde Walcott",
+   "name": "Clyde Walcott",
+   "title": "Clyde Walcott",
+   "tier": "gem",
+   "accept": [
+    "clyde walcott",
+    "walcott"
+   ]
+  },
+  {
+   "id": "w:Sonny Ramadhin",
+   "name": "Sonny Ramadhin",
+   "title": "Sonny Ramadhin",
+   "tier": "gem",
+   "accept": [
+    "ramadhin",
+    "sonny ramadhin"
+   ]
+  },
+  {
+   "id": "w:Alf Valentine",
+   "name": "Alf Valentine",
+   "title": "Alf Valentine",
+   "tier": "gem",
+   "accept": [
+    "alf valentine",
+    "valentine"
+   ]
+  },
+  {
+   "id": "w:Wes Hall",
+   "name": "Wes Hall",
+   "title": "Wes Hall",
+   "tier": "gem",
+   "accept": [
+    "hall",
+    "wes hall"
+   ]
+  },
+  {
+   "id": "w:Charlie Griffiths",
+   "name": "Charlie Griffiths",
+   "title": "Charlie Griffiths",
+   "tier": "gem",
+   "accept": [
+    "charlie griffiths",
+    "griffiths"
+   ]
+  },
+  {
+   "id": "w:Rohan Kanhai",
+   "name": "Rohan Kanhai",
+   "title": "Rohan Kanhai",
+   "tier": "gem",
+   "accept": [
+    "kanhai",
+    "rohan kanhai"
+   ]
+  },
+  {
+   "id": "w:Lance Gibbs",
+   "name": "Lance Gibbs",
+   "title": "Lance Gibbs",
+   "tier": "gem",
+   "accept": [
+    "gibbs",
+    "lance gibbs"
+   ]
+  },
+  {
+   "id": "w:Jeff Stollmeyer",
+   "name": "Jeff Stollmeyer",
+   "title": "Jeff Stollmeyer",
+   "tier": "gem",
+   "accept": [
+    "jeff stollmeyer",
+    "stollmeyer"
+   ]
+  },
+  {
+   "id": "w:Collie Smith",
+   "name": "Collie Smith",
+   "title": "Collie Smith",
+   "tier": "gem",
+   "accept": [
+    "collie smith"
+   ]
+  },
+  {
+   "id": "w:Basil Butcher",
+   "name": "Basil Butcher",
+   "title": "Basil Butcher",
+   "tier": "gem",
+   "accept": [
+    "basil butcher",
+    "butcher"
+   ]
+  },
+  {
+   "id": "w:Seymour Nurse",
+   "name": "Seymour Nurse",
+   "title": "Seymour Nurse",
+   "tier": "gem",
+   "accept": [
+    "nurse",
+    "seymour nurse"
+   ]
+  },
+  {
+   "id": "w:Conrad Hunte",
+   "name": "Conrad Hunte",
+   "title": "Conrad Hunte",
+   "tier": "gem",
+   "accept": [
+    "conrad hunte",
+    "hunte"
+   ]
+  },
+  {
+   "id": "w:Gordon Greenidge",
+   "name": "Gordon Greenidge",
+   "title": "Gordon Greenidge",
+   "tier": "gem",
+   "accept": [
+    "gordon greenidge",
+    "greenidge"
+   ]
+  },
+  {
+   "id": "w:Desmond Haynes",
+   "name": "Desmond Haynes",
+   "title": "Desmond Haynes",
+   "tier": "gem",
+   "accept": [
+    "desmond haynes",
+    "haynes"
+   ]
+  },
+  {
+   "id": "w:Jeffrey Dujon",
+   "name": "Jeffrey Dujon",
+   "title": "Jeffrey Dujon",
+   "tier": "gem",
+   "accept": [
+    "dujon",
+    "jeffrey dujon"
+   ]
+  },
+  {
+   "id": "w:Joel Garner",
+   "name": "Joel Garner",
+   "title": "Joel Garner",
+   "tier": "gem",
+   "accept": [
+    "garner",
+    "joel garner"
+   ]
+  },
+  {
+   "id": "w:Richie Richardson",
+   "name": "Richie Richardson",
+   "title": "Richie Richardson",
+   "tier": "gem",
+   "accept": [
+    "richardson",
+    "richie richardson"
+   ]
+  },
+  {
+   "id": "w:Carl Hooper",
+   "name": "Carl Hooper",
+   "title": "Carl Hooper",
+   "tier": "gem",
+   "accept": [
+    "carl hooper",
+    "hooper"
+   ]
+  },
+  {
+   "id": "w:Shivnarine Chanderpaul",
+   "name": "Shivnarine Chanderpaul",
+   "title": "Shivnarine Chanderpaul",
+   "tier": "gem",
+   "accept": [
+    "chanderpaul",
+    "shivnarine chanderpaul"
+   ]
+  },
+  {
+   "id": "w:Ramnaresh Sarwan",
+   "name": "Ramnaresh Sarwan",
+   "title": "Ramnaresh Sarwan",
+   "tier": "gem",
+   "accept": [
+    "ramnaresh sarwan",
+    "sarwan"
+   ]
+  },
+  {
+   "id": "w:Daren Ganga",
+   "name": "Daren Ganga",
+   "title": "Daren Ganga",
+   "tier": "gem",
+   "accept": [
+    "daren ganga",
+    "ganga"
+   ]
+  },
+  {
+   "id": "w:Marlon Samuels",
+   "name": "Marlon Samuels",
+   "title": "Marlon Samuels",
+   "tier": "gem",
+   "accept": [
+    "marlon samuels",
+    "samuels"
+   ]
+  },
+  {
+   "id": "w:Jason Holder",
+   "name": "Jason Holder",
+   "title": "Jason Holder",
+   "tier": "gem",
+   "accept": [
+    "holder",
+    "jason holder"
+   ]
+  }
+ ]
+}

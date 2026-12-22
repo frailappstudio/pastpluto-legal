@@ -1,0 +1,603 @@
+{
+ "id": "christie-novel",
+ "prompt": "Name an Agatha Christie novel",
+ "answers": [
+  {
+   "id": "w:Murder on the Orient Express",
+   "name": "Murder on the Orient Express",
+   "title": "Murder on the Orient Express",
+   "tier": "common",
+   "accept": [
+    "murder on the orient express"
+   ]
+  },
+  {
+   "id": "w:And Then There Were None",
+   "name": "And Then There Were None",
+   "title": "And Then There Were None",
+   "tier": "common",
+   "accept": [
+    "and then there were none",
+    "ten little indians"
+   ]
+  },
+  {
+   "id": "w:Death on the Nile",
+   "name": "Death on the Nile",
+   "title": "Death on the Nile",
+   "tier": "common",
+   "accept": [
+    "death on the nile"
+   ]
+  },
+  {
+   "id": "w:The ABC Murders",
+   "name": "The ABC Murders",
+   "title": "The ABC Murders",
+   "tier": "known",
+   "accept": [
+    "a b c murders",
+    "abc murders"
+   ]
+  },
+  {
+   "id": "w:The Murder of Roger Ackroyd",
+   "name": "The Murder of Roger Ackroyd",
+   "title": "The Murder of Roger Ackroyd",
+   "tier": "known",
+   "accept": [
+    "murder of roger ackroyd"
+   ]
+  },
+  {
+   "id": "w:The Body in the Library",
+   "name": "The Body in the Library",
+   "title": "The Body in the Library",
+   "tier": "known",
+   "accept": [
+    "body in the library"
+   ]
+  },
+  {
+   "id": "w:The Mysterious Affair at Styles",
+   "name": "The Mysterious Affair at Styles",
+   "title": "The Mysterious Affair at Styles",
+   "tier": "known",
+   "accept": [
+    "mysterious affair at styles"
+   ]
+  },
+  {
+   "id": "w:Evil Under the Sun",
+   "name": "Evil Under the Sun",
+   "title": "Evil Under the Sun",
+   "tier": "known",
+   "accept": [
+    "evil under the sun"
+   ]
+  },
+  {
+   "id": "w:The Murder at the Vicarage",
+   "name": "The Murder at the Vicarage",
+   "title": "The Murder at the Vicarage",
+   "tier": "known",
+   "accept": [
+    "murder at the vicarage"
+   ]
+  },
+  {
+   "id": "w:Crooked House",
+   "name": "Crooked House",
+   "title": "Crooked House",
+   "tier": "uncommon",
+   "accept": [
+    "crooked house"
+   ]
+  },
+  {
+   "id": "w:A Murder Is Announced",
+   "name": "A Murder Is Announced",
+   "title": "A Murder Is Announced",
+   "tier": "uncommon",
+   "accept": [
+    "a murder is announced"
+   ]
+  },
+  {
+   "id": "w:4.50 from Paddington",
+   "name": "4.50 from Paddington",
+   "title": "4.50 from Paddington",
+   "tier": "uncommon",
+   "accept": [
+    "450 from paddington"
+   ]
+  },
+  {
+   "id": "w:Hallowe'en Party",
+   "name": "Hallowe'en Party",
+   "title": "Hallowe'en Party",
+   "tier": "uncommon",
+   "accept": [
+    "halloween party"
+   ]
+  },
+  {
+   "id": "w:Five Little Pigs",
+   "name": "Five Little Pigs",
+   "title": "Five Little Pigs",
+   "tier": "uncommon",
+   "accept": [
+    "five little pigs"
+   ]
+  },
+  {
+   "id": "w:The Pale Horse",
+   "name": "The Pale Horse",
+   "title": "The Pale Horse",
+   "tier": "uncommon",
+   "accept": [
+    "pale horse"
+   ]
+  },
+  {
+   "id": "w:The Murder on the Links",
+   "name": "The Murder on the Links",
+   "title": "The Murder on the Links",
+   "tier": "uncommon",
+   "accept": [
+    "murder on the links"
+   ]
+  },
+  {
+   "id": "w:Murder in Mesopotamia",
+   "name": "Murder in Mesopotamia",
+   "title": "Murder in Mesopotamia",
+   "tier": "uncommon",
+   "accept": [
+    "murder in mesopotamia"
+   ]
+  },
+  {
+   "id": "w:Appointment with Death",
+   "name": "Appointment with Death",
+   "title": "Appointment with Death",
+   "tier": "uncommon",
+   "accept": [
+    "appointment with death"
+   ]
+  },
+  {
+   "id": "w:Peril at End House",
+   "name": "Peril at End House",
+   "title": "Peril at End House",
+   "tier": "uncommon",
+   "accept": [
+    "peril at end house"
+   ]
+  },
+  {
+   "id": "w:Cards on the Table",
+   "name": "Cards on the Table",
+   "title": "Cards on the Table",
+   "tier": "uncommon",
+   "accept": [
+    "cards on the table"
+   ]
+  },
+  {
+   "id": "w:The Mystery of the Blue Train",
+   "name": "The Mystery of the Blue Train",
+   "title": "The Mystery of the Blue Train",
+   "tier": "rare",
+   "accept": [
+    "mystery of the blue train"
+   ]
+  },
+  {
+   "id": "w:A Caribbean Mystery",
+   "name": "A Caribbean Mystery",
+   "title": "A Caribbean Mystery",
+   "tier": "rare",
+   "accept": [
+    "a caribbean mystery"
+   ]
+  },
+  {
+   "id": "w:Curtain (novel)",
+   "name": "Curtain",
+   "title": "Curtain (novel)",
+   "tier": "rare",
+   "accept": [
+    "curtain"
+   ]
+  },
+  {
+   "id": "w:Endless Night (novel)",
+   "name": "Endless Night",
+   "title": "Endless Night (novel)",
+   "tier": "rare",
+   "accept": [
+    "endless night"
+   ]
+  },
+  {
+   "id": "w:The Moving Finger",
+   "name": "The Moving Finger",
+   "title": "The Moving Finger",
+   "tier": "rare",
+   "accept": [
+    "moving finger"
+   ]
+  },
+  {
+   "id": "w:Towards Zero",
+   "name": "Towards Zero",
+   "title": "Towards Zero",
+   "tier": "rare",
+   "accept": [
+    "towards zero"
+   ]
+  },
+  {
+   "id": "w:Sleeping Murder",
+   "name": "Sleeping Murder",
+   "title": "Sleeping Murder",
+   "tier": "rare",
+   "accept": [
+    "sleeping murder"
+   ]
+  },
+  {
+   "id": "w:Lord Edgware Dies",
+   "name": "Lord Edgware Dies",
+   "title": "Lord Edgware Dies",
+   "tier": "rare",
+   "accept": [
+    "lord edgware dies",
+    "thirteen at dinner"
+   ]
+  },
+  {
+   "id": "w:The Man in the Brown Suit",
+   "name": "The Man in the Brown Suit",
+   "title": "The Man in the Brown Suit",
+   "tier": "rare",
+   "accept": [
+    "man in the brown suit"
+   ]
+  },
+  {
+   "id": "w:The Big Four (novel)",
+   "name": "The Big Four",
+   "title": "The Big Four (novel)",
+   "tier": "rare",
+   "accept": [
+    "big four"
+   ]
+  },
+  {
+   "id": "w:Cat Among the Pigeons",
+   "name": "Cat Among the Pigeons",
+   "title": "Cat Among the Pigeons",
+   "tier": "rare",
+   "accept": [
+    "cat among the pigeons"
+   ]
+  },
+  {
+   "id": "w:Nemesis (Christie novel)",
+   "name": "Nemesis",
+   "title": "Nemesis (Christie novel)",
+   "tier": "rare",
+   "accept": [
+    "nemesis"
+   ]
+  },
+  {
+   "id": "w:At Bertram's Hotel",
+   "name": "At Bertram's Hotel",
+   "title": "At Bertram's Hotel",
+   "tier": "rare",
+   "accept": [
+    "at bertrams hotel"
+   ]
+  },
+  {
+   "id": "w:Death in the Clouds",
+   "name": "Death in the Clouds",
+   "title": "Death in the Clouds",
+   "tier": "rare",
+   "accept": [
+    "death in the clouds"
+   ]
+  },
+  {
+   "id": "w:Sad Cypress",
+   "name": "Sad Cypress",
+   "title": "Sad Cypress",
+   "tier": "rare",
+   "accept": [
+    "sad cypress"
+   ]
+  },
+  {
+   "id": "w:The Secret Adversary",
+   "name": "The Secret Adversary",
+   "title": "The Secret Adversary",
+   "tier": "rare",
+   "accept": [
+    "secret adversary"
+   ]
+  },
+  {
+   "id": "w:Three Act Tragedy",
+   "name": "Three Act Tragedy",
+   "title": "Three Act Tragedy",
+   "tier": "rare",
+   "accept": [
+    "three act tragedy"
+   ]
+  },
+  {
+   "id": "w:Why Didn't They Ask Evans?",
+   "name": "Why Didn't They Ask Evans?",
+   "title": "Why Didn't They Ask Evans?",
+   "tier": "rare",
+   "accept": [
+    "why didnt they ask evans"
+   ]
+  },
+  {
+   "id": "w:Hercule Poirot's Christmas",
+   "name": "Hercule Poirot's Christmas",
+   "title": "Hercule Poirot's Christmas",
+   "tier": "rare",
+   "accept": [
+    "hercule poirots christmas"
+   ]
+  },
+  {
+   "id": "w:The Mirror Crack'd from Side to Side",
+   "name": "The Mirror Crack'd from Side to Side",
+   "title": "The Mirror Crack'd from Side to Side",
+   "tier": "rare",
+   "accept": [
+    "mirror crackd from side to side"
+   ]
+  },
+  {
+   "id": "w:A Pocket Full of Rye",
+   "name": "A Pocket Full of Rye",
+   "title": "A Pocket Full of Rye",
+   "tier": "rare",
+   "accept": [
+    "a pocket full of rye"
+   ]
+  },
+  {
+   "id": "w:The Hollow",
+   "name": "The Hollow",
+   "title": "The Hollow",
+   "tier": "rare",
+   "accept": [
+    "hollow"
+   ]
+  },
+  {
+   "id": "w:The Secret of Chimneys",
+   "name": "The Secret of Chimneys",
+   "title": "The Secret of Chimneys",
+   "tier": "buried",
+   "accept": [
+    "secret of chimneys"
+   ]
+  },
+  {
+   "id": "w:The Seven Dials Mystery",
+   "name": "The Seven Dials Mystery",
+   "title": "The Seven Dials Mystery",
+   "tier": "buried",
+   "accept": [
+    "seven dials mystery"
+   ]
+  },
+  {
+   "id": "w:The Sittaford Mystery",
+   "name": "The Sittaford Mystery",
+   "title": "The Sittaford Mystery",
+   "tier": "buried",
+   "accept": [
+    "sittaford mystery"
+   ]
+  },
+  {
+   "id": "w:Dumb Witness",
+   "name": "Dumb Witness",
+   "title": "Dumb Witness",
+   "tier": "buried",
+   "accept": [
+    "dumb witness"
+   ]
+  },
+  {
+   "id": "w:Murder Is Easy",
+   "name": "Murder Is Easy",
+   "title": "Murder Is Easy",
+   "tier": "buried",
+   "accept": [
+    "murder is easy"
+   ]
+  },
+  {
+   "id": "w:One, Two, Buckle My Shoe (novel)",
+   "name": "One, Two, Buckle My Shoe",
+   "title": "One, Two, Buckle My Shoe (novel)",
+   "tier": "buried",
+   "accept": [
+    "one two buckle my shoe"
+   ]
+  },
+  {
+   "id": "w:N or M?",
+   "name": "N or M?",
+   "title": "N or M?",
+   "tier": "buried",
+   "accept": [
+    "n or m"
+   ]
+  },
+  {
+   "id": "w:Sparkling Cyanide",
+   "name": "Sparkling Cyanide",
+   "title": "Sparkling Cyanide",
+   "tier": "buried",
+   "accept": [
+    "sparkling cyanide"
+   ]
+  },
+  {
+   "id": "w:Taken at the Flood",
+   "name": "Taken at the Flood",
+   "title": "Taken at the Flood",
+   "tier": "buried",
+   "accept": [
+    "taken at the flood"
+   ]
+  },
+  {
+   "id": "w:Mrs McGinty's Dead",
+   "name": "Mrs McGinty's Dead",
+   "title": "Mrs McGinty's Dead",
+   "tier": "buried",
+   "accept": [
+    "mrs mcgintys dead"
+   ]
+  },
+  {
+   "id": "w:They Do It with Mirrors",
+   "name": "They Do It with Mirrors",
+   "title": "They Do It with Mirrors",
+   "tier": "buried",
+   "accept": [
+    "they do it with mirrors"
+   ]
+  },
+  {
+   "id": "w:After the Funeral",
+   "name": "After the Funeral",
+   "title": "After the Funeral",
+   "tier": "buried",
+   "accept": [
+    "after the funeral"
+   ]
+  },
+  {
+   "id": "w:Dead Man's Folly",
+   "name": "Dead Man's Folly",
+   "title": "Dead Man's Folly",
+   "tier": "buried",
+   "accept": [
+    "dead mans folly"
+   ]
+  },
+  {
+   "id": "w:Ordeal by Innocence",
+   "name": "Ordeal by Innocence",
+   "title": "Ordeal by Innocence",
+   "tier": "buried",
+   "accept": [
+    "ordeal by innocence"
+   ]
+  },
+  {
+   "id": "w:The Clocks (novel)",
+   "name": "The Clocks",
+   "title": "The Clocks (novel)",
+   "tier": "buried",
+   "accept": [
+    "clocks"
+   ]
+  },
+  {
+   "id": "w:Third Girl",
+   "name": "Third Girl",
+   "title": "Third Girl",
+   "tier": "buried",
+   "accept": [
+    "third girl"
+   ]
+  },
+  {
+   "id": "w:By the Pricking of My Thumbs (novel)",
+   "name": "By the Pricking of My Thumbs",
+   "title": "By the Pricking of My Thumbs (novel)",
+   "tier": "buried",
+   "accept": [
+    "by the pricking of my thumbs"
+   ]
+  },
+  {
+   "id": "w:Elephants Can Remember",
+   "name": "Elephants Can Remember",
+   "title": "Elephants Can Remember",
+   "tier": "buried",
+   "accept": [
+    "elephants can remember"
+   ]
+  },
+  {
+   "id": "w:Hickory Dickory Dock (novel)",
+   "name": "Hickory Dickory Dock",
+   "title": "Hickory Dickory Dock (novel)",
+   "tier": "buried",
+   "accept": [
+    "hickory dickory dock"
+   ]
+  },
+  {
+   "id": "w:Death Comes as the End",
+   "name": "Death Comes as the End",
+   "title": "Death Comes as the End",
+   "tier": "buried",
+   "accept": [
+    "death comes as the end"
+   ]
+  },
+  {
+   "id": "w:Postern of Fate",
+   "name": "Postern of Fate",
+   "title": "Postern of Fate",
+   "tier": "buried",
+   "accept": [
+    "postern of fate"
+   ]
+  },
+  {
+   "id": "w:They Came to Baghdad",
+   "name": "They Came to Baghdad",
+   "title": "They Came to Baghdad",
+   "tier": "gem",
+   "accept": [
+    "they came to baghdad"
+   ]
+  },
+  {
+   "id": "w:Destination Unknown (novel)",
+   "name": "Destination Unknown",
+   "title": "Destination Unknown (novel)",
+   "tier": "gem",
+   "accept": [
+    "destination unknown"
+   ]
+  },
+  {
+   "id": "w:Passenger to Frankfurt",
+   "name": "Passenger to Frankfurt",
+   "title": "Passenger to Frankfurt",
+   "tier": "gem",
+   "accept": [
+    "passenger to frankfurt"
+   ]
+  }
+ ]
+}

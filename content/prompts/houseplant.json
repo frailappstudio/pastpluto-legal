@@ -1,0 +1,1549 @@
+{
+ "id": "houseplant",
+ "prompt": "Name a houseplant",
+ "answers": [
+  {
+   "id": "w:Aloe vera",
+   "name": "Aloe vera",
+   "title": "Aloe vera",
+   "tier": "common",
+   "accept": [
+    "aloe",
+    "aloe vera"
+   ]
+  },
+  {
+   "id": "w:Cactus",
+   "name": "Cactus",
+   "title": "Cactus",
+   "tier": "common",
+   "accept": [
+    "cacti",
+    "cactus",
+    "cactuses"
+   ]
+  },
+  {
+   "id": "w:Snake plant",
+   "name": "Snake plant",
+   "title": "Snake plant",
+   "tier": "common",
+   "accept": [
+    "mother in law tongue",
+    "mother in laws tongue",
+    "sansevieria",
+    "snake plant",
+    "snakeplant"
+   ]
+  },
+  {
+   "id": "w:Spider plant",
+   "name": "Spider plant",
+   "title": "Spider plant",
+   "tier": "common",
+   "accept": [
+    "chlorophytum",
+    "spider plant",
+    "spiderplant"
+   ]
+  },
+  {
+   "id": "w:Monstera",
+   "name": "Monstera",
+   "title": "Monstera",
+   "tier": "common",
+   "accept": [
+    "monstera",
+    "monstera deliciosa",
+    "swiss cheese plant"
+   ]
+  },
+  {
+   "id": "w:Peace lily",
+   "name": "Peace lily",
+   "title": "Peace lily",
+   "tier": "common",
+   "accept": [
+    "peace lilies",
+    "peace lily",
+    "spathiphyllum"
+   ]
+  },
+  {
+   "id": "w:Rubber plant",
+   "name": "Rubber plant",
+   "title": "Rubber plant",
+   "tier": "common",
+   "accept": [
+    "ficus elastica",
+    "rubber plant",
+    "rubber tree"
+   ]
+  },
+  {
+   "id": "w:Orchid",
+   "name": "Orchid",
+   "title": "Orchid",
+   "tier": "common",
+   "accept": [
+    "moth orchid",
+    "orchid",
+    "orchids",
+    "phalaenopsis"
+   ]
+  },
+  {
+   "id": "w:Ivy",
+   "name": "Ivy",
+   "title": "Ivy",
+   "tier": "common",
+   "accept": [
+    "ivies",
+    "ivy"
+   ]
+  },
+  {
+   "id": "w:Fern",
+   "name": "Fern",
+   "title": "Fern",
+   "tier": "common",
+   "accept": [
+    "fern",
+    "ferns"
+   ]
+  },
+  {
+   "id": "w:Pothos",
+   "name": "Pothos",
+   "title": "Pothos",
+   "tier": "known",
+   "accept": [
+    "devils ivy",
+    "golden pothos",
+    "money plant",
+    "pothos"
+   ]
+  },
+  {
+   "id": "w:Fiddle-leaf fig",
+   "name": "Fiddle-leaf fig",
+   "title": "Fiddle-leaf fig",
+   "tier": "known",
+   "accept": [
+    "ficus lyrata",
+    "fiddle leaf",
+    "fiddle leaf fig"
+   ]
+  },
+  {
+   "id": "w:Jade plant",
+   "name": "Jade plant",
+   "title": "Jade plant",
+   "tier": "known",
+   "accept": [
+    "crassula",
+    "jade",
+    "jade plant",
+    "lucky plant"
+   ]
+  },
+  {
+   "id": "w:ZZ plant",
+   "name": "ZZ plant",
+   "title": "ZZ plant",
+   "tier": "known",
+   "accept": [
+    "zamioculcas",
+    "zanzibar gem",
+    "zz",
+    "zz plant"
+   ]
+  },
+  {
+   "id": "w:Money tree",
+   "name": "Money tree",
+   "title": "Money tree",
+   "tier": "known",
+   "accept": [
+    "guiana chestnut",
+    "money tree",
+    "pachira"
+   ]
+  },
+  {
+   "id": "w:Philodendron",
+   "name": "Philodendron",
+   "title": "Philodendron",
+   "tier": "known",
+   "accept": [
+    "philodendron",
+    "philodendrons"
+   ]
+  },
+  {
+   "id": "w:Succulent",
+   "name": "Succulent",
+   "title": "Succulent",
+   "tier": "known",
+   "accept": [
+    "succulent",
+    "succulents"
+   ]
+  },
+  {
+   "id": "w:Bamboo",
+   "name": "Bamboo",
+   "title": "Bamboo",
+   "tier": "known",
+   "accept": [
+    "bamboo",
+    "bamboo plant"
+   ]
+  },
+  {
+   "id": "w:Bonsai",
+   "name": "Bonsai",
+   "title": "Bonsai",
+   "tier": "known",
+   "accept": [
+    "bonsai",
+    "bonsai plant",
+    "bonsai tree"
+   ]
+  },
+  {
+   "id": "w:African violet",
+   "name": "African violet",
+   "title": "African violet",
+   "tier": "known",
+   "accept": [
+    "african violet"
+   ]
+  },
+  {
+   "id": "w:Poinsettia",
+   "name": "Poinsettia",
+   "title": "Poinsettia",
+   "tier": "known",
+   "accept": [
+    "christmas star",
+    "poinsettia",
+    "poinsettias"
+   ]
+  },
+  {
+   "id": "w:Christmas cactus",
+   "name": "Christmas cactus",
+   "title": "Christmas cactus",
+   "tier": "known",
+   "accept": [
+    "christmas cactus",
+    "holiday cactus",
+    "schlumbergera"
+   ]
+  },
+  {
+   "id": "w:Venus flytrap",
+   "name": "Venus flytrap",
+   "title": "Venus flytrap",
+   "tier": "known",
+   "accept": [
+    "venus fly trap",
+    "venus flytrap",
+    "venus flytraps"
+   ]
+  },
+  {
+   "id": "w:Boston fern",
+   "name": "Boston fern",
+   "title": "Boston fern",
+   "tier": "known",
+   "accept": [
+    "boston fern",
+    "sword fern"
+   ]
+  },
+  {
+   "id": "w:Aglaonema",
+   "name": "Aglaonema",
+   "title": "Aglaonema",
+   "tier": "known",
+   "accept": [
+    "aglaonema",
+    "chinese evergreen"
+   ]
+  },
+  {
+   "id": "w:Dieffenbachia",
+   "name": "Dieffenbachia",
+   "title": "Dieffenbachia",
+   "tier": "known",
+   "accept": [
+    "dieffenbachia",
+    "dumb cane"
+   ]
+  },
+  {
+   "id": "w:Calathea",
+   "name": "Calathea",
+   "title": "Calathea",
+   "tier": "known",
+   "accept": [
+    "calathea"
+   ]
+  },
+  {
+   "id": "w:Croton",
+   "name": "Croton",
+   "title": "Croton",
+   "tier": "known",
+   "accept": [
+    "croton"
+   ]
+  },
+  {
+   "id": "w:Dracaena",
+   "name": "Dracaena",
+   "title": "Dracaena",
+   "tier": "known",
+   "accept": [
+    "dracaena",
+    "dragon tree"
+   ]
+  },
+  {
+   "id": "w:Ficus",
+   "name": "Ficus",
+   "title": "Ficus",
+   "tier": "known",
+   "accept": [
+    "ficus",
+    "ficus benjamina",
+    "fig tree",
+    "weeping fig"
+   ]
+  },
+  {
+   "id": "w:Yucca",
+   "name": "Yucca",
+   "title": "Yucca",
+   "tier": "known",
+   "accept": [
+    "yucca",
+    "yucca plant"
+   ]
+  },
+  {
+   "id": "w:Palm",
+   "name": "Palm",
+   "title": "Palm",
+   "tier": "known",
+   "accept": [
+    "palm",
+    "palms"
+   ]
+  },
+  {
+   "id": "w:Lavender",
+   "name": "Lavender",
+   "title": "Lavender",
+   "tier": "known",
+   "accept": [
+    "lavender",
+    "lavender plant"
+   ]
+  },
+  {
+   "id": "w:Basil",
+   "name": "Basil",
+   "title": "Basil",
+   "tier": "known",
+   "accept": [
+    "basil",
+    "basil plant"
+   ]
+  },
+  {
+   "id": "w:Mint",
+   "name": "Mint",
+   "title": "Mint",
+   "tier": "known",
+   "accept": [
+    "mint",
+    "mint plant"
+   ]
+  },
+  {
+   "id": "w:Rosemary",
+   "name": "Rosemary",
+   "title": "Rosemary",
+   "tier": "known",
+   "accept": [
+    "rosemary",
+    "rosemary plant"
+   ]
+  },
+  {
+   "id": "w:Lucky bamboo",
+   "name": "Lucky bamboo",
+   "title": "Lucky bamboo",
+   "tier": "known",
+   "accept": [
+    "dracaena sanderiana",
+    "lucky bamboo",
+    "lucky bamboo plant"
+   ]
+  },
+  {
+   "id": "w:String of pearls",
+   "name": "String of pearls",
+   "title": "String of pearls",
+   "tier": "known",
+   "accept": [
+    "senecio rowleyanus",
+    "string of pearl",
+    "string of pearls"
+   ]
+  },
+  {
+   "id": "w:Air plant",
+   "name": "Air plant",
+   "title": "Air plant",
+   "tier": "known",
+   "accept": [
+    "air plant",
+    "air plants",
+    "tillandsia"
+   ]
+  },
+  {
+   "id": "w:Anthurium",
+   "name": "Anthurium",
+   "title": "Anthurium",
+   "tier": "known",
+   "accept": [
+    "anthurium",
+    "anthuriums",
+    "flamingo flower",
+    "laceleaf"
+   ]
+  },
+  {
+   "id": "w:Begonia",
+   "name": "Begonia",
+   "title": "Begonia",
+   "tier": "known",
+   "accept": [
+    "begonia",
+    "begonias"
+   ]
+  },
+  {
+   "id": "w:Geranium",
+   "name": "Geranium",
+   "title": "Geranium",
+   "tier": "known",
+   "accept": [
+    "geranium",
+    "geraniums",
+    "pelargonium"
+   ]
+  },
+  {
+   "id": "w:Hibiscus",
+   "name": "Hibiscus",
+   "title": "Hibiscus",
+   "tier": "known",
+   "accept": [
+    "hibiscus",
+    "hibiscus plant"
+   ]
+  },
+  {
+   "id": "w:Gardenia",
+   "name": "Gardenia",
+   "title": "Gardenia",
+   "tier": "known",
+   "accept": [
+    "gardenia",
+    "gardenias"
+   ]
+  },
+  {
+   "id": "w:Tulsi",
+   "name": "Tulsi",
+   "title": "Tulsi",
+   "tier": "known",
+   "accept": [
+    "holy basil",
+    "tulsi"
+   ]
+  },
+  {
+   "id": "w:Areca palm",
+   "name": "Areca palm",
+   "title": "Areca palm",
+   "tier": "known",
+   "accept": [
+    "areca palm",
+    "butterfly palm",
+    "golden cane palm"
+   ]
+  },
+  {
+   "id": "w:Kentia palm",
+   "name": "Kentia palm",
+   "title": "Kentia palm",
+   "tier": "known",
+   "accept": [
+    "kentia",
+    "kentia palm"
+   ]
+  },
+  {
+   "id": "w:Parlor palm",
+   "name": "Parlor palm",
+   "title": "Parlor palm",
+   "tier": "known",
+   "accept": [
+    "parlor palm",
+    "parlour palm"
+   ]
+  },
+  {
+   "id": "w:Ponytail palm",
+   "name": "Ponytail palm",
+   "title": "Ponytail palm",
+   "tier": "known",
+   "accept": [
+    "elephants foot",
+    "ponytail",
+    "ponytail palm"
+   ]
+  },
+  {
+   "id": "w:Sago palm",
+   "name": "Sago palm",
+   "title": "Sago palm",
+   "tier": "known",
+   "accept": [
+    "cycad",
+    "sago",
+    "sago palm"
+   ]
+  },
+  {
+   "id": "w:Elephant ear",
+   "name": "Elephant ear",
+   "title": "Elephant ear",
+   "tier": "known",
+   "accept": [
+    "colocasia",
+    "elephant ear",
+    "elephant ears"
+   ]
+  },
+  {
+   "id": "w:Calla lily",
+   "name": "Calla lily",
+   "title": "Calla lily",
+   "tier": "known",
+   "accept": [
+    "calla",
+    "calla lily"
+   ]
+  },
+  {
+   "id": "w:Hoya",
+   "name": "Hoya",
+   "title": "Hoya",
+   "tier": "uncommon",
+   "accept": [
+    "hoya",
+    "porcelain flower",
+    "wax plant"
+   ]
+  },
+  {
+   "id": "w:Peperomia",
+   "name": "Peperomia",
+   "title": "Peperomia",
+   "tier": "uncommon",
+   "accept": [
+    "baby rubber plant",
+    "peperomia",
+    "radiator plant"
+   ]
+  },
+  {
+   "id": "w:Tradescantia",
+   "name": "Tradescantia",
+   "title": "Tradescantia",
+   "tier": "uncommon",
+   "accept": [
+    "inch plant",
+    "spiderwort",
+    "tradescantia",
+    "wandering jew"
+   ]
+  },
+  {
+   "id": "w:Cast iron plant",
+   "name": "Cast iron plant",
+   "title": "Cast iron plant",
+   "tier": "uncommon",
+   "accept": [
+    "aspidistra",
+    "cast iron plant",
+    "castiron plant"
+   ]
+  },
+  {
+   "id": "w:Prayer plant",
+   "name": "Prayer plant",
+   "title": "Prayer plant",
+   "tier": "uncommon",
+   "accept": [
+    "maranta",
+    "prayer plant",
+    "prayer plants"
+   ]
+  },
+  {
+   "id": "w:Ctenanthe",
+   "name": "Ctenanthe",
+   "title": "Ctenanthe",
+   "tier": "uncommon",
+   "accept": [
+    "ctenanthe"
+   ]
+  },
+  {
+   "id": "w:Stromanthe",
+   "name": "Stromanthe",
+   "title": "Stromanthe",
+   "tier": "uncommon",
+   "accept": [
+    "stromanthe"
+   ]
+  },
+  {
+   "id": "w:Alocasia",
+   "name": "Alocasia",
+   "title": "Alocasia",
+   "tier": "uncommon",
+   "accept": [
+    "african mask plant",
+    "alocasia",
+    "elephant ear plant"
+   ]
+  },
+  {
+   "id": "w:Syngonium",
+   "name": "Syngonium",
+   "title": "Syngonium",
+   "tier": "uncommon",
+   "accept": [
+    "arrowhead plant",
+    "arrowhead vine",
+    "goosefoot plant",
+    "syngonium"
+   ]
+  },
+  {
+   "id": "w:Umbrella plant",
+   "name": "Umbrella plant",
+   "title": "Umbrella plant",
+   "tier": "uncommon",
+   "accept": [
+    "cyperus alternifolius",
+    "umbrella plant"
+   ]
+  },
+  {
+   "id": "w:Schefflera",
+   "name": "Schefflera",
+   "title": "Schefflera",
+   "tier": "uncommon",
+   "accept": [
+    "schefflera",
+    "umbrella tree"
+   ]
+  },
+  {
+   "id": "w:Norfolk Island pine",
+   "name": "Norfolk Island pine",
+   "title": "Norfolk Island pine",
+   "tier": "uncommon",
+   "accept": [
+    "indoor christmas tree",
+    "norfolk island pine",
+    "norfolk pine"
+   ]
+  },
+  {
+   "id": "w:Bird of paradise",
+   "name": "Bird of paradise",
+   "title": "Bird of paradise",
+   "tier": "uncommon",
+   "accept": [
+    "bird of paradise",
+    "bird of paradise plant",
+    "strelitzia"
+   ]
+  },
+  {
+   "id": "w:Bromeliad",
+   "name": "Bromeliad",
+   "title": "Bromeliad",
+   "tier": "uncommon",
+   "accept": [
+    "bromeliad",
+    "bromeliads"
+   ]
+  },
+  {
+   "id": "w:Guzmania",
+   "name": "Guzmania",
+   "title": "Guzmania",
+   "tier": "uncommon",
+   "accept": [
+    "guzmania"
+   ]
+  },
+  {
+   "id": "w:Staghorn fern",
+   "name": "Staghorn fern",
+   "title": "Staghorn fern",
+   "tier": "uncommon",
+   "accept": [
+    "platycerium",
+    "staghorn",
+    "staghorn fern"
+   ]
+  },
+  {
+   "id": "w:Bird's nest fern",
+   "name": "Bird's nest fern",
+   "title": "Bird's nest fern",
+   "tier": "uncommon",
+   "accept": [
+    "asplenium nidus",
+    "birds nest fern"
+   ]
+  },
+  {
+   "id": "w:Maidenhair fern",
+   "name": "Maidenhair fern",
+   "title": "Maidenhair fern",
+   "tier": "uncommon",
+   "accept": [
+    "adiantum",
+    "maidenhair",
+    "maidenhair fern"
+   ]
+  },
+  {
+   "id": "w:Asparagus fern",
+   "name": "Asparagus fern",
+   "title": "Asparagus fern",
+   "tier": "uncommon",
+   "accept": [
+    "asparagus fern",
+    "asparagus plumosus",
+    "plumosa fern"
+   ]
+  },
+  {
+   "id": "w:Kangaroo paw fern",
+   "name": "Kangaroo paw fern",
+   "title": "Kangaroo paw fern",
+   "tier": "uncommon",
+   "accept": [
+    "kangaroo paw fern"
+   ]
+  },
+  {
+   "id": "w:Sensitive plant",
+   "name": "Sensitive plant",
+   "title": "Sensitive plant",
+   "tier": "uncommon",
+   "accept": [
+    "mimosa pudica",
+    "sensitive plant",
+    "shy plant",
+    "touch me not"
+   ]
+  },
+  {
+   "id": "w:Pilea",
+   "name": "Pilea",
+   "title": "Pilea",
+   "tier": "uncommon",
+   "accept": [
+    "friendship plant",
+    "pilea"
+   ]
+  },
+  {
+   "id": "w:Chinese money plant",
+   "name": "Chinese money plant",
+   "title": "Chinese money plant",
+   "tier": "uncommon",
+   "accept": [
+    "chinese money plant",
+    "missionary plant",
+    "pilea peperomioides",
+    "ufo plant"
+   ]
+  },
+  {
+   "id": "w:Baby tears",
+   "name": "Baby tears",
+   "title": "Baby tears",
+   "tier": "uncommon",
+   "accept": [
+    "baby tears",
+    "babys tears",
+    "mind your own business",
+    "soleirolia"
+   ]
+  },
+  {
+   "id": "w:Polka dot plant",
+   "name": "Polka dot plant",
+   "title": "Polka dot plant",
+   "tier": "uncommon",
+   "accept": [
+    "freckle face",
+    "hypoestes",
+    "polka dot plant"
+   ]
+  },
+  {
+   "id": "w:Coleus",
+   "name": "Coleus",
+   "title": "Coleus",
+   "tier": "uncommon",
+   "accept": [
+    "coleus",
+    "painted nettle",
+    "solenostemon"
+   ]
+  },
+  {
+   "id": "w:Burro's tail",
+   "name": "Burro's tail",
+   "title": "Burro's tail",
+   "tier": "uncommon",
+   "accept": [
+    "burros tail",
+    "donkey tail",
+    "donkeys tail",
+    "sedum morganianum"
+   ]
+  },
+  {
+   "id": "w:Echeveria",
+   "name": "Echeveria",
+   "title": "Echeveria",
+   "tier": "uncommon",
+   "accept": [
+    "echeveria",
+    "echeverias",
+    "hen and chicks"
+   ]
+  },
+  {
+   "id": "w:Haworthia",
+   "name": "Haworthia",
+   "title": "Haworthia",
+   "tier": "uncommon",
+   "accept": [
+    "haworthia",
+    "haworthiopsis",
+    "zebra cactus",
+    "zebra plant haworthia"
+   ]
+  },
+  {
+   "id": "w:Sedum",
+   "name": "Sedum",
+   "title": "Sedum",
+   "tier": "uncommon",
+   "accept": [
+    "sedum"
+   ]
+  },
+  {
+   "id": "w:Kalanchoe",
+   "name": "Kalanchoe",
+   "title": "Kalanchoe",
+   "tier": "uncommon",
+   "accept": [
+    "flaming katy",
+    "kalanchoe",
+    "kalanchoes",
+    "mother of thousands"
+   ]
+  },
+  {
+   "id": "w:Lithops",
+   "name": "Lithops",
+   "title": "Lithops",
+   "tier": "uncommon",
+   "accept": [
+    "lithops",
+    "living stones",
+    "pebble plant",
+    "stone plant"
+   ]
+  },
+  {
+   "id": "w:Euphorbia",
+   "name": "Euphorbia",
+   "title": "Euphorbia",
+   "tier": "uncommon",
+   "accept": [
+    "euphorbia"
+   ]
+  },
+  {
+   "id": "w:Crown of thorns",
+   "name": "Crown of thorns",
+   "title": "Crown of thorns",
+   "tier": "uncommon",
+   "accept": [
+    "christ plant",
+    "crown of thorns",
+    "euphorbia milii"
+   ]
+  },
+  {
+   "id": "w:Agave",
+   "name": "Agave",
+   "title": "Agave",
+   "tier": "uncommon",
+   "accept": [
+    "agave",
+    "agave plant",
+    "century plant"
+   ]
+  },
+  {
+   "id": "w:Gasteria",
+   "name": "Gasteria",
+   "title": "Gasteria",
+   "tier": "uncommon",
+   "accept": [
+    "gasteria"
+   ]
+  },
+  {
+   "id": "w:Rex begonia",
+   "name": "Rex begonia",
+   "title": "Rex begonia",
+   "tier": "rare",
+   "accept": [
+    "painted leaf begonia",
+    "rex begonia",
+    "rex begonias"
+   ]
+  },
+  {
+   "id": "w:Rabbit's foot fern",
+   "name": "Rabbit's foot fern",
+   "title": "Rabbit's foot fern",
+   "tier": "rare",
+   "accept": [
+    "rabbits foot fern"
+   ]
+  },
+  {
+   "id": "w:Fishbone cactus",
+   "name": "Fishbone cactus",
+   "title": "Fishbone cactus",
+   "tier": "rare",
+   "accept": [
+    "fishbone cactus"
+   ]
+  },
+  {
+   "id": "w:Rhipsalis",
+   "name": "Rhipsalis",
+   "title": "Rhipsalis",
+   "tier": "rare",
+   "accept": [
+    "rhipsalis"
+   ]
+  },
+  {
+   "id": "w:Mistletoe cactus",
+   "name": "Mistletoe cactus",
+   "title": "Mistletoe cactus",
+   "tier": "rare",
+   "accept": [
+    "mistletoe cactus"
+   ]
+  },
+  {
+   "id": "w:Orchid cactus",
+   "name": "Orchid cactus",
+   "title": "Orchid cactus",
+   "tier": "rare",
+   "accept": [
+    "orchid cactus"
+   ]
+  },
+  {
+   "id": "w:Epiphyllum",
+   "name": "Epiphyllum",
+   "title": "Epiphyllum",
+   "tier": "rare",
+   "accept": [
+    "epiphyllum"
+   ]
+  },
+  {
+   "id": "w:Hoya kerrii",
+   "name": "Hoya kerrii",
+   "title": "Hoya kerrii",
+   "tier": "rare",
+   "accept": [
+    "hoya kerrii"
+   ]
+  },
+  {
+   "id": "w:Hoya carnosa",
+   "name": "Hoya carnosa",
+   "title": "Hoya carnosa",
+   "tier": "rare",
+   "accept": [
+    "hoya carnosa"
+   ]
+  },
+  {
+   "id": "w:Hoya linearis",
+   "name": "Hoya linearis",
+   "title": "Hoya linearis",
+   "tier": "rare",
+   "accept": [
+    "hoya linearis"
+   ]
+  },
+  {
+   "id": "w:String of hearts",
+   "name": "String of hearts",
+   "title": "String of hearts",
+   "tier": "rare",
+   "accept": [
+    "ceropegia woodii",
+    "chain of hearts",
+    "rosary vine",
+    "string of hearts"
+   ]
+  },
+  {
+   "id": "w:String of dolphins",
+   "name": "String of dolphins",
+   "title": "String of dolphins",
+   "tier": "rare",
+   "accept": [
+    "string of dolphins"
+   ]
+  },
+  {
+   "id": "w:String of bananas",
+   "name": "String of bananas",
+   "title": "String of bananas",
+   "tier": "rare",
+   "accept": [
+    "string of bananas"
+   ]
+  },
+  {
+   "id": "w:Ceropegia",
+   "name": "Ceropegia",
+   "title": "Ceropegia",
+   "tier": "rare",
+   "accept": [
+    "ceropegia"
+   ]
+  },
+  {
+   "id": "w:Dischidia",
+   "name": "Dischidia",
+   "title": "Dischidia",
+   "tier": "rare",
+   "accept": [
+    "dischidia"
+   ]
+  },
+  {
+   "id": "w:Ant plant",
+   "name": "Ant plant",
+   "title": "Ant plant",
+   "tier": "rare",
+   "accept": [
+    "ant plant"
+   ]
+  },
+  {
+   "id": "w:Myrmecodia",
+   "name": "Myrmecodia",
+   "title": "Myrmecodia",
+   "tier": "rare",
+   "accept": [
+    "myrmecodia"
+   ]
+  },
+  {
+   "id": "w:Pitcher plant",
+   "name": "Pitcher plant",
+   "title": "Pitcher plant",
+   "tier": "rare",
+   "accept": [
+    "pitcher plant",
+    "pitcher plants"
+   ]
+  },
+  {
+   "id": "w:Nepenthes",
+   "name": "Nepenthes",
+   "title": "Nepenthes",
+   "tier": "rare",
+   "accept": [
+    "monkey cup",
+    "nepenthes",
+    "tropical pitcher plant"
+   ]
+  },
+  {
+   "id": "w:Sundew",
+   "name": "Sundew",
+   "title": "Sundew",
+   "tier": "rare",
+   "accept": [
+    "drosera",
+    "sundew",
+    "sundews"
+   ]
+  },
+  {
+   "id": "w:Butterwort",
+   "name": "Butterwort",
+   "title": "Butterwort",
+   "tier": "rare",
+   "accept": [
+    "butterwort"
+   ]
+  },
+  {
+   "id": "w:Pinguicula",
+   "name": "Pinguicula",
+   "title": "Pinguicula",
+   "tier": "rare",
+   "accept": [
+    "pinguicula"
+   ]
+  },
+  {
+   "id": "w:Cobra lily",
+   "name": "Cobra lily",
+   "title": "Cobra lily",
+   "tier": "rare",
+   "accept": [
+    "cobra lily"
+   ]
+  },
+  {
+   "id": "w:Darlingtonia",
+   "name": "Darlingtonia",
+   "title": "Darlingtonia",
+   "tier": "rare",
+   "accept": [
+    "darlingtonia"
+   ]
+  },
+  {
+   "id": "w:Sarracenia",
+   "name": "Sarracenia",
+   "title": "Sarracenia",
+   "tier": "rare",
+   "accept": [
+    "sarracenia"
+   ]
+  },
+  {
+   "id": "w:Utricularia",
+   "name": "Utricularia",
+   "title": "Utricularia",
+   "tier": "rare",
+   "accept": [
+    "utricularia"
+   ]
+  },
+  {
+   "id": "w:Bladderwort",
+   "name": "Bladderwort",
+   "title": "Bladderwort",
+   "tier": "rare",
+   "accept": [
+    "bladderwort"
+   ]
+  },
+  {
+   "id": "w:Waterwheel plant",
+   "name": "Waterwheel plant",
+   "title": "Waterwheel plant",
+   "tier": "rare",
+   "accept": [
+    "waterwheel plant"
+   ]
+  },
+  {
+   "id": "w:Rattlesnake plant",
+   "name": "Rattlesnake plant",
+   "title": "Rattlesnake plant",
+   "tier": "buried",
+   "accept": [
+    "calathea lancifolia",
+    "goeppertia insignis",
+    "rattlesnake plant"
+   ]
+  },
+  {
+   "id": "w:Cathedral windows",
+   "name": "Cathedral windows",
+   "title": "Cathedral windows",
+   "tier": "buried",
+   "accept": [
+    "cathedral windows"
+   ]
+  },
+  {
+   "id": "w:Zebra plant",
+   "name": "Zebra plant",
+   "title": "Zebra plant",
+   "tier": "buried",
+   "accept": [
+    "aphelandra",
+    "calathea zebrina",
+    "zebra plant"
+   ]
+  },
+  {
+   "id": "w:Fittonia",
+   "name": "Fittonia",
+   "title": "Fittonia",
+   "tier": "buried",
+   "accept": [
+    "fittonia",
+    "mosaic plant",
+    "nerve plant"
+   ]
+  },
+  {
+   "id": "w:Pink quill",
+   "name": "Pink quill",
+   "title": "Pink quill",
+   "tier": "buried",
+   "accept": [
+    "pink quill"
+   ]
+  },
+  {
+   "id": "w:Neoregelia",
+   "name": "Neoregelia",
+   "title": "Neoregelia",
+   "tier": "buried",
+   "accept": [
+    "neoregelia"
+   ]
+  },
+  {
+   "id": "w:Aechmea",
+   "name": "Aechmea",
+   "title": "Aechmea",
+   "tier": "buried",
+   "accept": [
+    "aechmea"
+   ]
+  },
+  {
+   "id": "w:Urn plant",
+   "name": "Urn plant",
+   "title": "Urn plant",
+   "tier": "buried",
+   "accept": [
+    "urn plant"
+   ]
+  },
+  {
+   "id": "w:Earth star",
+   "name": "Earth star",
+   "title": "Earth star",
+   "tier": "buried",
+   "accept": [
+    "earth star"
+   ]
+  },
+  {
+   "id": "w:Cryptanthus",
+   "name": "Cryptanthus",
+   "title": "Cryptanthus",
+   "tier": "buried",
+   "accept": [
+    "cryptanthus"
+   ]
+  },
+  {
+   "id": "w:Monstera adansonii",
+   "name": "Monstera adansonii",
+   "title": "Monstera adansonii",
+   "tier": "buried",
+   "accept": [
+    "monstera adansonii"
+   ]
+  },
+  {
+   "id": "w:Split-leaf philodendron",
+   "name": "Split-leaf philodendron",
+   "title": "Split-leaf philodendron",
+   "tier": "buried",
+   "accept": [
+    "lacy tree philodendron",
+    "philodendron bipinnatifidum",
+    "selloum",
+    "split leaf philodendron"
+   ]
+  },
+  {
+   "id": "w:Heartleaf philodendron",
+   "name": "Heartleaf philodendron",
+   "title": "Heartleaf philodendron",
+   "tier": "buried",
+   "accept": [
+    "heartleaf philodendron",
+    "philodendron hederaceum",
+    "philodendron scandens",
+    "sweetheart plant"
+   ]
+  },
+  {
+   "id": "w:Philodendron brasil",
+   "name": "Philodendron brasil",
+   "title": "Philodendron brasil",
+   "tier": "buried",
+   "accept": [
+    "brasil philodendron",
+    "philodendron brasil",
+    "philodendron hederaceum brasil"
+   ]
+  },
+  {
+   "id": "w:Philodendron birkin",
+   "name": "Philodendron birkin",
+   "title": "Philodendron birkin",
+   "tier": "buried",
+   "accept": [
+    "birkin",
+    "birkin philodendron",
+    "philodendron birkin"
+   ]
+  },
+  {
+   "id": "w:Philodendron gloriosum",
+   "name": "Philodendron gloriosum",
+   "title": "Philodendron gloriosum",
+   "tier": "buried",
+   "accept": [
+    "philodendron gloriosum"
+   ]
+  },
+  {
+   "id": "w:Philodendron melanochrysum",
+   "name": "Philodendron melanochrysum",
+   "title": "Philodendron melanochrysum",
+   "tier": "buried",
+   "accept": [
+    "philodendron melanochrysum"
+   ]
+  },
+  {
+   "id": "w:Philodendron pink princess",
+   "name": "Philodendron pink princess",
+   "title": "Philodendron pink princess",
+   "tier": "buried",
+   "accept": [
+    "philodendron pink princess"
+   ]
+  },
+  {
+   "id": "w:Anthurium clarinervium",
+   "name": "Anthurium clarinervium",
+   "title": "Anthurium clarinervium",
+   "tier": "buried",
+   "accept": [
+    "anthurium clarinervium"
+   ]
+  },
+  {
+   "id": "w:Anthurium crystallinum",
+   "name": "Anthurium crystallinum",
+   "title": "Anthurium crystallinum",
+   "tier": "buried",
+   "accept": [
+    "anthurium crystallinum"
+   ]
+  },
+  {
+   "id": "w:Anthurium warocqueanum",
+   "name": "Anthurium warocqueanum",
+   "title": "Anthurium warocqueanum",
+   "tier": "buried",
+   "accept": [
+    "anthurium warocqueanum"
+   ]
+  },
+  {
+   "id": "w:Alocasia polly",
+   "name": "Alocasia polly",
+   "title": "Alocasia polly",
+   "tier": "buried",
+   "accept": [
+    "alocasia polly"
+   ]
+  },
+  {
+   "id": "w:Alocasia zebrina",
+   "name": "Alocasia zebrina",
+   "title": "Alocasia zebrina",
+   "tier": "buried",
+   "accept": [
+    "alocasia zebrina"
+   ]
+  },
+  {
+   "id": "w:Alocasia frydek",
+   "name": "Alocasia frydek",
+   "title": "Alocasia frydek",
+   "tier": "buried",
+   "accept": [
+    "alocasia frydek"
+   ]
+  },
+  {
+   "id": "w:Alocasia dragon scale",
+   "name": "Alocasia dragon scale",
+   "title": "Alocasia dragon scale",
+   "tier": "buried",
+   "accept": [
+    "alocasia dragon scale"
+   ]
+  },
+  {
+   "id": "w:Alocasia silver dragon",
+   "name": "Alocasia silver dragon",
+   "title": "Alocasia silver dragon",
+   "tier": "buried",
+   "accept": [
+    "alocasia silver dragon"
+   ]
+  },
+  {
+   "id": "w:Swedish ivy",
+   "name": "Swedish ivy",
+   "title": "Swedish ivy",
+   "tier": "gem",
+   "accept": [
+    "plectranthus",
+    "plectranthus verticillatus",
+    "swedish ivy"
+   ]
+  },
+  {
+   "id": "w:Creeping charlie",
+   "name": "Creeping charlie",
+   "title": "Creeping charlie",
+   "tier": "gem",
+   "accept": [
+    "creeping charlie"
+   ]
+  },
+  {
+   "id": "w:Creeping fig",
+   "name": "Creeping fig",
+   "title": "Creeping fig",
+   "tier": "gem",
+   "accept": [
+    "climbing fig",
+    "creeping fig",
+    "ficus pumila"
+   ]
+  },
+  {
+   "id": "w:Ficus ginseng",
+   "name": "Ficus ginseng",
+   "title": "Ficus ginseng",
+   "tier": "gem",
+   "accept": [
+    "ficus ginseng"
+   ]
+  },
+  {
+   "id": "w:Ficus audrey",
+   "name": "Ficus audrey",
+   "title": "Ficus audrey",
+   "tier": "gem",
+   "accept": [
+    "ficus audrey"
+   ]
+  },
+  {
+   "id": "w:Ficus altissima",
+   "name": "Ficus altissima",
+   "title": "Ficus altissima",
+   "tier": "gem",
+   "accept": [
+    "ficus altissima"
+   ]
+  },
+  {
+   "id": "w:Ficus microcarpa",
+   "name": "Ficus microcarpa",
+   "title": "Ficus microcarpa",
+   "tier": "gem",
+   "accept": [
+    "ficus microcarpa"
+   ]
+  },
+  {
+   "id": "w:Ficus tineke",
+   "name": "Ficus tineke",
+   "title": "Ficus tineke",
+   "tier": "gem",
+   "accept": [
+    "ficus tineke"
+   ]
+  },
+  {
+   "id": "w:Ficus burgundy",
+   "name": "Ficus burgundy",
+   "title": "Ficus burgundy",
+   "tier": "gem",
+   "accept": [
+    "ficus burgundy"
+   ]
+  },
+  {
+   "id": "w:Ficus bengalensis",
+   "name": "Ficus bengalensis",
+   "title": "Ficus bengalensis",
+   "tier": "gem",
+   "accept": [
+    "ficus bengalensis"
+   ]
+  }
+ ]
+}

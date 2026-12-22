@@ -1,0 +1,921 @@
+{
+ "id": "cetacean",
+ "prompt": "Name a whale, dolphin or porpoise",
+ "answers": [
+  {
+   "id": "w:Blue whale",
+   "name": "Blue whale",
+   "title": "Blue whale",
+   "tier": "common",
+   "accept": [
+    "blue",
+    "blue whale"
+   ]
+  },
+  {
+   "id": "w:Humpback whale",
+   "name": "Humpback whale",
+   "title": "Humpback whale",
+   "tier": "common",
+   "accept": [
+    "humpback",
+    "humpback whale"
+   ]
+  },
+  {
+   "id": "w:Sperm whale",
+   "name": "Sperm whale",
+   "title": "Sperm whale",
+   "tier": "common",
+   "accept": [
+    "sperm",
+    "sperm whale"
+   ]
+  },
+  {
+   "id": "w:Common bottlenose dolphin",
+   "name": "Common bottlenose dolphin",
+   "title": "Common bottlenose dolphin",
+   "tier": "common",
+   "accept": [
+    "bottlenose",
+    "bottlenose dolphin",
+    "common bottlenose dolphin"
+   ]
+  },
+  {
+   "id": "w:Orca",
+   "name": "Orca",
+   "title": "Orca",
+   "tier": "common",
+   "accept": [
+    "killer",
+    "killer whale",
+    "orca"
+   ]
+  },
+  {
+   "id": "w:Beluga whale",
+   "name": "Beluga whale",
+   "title": "Beluga whale",
+   "tier": "known",
+   "accept": [
+    "beluga",
+    "beluga whale"
+   ]
+  },
+  {
+   "id": "w:Narwhal",
+   "name": "Narwhal",
+   "title": "Narwhal",
+   "tier": "known",
+   "accept": [
+    "narwhal"
+   ]
+  },
+  {
+   "id": "w:Minke whale",
+   "name": "Minke whale",
+   "title": "Minke whale",
+   "tier": "known",
+   "accept": [
+    "minke",
+    "minke whale"
+   ]
+  },
+  {
+   "id": "w:Gray whale",
+   "name": "Gray whale",
+   "title": "Gray whale",
+   "tier": "known",
+   "accept": [
+    "gray",
+    "gray whale",
+    "grey",
+    "grey whale"
+   ]
+  },
+  {
+   "id": "w:Pilot whale",
+   "name": "Pilot whale",
+   "title": "Pilot whale",
+   "tier": "known",
+   "accept": [
+    "pilot",
+    "pilot whale"
+   ]
+  },
+  {
+   "id": "w:Fin whale",
+   "name": "Fin whale",
+   "title": "Fin whale",
+   "tier": "known",
+   "accept": [
+    "fin",
+    "fin whale"
+   ]
+  },
+  {
+   "id": "w:Harbour porpoise",
+   "name": "Harbour porpoise",
+   "title": "Harbour porpoise",
+   "tier": "known",
+   "accept": [
+    "harbor porpoise",
+    "harbour porpoise",
+    "porpoise"
+   ]
+  },
+  {
+   "id": "w:Bowhead whale",
+   "name": "Bowhead whale",
+   "title": "Bowhead whale",
+   "tier": "uncommon",
+   "accept": [
+    "bowhead",
+    "bowhead whale"
+   ]
+  },
+  {
+   "id": "w:Common dolphin",
+   "name": "Common dolphin",
+   "title": "Common dolphin",
+   "tier": "uncommon",
+   "accept": [
+    "common dolphin"
+   ]
+  },
+  {
+   "id": "w:Amazon river dolphin",
+   "name": "Amazon river dolphin",
+   "title": "Amazon river dolphin",
+   "tier": "uncommon",
+   "accept": [
+    "amazon river dolphin",
+    "pink dolphin",
+    "pink river dolphin"
+   ]
+  },
+  {
+   "id": "w:Sei whale",
+   "name": "Sei whale",
+   "title": "Sei whale",
+   "tier": "uncommon",
+   "accept": [
+    "sei",
+    "sei whale"
+   ]
+  },
+  {
+   "id": "w:Spinner dolphin",
+   "name": "Spinner dolphin",
+   "title": "Spinner dolphin",
+   "tier": "uncommon",
+   "accept": [
+    "spinner dolphin"
+   ]
+  },
+  {
+   "id": "w:Beaked whale",
+   "name": "Beaked whale",
+   "title": "Beaked whale",
+   "tier": "uncommon",
+   "accept": [
+    "beaked",
+    "beaked whale"
+   ]
+  },
+  {
+   "id": "w:False killer whale",
+   "name": "False killer whale",
+   "title": "False killer whale",
+   "tier": "uncommon",
+   "accept": [
+    "false killer",
+    "false killer whale"
+   ]
+  },
+  {
+   "id": "w:Dusky dolphin",
+   "name": "Dusky dolphin",
+   "title": "Dusky dolphin",
+   "tier": "uncommon",
+   "accept": [
+    "dusky dolphin"
+   ]
+  },
+  {
+   "id": "w:Vaquita",
+   "name": "Vaquita",
+   "title": "Vaquita",
+   "tier": "uncommon",
+   "accept": [
+    "vaquita"
+   ]
+  },
+  {
+   "id": "w:Right whale",
+   "name": "Right whale",
+   "title": "Right whale",
+   "tier": "uncommon",
+   "accept": [
+    "right",
+    "right whale"
+   ]
+  },
+  {
+   "id": "w:Bryde's whale",
+   "name": "Bryde's whale",
+   "title": "Bryde's whale",
+   "tier": "rare",
+   "accept": [
+    "brydes",
+    "brydes whale"
+   ]
+  },
+  {
+   "id": "w:Risso's dolphin",
+   "name": "Risso's dolphin",
+   "title": "Risso's dolphin",
+   "tier": "rare",
+   "accept": [
+    "rissos dolphin"
+   ]
+  },
+  {
+   "id": "w:Striped dolphin",
+   "name": "Striped dolphin",
+   "title": "Striped dolphin",
+   "tier": "rare",
+   "accept": [
+    "striped dolphin"
+   ]
+  },
+  {
+   "id": "w:Dwarf sperm whale",
+   "name": "Dwarf sperm whale",
+   "title": "Dwarf sperm whale",
+   "tier": "rare",
+   "accept": [
+    "dwarf sperm",
+    "dwarf sperm whale"
+   ]
+  },
+  {
+   "id": "w:Pygmy sperm whale",
+   "name": "Pygmy sperm whale",
+   "title": "Pygmy sperm whale",
+   "tier": "rare",
+   "accept": [
+    "pygmy sperm",
+    "pygmy sperm whale"
+   ]
+  },
+  {
+   "id": "w:Cuvier's beaked whale",
+   "name": "Cuvier's beaked whale",
+   "title": "Cuvier's beaked whale",
+   "tier": "rare",
+   "accept": [
+    "cuviers beaked",
+    "cuviers beaked whale"
+   ]
+  },
+  {
+   "id": "w:Irrawaddy dolphin",
+   "name": "Irrawaddy dolphin",
+   "title": "Irrawaddy dolphin",
+   "tier": "rare",
+   "accept": [
+    "irrawaddy dolphin"
+   ]
+  },
+  {
+   "id": "w:Pygmy right whale",
+   "name": "Pygmy right whale",
+   "title": "Pygmy right whale",
+   "tier": "rare",
+   "accept": [
+    "pygmy right",
+    "pygmy right whale"
+   ]
+  },
+  {
+   "id": "w:Atlantic spotted dolphin",
+   "name": "Atlantic spotted dolphin",
+   "title": "Atlantic spotted dolphin",
+   "tier": "rare",
+   "accept": [
+    "atlantic spotted dolphin"
+   ]
+  },
+  {
+   "id": "w:Hector's dolphin",
+   "name": "Hector's dolphin",
+   "title": "Hector's dolphin",
+   "tier": "rare",
+   "accept": [
+    "hectors dolphin"
+   ]
+  },
+  {
+   "id": "w:Māui dolphin",
+   "name": "Māui dolphin",
+   "title": "Māui dolphin",
+   "tier": "rare",
+   "accept": [
+    "maui dolphin"
+   ]
+  },
+  {
+   "id": "w:Baiji",
+   "name": "Baiji",
+   "title": "Baiji",
+   "tier": "rare",
+   "accept": [
+    "baiji"
+   ]
+  },
+  {
+   "id": "w:Melon-headed whale",
+   "name": "Melon-headed whale",
+   "title": "Melon-headed whale",
+   "tier": "rare",
+   "accept": [
+    "melon headed",
+    "melon headed whale"
+   ]
+  },
+  {
+   "id": "w:Northern bottlenose whale",
+   "name": "Northern bottlenose whale",
+   "title": "Northern bottlenose whale",
+   "tier": "rare",
+   "accept": [
+    "northern bottlenose",
+    "northern bottlenose whale"
+   ]
+  },
+  {
+   "id": "w:Southern right whale",
+   "name": "Southern right whale",
+   "title": "Southern right whale",
+   "tier": "rare",
+   "accept": [
+    "southern right",
+    "southern right whale"
+   ]
+  },
+  {
+   "id": "w:North Atlantic right whale",
+   "name": "North Atlantic right whale",
+   "title": "North Atlantic right whale",
+   "tier": "rare",
+   "accept": [
+    "north atlantic right",
+    "north atlantic right whale"
+   ]
+  },
+  {
+   "id": "w:Dall's porpoise",
+   "name": "Dall's porpoise",
+   "title": "Dall's porpoise",
+   "tier": "rare",
+   "accept": [
+    "dalls porpoise"
+   ]
+  },
+  {
+   "id": "w:Pacific white-sided dolphin",
+   "name": "Pacific white-sided dolphin",
+   "title": "Pacific white-sided dolphin",
+   "tier": "rare",
+   "accept": [
+    "pacific white sided dolphin"
+   ]
+  },
+  {
+   "id": "w:White-beaked dolphin",
+   "name": "White-beaked dolphin",
+   "title": "White-beaked dolphin",
+   "tier": "rare",
+   "accept": [
+    "white beaked dolphin"
+   ]
+  },
+  {
+   "id": "w:Omura's whale",
+   "name": "Omura's whale",
+   "title": "Omura's whale",
+   "tier": "rare",
+   "accept": [
+    "omuras",
+    "omuras whale"
+   ]
+  },
+  {
+   "id": "w:Hourglass dolphin",
+   "name": "Hourglass dolphin",
+   "title": "Hourglass dolphin",
+   "tier": "rare",
+   "accept": [
+    "hourglass dolphin"
+   ]
+  },
+  {
+   "id": "w:Indo-Pacific finless porpoise",
+   "name": "Indo-Pacific finless porpoise",
+   "title": "Indo-Pacific finless porpoise",
+   "tier": "rare",
+   "accept": [
+    "finless porpoise",
+    "indo pacific finless porpoise"
+   ]
+  },
+  {
+   "id": "w:South Asian river dolphin",
+   "name": "South Asian river dolphin",
+   "title": "South Asian river dolphin",
+   "tier": "rare",
+   "accept": [
+    "south asian river dolphin"
+   ]
+  },
+  {
+   "id": "w:Pygmy killer whale",
+   "name": "Pygmy killer whale",
+   "title": "Pygmy killer whale",
+   "tier": "buried",
+   "accept": [
+    "pygmy killer",
+    "pygmy killer whale"
+   ]
+  },
+  {
+   "id": "w:Atlantic white-sided dolphin",
+   "name": "Atlantic white-sided dolphin",
+   "title": "Atlantic white-sided dolphin",
+   "tier": "buried",
+   "accept": [
+    "atlantic white sided dolphin"
+   ]
+  },
+  {
+   "id": "w:Commerson's dolphin",
+   "name": "Commerson's dolphin",
+   "title": "Commerson's dolphin",
+   "tier": "buried",
+   "accept": [
+    "commersons dolphin"
+   ]
+  },
+  {
+   "id": "w:Long-finned pilot whale",
+   "name": "Long-finned pilot whale",
+   "title": "Long-finned pilot whale",
+   "tier": "buried",
+   "accept": [
+    "long finned pilot",
+    "long finned pilot whale"
+   ]
+  },
+  {
+   "id": "w:Short-finned pilot whale",
+   "name": "Short-finned pilot whale",
+   "title": "Short-finned pilot whale",
+   "tier": "buried",
+   "accept": [
+    "short finned pilot",
+    "short finned pilot whale"
+   ]
+  },
+  {
+   "id": "w:Pantropical spotted dolphin",
+   "name": "Pantropical spotted dolphin",
+   "title": "Pantropical spotted dolphin",
+   "tier": "buried",
+   "accept": [
+    "pantropical spotted dolphin"
+   ]
+  },
+  {
+   "id": "w:Rough-toothed dolphin",
+   "name": "Rough-toothed dolphin",
+   "title": "Rough-toothed dolphin",
+   "tier": "buried",
+   "accept": [
+    "rough toothed dolphin"
+   ]
+  },
+  {
+   "id": "w:Indo-Pacific bottlenose dolphin",
+   "name": "Indo-Pacific bottlenose dolphin",
+   "title": "Indo-Pacific bottlenose dolphin",
+   "tier": "buried",
+   "accept": [
+    "indo pacific bottlenose dolphin"
+   ]
+  },
+  {
+   "id": "w:Australian snubfin dolphin",
+   "name": "Australian snubfin dolphin",
+   "title": "Australian snubfin dolphin",
+   "tier": "buried",
+   "accept": [
+    "australian snubfin dolphin"
+   ]
+  },
+  {
+   "id": "w:Atlantic humpback dolphin",
+   "name": "Atlantic humpback dolphin",
+   "title": "Atlantic humpback dolphin",
+   "tier": "buried",
+   "accept": [
+    "atlantic humpback dolphin"
+   ]
+  },
+  {
+   "id": "w:Indo-Pacific humpback dolphin",
+   "name": "Indo-Pacific humpback dolphin",
+   "title": "Indo-Pacific humpback dolphin",
+   "tier": "buried",
+   "accept": [
+    "indo pacific humpback dolphin"
+   ]
+  },
+  {
+   "id": "w:Indian Ocean humpback dolphin",
+   "name": "Indian Ocean humpback dolphin",
+   "title": "Indian Ocean humpback dolphin",
+   "tier": "buried",
+   "accept": [
+    "indian ocean humpback dolphin"
+   ]
+  },
+  {
+   "id": "w:Australian humpback dolphin",
+   "name": "Australian humpback dolphin",
+   "title": "Australian humpback dolphin",
+   "tier": "buried",
+   "accept": [
+    "australian humpback dolphin"
+   ]
+  },
+  {
+   "id": "w:Tucuxi",
+   "name": "Tucuxi",
+   "title": "Tucuxi",
+   "tier": "buried",
+   "accept": [
+    "tucuxi"
+   ]
+  },
+  {
+   "id": "w:Guiana dolphin",
+   "name": "Guiana dolphin",
+   "title": "Guiana dolphin",
+   "tier": "buried",
+   "accept": [
+    "guiana dolphin"
+   ]
+  },
+  {
+   "id": "w:La Plata dolphin",
+   "name": "La Plata dolphin",
+   "title": "La Plata dolphin",
+   "tier": "buried",
+   "accept": [
+    "la plata dolphin"
+   ]
+  },
+  {
+   "id": "w:Fraser's dolphin",
+   "name": "Fraser's dolphin",
+   "title": "Fraser's dolphin",
+   "tier": "buried",
+   "accept": [
+    "frasers dolphin"
+   ]
+  },
+  {
+   "id": "w:Clymene dolphin",
+   "name": "Clymene dolphin",
+   "title": "Clymene dolphin",
+   "tier": "buried",
+   "accept": [
+    "clymene dolphin"
+   ]
+  },
+  {
+   "id": "w:North Pacific right whale",
+   "name": "North Pacific right whale",
+   "title": "North Pacific right whale",
+   "tier": "buried",
+   "accept": [
+    "north pacific right",
+    "north pacific right whale"
+   ]
+  },
+  {
+   "id": "w:Baird's beaked whale",
+   "name": "Baird's beaked whale",
+   "title": "Baird's beaked whale",
+   "tier": "buried",
+   "accept": [
+    "bairds beaked",
+    "bairds beaked whale"
+   ]
+  },
+  {
+   "id": "w:Blainville's beaked whale",
+   "name": "Blainville's beaked whale",
+   "title": "Blainville's beaked whale",
+   "tier": "buried",
+   "accept": [
+    "blainvilles beaked",
+    "blainvilles beaked whale"
+   ]
+  },
+  {
+   "id": "w:Sowerby's beaked whale",
+   "name": "Sowerby's beaked whale",
+   "title": "Sowerby's beaked whale",
+   "tier": "buried",
+   "accept": [
+    "sowerbys beaked",
+    "sowerbys beaked whale"
+   ]
+  },
+  {
+   "id": "w:Rice's whale",
+   "name": "Rice's whale",
+   "title": "Rice's whale",
+   "tier": "buried",
+   "accept": [
+    "rices",
+    "rices whale"
+   ]
+  },
+  {
+   "id": "w:Antarctic minke whale",
+   "name": "Antarctic minke whale",
+   "title": "Antarctic minke whale",
+   "tier": "buried",
+   "accept": [
+    "antarctic minke",
+    "antarctic minke whale"
+   ]
+  },
+  {
+   "id": "w:Chilean dolphin",
+   "name": "Chilean dolphin",
+   "title": "Chilean dolphin",
+   "tier": "buried",
+   "accept": [
+    "chilean dolphin"
+   ]
+  },
+  {
+   "id": "w:Heaviside's dolphin",
+   "name": "Heaviside's dolphin",
+   "title": "Heaviside's dolphin",
+   "tier": "buried",
+   "accept": [
+    "heavisides dolphin"
+   ]
+  },
+  {
+   "id": "w:Peale's dolphin",
+   "name": "Peale's dolphin",
+   "title": "Peale's dolphin",
+   "tier": "buried",
+   "accept": [
+    "peales dolphin"
+   ]
+  },
+  {
+   "id": "w:Northern right whale dolphin",
+   "name": "Northern right whale dolphin",
+   "title": "Northern right whale dolphin",
+   "tier": "buried",
+   "accept": [
+    "northern right whale dolphin"
+   ]
+  },
+  {
+   "id": "w:Southern right whale dolphin",
+   "name": "Southern right whale dolphin",
+   "title": "Southern right whale dolphin",
+   "tier": "buried",
+   "accept": [
+    "southern right whale dolphin"
+   ]
+  },
+  {
+   "id": "w:Burmeister's porpoise",
+   "name": "Burmeister's porpoise",
+   "title": "Burmeister's porpoise",
+   "tier": "buried",
+   "accept": [
+    "burmeisters porpoise"
+   ]
+  },
+  {
+   "id": "w:Southern bottlenose whale",
+   "name": "Southern bottlenose whale",
+   "title": "Southern bottlenose whale",
+   "tier": "buried",
+   "accept": [
+    "southern bottlenose",
+    "southern bottlenose whale"
+   ]
+  },
+  {
+   "id": "w:Spectacled porpoise",
+   "name": "Spectacled porpoise",
+   "title": "Spectacled porpoise",
+   "tier": "buried",
+   "accept": [
+    "spectacled porpoise"
+   ]
+  },
+  {
+   "id": "w:Gervais's beaked whale",
+   "name": "Gervais's beaked whale",
+   "title": "Gervais's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "gervaiss beaked",
+    "gervaiss beaked whale"
+   ]
+  },
+  {
+   "id": "w:True's beaked whale",
+   "name": "True's beaked whale",
+   "title": "True's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "trues beaked",
+    "trues beaked whale"
+   ]
+  },
+  {
+   "id": "w:Strap-toothed whale",
+   "name": "Strap-toothed whale",
+   "title": "Strap-toothed whale",
+   "tier": "gem",
+   "accept": [
+    "strap toothed",
+    "strap toothed whale"
+   ]
+  },
+  {
+   "id": "w:Arnoux's beaked whale",
+   "name": "Arnoux's beaked whale",
+   "title": "Arnoux's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "arnouxs beaked",
+    "arnouxs beaked whale"
+   ]
+  },
+  {
+   "id": "w:Shepherd's beaked whale",
+   "name": "Shepherd's beaked whale",
+   "title": "Shepherd's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "shepherds beaked",
+    "shepherds beaked whale"
+   ]
+  },
+  {
+   "id": "w:Gray's beaked whale",
+   "name": "Gray's beaked whale",
+   "title": "Gray's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "grays beaked",
+    "grays beaked whale"
+   ]
+  },
+  {
+   "id": "w:Hector's beaked whale",
+   "name": "Hector's beaked whale",
+   "title": "Hector's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "hectors beaked",
+    "hectors beaked whale"
+   ]
+  },
+  {
+   "id": "w:Hubbs' beaked whale",
+   "name": "Hubbs' beaked whale",
+   "title": "Hubbs' beaked whale",
+   "tier": "gem",
+   "accept": [
+    "hubbs beaked",
+    "hubbs beaked whale"
+   ]
+  },
+  {
+   "id": "w:Perrin's beaked whale",
+   "name": "Perrin's beaked whale",
+   "title": "Perrin's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "perrins beaked",
+    "perrins beaked whale"
+   ]
+  },
+  {
+   "id": "w:Pygmy beaked whale",
+   "name": "Pygmy beaked whale",
+   "title": "Pygmy beaked whale",
+   "tier": "gem",
+   "accept": [
+    "pygmy beaked",
+    "pygmy beaked whale"
+   ]
+  },
+  {
+   "id": "w:Spade-toothed whale",
+   "name": "Spade-toothed whale",
+   "title": "Spade-toothed whale",
+   "tier": "gem",
+   "accept": [
+    "spade toothed",
+    "spade toothed whale"
+   ]
+  },
+  {
+   "id": "w:Ginkgo-toothed beaked whale",
+   "name": "Ginkgo-toothed beaked whale",
+   "title": "Ginkgo-toothed beaked whale",
+   "tier": "gem",
+   "accept": [
+    "ginkgo toothed beaked",
+    "ginkgo toothed beaked whale"
+   ]
+  },
+  {
+   "id": "w:Stejneger's beaked whale",
+   "name": "Stejneger's beaked whale",
+   "title": "Stejneger's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "stejnegers beaked",
+    "stejnegers beaked whale"
+   ]
+  },
+  {
+   "id": "w:Tropical bottlenose whale",
+   "name": "Tropical bottlenose whale",
+   "title": "Tropical bottlenose whale",
+   "tier": "gem",
+   "accept": [
+    "tropical bottlenose",
+    "tropical bottlenose whale"
+   ]
+  },
+  {
+   "id": "w:Deraniyagala's beaked whale",
+   "name": "Deraniyagala's beaked whale",
+   "title": "Deraniyagala's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "deraniyagalas beaked",
+    "deraniyagalas beaked whale"
+   ]
+  },
+  {
+   "id": "w:Araguaian river dolphin",
+   "name": "Araguaian river dolphin",
+   "title": "Araguaian river dolphin",
+   "tier": "gem",
+   "accept": [
+    "araguaian river dolphin"
+   ]
+  },
+  {
+   "id": "w:Burrunan dolphin",
+   "name": "Burrunan dolphin",
+   "title": "Burrunan dolphin",
+   "tier": "gem",
+   "accept": [
+    "burrunan dolphin"
+   ]
+  },
+  {
+   "id": "w:Sato's beaked whale",
+   "name": "Sato's beaked whale",
+   "title": "Sato's beaked whale",
+   "tier": "gem",
+   "accept": [
+    "satos beaked",
+    "satos beaked whale"
+   ]
+  }
+ ]
+}

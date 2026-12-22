@@ -1,0 +1,951 @@
+{
+ "id": "game-console",
+ "prompt": "Name a video game console",
+ "answers": [
+  {
+   "id": "w:PlayStation 5",
+   "name": "PlayStation 5",
+   "title": "PlayStation 5",
+   "tier": "common",
+   "accept": [
+    "playstation 5",
+    "ps5"
+   ]
+  },
+  {
+   "id": "w:Nintendo Switch",
+   "name": "Nintendo Switch",
+   "title": "Nintendo Switch",
+   "tier": "common",
+   "accept": [
+    "nintendo switch",
+    "switch"
+   ]
+  },
+  {
+   "id": "w:Xbox (console)",
+   "name": "Xbox",
+   "title": "Xbox (console)",
+   "tier": "common",
+   "accept": [
+    "original xbox",
+    "xbox"
+   ]
+  },
+  {
+   "id": "w:PlayStation 2",
+   "name": "PlayStation 2",
+   "title": "PlayStation 2",
+   "tier": "common",
+   "accept": [
+    "playstation 2",
+    "ps2"
+   ]
+  },
+  {
+   "id": "w:Wii",
+   "name": "Wii",
+   "title": "Wii",
+   "tier": "common",
+   "accept": [
+    "nintendo wii",
+    "wii"
+   ]
+  },
+  {
+   "id": "w:Xbox 360",
+   "name": "Xbox 360",
+   "title": "Xbox 360",
+   "tier": "common",
+   "accept": [
+    "xbox 360"
+   ]
+  },
+  {
+   "id": "w:PlayStation (console)",
+   "name": "PlayStation",
+   "title": "PlayStation (console)",
+   "tier": "common",
+   "accept": [
+    "playstation",
+    "playstation 1",
+    "playstation one",
+    "ps1",
+    "psx"
+   ]
+  },
+  {
+   "id": "w:PlayStation 4",
+   "name": "PlayStation 4",
+   "title": "PlayStation 4",
+   "tier": "known",
+   "accept": [
+    "playstation 4",
+    "ps4"
+   ]
+  },
+  {
+   "id": "w:PlayStation 3",
+   "name": "PlayStation 3",
+   "title": "PlayStation 3",
+   "tier": "known",
+   "accept": [
+    "playstation 3",
+    "ps3"
+   ]
+  },
+  {
+   "id": "w:Game Boy",
+   "name": "Game Boy",
+   "title": "Game Boy",
+   "tier": "known",
+   "accept": [
+    "game boy"
+   ]
+  },
+  {
+   "id": "w:Nintendo 64",
+   "name": "Nintendo 64",
+   "title": "Nintendo 64",
+   "tier": "known",
+   "accept": [
+    "n64",
+    "nintendo 64"
+   ]
+  },
+  {
+   "id": "w:Xbox One",
+   "name": "Xbox One",
+   "title": "Xbox One",
+   "tier": "known",
+   "accept": [
+    "xbox one"
+   ]
+  },
+  {
+   "id": "w:Nintendo Entertainment System",
+   "name": "Nintendo Entertainment System",
+   "title": "Nintendo Entertainment System",
+   "tier": "known",
+   "accept": [
+    "nes",
+    "nintendo",
+    "nintendo entertainment system"
+   ]
+  },
+  {
+   "id": "w:Super Nintendo Entertainment System",
+   "name": "Super Nintendo Entertainment System",
+   "title": "Super Nintendo Entertainment System",
+   "tier": "known",
+   "accept": [
+    "snes",
+    "super nes",
+    "super nintendo",
+    "super nintendo entertainment system"
+   ]
+  },
+  {
+   "id": "w:GameCube",
+   "name": "GameCube",
+   "title": "GameCube",
+   "tier": "known",
+   "accept": [
+    "gamecube",
+    "nintendo gamecube"
+   ]
+  },
+  {
+   "id": "w:Nintendo DS",
+   "name": "Nintendo DS",
+   "title": "Nintendo DS",
+   "tier": "known",
+   "accept": [
+    "ds",
+    "nintendo ds"
+   ]
+  },
+  {
+   "id": "w:Sega Genesis",
+   "name": "Sega Genesis",
+   "title": "Sega Genesis",
+   "tier": "known",
+   "accept": [
+    "genesis",
+    "mega drive",
+    "sega genesis",
+    "sega mega drive"
+   ]
+  },
+  {
+   "id": "w:Xbox Series X and Series S",
+   "name": "Xbox Series X and Series S",
+   "title": "Xbox Series X and Series S",
+   "tier": "known",
+   "accept": [
+    "xbox series s",
+    "xbox series x",
+    "xbox series x and series s"
+   ]
+  },
+  {
+   "id": "w:Nintendo Switch 2",
+   "name": "Nintendo Switch 2",
+   "title": "Nintendo Switch 2",
+   "tier": "known",
+   "accept": [
+    "nintendo switch 2",
+    "switch 2"
+   ]
+  },
+  {
+   "id": "w:PlayStation Portable",
+   "name": "PlayStation Portable",
+   "title": "PlayStation Portable",
+   "tier": "uncommon",
+   "accept": [
+    "playstation portable",
+    "psp"
+   ]
+  },
+  {
+   "id": "w:Dreamcast",
+   "name": "Dreamcast",
+   "title": "Dreamcast",
+   "tier": "uncommon",
+   "accept": [
+    "dreamcast",
+    "sega dreamcast"
+   ]
+  },
+  {
+   "id": "w:Atari 2600",
+   "name": "Atari 2600",
+   "title": "Atari 2600",
+   "tier": "uncommon",
+   "accept": [
+    "atari 2600"
+   ]
+  },
+  {
+   "id": "w:Game Boy Advance",
+   "name": "Game Boy Advance",
+   "title": "Game Boy Advance",
+   "tier": "uncommon",
+   "accept": [
+    "game boy advance"
+   ]
+  },
+  {
+   "id": "w:Nintendo 3DS",
+   "name": "Nintendo 3DS",
+   "title": "Nintendo 3DS",
+   "tier": "uncommon",
+   "accept": [
+    "3ds",
+    "nintendo 3ds"
+   ]
+  },
+  {
+   "id": "w:Game Boy Color",
+   "name": "Game Boy Color",
+   "title": "Game Boy Color",
+   "tier": "uncommon",
+   "accept": [
+    "game boy color"
+   ]
+  },
+  {
+   "id": "w:Wii U",
+   "name": "Wii U",
+   "title": "Wii U",
+   "tier": "uncommon",
+   "accept": [
+    "wii u"
+   ]
+  },
+  {
+   "id": "w:Steam Deck",
+   "name": "Steam Deck",
+   "title": "Steam Deck",
+   "tier": "uncommon",
+   "accept": [
+    "steam deck"
+   ]
+  },
+  {
+   "id": "w:Sega Saturn",
+   "name": "Sega Saturn",
+   "title": "Sega Saturn",
+   "tier": "uncommon",
+   "accept": [
+    "sega saturn"
+   ]
+  },
+  {
+   "id": "w:Game Gear",
+   "name": "Game Gear",
+   "title": "Game Gear",
+   "tier": "uncommon",
+   "accept": [
+    "game gear",
+    "sega game gear"
+   ]
+  },
+  {
+   "id": "w:PlayStation Vita",
+   "name": "PlayStation Vita",
+   "title": "PlayStation Vita",
+   "tier": "uncommon",
+   "accept": [
+    "playstation vita",
+    "ps vita",
+    "psvita",
+    "vita"
+   ]
+  },
+  {
+   "id": "w:Master System",
+   "name": "Master System",
+   "title": "Master System",
+   "tier": "uncommon",
+   "accept": [
+    "master system",
+    "sega master system"
+   ]
+  },
+  {
+   "id": "w:Atari Jaguar",
+   "name": "Atari Jaguar",
+   "title": "Atari Jaguar",
+   "tier": "rare",
+   "accept": [
+    "atari jaguar"
+   ]
+  },
+  {
+   "id": "w:Atari Lynx",
+   "name": "Atari Lynx",
+   "title": "Atari Lynx",
+   "tier": "rare",
+   "accept": [
+    "atari lynx"
+   ]
+  },
+  {
+   "id": "w:Neo Geo (system)",
+   "name": "Neo Geo",
+   "title": "Neo Geo (system)",
+   "tier": "rare",
+   "accept": [
+    "neo geo"
+   ]
+  },
+  {
+   "id": "w:ColecoVision",
+   "name": "ColecoVision",
+   "title": "ColecoVision",
+   "tier": "rare",
+   "accept": [
+    "colecovision"
+   ]
+  },
+  {
+   "id": "w:Magnavox Odyssey",
+   "name": "Magnavox Odyssey",
+   "title": "Magnavox Odyssey",
+   "tier": "rare",
+   "accept": [
+    "magnavox odyssey"
+   ]
+  },
+  {
+   "id": "w:Intellivision",
+   "name": "Intellivision",
+   "title": "Intellivision",
+   "tier": "rare",
+   "accept": [
+    "intellivision"
+   ]
+  },
+  {
+   "id": "w:Virtual Boy",
+   "name": "Virtual Boy",
+   "title": "Virtual Boy",
+   "tier": "rare",
+   "accept": [
+    "virtual boy"
+   ]
+  },
+  {
+   "id": "w:Ouya",
+   "name": "Ouya",
+   "title": "Ouya",
+   "tier": "rare",
+   "accept": [
+    "ouya"
+   ]
+  },
+  {
+   "id": "w:Commodore 64",
+   "name": "Commodore 64",
+   "title": "Commodore 64",
+   "tier": "rare",
+   "accept": [
+    "commodore 64"
+   ]
+  },
+  {
+   "id": "w:N-Gage (device)",
+   "name": "N-Gage",
+   "title": "N-Gage (device)",
+   "tier": "rare",
+   "accept": [
+    "n gage"
+   ]
+  },
+  {
+   "id": "w:TurboGrafx-16",
+   "name": "TurboGrafx-16",
+   "title": "TurboGrafx-16",
+   "tier": "rare",
+   "accept": [
+    "turbografx 16"
+   ]
+  },
+  {
+   "id": "w:Atari 5200",
+   "name": "Atari 5200",
+   "title": "Atari 5200",
+   "tier": "rare",
+   "accept": [
+    "atari 5200"
+   ]
+  },
+  {
+   "id": "w:Atari 7800",
+   "name": "Atari 7800",
+   "title": "Atari 7800",
+   "tier": "rare",
+   "accept": [
+    "atari 7800"
+   ]
+  },
+  {
+   "id": "w:3DO",
+   "name": "3DO",
+   "title": "3DO",
+   "tier": "rare",
+   "accept": [
+    "3do"
+   ]
+  },
+  {
+   "id": "w:Sega CD",
+   "name": "Sega CD",
+   "title": "Sega CD",
+   "tier": "rare",
+   "accept": [
+    "sega cd"
+   ]
+  },
+  {
+   "id": "w:32X",
+   "name": "32X",
+   "title": "32X",
+   "tier": "rare",
+   "accept": [
+    "32x"
+   ]
+  },
+  {
+   "id": "w:ZX Spectrum",
+   "name": "ZX Spectrum",
+   "title": "ZX Spectrum",
+   "tier": "rare",
+   "accept": [
+    "zx spectrum"
+   ]
+  },
+  {
+   "id": "w:Google Stadia",
+   "name": "Google Stadia",
+   "title": "Google Stadia",
+   "tier": "rare",
+   "accept": [
+    "google stadia",
+    "stadia"
+   ]
+  },
+  {
+   "id": "w:Nvidia Shield TV",
+   "name": "Nvidia Shield TV",
+   "title": "Nvidia Shield TV",
+   "tier": "rare",
+   "accept": [
+    "nvidia shield",
+    "nvidia shield tv"
+   ]
+  },
+  {
+   "id": "w:Asus ROG Ally",
+   "name": "Asus ROG Ally",
+   "title": "Asus ROG Ally",
+   "tier": "rare",
+   "accept": [
+    "asus rog ally",
+    "rog ally"
+   ]
+  },
+  {
+   "id": "w:Nintendo 2DS",
+   "name": "Nintendo 2DS",
+   "title": "Nintendo 2DS",
+   "tier": "rare",
+   "accept": [
+    "nintendo 2ds"
+   ]
+  },
+  {
+   "id": "w:Amiga",
+   "name": "Amiga",
+   "title": "Amiga",
+   "tier": "rare",
+   "accept": [
+    "amiga"
+   ]
+  },
+  {
+   "id": "w:Evercade",
+   "name": "Evercade",
+   "title": "Evercade",
+   "tier": "rare",
+   "accept": [
+    "evercade"
+   ]
+  },
+  {
+   "id": "w:Philips CD-i",
+   "name": "Philips CD-i",
+   "title": "Philips CD-i",
+   "tier": "buried",
+   "accept": [
+    "philips cd i"
+   ]
+  },
+  {
+   "id": "w:Neo Geo Pocket",
+   "name": "Neo Geo Pocket",
+   "title": "Neo Geo Pocket",
+   "tier": "buried",
+   "accept": [
+    "neo geo pocket"
+   ]
+  },
+  {
+   "id": "w:Neo Geo Pocket Color",
+   "name": "Neo Geo Pocket Color",
+   "title": "Neo Geo Pocket Color",
+   "tier": "buried",
+   "accept": [
+    "neo geo pocket color"
+   ]
+  },
+  {
+   "id": "w:Vectrex",
+   "name": "Vectrex",
+   "title": "Vectrex",
+   "tier": "buried",
+   "accept": [
+    "vectrex"
+   ]
+  },
+  {
+   "id": "w:WonderSwan",
+   "name": "WonderSwan",
+   "title": "WonderSwan",
+   "tier": "buried",
+   "accept": [
+    "wonderswan"
+   ]
+  },
+  {
+   "id": "w:Apple Bandai Pippin",
+   "name": "Apple Bandai Pippin",
+   "title": "Apple Bandai Pippin",
+   "tier": "buried",
+   "accept": [
+    "apple bandai pippin"
+   ]
+  },
+  {
+   "id": "w:Zeebo",
+   "name": "Zeebo",
+   "title": "Zeebo",
+   "tier": "buried",
+   "accept": [
+    "zeebo"
+   ]
+  },
+  {
+   "id": "w:Gizmondo",
+   "name": "Gizmondo",
+   "title": "Gizmondo",
+   "tier": "buried",
+   "accept": [
+    "gizmondo"
+   ]
+  },
+  {
+   "id": "w:SG-1000",
+   "name": "SG-1000",
+   "title": "SG-1000",
+   "tier": "buried",
+   "accept": [
+    "sg 1000"
+   ]
+  },
+  {
+   "id": "w:Fairchild Channel F",
+   "name": "Fairchild Channel F",
+   "title": "Fairchild Channel F",
+   "tier": "buried",
+   "accept": [
+    "fairchild channel f"
+   ]
+  },
+  {
+   "id": "w:Amiga CD32",
+   "name": "Amiga CD32",
+   "title": "Amiga CD32",
+   "tier": "buried",
+   "accept": [
+    "amiga cd32"
+   ]
+  },
+  {
+   "id": "w:Playdate (console)",
+   "name": "Playdate",
+   "title": "Playdate (console)",
+   "tier": "buried",
+   "accept": [
+    "playdate"
+   ]
+  },
+  {
+   "id": "w:Tapwave Zodiac",
+   "name": "Tapwave Zodiac",
+   "title": "Tapwave Zodiac",
+   "tier": "buried",
+   "accept": [
+    "tapwave zodiac"
+   ]
+  },
+  {
+   "id": "w:Sega Nomad",
+   "name": "Sega Nomad",
+   "title": "Sega Nomad",
+   "tier": "buried",
+   "accept": [
+    "sega nomad"
+   ]
+  },
+  {
+   "id": "w:Leapster",
+   "name": "Leapster",
+   "title": "Leapster",
+   "tier": "buried",
+   "accept": [
+    "leapster"
+   ]
+  },
+  {
+   "id": "w:V.Smile",
+   "name": "V.Smile",
+   "title": "V.Smile",
+   "tier": "buried",
+   "accept": [
+    "vsmile"
+   ]
+  },
+  {
+   "id": "w:Dingoo",
+   "name": "Dingoo",
+   "title": "Dingoo",
+   "tier": "buried",
+   "accept": [
+    "dingoo"
+   ]
+  },
+  {
+   "id": "w:GP2X",
+   "name": "GP2X",
+   "title": "GP2X",
+   "tier": "buried",
+   "accept": [
+    "gp2x"
+   ]
+  },
+  {
+   "id": "w:Pandora (console)",
+   "name": "Pandora",
+   "title": "Pandora (console)",
+   "tier": "buried",
+   "accept": [
+    "pandora"
+   ]
+  },
+  {
+   "id": "w:Polymega",
+   "name": "Polymega",
+   "title": "Polymega",
+   "tier": "buried",
+   "accept": [
+    "polymega"
+   ]
+  },
+  {
+   "id": "w:Intellivision Amico",
+   "name": "Intellivision Amico",
+   "title": "Intellivision Amico",
+   "tier": "buried",
+   "accept": [
+    "intellivision amico"
+   ]
+  },
+  {
+   "id": "w:Analogue Pocket",
+   "name": "Analogue Pocket",
+   "title": "Analogue Pocket",
+   "tier": "buried",
+   "accept": [
+    "analogue pocket"
+   ]
+  },
+  {
+   "id": "w:Microvision",
+   "name": "Microvision",
+   "title": "Microvision",
+   "tier": "buried",
+   "accept": [
+    "microvision"
+   ]
+  },
+  {
+   "id": "w:Color TV-Game",
+   "name": "Color TV-Game",
+   "title": "Color TV-Game",
+   "tier": "buried",
+   "accept": [
+    "color tv game"
+   ]
+  },
+  {
+   "id": "w:Sega Pico",
+   "name": "Sega Pico",
+   "title": "Sega Pico",
+   "tier": "buried",
+   "accept": [
+    "sega pico"
+   ]
+  },
+  {
+   "id": "w:Neo Geo CD",
+   "name": "Neo Geo CD",
+   "title": "Neo Geo CD",
+   "tier": "buried",
+   "accept": [
+    "neo geo cd"
+   ]
+  },
+  {
+   "id": "w:HyperScan",
+   "name": "HyperScan",
+   "title": "HyperScan",
+   "tier": "buried",
+   "accept": [
+    "hyperscan"
+   ]
+  },
+  {
+   "id": "w:Digiblast",
+   "name": "Digiblast",
+   "title": "Digiblast",
+   "tier": "buried",
+   "accept": [
+    "digiblast"
+   ]
+  },
+  {
+   "id": "w:Bally Astrocade",
+   "name": "Bally Astrocade",
+   "title": "Bally Astrocade",
+   "tier": "gem",
+   "accept": [
+    "bally astrocade"
+   ]
+  },
+  {
+   "id": "w:PC-FX",
+   "name": "PC-FX",
+   "title": "PC-FX",
+   "tier": "gem",
+   "accept": [
+    "pc fx"
+   ]
+  },
+  {
+   "id": "w:Supervision",
+   "name": "Supervision",
+   "title": "Supervision",
+   "tier": "gem",
+   "accept": [
+    "supervision"
+   ]
+  },
+  {
+   "id": "w:Emerson Arcadia 2001",
+   "name": "Emerson Arcadia 2001",
+   "title": "Emerson Arcadia 2001",
+   "tier": "gem",
+   "accept": [
+    "emerson arcadia 2001"
+   ]
+  },
+  {
+   "id": "w:Casio Loopy",
+   "name": "Casio Loopy",
+   "title": "Casio Loopy",
+   "tier": "gem",
+   "accept": [
+    "casio loopy"
+   ]
+  },
+  {
+   "id": "w:Casio PV-1000",
+   "name": "Casio PV-1000",
+   "title": "Casio PV-1000",
+   "tier": "gem",
+   "accept": [
+    "casio pv 1000"
+   ]
+  },
+  {
+   "id": "w:RCA Studio II",
+   "name": "RCA Studio II",
+   "title": "RCA Studio II",
+   "tier": "gem",
+   "accept": [
+    "rca studio ii"
+   ]
+  },
+  {
+   "id": "w:FM Towns Marty",
+   "name": "FM Towns Marty",
+   "title": "FM Towns Marty",
+   "tier": "gem",
+   "accept": [
+    "fm towns marty"
+   ]
+  },
+  {
+   "id": "w:Magnavox Odyssey 2",
+   "name": "Magnavox Odyssey 2",
+   "title": "Magnavox Odyssey 2",
+   "tier": "gem",
+   "accept": [
+    "magnavox odyssey 2"
+   ]
+  },
+  {
+   "id": "w:VTech CreatiVision",
+   "name": "VTech CreatiVision",
+   "title": "VTech CreatiVision",
+   "tier": "gem",
+   "accept": [
+    "vtech creativision"
+   ]
+  },
+  {
+   "id": "w:Game.com",
+   "name": "Game.com",
+   "title": "Game.com",
+   "tier": "gem",
+   "accept": [
+    "gamecom"
+   ]
+  },
+  {
+   "id": "w:Epoch Cassette Vision",
+   "name": "Epoch Cassette Vision",
+   "title": "Epoch Cassette Vision",
+   "tier": "gem",
+   "accept": [
+    "epoch cassette vision"
+   ]
+  },
+  {
+   "id": "w:R-Zone",
+   "name": "R-Zone",
+   "title": "R-Zone",
+   "tier": "gem",
+   "accept": [
+    "r zone"
+   ]
+  },
+  {
+   "id": "w:Mega Duck",
+   "name": "Mega Duck",
+   "title": "Mega Duck",
+   "tier": "gem",
+   "accept": [
+    "mega duck"
+   ]
+  },
+  {
+   "id": "w:Coleco Telstar series",
+   "name": "Coleco Telstar series",
+   "title": "Coleco Telstar series",
+   "tier": "gem",
+   "accept": [
+    "coleco telstar series"
+   ]
+  },
+  {
+   "id": "w:Commodore 64 Games System",
+   "name": "Commodore 64 Games System",
+   "title": "Commodore 64 Games System",
+   "tier": "gem",
+   "accept": [
+    "commodore 64 games system"
+   ]
+  },
+  {
+   "id": "w:Action Max",
+   "name": "Action Max",
+   "title": "Action Max",
+   "tier": "gem",
+   "accept": [
+    "action max"
+   ]
+  },
+  {
+   "id": "w:Epoch Game Pocket Computer",
+   "name": "Epoch Game Pocket Computer",
+   "title": "Epoch Game Pocket Computer",
+   "tier": "gem",
+   "accept": [
+    "epoch game pocket computer"
+   ]
+  },
+  {
+   "id": "w:Nuon (DVD technology)",
+   "name": "Nuon",
+   "title": "Nuon (DVD technology)",
+   "tier": "gem",
+   "accept": [
+    "nuon"
+   ]
+  }
+ ]
+}

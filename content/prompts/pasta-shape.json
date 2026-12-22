@@ -1,0 +1,1627 @@
+{
+ "id": "pasta-shape",
+ "prompt": "Name a type of pasta",
+ "answers": [
+  {
+   "id": "Q20063",
+   "name": "Gnocchi",
+   "title": "Gnocchi",
+   "tier": "known",
+   "views": 271220,
+   "accept": [
+    "cavarola",
+    "gnocchetti",
+    "gnocchi",
+    "gnocchi alla sorrentina",
+    "gnocchi allossolana",
+    "gnocchi di malga",
+    "gnocchi di zucca",
+    "gnocchi ricci",
+    "gnocci",
+    "gnocco",
+    "italian dumpling",
+    "macarones de busa",
+    "mugnocchi",
+    "noki",
+    "potato gnocchi",
+    "potato pasta"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q20034",
+   "name": "Lasagna",
+   "title": "Lasagna",
+   "tier": "common",
+   "views": 244096,
+   "accept": [
+    "beef lasagna",
+    "beef lasagne",
+    "courgette lasagne",
+    "lagana",
+    "lagane",
+    "lasagna",
+    "lasagne",
+    "lasagne al forno",
+    "lasagne al pesto",
+    "lasagne verdi",
+    "lasagnia",
+    "lasana",
+    "lasanga",
+    "lazagna",
+    "lazzania",
+    "vegetable lasagna",
+    "veggie lasagne"
+   ]
+  },
+  {
+   "id": "Q1317552",
+   "name": "Orzo",
+   "title": "Orzo",
+   "tier": "known",
+   "views": 188579,
+   "accept": [
+    "arpa sehriye",
+    "kritharaki",
+    "manestra",
+    "orzo",
+    "risone",
+    "risoni"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q20026",
+   "name": "Spaghetti",
+   "title": "Spaghetti",
+   "tier": "common",
+   "views": 186180,
+   "accept": [
+    "ankake spaghetti",
+    "sketti",
+    "spageti",
+    "spagetti",
+    "spagheti",
+    "spaghetti",
+    "spaghetti alla cipolla",
+    "spaghetti alla vesuviana",
+    "spaghetti allo scoglio",
+    "spaghetti noodle",
+    "spaghetti rigati",
+    "spaghettini",
+    "spaghettis",
+    "spaghetto",
+    "spaghettoni",
+    "spegetti",
+    "spegheti",
+    "speghetti",
+    "sphaggeti",
+    "striped spaghetti"
+   ]
+  },
+  {
+   "id": "Q2679937",
+   "name": "Pelmeni",
+   "title": "Pelmeni",
+   "tier": "uncommon",
+   "views": 145425,
+   "accept": [
+    "pelmen",
+    "pelmeni",
+    "pilmaen",
+    "pilman"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q20027",
+   "name": "Vermicelli",
+   "title": "Vermicelli",
+   "tier": "known",
+   "views": 143524,
+   "accept": [
+    "fideo",
+    "siwayan",
+    "vermicelli",
+    "vermicelloni"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q20019",
+   "name": "Macaroni",
+   "title": "Macaroni",
+   "tier": "common",
+   "views": 116551,
+   "accept": [
+    "chifferi",
+    "elbow macaroni",
+    "elbow pasta",
+    "elbows",
+    "macaroni",
+    "macaroni noodles",
+    "macarroni",
+    "macceroni",
+    "maccheroni"
+   ]
+  },
+  {
+   "id": "Q19969",
+   "name": "Orecchiette",
+   "title": "Orecchiette",
+   "tier": "uncommon",
+   "views": 112126,
+   "accept": [
+    "orcchiette",
+    "orchiette",
+    "orecchiette",
+    "orechiette",
+    "orrecchiette"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q20007",
+   "name": "Bucatini",
+   "title": "Bucatini",
+   "tier": "uncommon",
+   "views": 97066,
+   "accept": [
+    "bucatini",
+    "perciatelli"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q20053",
+   "name": "Ravioli",
+   "title": "Ravioli",
+   "tier": "common",
+   "views": 95287,
+   "accept": [
+    "cheese ravioli",
+    "pansoti",
+    "pansotti alla salsa di noci",
+    "ravioles",
+    "ravioli",
+    "ravioli capresi",
+    "ravioli di borragine",
+    "ravioli di patate",
+    "ravioli di radicchio rosso",
+    "ravioli scarpolesi",
+    "raviolis",
+    "raviolli",
+    "raviolo",
+    "raviolo aluovo",
+    "scarpinocc"
+   ]
+  },
+  {
+   "id": "Q20032",
+   "name": "Fettuccine",
+   "title": "Fettuccine",
+   "tier": "common",
+   "views": 94409,
+   "accept": [
+    "fettucce",
+    "fettuccelle",
+    "fettuccina",
+    "fettuccine",
+    "fettuccine allabruzzese",
+    "fettuccini",
+    "fettuce",
+    "fettucelle",
+    "fettucine",
+    "fettucini",
+    "fetuccine"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q20044",
+   "name": "Tagliatelle",
+   "title": "Tagliatelle",
+   "tier": "known",
+   "views": 88622,
+   "accept": [
+    "tagliatelle",
+    "tagliatelle al papavero"
+   ]
+  },
+  {
+   "id": "Q20057",
+   "name": "Tortellini",
+   "title": "Tortellini",
+   "tier": "known",
+   "views": 87002,
+   "accept": [
+    "cheese tortellini",
+    "tortelini",
+    "tortellina",
+    "tortellini",
+    "tortellini di valeggio sul mincio",
+    "tortellini in brodo",
+    "tortelloni burro e salvia"
+   ]
+  },
+  {
+   "id": "Q20035",
+   "name": "Linguine",
+   "title": "Linguine",
+   "tier": "common",
+   "views": 84559,
+   "accept": [
+    "linguine",
+    "linguini"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q16903587",
+   "name": "Manicotti",
+   "title": "Manicotti",
+   "tier": "uncommon",
+   "views": 78218,
+   "accept": [
+    "manicotti"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q20024",
+   "name": "Rigatoni",
+   "title": "Rigatoni",
+   "tier": "known",
+   "views": 77186,
+   "accept": [
+    "pasta rigati",
+    "rigatone",
+    "rigatoni",
+    "rigatoni alla silana"
+   ]
+  },
+  {
+   "id": "Q3379588",
+   "name": "Ziti",
+   "title": "Ziti",
+   "tier": "known",
+   "views": 73443,
+   "accept": [
+    "baked ziti",
+    "ziti",
+    "ziti al forno",
+    "zitoni"
+   ]
+  },
+  {
+   "id": "Q863332",
+   "name": "Spaghetti alla chitarra",
+   "title": "Spaghetti alla chitarra",
+   "tier": "rare",
+   "views": 69745,
+   "accept": [
+    "ciriole",
+    "maccheroni alla chitarra",
+    "spaghetti alla chitarra",
+    "spaghetti alla chitarra con ricotta salsiccia e zafferano",
+    "spaghetti alla chitarra con sugo di agnello",
+    "tonnarelli"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q20010",
+   "name": "Cannelloni",
+   "title": "Cannelloni",
+   "tier": "known",
+   "views": 68477,
+   "accept": [
+    "canelloni",
+    "cannelloni",
+    "cannelloni ricotta e spinaci",
+    "canneloni",
+    "manigot"
+   ]
+  },
+  {
+   "id": "Q2578366",
+   "name": "Cavatappi",
+   "title": "Cavatappi",
+   "tier": "uncommon",
+   "views": 68003,
+   "accept": [
+    "callentani",
+    "cavatappi",
+    "cellentani",
+    "curly mac",
+    "scoobi do",
+    "scoobi doo",
+    "spirali"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q1365139",
+   "name": "Israeli couscous",
+   "title": "Israeli couscous",
+   "tier": "uncommon",
+   "views": 62725,
+   "accept": [
+    "baked flakes",
+    "ben gurions rice",
+    "giant couscous",
+    "israeli couscous",
+    "jerusalem couscous",
+    "pearl couscous",
+    "ptitim"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q1063736",
+   "name": "Penne",
+   "title": "Penne",
+   "tier": "common",
+   "views": 59536,
+   "accept": [
+    "mostaccioli",
+    "mostoccioli",
+    "pene noodles",
+    "penne",
+    "penne alla norcina",
+    "pennette",
+    "pennette rigate",
+    "pennoni",
+    "rigate"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q20041",
+   "name": "Pappardelle",
+   "title": "Pappardelle",
+   "tier": "uncommon",
+   "views": 58489,
+   "accept": [
+    "papardele",
+    "papardelle",
+    "paperdelle",
+    "pappardele",
+    "pappardelle",
+    "pappardelle al cinghiale",
+    "pappardelle con i bisi",
+    "papperdele",
+    "papperdelle"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q19966",
+   "name": "Fusilli",
+   "title": "Fusilli",
+   "tier": "known",
+   "views": 56047,
+   "accept": [
+    "fusili",
+    "fusilli",
+    "fusilloni",
+    "rotini",
+    "rottini"
+   ]
+  },
+  {
+   "id": "Q20051",
+   "name": "Agnolotti",
+   "title": "Agnolotti",
+   "tier": "uncommon",
+   "views": 50672,
+   "accept": [
+    "agnelot",
+    "agnolotti",
+    "agnolotti al plin",
+    "agnolotto",
+    "angliotti"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q19952",
+   "name": "Farfalle",
+   "title": "Farfalle",
+   "tier": "known",
+   "views": 44736,
+   "accept": [
+    "bow tie",
+    "bow tie pasta",
+    "bows",
+    "bowtie pasta",
+    "butterfly pasta",
+    "farfalle",
+    "farfalline",
+    "farfelle",
+    "strichetti"
+   ]
+  },
+  {
+   "id": "Q20039",
+   "name": "Mafaldine",
+   "title": "Mafaldine",
+   "tier": "rare",
+   "views": 44059,
+   "accept": [
+    "mafalda",
+    "mafalde",
+    "mafalde con ragu napoletano e ricotta",
+    "mafaldine",
+    "reginette",
+    "reginetti"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q20029",
+   "name": "Capellini",
+   "title": "Capellini",
+   "tier": "known",
+   "views": 43743,
+   "accept": [
+    "angel hair",
+    "angel hair pasta",
+    "capelli dangelo",
+    "capellini"
+   ]
+  },
+  {
+   "id": "Q20023",
+   "name": "Paccheri",
+   "title": "Paccheri",
+   "tier": "rare",
+   "views": 39926,
+   "accept": [
+    "paccheri"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q105015387",
+   "name": "Pastina",
+   "title": "Pastina",
+   "tier": "uncommon",
+   "views": 37078,
+   "accept": [
+    "pastina"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q20046",
+   "name": "Tagliolini",
+   "title": "Tagliolini",
+   "tier": "uncommon",
+   "views": 36828,
+   "accept": [
+    "pasta taglioni",
+    "taglierini",
+    "tagliolini",
+    "taglioni",
+    "tajarin"
+   ]
+  },
+  {
+   "id": "Q1136833",
+   "name": "Radiatori",
+   "title": "Radiatori",
+   "tier": "rare",
+   "views": 36369,
+   "accept": [
+    "radiatore",
+    "radiatori"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q3420363",
+   "name": "Raviole du Dauphiné",
+   "title": "Raviole du Dauphiné",
+   "tier": "buried",
+   "views": 35305,
+   "accept": [
+    "raviole du dauphine"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q5368617",
+   "name": "Fagottini",
+   "title": "Fagottini",
+   "tier": "rare",
+   "views": 32766,
+   "accept": [
+    "faggotini",
+    "faggottini",
+    "fagottini"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q25047421",
+   "name": "Casarecce",
+   "title": "Casarecce",
+   "tier": "rare",
+   "views": 32741,
+   "accept": [
+    "casarecce"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q19959",
+   "name": "Cavatelli",
+   "title": "Cavatelli",
+   "tier": "uncommon",
+   "views": 32359,
+   "accept": [
+    "cavatelli",
+    "cavatelli con sugo e cacioricotta",
+    "minchjadelli",
+    "orecchie di prete",
+    "pizzicarieddi"
+   ]
+  },
+  {
+   "id": "Q19962",
+   "name": "Conchiglie",
+   "title": "Conchiglie",
+   "tier": "known",
+   "views": 32054,
+   "accept": [
+    "conchiglie",
+    "conchigliette",
+    "conchiglioni",
+    "pasta shells",
+    "shell pasta",
+    "shells"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q20042",
+   "name": "Pizzoccheri",
+   "title": "Pizzoccheri",
+   "tier": "buried",
+   "views": 31057,
+   "accept": [
+    "pizzoccheri"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q1136847",
+   "name": "Strozzapreti",
+   "title": "Strozzapreti",
+   "tier": "rare",
+   "views": 30074,
+   "accept": [
+    "strangozzi",
+    "stringozzi ai funghi e tartufi",
+    "strozzapreti",
+    "strozzapreti alla pastora",
+    "sturzapreti"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q20048",
+   "name": "Fregula",
+   "title": "Fregula",
+   "tier": "rare",
+   "views": 28377,
+   "accept": [
+    "fregola",
+    "fregola con arselle",
+    "fregula"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q106326673",
+   "name": "Cascatelli",
+   "title": "Cascatelli",
+   "tier": "buried",
+   "views": 27360,
+   "accept": [
+    "cascatelli"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q3985208",
+   "name": "Testaroli",
+   "title": "Testaroli",
+   "tier": "buried",
+   "views": 26712,
+   "accept": [
+    "testaroli",
+    "testaroli con pesto",
+    "testarolo"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q869714",
+   "name": "Campanelle",
+   "title": "Campanelle",
+   "tier": "uncommon",
+   "views": 24557,
+   "accept": [
+    "campanelle",
+    "campanelle pasta",
+    "gigli"
+   ]
+  },
+  {
+   "id": "Q869722",
+   "name": "Acini di pepe",
+   "title": "Acini di pepe",
+   "tier": "rare",
+   "views": 24034,
+   "accept": [
+    "acini de pepe",
+    "acini de pepi",
+    "acini di pepe"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q1317958",
+   "name": "Pici",
+   "title": "Pici",
+   "tier": "rare",
+   "views": 23696,
+   "accept": [
+    "pici",
+    "pici allaglione",
+    "pici pasta"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q20061",
+   "name": "Tortelloni",
+   "title": "Tortelloni",
+   "tier": "uncommon",
+   "views": 21338,
+   "accept": [
+    "cappellacci",
+    "tortelloni"
+   ]
+  },
+  {
+   "id": "Q1055395",
+   "name": "Trofie",
+   "title": "Trofie",
+   "tier": "rare",
+   "views": 19654,
+   "accept": [
+    "trofie",
+    "trofie al pesto",
+    "trofie di portofino",
+    "trofiette"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q609505",
+   "name": "Bigoli",
+   "title": "Bigoli",
+   "tier": "rare",
+   "views": 19461,
+   "accept": [
+    "bigoli",
+    "bigoli col musso",
+    "bigoli con lanatra"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q3711859",
+   "name": "Ditalini",
+   "title": "Ditalini",
+   "tier": "uncommon",
+   "views": 18740,
+   "accept": [
+    "ditalini",
+    "tubettini"
+   ]
+  },
+  {
+   "id": "Q5448449",
+   "name": "Filindeu",
+   "title": "Filindeu",
+   "tier": "buried",
+   "views": 17712,
+   "accept": [
+    "filindeu",
+    "gods yarns",
+    "su filindeu"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q1057975",
+   "name": "Gemelli",
+   "title": "Gemelli (pasta)",
+   "tier": "uncommon",
+   "views": 15559,
+   "accept": [
+    "gemelli",
+    "gemelli pasta"
+   ]
+  },
+  {
+   "id": "Q869366",
+   "name": "Rotelle",
+   "title": "Rotelle",
+   "tier": "uncommon",
+   "views": 15559,
+   "accept": [
+    "rotelle",
+    "wagon wheel pasta",
+    "wagon wheels"
+   ]
+  },
+  {
+   "id": "Q3995818",
+   "name": "Tortelli",
+   "title": "Tortelli",
+   "tier": "uncommon",
+   "views": 14372,
+   "accept": [
+    "pumpkin tortelli",
+    "tordelli lucchesi",
+    "tortel dols di colorno",
+    "tortelli",
+    "tortelli amari di castel goffredo",
+    "tortelli della possenta",
+    "tortelli di zucca",
+    "tortelli verdi",
+    "tortello",
+    "tortello di patate",
+    "tortello maremmano con spinaci"
+   ]
+  },
+  {
+   "id": "Q9056689",
+   "name": "Alphabet pasta",
+   "title": "Alphabet pasta",
+   "tier": "uncommon",
+   "views": 14202,
+   "accept": [
+    "alfabeto",
+    "alphabet noodle",
+    "alphabet noodles",
+    "alphabet pasta",
+    "alphabet soup",
+    "alphabet spaghetti",
+    "alphabeti spaghetti",
+    "alphabets",
+    "alphabets pasta",
+    "alphabetti spaghetti",
+    "alphabettyspaghetti",
+    "alphagetti",
+    "letter noodle",
+    "letter noodles",
+    "letter pasta",
+    "letter soup",
+    "spaghetti letters"
+   ]
+  },
+  {
+   "id": "Q3282218",
+   "name": "Malloreddus",
+   "title": "Malloreddus",
+   "tier": "buried",
+   "views": 14136,
+   "accept": [
+    "gnocchetti sardi",
+    "malloreddus",
+    "malloreddus al burro e pecorino",
+    "malloreddus al pecorino e pomodoro",
+    "malloreddus alla campidanese"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q48852218",
+   "name": "Busiate",
+   "title": "Busiate",
+   "tier": "buried",
+   "views": 13877,
+   "accept": [
+    "busiate",
+    "busiati"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q876740",
+   "name": "Schlutzkrapfen",
+   "title": "Schlutzkrapfen",
+   "tier": "uncommon",
+   "views": 13437,
+   "accept": [
+    "cajinci",
+    "crafuncins",
+    "mezzelune",
+    "ravioli tirolesi",
+    "schlickkrapfen",
+    "schlierkrapfen",
+    "schlipfkrapfen",
+    "schlutzer",
+    "schlutzkrapfen"
+   ]
+  },
+  {
+   "id": "Q108673197",
+   "name": "Lokshen",
+   "title": "Lokshen",
+   "tier": "uncommon",
+   "views": 13277,
+   "accept": [
+    "israeli egg noodles",
+    "israeli noodles",
+    "itriyot",
+    "jew noodle",
+    "jewish egg noodle",
+    "jewish egg noodles",
+    "jewish noodle",
+    "jewish noodles",
+    "lochshen",
+    "lockshen",
+    "lokshen"
+   ]
+  },
+  {
+   "id": "Q518108",
+   "name": "Tarhonya",
+   "title": "Tarhonya",
+   "tier": "buried",
+   "views": 13017,
+   "accept": [
+    "egg barley",
+    "egg drops",
+    "tarhona",
+    "tarhonya"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q846310",
+   "name": "Trenette",
+   "title": "Trenette",
+   "tier": "rare",
+   "views": 12920,
+   "accept": [
+    "trenette"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q22936428",
+   "name": "Calamarata",
+   "title": "Calamarata",
+   "tier": "rare",
+   "views": 12772,
+   "accept": [
+    "calamarata"
+   ]
+  },
+  {
+   "id": "Q1187846",
+   "name": "Farfel",
+   "title": "Farfel",
+   "tier": "rare",
+   "views": 12164,
+   "accept": [
+    "farfel",
+    "matzo farfel"
+   ]
+  },
+  {
+   "id": "Q20031",
+   "name": "Bavette",
+   "title": "Bavette (pasta)",
+   "tier": "rare",
+   "views": 10922,
+   "accept": [
+    "bavette",
+    "bavettine"
+   ]
+  },
+  {
+   "id": "Q51183258",
+   "name": "Sorrentinos",
+   "title": "Sorrentinos",
+   "tier": "rare",
+   "views": 10167,
+   "accept": [
+    "sorrentinos"
+   ]
+  },
+  {
+   "id": "Q25056067",
+   "name": "Hilopites",
+   "title": "Hilopites",
+   "tier": "rare",
+   "views": 10152,
+   "accept": [
+    "hilopites",
+    "hylopites"
+   ]
+  },
+  {
+   "id": "Q2632589",
+   "name": "Lazanki",
+   "title": "Lazanki",
+   "tier": "rare",
+   "views": 10021,
+   "accept": [
+    "lazanki"
+   ]
+  },
+  {
+   "id": "Q5050945",
+   "name": "Casunziei",
+   "title": "Casunziei",
+   "tier": "rare",
+   "views": 9677,
+   "accept": [
+    "casanzes",
+    "casonciei",
+    "casunziei",
+    "csanzoi"
+   ]
+  },
+  {
+   "id": "Q3952291",
+   "name": "Scialatielli",
+   "title": "Scialatielli",
+   "tier": "rare",
+   "views": 9401,
+   "accept": [
+    "scialatelli",
+    "scialatielli",
+    "scialatielli ai frutti di mare",
+    "sciliatielli",
+    "scivatieddi"
+   ]
+  },
+  {
+   "id": "Q4994057",
+   "name": "Lasagnette",
+   "title": "Lasagnette",
+   "tier": "rare",
+   "views": 8689,
+   "accept": [
+    "lasagnette"
+   ]
+  },
+  {
+   "id": "Q1136702",
+   "name": "Passatelli",
+   "title": "Passatelli",
+   "tier": "rare",
+   "views": 8111,
+   "accept": [
+    "passatelli",
+    "passatelli in brodo"
+   ]
+  },
+  {
+   "id": "Q3844010",
+   "name": "Maltagliati",
+   "title": "Maltagliati",
+   "tier": "rare",
+   "views": 7664,
+   "accept": [
+    "maltagliati",
+    "maltagliati ai fagioli"
+   ]
+  },
+  {
+   "id": "Q3005487",
+   "name": "Crozets de Savoie",
+   "title": "Crozets de Savoie",
+   "tier": "rare",
+   "views": 7442,
+   "accept": [
+    "buckwheat crozets",
+    "crozets de savoie",
+    "crozets savoyards"
+   ]
+  },
+  {
+   "id": "Q12056671",
+   "name": "Tortiglioni",
+   "title": "Tortiglioni",
+   "tier": "rare",
+   "views": 7343,
+   "accept": [
+    "tortiglioni"
+   ]
+  },
+  {
+   "id": "Q869617",
+   "name": "Garganelli",
+   "title": "Garganelli",
+   "tier": "rare",
+   "views": 7157,
+   "accept": [
+    "garganelli",
+    "garganelli con prosciutto e piselli"
+   ]
+  },
+  {
+   "id": "Q1034869",
+   "name": "Cappelletti",
+   "title": "Cappelletti",
+   "tier": "rare",
+   "views": 6976,
+   "accept": [
+    "cappelletti",
+    "cappelletti in brodo"
+   ]
+  },
+  {
+   "id": "Q21210955",
+   "name": "Agnolini",
+   "title": "Agnolini",
+   "tier": "rare",
+   "views": 6659,
+   "accept": [
+    "agnolini",
+    "agnolini mantovani",
+    "agnuli",
+    "agnulin"
+   ]
+  },
+  {
+   "id": "Q1051861",
+   "name": "Corzetti",
+   "title": "Corzetti",
+   "tier": "rare",
+   "views": 6352,
+   "accept": [
+    "corzetti",
+    "corzetti ai pinoli",
+    "croxetti"
+   ]
+  },
+  {
+   "id": "Q7396619",
+   "name": "Sacchettoni",
+   "title": "Sacchettoni",
+   "tier": "rare",
+   "views": 5276,
+   "accept": [
+    "beggars purse",
+    "beggars purse pasta",
+    "sacchetini",
+    "sacchetti",
+    "sacchetti pasta",
+    "sacchettoni"
+   ]
+  },
+  {
+   "id": "Q60739860",
+   "name": "Lasagnotte",
+   "title": "Lasagnotte",
+   "tier": "rare",
+   "views": 5149,
+   "accept": [
+    "lasagnotte"
+   ]
+  },
+  {
+   "id": "Q5361273",
+   "name": "Fiori",
+   "title": "Fiori (pasta)",
+   "tier": "rare",
+   "views": 5118,
+   "accept": [
+    "fiori"
+   ]
+  },
+  {
+   "id": "Q3678813",
+   "name": "Cjarsons",
+   "title": "Cjarsons",
+   "tier": "rare",
+   "views": 5094,
+   "accept": [
+    "cjarsons",
+    "cjarsons al burro"
+   ]
+  },
+  {
+   "id": "Q529089",
+   "name": "Anelli",
+   "title": "Anelli",
+   "tier": "rare",
+   "views": 5027,
+   "accept": [
+    "anelletti",
+    "anelli",
+    "anellini"
+   ]
+  },
+  {
+   "id": "Q16329451",
+   "name": "Gogges",
+   "title": "Gogges",
+   "tier": "rare",
+   "views": 4804,
+   "accept": [
+    "goges",
+    "gogga",
+    "gogges",
+    "goggizes",
+    "goglies",
+    "stripta makaronia"
+   ]
+  },
+  {
+   "id": "Q114888032",
+   "name": "Stelline",
+   "title": "Stelline",
+   "tier": "uncommon",
+   "views": 4733,
+   "accept": [
+    "stelle",
+    "stelline"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q3447542",
+   "name": "Fusi",
+   "title": "Fusi (pasta)",
+   "tier": "rare",
+   "views": 4651,
+   "accept": [
+    "fusi",
+    "fuzi"
+   ]
+  },
+  {
+   "id": "Q20043",
+   "name": "Stringozzi",
+   "title": "Stringozzi",
+   "tier": "rare",
+   "views": 4323,
+   "accept": [
+    "stringozzi",
+    "umbricelli"
+   ]
+  },
+  {
+   "id": "Q28228815",
+   "name": "Troccoli",
+   "title": "Troccoli",
+   "tier": "rare",
+   "views": 3923,
+   "accept": [
+    "troccoli",
+    "troccoli al ragu di seppia",
+    "troccoli con pomodori secchi acciughe e mollica"
+   ]
+  },
+  {
+   "id": "Q48853185",
+   "name": "Fileja",
+   "title": "Fileja",
+   "tier": "rare",
+   "views": 3826,
+   "accept": [
+    "fileja",
+    "fileja al sugo di capra"
+   ]
+  },
+  {
+   "id": "Q25055558",
+   "name": "Barbine",
+   "title": "Barbine",
+   "tier": "rare",
+   "views": 3715,
+   "accept": [
+    "barbina",
+    "barbine"
+   ]
+  },
+  {
+   "id": "Q4822264",
+   "name": "Şehriye",
+   "title": "Şehriye",
+   "tier": "rare",
+   "views": 3599,
+   "accept": [
+    "sehriye"
+   ]
+  },
+  {
+   "id": "Q18201801",
+   "name": "Maccheroni alla molinara",
+   "title": "Maccheroni alla molinara",
+   "tier": "buried",
+   "views": 2898,
+   "accept": [
+    "alla mugnaia",
+    "maccheroni alla molinara"
+   ]
+  },
+  {
+   "id": "Q108673174",
+   "name": "Lokshen mit kaese",
+   "title": "Lokshen mit kaese",
+   "tier": "buried",
+   "views": 2861,
+   "accept": [
+    "cottage cheese noodles",
+    "cottage cheese pasta",
+    "egg noodles with cheese",
+    "egg noodles with cottage cheese",
+    "farmers cheese noodles",
+    "lokshen mit kaese",
+    "noodles with cottage cheese",
+    "noodles with farmers cheese",
+    "pasta with cottage cheese"
+   ]
+  },
+  {
+   "id": "Q20009834",
+   "name": "Stroncatura",
+   "title": "Stroncatura",
+   "tier": "buried",
+   "views": 2618,
+   "accept": [
+    "stroncatura",
+    "struncatura"
+   ]
+  },
+  {
+   "id": "Q3837149",
+   "name": "Lorighittas",
+   "title": "Lorighittas",
+   "tier": "buried",
+   "views": 2533,
+   "accept": [
+    "lorighittas"
+   ]
+  },
+  {
+   "id": "Q48852221",
+   "name": "Sedani",
+   "title": "Sedani",
+   "tier": "buried",
+   "views": 2410,
+   "accept": [
+    "sedani"
+   ]
+  },
+  {
+   "id": "Q3606669",
+   "name": "Agnolotti pavesi",
+   "title": "Agnolotti pavesi",
+   "tier": "buried",
+   "views": 2157,
+   "accept": [
+    "agnolotti alla pavese",
+    "agnolotti pavesi",
+    "agnolotti pavesi in brodo doca",
+    "pavese agnolotti"
+   ]
+  },
+  {
+   "id": "Q16858629",
+   "name": "Cencioni",
+   "title": "Cencioni",
+   "tier": "buried",
+   "views": 2005,
+   "accept": [
+    "cencioni"
+   ]
+  },
+  {
+   "id": "Q5464121",
+   "name": "Foglie d'ulivo",
+   "title": "Foglie d'ulivo",
+   "tier": "buried",
+   "views": 1802,
+   "accept": [
+    "foglie di ulivo",
+    "foglie dulivo",
+    "olive leaf noodle",
+    "olive leaf noodles",
+    "olive leaf pasta"
+   ]
+  },
+  {
+   "id": "Q104624537",
+   "name": "Flomaria",
+   "title": "Flomaria",
+   "tier": "buried",
+   "views": 1624,
+   "accept": [
+    "flomaria"
+   ]
+  },
+  {
+   "id": "Q6487583",
+   "name": "Lanterne",
+   "title": "Lanterne (pasta)",
+   "tier": "buried",
+   "views": 1596,
+   "accept": [
+    "lanterne"
+   ]
+  },
+  {
+   "id": "Q7399325",
+   "name": "Sagnarelli",
+   "title": "Sagnarelli",
+   "tier": "buried",
+   "views": 1498,
+   "accept": [
+    "sagnarelli",
+    "sagne",
+    "sagnette"
+   ]
+  },
+  {
+   "id": "Q11261779",
+   "name": "Occhi di lupo",
+   "title": "Occhi di lupo",
+   "tier": "buried",
+   "views": 1394,
+   "accept": [
+    "occhi di lupo"
+   ]
+  },
+  {
+   "id": "Q7194233",
+   "name": "Pillus",
+   "title": "Pillus",
+   "tier": "buried",
+   "views": 1372,
+   "accept": [
+    "lisanzedas",
+    "pillus"
+   ]
+  },
+  {
+   "id": "Q117313316",
+   "name": "Šúľance",
+   "title": "Šúľance",
+   "tier": "buried",
+   "views": 1131,
+   "accept": [
+    "sulance"
+   ]
+  },
+  {
+   "id": "Q121157049",
+   "name": "Spoja lorda",
+   "title": "Spoja lorda",
+   "tier": "buried",
+   "views": 1086,
+   "accept": [
+    "minestra imbottita pat",
+    "spoja lorda"
+   ]
+  },
+  {
+   "id": "Q21976352",
+   "name": "Capunti",
+   "title": "Capunti",
+   "tier": "buried",
+   "views": 1043,
+   "accept": [
+    "capunti"
+   ]
+  },
+  {
+   "id": "Q3855875",
+   "name": "Mezzani",
+   "title": "Mezzani (pasta)",
+   "tier": "buried",
+   "views": 971,
+   "accept": [
+    "mezzani",
+    "mezzani pasta"
+   ]
+  },
+  {
+   "id": "Q3995826",
+   "name": "Tortello amaro di Castel Goffredo",
+   "title": "Tortello amaro di Castel Goffredo",
+   "tier": "buried",
+   "views": 904,
+   "accept": [
+    "tortello amaro di castel goffredo"
+   ]
+  },
+  {
+   "id": "Q137360405",
+   "name": "Blood pasta",
+   "title": "Blood pasta",
+   "tier": "buried",
+   "views": 893,
+   "accept": [
+    "blood pasta"
+   ]
+  },
+  {
+   "id": "Q47408669",
+   "name": "Parmitieddi",
+   "title": "Parmitieddi",
+   "tier": "buried",
+   "views": 869,
+   "accept": [
+    "palmatielli",
+    "parmarieddo",
+    "parmatieddi",
+    "parmi",
+    "parmitieddi"
+   ]
+  },
+  {
+   "id": "Q11238659",
+   "name": "Linguettine",
+   "title": "Linguettine",
+   "tier": "buried",
+   "views": 856,
+   "accept": [
+    "linguettine"
+   ]
+  },
+  {
+   "id": "Q7843687",
+   "name": "Tripoline",
+   "title": "Tripoline",
+   "tier": "buried",
+   "views": 796,
+   "accept": [
+    "tripoline"
+   ]
+  },
+  {
+   "id": "Q106777887",
+   "name": "Çorbalık kesme",
+   "title": "Çorbalık kesme",
+   "tier": "buried",
+   "views": 755,
+   "accept": [
+    "corbalik kesme"
+   ]
+  },
+  {
+   "id": "Q872828",
+   "name": "Csigatészta",
+   "title": "Csigatészta",
+   "tier": "buried",
+   "views": 695,
+   "accept": [
+    "csigateszta",
+    "shell shaped noodle"
+   ]
+  },
+  {
+   "id": "Q3897562",
+   "name": "Patacucci",
+   "title": "Patacucci",
+   "tier": "buried",
+   "views": 541,
+   "accept": [
+    "patacucci"
+   ]
+  },
+  {
+   "id": "Q141274412",
+   "name": "Cecamariti",
+   "title": "Cecamariti",
+   "tier": "gem",
+   "views": 451,
+   "accept": [
+    "cecamariti"
+   ]
+  },
+  {
+   "id": "Q106796784",
+   "name": "Cimcik erişte",
+   "title": "Cimcik erişte",
+   "tier": "gem",
+   "views": 426,
+   "accept": [
+    "cimcik eriste"
+   ]
+  },
+  {
+   "id": "Q58898059",
+   "name": "Fedelini",
+   "title": "Fedelini",
+   "tier": "gem",
+   "views": 406,
+   "accept": [
+    "fedelini"
+   ]
+  },
+  {
+   "id": "Q106777931",
+   "name": "Uzun erişte",
+   "title": "Uzun erişte",
+   "tier": "gem",
+   "views": 380,
+   "accept": [
+    "uzun eriste"
+   ]
+  },
+  {
+   "id": "Q141302513",
+   "name": "Osat",
+   "title": "Osat (pasta)",
+   "tier": "gem",
+   "views": 153,
+   "accept": [
+    "osat"
+   ]
+  },
+  {
+   "id": "Q123001234",
+   "name": "Penne rigate",
+   "title": "Penne rigate",
+   "tier": "gem",
+   "views": 125,
+   "accept": [
+    "penne rigate"
+   ]
+  }
+ ]
+}

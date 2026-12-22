@@ -1,0 +1,1847 @@
+{
+ "id": "actress",
+ "prompt": "Name an actress",
+ "answers": [
+  {
+   "id": "w:Angelina Jolie",
+   "name": "Angelina Jolie",
+   "title": "Angelina Jolie",
+   "tier": "common",
+   "accept": [
+    "angelina jolie",
+    "jolie"
+   ]
+  },
+  {
+   "id": "w:Jennifer Lawrence",
+   "name": "Jennifer Lawrence",
+   "title": "Jennifer Lawrence",
+   "tier": "common",
+   "accept": [
+    "jennifer lawrence"
+   ]
+  },
+  {
+   "id": "w:Scarlett Johansson",
+   "name": "Scarlett Johansson",
+   "title": "Scarlett Johansson",
+   "tier": "common",
+   "accept": [
+    "johansson",
+    "scarlett johansson"
+   ]
+  },
+  {
+   "id": "w:Emma Watson",
+   "name": "Emma Watson",
+   "title": "Emma Watson",
+   "tier": "common",
+   "accept": [
+    "emma watson",
+    "watson"
+   ]
+  },
+  {
+   "id": "w:Meryl Streep",
+   "name": "Meryl Streep",
+   "title": "Meryl Streep",
+   "tier": "common",
+   "accept": [
+    "meryl streep",
+    "streep"
+   ]
+  },
+  {
+   "id": "w:Julia Roberts",
+   "name": "Julia Roberts",
+   "title": "Julia Roberts",
+   "tier": "common",
+   "accept": [
+    "julia roberts",
+    "roberts"
+   ]
+  },
+  {
+   "id": "w:Anne Hathaway",
+   "name": "Anne Hathaway",
+   "title": "Anne Hathaway",
+   "tier": "common",
+   "accept": [
+    "anne hathaway",
+    "hathaway"
+   ]
+  },
+  {
+   "id": "w:Nicole Kidman",
+   "name": "Nicole Kidman",
+   "title": "Nicole Kidman",
+   "tier": "common",
+   "accept": [
+    "kidman",
+    "nicole kidman"
+   ]
+  },
+  {
+   "id": "w:Sandra Bullock",
+   "name": "Sandra Bullock",
+   "title": "Sandra Bullock",
+   "tier": "common",
+   "accept": [
+    "bullock",
+    "sandra bullock"
+   ]
+  },
+  {
+   "id": "w:Jennifer Aniston",
+   "name": "Jennifer Aniston",
+   "title": "Jennifer Aniston",
+   "tier": "common",
+   "accept": [
+    "aniston",
+    "jennifer aniston"
+   ]
+  },
+  {
+   "id": "w:Emma Stone",
+   "name": "Emma Stone",
+   "title": "Emma Stone",
+   "tier": "common",
+   "accept": [
+    "emma stone"
+   ]
+  },
+  {
+   "id": "w:Margot Robbie",
+   "name": "Margot Robbie",
+   "title": "Margot Robbie",
+   "tier": "common",
+   "accept": [
+    "margot robbie",
+    "robbie"
+   ]
+  },
+  {
+   "id": "w:Zendaya",
+   "name": "Zendaya",
+   "title": "Zendaya",
+   "tier": "known",
+   "accept": [
+    "zendaya",
+    "zendaya coleman"
+   ]
+  },
+  {
+   "id": "w:Natalie Portman",
+   "name": "Natalie Portman",
+   "title": "Natalie Portman",
+   "tier": "known",
+   "accept": [
+    "natalie portman",
+    "portman"
+   ]
+  },
+  {
+   "id": "w:Kate Winslet",
+   "name": "Kate Winslet",
+   "title": "Kate Winslet",
+   "tier": "known",
+   "accept": [
+    "kate winslet",
+    "winslet"
+   ]
+  },
+  {
+   "id": "w:Cate Blanchett",
+   "name": "Cate Blanchett",
+   "title": "Cate Blanchett",
+   "tier": "known",
+   "accept": [
+    "blanchett",
+    "cate blanchett"
+   ]
+  },
+  {
+   "id": "w:Charlize Theron",
+   "name": "Charlize Theron",
+   "title": "Charlize Theron",
+   "tier": "known",
+   "accept": [
+    "charlize theron",
+    "theron"
+   ]
+  },
+  {
+   "id": "w:Reese Witherspoon",
+   "name": "Reese Witherspoon",
+   "title": "Reese Witherspoon",
+   "tier": "known",
+   "accept": [
+    "reese witherspoon",
+    "witherspoon"
+   ]
+  },
+  {
+   "id": "w:Halle Berry",
+   "name": "Halle Berry",
+   "title": "Halle Berry",
+   "tier": "known",
+   "accept": [
+    "berry",
+    "halle berry"
+   ]
+  },
+  {
+   "id": "w:Marilyn Monroe",
+   "name": "Marilyn Monroe",
+   "title": "Marilyn Monroe",
+   "tier": "known",
+   "accept": [
+    "marilyn monroe",
+    "monroe"
+   ]
+  },
+  {
+   "id": "w:Audrey Hepburn",
+   "name": "Audrey Hepburn",
+   "title": "Audrey Hepburn",
+   "tier": "known",
+   "accept": [
+    "audrey hepburn"
+   ]
+  },
+  {
+   "id": "w:Elizabeth Taylor",
+   "name": "Elizabeth Taylor",
+   "title": "Elizabeth Taylor",
+   "tier": "known",
+   "accept": [
+    "elizabeth taylor",
+    "taylor"
+   ]
+  },
+  {
+   "id": "w:Judi Dench",
+   "name": "Judi Dench",
+   "title": "Judi Dench",
+   "tier": "known",
+   "accept": [
+    "dench",
+    "judi dench"
+   ]
+  },
+  {
+   "id": "w:Maggie Smith",
+   "name": "Maggie Smith",
+   "title": "Maggie Smith",
+   "tier": "known",
+   "accept": [
+    "maggie smith",
+    "smith"
+   ]
+  },
+  {
+   "id": "w:Helen Mirren",
+   "name": "Helen Mirren",
+   "title": "Helen Mirren",
+   "tier": "known",
+   "accept": [
+    "helen mirren",
+    "mirren"
+   ]
+  },
+  {
+   "id": "w:Keira Knightley",
+   "name": "Keira Knightley",
+   "title": "Keira Knightley",
+   "tier": "known",
+   "accept": [
+    "keira knightley",
+    "knightley"
+   ]
+  },
+  {
+   "id": "w:Emily Blunt",
+   "name": "Emily Blunt",
+   "title": "Emily Blunt",
+   "tier": "known",
+   "accept": [
+    "blunt",
+    "emily blunt"
+   ]
+  },
+  {
+   "id": "w:Gal Gadot",
+   "name": "Gal Gadot",
+   "title": "Gal Gadot",
+   "tier": "known",
+   "accept": [
+    "gadot",
+    "gal gadot"
+   ]
+  },
+  {
+   "id": "w:Priyanka Chopra",
+   "name": "Priyanka Chopra",
+   "title": "Priyanka Chopra",
+   "tier": "known",
+   "accept": [
+    "chopra",
+    "priyanka chopra"
+   ]
+  },
+  {
+   "id": "w:Deepika Padukone",
+   "name": "Deepika Padukone",
+   "title": "Deepika Padukone",
+   "tier": "known",
+   "accept": [
+    "deepika padukone",
+    "padukone"
+   ]
+  },
+  {
+   "id": "w:Aishwarya Rai",
+   "name": "Aishwarya Rai",
+   "title": "Aishwarya Rai",
+   "tier": "known",
+   "accept": [
+    "aishwarya rai",
+    "rai"
+   ]
+  },
+  {
+   "id": "w:Katrina Kaif",
+   "name": "Katrina Kaif",
+   "title": "Katrina Kaif",
+   "tier": "known",
+   "accept": [
+    "kaif",
+    "katrina kaif"
+   ]
+  },
+  {
+   "id": "w:Alia Bhatt",
+   "name": "Alia Bhatt",
+   "title": "Alia Bhatt",
+   "tier": "known",
+   "accept": [
+    "alia bhatt",
+    "bhatt"
+   ]
+  },
+  {
+   "id": "w:Madhuri Dixit",
+   "name": "Madhuri Dixit",
+   "title": "Madhuri Dixit",
+   "tier": "known",
+   "accept": [
+    "dixit",
+    "madhuri dixit"
+   ]
+  },
+  {
+   "id": "w:Kareena Kapoor",
+   "name": "Kareena Kapoor",
+   "title": "Kareena Kapoor",
+   "tier": "known",
+   "accept": [
+    "kapoor",
+    "kareena kapoor"
+   ]
+  },
+  {
+   "id": "w:Mahira Khan",
+   "name": "Mahira Khan",
+   "title": "Mahira Khan",
+   "tier": "known",
+   "accept": [
+    "mahira",
+    "mahira khan"
+   ]
+  },
+  {
+   "id": "w:Hania Aamir",
+   "name": "Hania Aamir",
+   "title": "Hania Aamir",
+   "tier": "known",
+   "accept": [
+    "aamir",
+    "hania",
+    "hania aamir"
+   ]
+  },
+  {
+   "id": "w:Sajal Aly",
+   "name": "Sajal Aly",
+   "title": "Sajal Aly",
+   "tier": "known",
+   "accept": [
+    "aly",
+    "sajal",
+    "sajal ali",
+    "sajal aly"
+   ]
+  },
+  {
+   "id": "w:Ayeza Khan",
+   "name": "Ayeza Khan",
+   "title": "Ayeza Khan",
+   "tier": "known",
+   "accept": [
+    "ayeza",
+    "ayeza khan"
+   ]
+  },
+  {
+   "id": "w:Saba Qamar",
+   "name": "Saba Qamar",
+   "title": "Saba Qamar",
+   "tier": "known",
+   "accept": [
+    "qamar",
+    "saba",
+    "saba qamar"
+   ]
+  },
+  {
+   "id": "w:Mawra Hocane",
+   "name": "Mawra Hocane",
+   "title": "Mawra Hocane",
+   "tier": "known",
+   "accept": [
+    "hocane",
+    "mawra",
+    "mawra hocane"
+   ]
+  },
+  {
+   "id": "w:Sandra Oh",
+   "name": "Sandra Oh",
+   "title": "Sandra Oh",
+   "tier": "known",
+   "accept": [
+    "sandra oh"
+   ]
+  },
+  {
+   "id": "w:Lupita Nyong'o",
+   "name": "Lupita Nyong'o",
+   "title": "Lupita Nyong'o",
+   "tier": "known",
+   "accept": [
+    "lupita nyongo",
+    "nyongo"
+   ]
+  },
+  {
+   "id": "w:Viola Davis",
+   "name": "Viola Davis",
+   "title": "Viola Davis",
+   "tier": "known",
+   "accept": [
+    "viola davis"
+   ]
+  },
+  {
+   "id": "w:Octavia Spencer",
+   "name": "Octavia Spencer",
+   "title": "Octavia Spencer",
+   "tier": "known",
+   "accept": [
+    "octavia spencer",
+    "spencer"
+   ]
+  },
+  {
+   "id": "w:Sigourney Weaver",
+   "name": "Sigourney Weaver",
+   "title": "Sigourney Weaver",
+   "tier": "known",
+   "accept": [
+    "sigourney weaver",
+    "weaver"
+   ]
+  },
+  {
+   "id": "w:Jodie Foster",
+   "name": "Jodie Foster",
+   "title": "Jodie Foster",
+   "tier": "known",
+   "accept": [
+    "foster",
+    "jodie foster"
+   ]
+  },
+  {
+   "id": "w:Susan Sarandon",
+   "name": "Susan Sarandon",
+   "title": "Susan Sarandon",
+   "tier": "known",
+   "accept": [
+    "sarandon",
+    "susan sarandon"
+   ]
+  },
+  {
+   "id": "w:Sharon Stone",
+   "name": "Sharon Stone",
+   "title": "Sharon Stone",
+   "tier": "known",
+   "accept": [
+    "sharon stone"
+   ]
+  },
+  {
+   "id": "w:Demi Moore",
+   "name": "Demi Moore",
+   "title": "Demi Moore",
+   "tier": "known",
+   "accept": [
+    "demi moore",
+    "moore"
+   ]
+  },
+  {
+   "id": "w:Cameron Diaz",
+   "name": "Cameron Diaz",
+   "title": "Cameron Diaz",
+   "tier": "known",
+   "accept": [
+    "cameron diaz",
+    "diaz"
+   ]
+  },
+  {
+   "id": "w:Drew Barrymore",
+   "name": "Drew Barrymore",
+   "title": "Drew Barrymore",
+   "tier": "known",
+   "accept": [
+    "barrymore",
+    "drew barrymore"
+   ]
+  },
+  {
+   "id": "w:Lucy Liu",
+   "name": "Lucy Liu",
+   "title": "Lucy Liu",
+   "tier": "known",
+   "accept": [
+    "liu",
+    "lucy liu"
+   ]
+  },
+  {
+   "id": "w:Salma Hayek",
+   "name": "Salma Hayek",
+   "title": "Salma Hayek",
+   "tier": "known",
+   "accept": [
+    "hayek",
+    "salma hayek"
+   ]
+  },
+  {
+   "id": "w:Penélope Cruz",
+   "name": "Penélope Cruz",
+   "title": "Penélope Cruz",
+   "tier": "uncommon",
+   "accept": [
+    "cruz",
+    "penelope cruz"
+   ]
+  },
+  {
+   "id": "w:Sophia Loren",
+   "name": "Sophia Loren",
+   "title": "Sophia Loren",
+   "tier": "uncommon",
+   "accept": [
+    "loren",
+    "sophia loren"
+   ]
+  },
+  {
+   "id": "w:Brigitte Bardot",
+   "name": "Brigitte Bardot",
+   "title": "Brigitte Bardot",
+   "tier": "uncommon",
+   "accept": [
+    "bardot",
+    "brigitte bardot"
+   ]
+  },
+  {
+   "id": "w:Catherine Deneuve",
+   "name": "Catherine Deneuve",
+   "title": "Catherine Deneuve",
+   "tier": "uncommon",
+   "accept": [
+    "catherine deneuve",
+    "deneuve"
+   ]
+  },
+  {
+   "id": "w:Juliette Binoche",
+   "name": "Juliette Binoche",
+   "title": "Juliette Binoche",
+   "tier": "uncommon",
+   "accept": [
+    "binoche",
+    "juliette binoche"
+   ]
+  },
+  {
+   "id": "w:Marion Cotillard",
+   "name": "Marion Cotillard",
+   "title": "Marion Cotillard",
+   "tier": "uncommon",
+   "accept": [
+    "cotillard",
+    "marion cotillard"
+   ]
+  },
+  {
+   "id": "w:Léa Seydoux",
+   "name": "Léa Seydoux",
+   "title": "Léa Seydoux",
+   "tier": "uncommon",
+   "accept": [
+    "lea seydoux",
+    "seydoux"
+   ]
+  },
+  {
+   "id": "w:Eva Green",
+   "name": "Eva Green",
+   "title": "Eva Green",
+   "tier": "uncommon",
+   "accept": [
+    "eva green",
+    "green"
+   ]
+  },
+  {
+   "id": "w:Audrey Tautou",
+   "name": "Audrey Tautou",
+   "title": "Audrey Tautou",
+   "tier": "uncommon",
+   "accept": [
+    "audrey tautou",
+    "tautou"
+   ]
+  },
+  {
+   "id": "w:Isabelle Huppert",
+   "name": "Isabelle Huppert",
+   "title": "Isabelle Huppert",
+   "tier": "uncommon",
+   "accept": [
+    "huppert",
+    "isabelle huppert"
+   ]
+  },
+  {
+   "id": "w:Monica Bellucci",
+   "name": "Monica Bellucci",
+   "title": "Monica Bellucci",
+   "tier": "uncommon",
+   "accept": [
+    "bellucci",
+    "monica bellucci"
+   ]
+  },
+  {
+   "id": "w:Ingrid Bergman",
+   "name": "Ingrid Bergman",
+   "title": "Ingrid Bergman",
+   "tier": "uncommon",
+   "accept": [
+    "bergman",
+    "ingrid bergman"
+   ]
+  },
+  {
+   "id": "w:Greta Garbo",
+   "name": "Greta Garbo",
+   "title": "Greta Garbo",
+   "tier": "uncommon",
+   "accept": [
+    "garbo",
+    "greta garbo"
+   ]
+  },
+  {
+   "id": "w:Marlene Dietrich",
+   "name": "Marlene Dietrich",
+   "title": "Marlene Dietrich",
+   "tier": "uncommon",
+   "accept": [
+    "dietrich",
+    "marlene dietrich"
+   ]
+  },
+  {
+   "id": "w:Grace Kelly",
+   "name": "Grace Kelly",
+   "title": "Grace Kelly",
+   "tier": "uncommon",
+   "accept": [
+    "grace kelly",
+    "kelly"
+   ]
+  },
+  {
+   "id": "w:Vivien Leigh",
+   "name": "Vivien Leigh",
+   "title": "Vivien Leigh",
+   "tier": "uncommon",
+   "accept": [
+    "leigh",
+    "vivien leigh"
+   ]
+  },
+  {
+   "id": "w:Bette Davis",
+   "name": "Bette Davis",
+   "title": "Bette Davis",
+   "tier": "uncommon",
+   "accept": [
+    "bette davis"
+   ]
+  },
+  {
+   "id": "w:Katharine Hepburn",
+   "name": "Katharine Hepburn",
+   "title": "Katharine Hepburn",
+   "tier": "uncommon",
+   "accept": [
+    "katharine hepburn"
+   ]
+  },
+  {
+   "id": "w:Joan Crawford",
+   "name": "Joan Crawford",
+   "title": "Joan Crawford",
+   "tier": "uncommon",
+   "accept": [
+    "crawford",
+    "joan crawford"
+   ]
+  },
+  {
+   "id": "w:Judy Garland",
+   "name": "Judy Garland",
+   "title": "Judy Garland",
+   "tier": "uncommon",
+   "accept": [
+    "garland",
+    "judy garland"
+   ]
+  },
+  {
+   "id": "w:Ava Gardner",
+   "name": "Ava Gardner",
+   "title": "Ava Gardner",
+   "tier": "uncommon",
+   "accept": [
+    "ava gardner",
+    "gardner"
+   ]
+  },
+  {
+   "id": "w:Rita Hayworth",
+   "name": "Rita Hayworth",
+   "title": "Rita Hayworth",
+   "tier": "uncommon",
+   "accept": [
+    "hayworth",
+    "rita hayworth"
+   ]
+  },
+  {
+   "id": "w:Lauren Bacall",
+   "name": "Lauren Bacall",
+   "title": "Lauren Bacall",
+   "tier": "uncommon",
+   "accept": [
+    "bacall",
+    "lauren bacall"
+   ]
+  },
+  {
+   "id": "w:Julie Andrews",
+   "name": "Julie Andrews",
+   "title": "Julie Andrews",
+   "tier": "uncommon",
+   "accept": [
+    "andrews",
+    "julie andrews"
+   ]
+  },
+  {
+   "id": "w:Doris Day",
+   "name": "Doris Day",
+   "title": "Doris Day",
+   "tier": "uncommon",
+   "accept": [
+    "day",
+    "doris day"
+   ]
+  },
+  {
+   "id": "w:Jane Fonda",
+   "name": "Jane Fonda",
+   "title": "Jane Fonda",
+   "tier": "uncommon",
+   "accept": [
+    "fonda",
+    "jane fonda"
+   ]
+  },
+  {
+   "id": "w:Faye Dunaway",
+   "name": "Faye Dunaway",
+   "title": "Faye Dunaway",
+   "tier": "uncommon",
+   "accept": [
+    "dunaway",
+    "faye dunaway"
+   ]
+  },
+  {
+   "id": "w:Diane Keaton",
+   "name": "Diane Keaton",
+   "title": "Diane Keaton",
+   "tier": "uncommon",
+   "accept": [
+    "diane keaton",
+    "keaton"
+   ]
+  },
+  {
+   "id": "w:Goldie Hawn",
+   "name": "Goldie Hawn",
+   "title": "Goldie Hawn",
+   "tier": "uncommon",
+   "accept": [
+    "goldie hawn",
+    "hawn"
+   ]
+  },
+  {
+   "id": "w:Shirley MacLaine",
+   "name": "Shirley MacLaine",
+   "title": "Shirley MacLaine",
+   "tier": "uncommon",
+   "accept": [
+    "maclaine",
+    "shirley maclaine"
+   ]
+  },
+  {
+   "id": "w:Liza Minnelli",
+   "name": "Liza Minnelli",
+   "title": "Liza Minnelli",
+   "tier": "uncommon",
+   "accept": [
+    "liza minnelli",
+    "minnelli"
+   ]
+  },
+  {
+   "id": "w:Barbra Streisand",
+   "name": "Barbra Streisand",
+   "title": "Barbra Streisand",
+   "tier": "uncommon",
+   "accept": [
+    "barbra streisand",
+    "streisand"
+   ]
+  },
+  {
+   "id": "w:Whoopi Goldberg",
+   "name": "Whoopi Goldberg",
+   "title": "Whoopi Goldberg",
+   "tier": "uncommon",
+   "accept": [
+    "goldberg",
+    "whoopi goldberg"
+   ]
+  },
+  {
+   "id": "w:Glenn Close",
+   "name": "Glenn Close",
+   "title": "Glenn Close",
+   "tier": "uncommon",
+   "accept": [
+    "close",
+    "glenn close"
+   ]
+  },
+  {
+   "id": "w:Jessica Lange",
+   "name": "Jessica Lange",
+   "title": "Jessica Lange",
+   "tier": "uncommon",
+   "accept": [
+    "jessica lange",
+    "lange"
+   ]
+  },
+  {
+   "id": "w:Sissy Spacek",
+   "name": "Sissy Spacek",
+   "title": "Sissy Spacek",
+   "tier": "uncommon",
+   "accept": [
+    "sissy spacek",
+    "spacek"
+   ]
+  },
+  {
+   "id": "w:Holly Hunter",
+   "name": "Holly Hunter",
+   "title": "Holly Hunter",
+   "tier": "uncommon",
+   "accept": [
+    "holly hunter",
+    "hunter"
+   ]
+  },
+  {
+   "id": "w:Michelle Pfeiffer",
+   "name": "Michelle Pfeiffer",
+   "title": "Michelle Pfeiffer",
+   "tier": "uncommon",
+   "accept": [
+    "michelle pfeiffer",
+    "pfeiffer"
+   ]
+  },
+  {
+   "id": "w:Winona Ryder",
+   "name": "Winona Ryder",
+   "title": "Winona Ryder",
+   "tier": "uncommon",
+   "accept": [
+    "ryder",
+    "winona ryder"
+   ]
+  },
+  {
+   "id": "w:Kirsten Dunst",
+   "name": "Kirsten Dunst",
+   "title": "Kirsten Dunst",
+   "tier": "uncommon",
+   "accept": [
+    "dunst",
+    "kirsten dunst"
+   ]
+  },
+  {
+   "id": "w:Florence Pugh",
+   "name": "Florence Pugh",
+   "title": "Florence Pugh",
+   "tier": "rare",
+   "accept": [
+    "florence pugh",
+    "pugh"
+   ]
+  },
+  {
+   "id": "w:Saoirse Ronan",
+   "name": "Saoirse Ronan",
+   "title": "Saoirse Ronan",
+   "tier": "rare",
+   "accept": [
+    "ronan",
+    "saoirse ronan"
+   ]
+  },
+  {
+   "id": "w:Carey Mulligan",
+   "name": "Carey Mulligan",
+   "title": "Carey Mulligan",
+   "tier": "rare",
+   "accept": [
+    "carey mulligan",
+    "mulligan"
+   ]
+  },
+  {
+   "id": "w:Rooney Mara",
+   "name": "Rooney Mara",
+   "title": "Rooney Mara",
+   "tier": "rare",
+   "accept": [
+    "mara",
+    "rooney mara"
+   ]
+  },
+  {
+   "id": "w:Rachel McAdams",
+   "name": "Rachel McAdams",
+   "title": "Rachel McAdams",
+   "tier": "rare",
+   "accept": [
+    "mcadams",
+    "rachel mcadams"
+   ]
+  },
+  {
+   "id": "w:Amy Adams",
+   "name": "Amy Adams",
+   "title": "Amy Adams",
+   "tier": "rare",
+   "accept": [
+    "adams",
+    "amy adams"
+   ]
+  },
+  {
+   "id": "w:Jessica Chastain",
+   "name": "Jessica Chastain",
+   "title": "Jessica Chastain",
+   "tier": "rare",
+   "accept": [
+    "chastain",
+    "jessica chastain"
+   ]
+  },
+  {
+   "id": "w:Olivia Colman",
+   "name": "Olivia Colman",
+   "title": "Olivia Colman",
+   "tier": "rare",
+   "accept": [
+    "colman",
+    "olivia colman"
+   ]
+  },
+  {
+   "id": "w:Tilda Swinton",
+   "name": "Tilda Swinton",
+   "title": "Tilda Swinton",
+   "tier": "rare",
+   "accept": [
+    "swinton",
+    "tilda swinton"
+   ]
+  },
+  {
+   "id": "w:Rachel Weisz",
+   "name": "Rachel Weisz",
+   "title": "Rachel Weisz",
+   "tier": "rare",
+   "accept": [
+    "rachel weisz",
+    "weisz"
+   ]
+  },
+  {
+   "id": "w:Helena Bonham Carter",
+   "name": "Helena Bonham Carter",
+   "title": "Helena Bonham Carter",
+   "tier": "rare",
+   "accept": [
+    "carter",
+    "helena bonham carter"
+   ]
+  },
+  {
+   "id": "w:Kristin Scott Thomas",
+   "name": "Kristin Scott Thomas",
+   "title": "Kristin Scott Thomas",
+   "tier": "rare",
+   "accept": [
+    "kristin scott thomas",
+    "thomas"
+   ]
+  },
+  {
+   "id": "w:Emma Thompson",
+   "name": "Emma Thompson",
+   "title": "Emma Thompson",
+   "tier": "rare",
+   "accept": [
+    "emma thompson"
+   ]
+  },
+  {
+   "id": "w:Imelda Staunton",
+   "name": "Imelda Staunton",
+   "title": "Imelda Staunton",
+   "tier": "rare",
+   "accept": [
+    "imelda staunton",
+    "staunton"
+   ]
+  },
+  {
+   "id": "w:Julie Walters",
+   "name": "Julie Walters",
+   "title": "Julie Walters",
+   "tier": "rare",
+   "accept": [
+    "julie walters",
+    "walters"
+   ]
+  },
+  {
+   "id": "w:Vanessa Redgrave",
+   "name": "Vanessa Redgrave",
+   "title": "Vanessa Redgrave",
+   "tier": "rare",
+   "accept": [
+    "redgrave",
+    "vanessa redgrave"
+   ]
+  },
+  {
+   "id": "w:Glenda Jackson",
+   "name": "Glenda Jackson",
+   "title": "Glenda Jackson",
+   "tier": "rare",
+   "accept": [
+    "glenda jackson",
+    "jackson"
+   ]
+  },
+  {
+   "id": "w:Dame Edith Evans",
+   "name": "Dame Edith Evans",
+   "title": "Dame Edith Evans",
+   "tier": "rare",
+   "accept": [
+    "dame edith evans",
+    "edith evans",
+    "evans"
+   ]
+  },
+  {
+   "id": "w:Jessica Alba",
+   "name": "Jessica Alba",
+   "title": "Jessica Alba",
+   "tier": "rare",
+   "accept": [
+    "alba",
+    "jessica alba"
+   ]
+  },
+  {
+   "id": "w:Mila Kunis",
+   "name": "Mila Kunis",
+   "title": "Mila Kunis",
+   "tier": "rare",
+   "accept": [
+    "kunis",
+    "mila kunis"
+   ]
+  },
+  {
+   "id": "w:Natalie Dormer",
+   "name": "Natalie Dormer",
+   "title": "Natalie Dormer",
+   "tier": "rare",
+   "accept": [
+    "dormer",
+    "natalie dormer"
+   ]
+  },
+  {
+   "id": "w:Lena Headey",
+   "name": "Lena Headey",
+   "title": "Lena Headey",
+   "tier": "rare",
+   "accept": [
+    "headey",
+    "lena headey"
+   ]
+  },
+  {
+   "id": "w:Emilia Clarke",
+   "name": "Emilia Clarke",
+   "title": "Emilia Clarke",
+   "tier": "rare",
+   "accept": [
+    "clarke",
+    "emilia clarke"
+   ]
+  },
+  {
+   "id": "w:Sophie Turner",
+   "name": "Sophie Turner",
+   "title": "Sophie Turner",
+   "tier": "rare",
+   "accept": [
+    "sophie turner",
+    "turner"
+   ]
+  },
+  {
+   "id": "w:Maisie Williams",
+   "name": "Maisie Williams",
+   "title": "Maisie Williams",
+   "tier": "rare",
+   "accept": [
+    "maisie williams",
+    "williams"
+   ]
+  },
+  {
+   "id": "w:Millie Bobby Brown",
+   "name": "Millie Bobby Brown",
+   "title": "Millie Bobby Brown",
+   "tier": "rare",
+   "accept": [
+    "brown",
+    "millie bobby brown"
+   ]
+  },
+  {
+   "id": "w:Jenna Ortega",
+   "name": "Jenna Ortega",
+   "title": "Jenna Ortega",
+   "tier": "rare",
+   "accept": [
+    "jenna ortega",
+    "ortega"
+   ]
+  },
+  {
+   "id": "w:Sydney Sweeney",
+   "name": "Sydney Sweeney",
+   "title": "Sydney Sweeney",
+   "tier": "rare",
+   "accept": [
+    "sweeney",
+    "sydney sweeney"
+   ]
+  },
+  {
+   "id": "w:Anya Taylor-Joy",
+   "name": "Anya Taylor-Joy",
+   "title": "Anya Taylor-Joy",
+   "tier": "rare",
+   "accept": [
+    "anya taylor joy",
+    "taylor joy"
+   ]
+  },
+  {
+   "id": "w:Ana de Armas",
+   "name": "Ana de Armas",
+   "title": "Ana de Armas",
+   "tier": "rare",
+   "accept": [
+    "ana de armas",
+    "armas"
+   ]
+  },
+  {
+   "id": "w:Rinko Kikuchi",
+   "name": "Rinko Kikuchi",
+   "title": "Rinko Kikuchi",
+   "tier": "rare",
+   "accept": [
+    "kikuchi",
+    "rinko kikuchi"
+   ]
+  },
+  {
+   "id": "w:Gong Li",
+   "name": "Gong Li",
+   "title": "Gong Li",
+   "tier": "rare",
+   "accept": [
+    "gong li"
+   ]
+  },
+  {
+   "id": "w:Zhang Ziyi",
+   "name": "Zhang Ziyi",
+   "title": "Zhang Ziyi",
+   "tier": "rare",
+   "accept": [
+    "zhang ziyi",
+    "ziyi"
+   ]
+  },
+  {
+   "id": "w:Michelle Yeoh",
+   "name": "Michelle Yeoh",
+   "title": "Michelle Yeoh",
+   "tier": "rare",
+   "accept": [
+    "michelle yeoh",
+    "yeoh"
+   ]
+  },
+  {
+   "id": "w:Fan Bingbing",
+   "name": "Fan Bingbing",
+   "title": "Fan Bingbing",
+   "tier": "rare",
+   "accept": [
+    "bingbing",
+    "fan bingbing"
+   ]
+  },
+  {
+   "id": "w:Maggie Cheung",
+   "name": "Maggie Cheung",
+   "title": "Maggie Cheung",
+   "tier": "rare",
+   "accept": [
+    "cheung",
+    "maggie cheung"
+   ]
+  },
+  {
+   "id": "w:Bae Doona",
+   "name": "Bae Doona",
+   "title": "Bae Doona",
+   "tier": "rare",
+   "accept": [
+    "bae doona",
+    "doona"
+   ]
+  },
+  {
+   "id": "w:Youn Yuh-jung",
+   "name": "Youn Yuh-jung",
+   "title": "Youn Yuh-jung",
+   "tier": "rare",
+   "accept": [
+    "youn yuh jung",
+    "yuh jung"
+   ]
+  },
+  {
+   "id": "w:Jun Ji-hyun",
+   "name": "Jun Ji-hyun",
+   "title": "Jun Ji-hyun",
+   "tier": "rare",
+   "accept": [
+    "ji hyun",
+    "jun ji hyun"
+   ]
+  },
+  {
+   "id": "w:Kim Tae-hee",
+   "name": "Kim Tae-hee",
+   "title": "Kim Tae-hee",
+   "tier": "rare",
+   "accept": [
+    "kim tae hee",
+    "tae hee"
+   ]
+  },
+  {
+   "id": "w:Alfre Woodard",
+   "name": "Alfre Woodard",
+   "title": "Alfre Woodard",
+   "tier": "buried",
+   "accept": [
+    "alfre woodard",
+    "woodard"
+   ]
+  },
+  {
+   "id": "w:Cicely Tyson",
+   "name": "Cicely Tyson",
+   "title": "Cicely Tyson",
+   "tier": "buried",
+   "accept": [
+    "cicely tyson",
+    "tyson"
+   ]
+  },
+  {
+   "id": "w:Angela Bassett",
+   "name": "Angela Bassett",
+   "title": "Angela Bassett",
+   "tier": "buried",
+   "accept": [
+    "angela bassett",
+    "bassett"
+   ]
+  },
+  {
+   "id": "w:Regina King",
+   "name": "Regina King",
+   "title": "Regina King",
+   "tier": "buried",
+   "accept": [
+    "king",
+    "regina king"
+   ]
+  },
+  {
+   "id": "w:Taraji P. Henson",
+   "name": "Taraji P. Henson",
+   "title": "Taraji P. Henson",
+   "tier": "buried",
+   "accept": [
+    "henson",
+    "taraji henson",
+    "taraji p henson"
+   ]
+  },
+  {
+   "id": "w:Kerry Washington",
+   "name": "Kerry Washington",
+   "title": "Kerry Washington",
+   "tier": "buried",
+   "accept": [
+    "kerry washington",
+    "washington"
+   ]
+  },
+  {
+   "id": "w:Gabrielle Union",
+   "name": "Gabrielle Union",
+   "title": "Gabrielle Union",
+   "tier": "buried",
+   "accept": [
+    "gabrielle union",
+    "union"
+   ]
+  },
+  {
+   "id": "w:Sanaa Lathan",
+   "name": "Sanaa Lathan",
+   "title": "Sanaa Lathan",
+   "tier": "buried",
+   "accept": [
+    "lathan",
+    "sanaa lathan"
+   ]
+  },
+  {
+   "id": "w:Nia Long",
+   "name": "Nia Long",
+   "title": "Nia Long",
+   "tier": "buried",
+   "accept": [
+    "long",
+    "nia long"
+   ]
+  },
+  {
+   "id": "w:Thandiwe Newton",
+   "name": "Thandiwe Newton",
+   "title": "Thandiwe Newton",
+   "tier": "buried",
+   "accept": [
+    "newton",
+    "thandiwe newton"
+   ]
+  },
+  {
+   "id": "w:Danai Gurira",
+   "name": "Danai Gurira",
+   "title": "Danai Gurira",
+   "tier": "buried",
+   "accept": [
+    "danai gurira",
+    "gurira"
+   ]
+  },
+  {
+   "id": "w:Letitia Wright",
+   "name": "Letitia Wright",
+   "title": "Letitia Wright",
+   "tier": "buried",
+   "accept": [
+    "letitia wright",
+    "wright"
+   ]
+  },
+  {
+   "id": "w:Naomie Harris",
+   "name": "Naomie Harris",
+   "title": "Naomie Harris",
+   "tier": "buried",
+   "accept": [
+    "harris",
+    "naomie harris"
+   ]
+  },
+  {
+   "id": "w:Gugu Mbatha-Raw",
+   "name": "Gugu Mbatha-Raw",
+   "title": "Gugu Mbatha-Raw",
+   "tier": "buried",
+   "accept": [
+    "gugu mbatha raw",
+    "mbatha raw"
+   ]
+  },
+  {
+   "id": "w:Lashana Lynch",
+   "name": "Lashana Lynch",
+   "title": "Lashana Lynch",
+   "tier": "buried",
+   "accept": [
+    "lashana lynch",
+    "lynch"
+   ]
+  },
+  {
+   "id": "w:Tessa Thompson",
+   "name": "Tessa Thompson",
+   "title": "Tessa Thompson",
+   "tier": "buried",
+   "accept": [
+    "tessa thompson"
+   ]
+  },
+  {
+   "id": "w:Zoe Saldaña",
+   "name": "Zoe Saldaña",
+   "title": "Zoe Saldaña",
+   "tier": "buried",
+   "accept": [
+    "saldana",
+    "zoe saldana"
+   ]
+  },
+  {
+   "id": "w:Gina Rodriguez",
+   "name": "Gina Rodriguez",
+   "title": "Gina Rodriguez",
+   "tier": "buried",
+   "accept": [
+    "gina rodriguez",
+    "rodriguez"
+   ]
+  },
+  {
+   "id": "w:America Ferrera",
+   "name": "America Ferrera",
+   "title": "America Ferrera",
+   "tier": "buried",
+   "accept": [
+    "america ferrera",
+    "ferrera"
+   ]
+  },
+  {
+   "id": "w:Eva Longoria",
+   "name": "Eva Longoria",
+   "title": "Eva Longoria",
+   "tier": "buried",
+   "accept": [
+    "eva longoria",
+    "longoria"
+   ]
+  },
+  {
+   "id": "w:Jennifer Lopez",
+   "name": "Jennifer Lopez",
+   "title": "Jennifer Lopez",
+   "tier": "buried",
+   "accept": [
+    "jennifer lopez",
+    "lopez"
+   ]
+  },
+  {
+   "id": "w:Rita Moreno",
+   "name": "Rita Moreno",
+   "title": "Rita Moreno",
+   "tier": "buried",
+   "accept": [
+    "moreno",
+    "rita moreno"
+   ]
+  },
+  {
+   "id": "w:Adriana Barraza",
+   "name": "Adriana Barraza",
+   "title": "Adriana Barraza",
+   "tier": "buried",
+   "accept": [
+    "adriana barraza",
+    "barraza"
+   ]
+  },
+  {
+   "id": "w:Yalitza Aparicio",
+   "name": "Yalitza Aparicio",
+   "title": "Yalitza Aparicio",
+   "tier": "buried",
+   "accept": [
+    "aparicio",
+    "yalitza aparicio"
+   ]
+  },
+  {
+   "id": "w:Marina de Tavira",
+   "name": "Marina de Tavira",
+   "title": "Marina de Tavira",
+   "tier": "buried",
+   "accept": [
+    "marina de tavira",
+    "tavira"
+   ]
+  },
+  {
+   "id": "w:Sônia Braga",
+   "name": "Sônia Braga",
+   "title": "Sônia Braga",
+   "tier": "buried",
+   "accept": [
+    "braga",
+    "sonia braga"
+   ]
+  },
+  {
+   "id": "w:Fernanda Montenegro",
+   "name": "Fernanda Montenegro",
+   "title": "Fernanda Montenegro",
+   "tier": "buried",
+   "accept": [
+    "fernanda montenegro",
+    "montenegro"
+   ]
+  },
+  {
+   "id": "w:Natalia Oreiro",
+   "name": "Natalia Oreiro",
+   "title": "Natalia Oreiro",
+   "tier": "buried",
+   "accept": [
+    "natalia oreiro",
+    "oreiro"
+   ]
+  },
+  {
+   "id": "w:Norma Aleandro",
+   "name": "Norma Aleandro",
+   "title": "Norma Aleandro",
+   "tier": "buried",
+   "accept": [
+    "aleandro",
+    "norma aleandro"
+   ]
+  },
+  {
+   "id": "w:Cecilia Roth",
+   "name": "Cecilia Roth",
+   "title": "Cecilia Roth",
+   "tier": "buried",
+   "accept": [
+    "cecilia roth",
+    "roth"
+   ]
+  },
+  {
+   "id": "w:Carmen Maura",
+   "name": "Carmen Maura",
+   "title": "Carmen Maura",
+   "tier": "buried",
+   "accept": [
+    "carmen maura",
+    "maura"
+   ]
+  },
+  {
+   "id": "w:Victoria Abril",
+   "name": "Victoria Abril",
+   "title": "Victoria Abril",
+   "tier": "buried",
+   "accept": [
+    "abril",
+    "victoria abril"
+   ]
+  },
+  {
+   "id": "w:Rossy de Palma",
+   "name": "Rossy de Palma",
+   "title": "Rossy de Palma",
+   "tier": "buried",
+   "accept": [
+    "palma",
+    "rossy de palma"
+   ]
+  },
+  {
+   "id": "w:Marisa Paredes",
+   "name": "Marisa Paredes",
+   "title": "Marisa Paredes",
+   "tier": "buried",
+   "accept": [
+    "marisa paredes",
+    "paredes"
+   ]
+  },
+  {
+   "id": "w:Maribel Verdú",
+   "name": "Maribel Verdú",
+   "title": "Maribel Verdú",
+   "tier": "buried",
+   "accept": [
+    "maribel verdu",
+    "verdu"
+   ]
+  },
+  {
+   "id": "w:Mary Pickford",
+   "name": "Mary Pickford",
+   "title": "Mary Pickford",
+   "tier": "gem",
+   "accept": [
+    "mary pickford",
+    "pickford"
+   ]
+  },
+  {
+   "id": "w:Lillian Gish",
+   "name": "Lillian Gish",
+   "title": "Lillian Gish",
+   "tier": "gem",
+   "accept": [
+    "lillian gish"
+   ]
+  },
+  {
+   "id": "w:Clara Bow",
+   "name": "Clara Bow",
+   "title": "Clara Bow",
+   "tier": "gem",
+   "accept": [
+    "bow",
+    "clara bow"
+   ]
+  },
+  {
+   "id": "w:Louise Brooks",
+   "name": "Louise Brooks",
+   "title": "Louise Brooks",
+   "tier": "gem",
+   "accept": [
+    "brooks",
+    "louise brooks"
+   ]
+  },
+  {
+   "id": "w:Gloria Swanson",
+   "name": "Gloria Swanson",
+   "title": "Gloria Swanson",
+   "tier": "gem",
+   "accept": [
+    "gloria swanson",
+    "swanson"
+   ]
+  },
+  {
+   "id": "w:Pola Negri",
+   "name": "Pola Negri",
+   "title": "Pola Negri",
+   "tier": "gem",
+   "accept": [
+    "negri",
+    "pola negri"
+   ]
+  },
+  {
+   "id": "w:Theda Bara",
+   "name": "Theda Bara",
+   "title": "Theda Bara",
+   "tier": "gem",
+   "accept": [
+    "bara",
+    "theda bara"
+   ]
+  },
+  {
+   "id": "w:Mabel Normand",
+   "name": "Mabel Normand",
+   "title": "Mabel Normand",
+   "tier": "gem",
+   "accept": [
+    "mabel normand",
+    "normand"
+   ]
+  },
+  {
+   "id": "w:Norma Talmadge",
+   "name": "Norma Talmadge",
+   "title": "Norma Talmadge",
+   "tier": "gem",
+   "accept": [
+    "norma talmadge",
+    "talmadge"
+   ]
+  },
+  {
+   "id": "w:Mae Murray",
+   "name": "Mae Murray",
+   "title": "Mae Murray",
+   "tier": "gem",
+   "accept": [
+    "mae murray",
+    "murray"
+   ]
+  },
+  {
+   "id": "w:Dorothy Gish",
+   "name": "Dorothy Gish",
+   "title": "Dorothy Gish",
+   "tier": "gem",
+   "accept": [
+    "dorothy gish"
+   ]
+  },
+  {
+   "id": "w:Marion Davies",
+   "name": "Marion Davies",
+   "title": "Marion Davies",
+   "tier": "gem",
+   "accept": [
+    "davies",
+    "marion davies"
+   ]
+  },
+  {
+   "id": "w:Nazimova",
+   "name": "Nazimova",
+   "title": "Nazimova",
+   "tier": "gem",
+   "accept": [
+    "nazimova"
+   ]
+  },
+  {
+   "id": "w:Alla Nazimova",
+   "name": "Alla Nazimova",
+   "title": "Alla Nazimova",
+   "tier": "gem",
+   "accept": [
+    "alla nazimova"
+   ]
+  },
+  {
+   "id": "w:Florence Lawrence",
+   "name": "Florence Lawrence",
+   "title": "Florence Lawrence",
+   "tier": "gem",
+   "accept": [
+    "florence lawrence"
+   ]
+  },
+  {
+   "id": "w:Florence La Badie",
+   "name": "Florence La Badie",
+   "title": "Florence La Badie",
+   "tier": "gem",
+   "accept": [
+    "badie",
+    "florence la badie"
+   ]
+  }
+ ]
+}

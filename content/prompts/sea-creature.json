@@ -1,0 +1,1446 @@
+{
+ "id": "sea-creature",
+ "prompt": "Name a sea creature",
+ "answers": [
+  {
+   "id": "w:Shark",
+   "name": "Shark",
+   "title": "Shark",
+   "tier": "common",
+   "accept": [
+    "shark",
+    "sharks"
+   ]
+  },
+  {
+   "id": "w:Dolphin",
+   "name": "Dolphin",
+   "title": "Dolphin",
+   "tier": "common",
+   "accept": [
+    "dolphin",
+    "dolphins"
+   ]
+  },
+  {
+   "id": "w:Whale",
+   "name": "Whale",
+   "title": "Whale",
+   "tier": "common",
+   "accept": [
+    "whale",
+    "whales"
+   ]
+  },
+  {
+   "id": "w:Octopus",
+   "name": "Octopus",
+   "title": "Octopus",
+   "tier": "common",
+   "accept": [
+    "octopi",
+    "octopus",
+    "octopuses"
+   ]
+  },
+  {
+   "id": "w:Jellyfish",
+   "name": "Jellyfish",
+   "title": "Jellyfish",
+   "tier": "common",
+   "accept": [
+    "jellies",
+    "jelly",
+    "jelly fish",
+    "jellyfish"
+   ]
+  },
+  {
+   "id": "w:Seahorse",
+   "name": "Seahorse",
+   "title": "Seahorse",
+   "tier": "common",
+   "accept": [
+    "sea horse",
+    "seahorse",
+    "seahorses"
+   ]
+  },
+  {
+   "id": "w:Starfish",
+   "name": "Starfish",
+   "title": "Starfish",
+   "tier": "common",
+   "accept": [
+    "sea star",
+    "star fish",
+    "starfish"
+   ]
+  },
+  {
+   "id": "w:Crab",
+   "name": "Crab",
+   "title": "Crab",
+   "tier": "common",
+   "accept": [
+    "crab",
+    "crabs"
+   ]
+  },
+  {
+   "id": "w:Lobster",
+   "name": "Lobster",
+   "title": "Lobster",
+   "tier": "common",
+   "accept": [
+    "lobster",
+    "lobsters"
+   ]
+  },
+  {
+   "id": "w:Squid",
+   "name": "Squid",
+   "title": "Squid",
+   "tier": "known",
+   "accept": [
+    "squid",
+    "squids"
+   ]
+  },
+  {
+   "id": "w:Stingray",
+   "name": "Stingray",
+   "title": "Stingray",
+   "tier": "known",
+   "accept": [
+    "ray",
+    "rays",
+    "sting ray",
+    "stingray"
+   ]
+  },
+  {
+   "id": "w:Clownfish",
+   "name": "Clownfish",
+   "title": "Clownfish",
+   "tier": "known",
+   "accept": [
+    "anemonefish",
+    "clown fish",
+    "clownfish",
+    "nemo"
+   ]
+  },
+  {
+   "id": "w:Manta ray",
+   "name": "Manta ray",
+   "title": "Manta ray",
+   "tier": "known",
+   "accept": [
+    "manta",
+    "manta ray",
+    "mantaray"
+   ]
+  },
+  {
+   "id": "w:Orca",
+   "name": "Orca",
+   "title": "Orca",
+   "tier": "known",
+   "accept": [
+    "killer whale",
+    "orca",
+    "orcas"
+   ]
+  },
+  {
+   "id": "w:Blue whale",
+   "name": "Blue whale",
+   "title": "Blue whale",
+   "tier": "known",
+   "accept": [
+    "blue whale",
+    "blue whales"
+   ]
+  },
+  {
+   "id": "w:Humpback whale",
+   "name": "Humpback whale",
+   "title": "Humpback whale",
+   "tier": "known",
+   "accept": [
+    "humpback",
+    "humpback whale"
+   ]
+  },
+  {
+   "id": "w:Sperm whale",
+   "name": "Sperm whale",
+   "title": "Sperm whale",
+   "tier": "known",
+   "accept": [
+    "sperm whale",
+    "sperm whales"
+   ]
+  },
+  {
+   "id": "w:Great white shark",
+   "name": "Great white shark",
+   "title": "Great white shark",
+   "tier": "known",
+   "accept": [
+    "great white",
+    "great white shark",
+    "white shark"
+   ]
+  },
+  {
+   "id": "w:Hammerhead shark",
+   "name": "Hammerhead shark",
+   "title": "Hammerhead shark",
+   "tier": "known",
+   "accept": [
+    "hammerhead",
+    "hammerhead shark"
+   ]
+  },
+  {
+   "id": "w:Whale shark",
+   "name": "Whale shark",
+   "title": "Whale shark",
+   "tier": "known",
+   "accept": [
+    "whale shark",
+    "whaleshark"
+   ]
+  },
+  {
+   "id": "w:Walrus",
+   "name": "Walrus",
+   "title": "Walrus",
+   "tier": "known",
+   "accept": [
+    "walrus",
+    "walruses"
+   ]
+  },
+  {
+   "id": "w:Seal",
+   "name": "Seal",
+   "title": "Seal",
+   "tier": "known",
+   "accept": [
+    "seal",
+    "seals"
+   ]
+  },
+  {
+   "id": "w:Sea lion",
+   "name": "Sea lion",
+   "title": "Sea lion",
+   "tier": "known",
+   "accept": [
+    "sea lion",
+    "sea lions",
+    "sealion"
+   ]
+  },
+  {
+   "id": "w:Sea otter",
+   "name": "Sea otter",
+   "title": "Sea otter",
+   "tier": "known",
+   "accept": [
+    "otter",
+    "sea otter",
+    "sea otters"
+   ]
+  },
+  {
+   "id": "w:Narwhal",
+   "name": "Narwhal",
+   "title": "Narwhal",
+   "tier": "known",
+   "accept": [
+    "narwhal",
+    "narwhals"
+   ]
+  },
+  {
+   "id": "w:Manatee",
+   "name": "Manatee",
+   "title": "Manatee",
+   "tier": "known",
+   "accept": [
+    "manatee",
+    "manatees",
+    "sea cow"
+   ]
+  },
+  {
+   "id": "w:Sea urchin",
+   "name": "Sea urchin",
+   "title": "Sea urchin",
+   "tier": "known",
+   "accept": [
+    "sea urchin",
+    "sea urchins",
+    "urchin"
+   ]
+  },
+  {
+   "id": "w:Sea cucumber",
+   "name": "Sea cucumber",
+   "title": "Sea cucumber",
+   "tier": "known",
+   "accept": [
+    "sea cucumber",
+    "sea cucumbers"
+   ]
+  },
+  {
+   "id": "w:Coral",
+   "name": "Coral",
+   "title": "Coral",
+   "tier": "known",
+   "accept": [
+    "coral",
+    "coral reef",
+    "corals"
+   ]
+  },
+  {
+   "id": "w:Sea anemone",
+   "name": "Sea anemone",
+   "title": "Sea anemone",
+   "tier": "known",
+   "accept": [
+    "anemone",
+    "sea anemone"
+   ]
+  },
+  {
+   "id": "w:Shrimp",
+   "name": "Shrimp",
+   "title": "Shrimp",
+   "tier": "known",
+   "accept": [
+    "shrimp",
+    "shrimps"
+   ]
+  },
+  {
+   "id": "w:Prawn",
+   "name": "Prawn",
+   "title": "Prawn",
+   "tier": "known",
+   "accept": [
+    "prawn",
+    "prawns"
+   ]
+  },
+  {
+   "id": "w:Oyster",
+   "name": "Oyster",
+   "title": "Oyster",
+   "tier": "known",
+   "accept": [
+    "oyster",
+    "oysters"
+   ]
+  },
+  {
+   "id": "w:Clam",
+   "name": "Clam",
+   "title": "Clam",
+   "tier": "known",
+   "accept": [
+    "clam",
+    "clams"
+   ]
+  },
+  {
+   "id": "w:Mussel",
+   "name": "Mussel",
+   "title": "Mussel",
+   "tier": "known",
+   "accept": [
+    "mussel",
+    "mussels"
+   ]
+  },
+  {
+   "id": "w:Scallop",
+   "name": "Scallop",
+   "title": "Scallop",
+   "tier": "known",
+   "accept": [
+    "scallop",
+    "scallops"
+   ]
+  },
+  {
+   "id": "w:Barnacle",
+   "name": "Barnacle",
+   "title": "Barnacle",
+   "tier": "known",
+   "accept": [
+    "barnacle",
+    "barnacles"
+   ]
+  },
+  {
+   "id": "w:Hermit crab",
+   "name": "Hermit crab",
+   "title": "Hermit crab",
+   "tier": "known",
+   "accept": [
+    "hermit crab"
+   ]
+  },
+  {
+   "id": "w:Pufferfish",
+   "name": "Pufferfish",
+   "title": "Pufferfish",
+   "tier": "known",
+   "accept": [
+    "blowfish",
+    "fugu",
+    "puffer fish",
+    "pufferfish"
+   ]
+  },
+  {
+   "id": "w:Moray eel",
+   "name": "Moray eel",
+   "title": "Moray eel",
+   "tier": "known",
+   "accept": [
+    "eel",
+    "moray",
+    "moray eel"
+   ]
+  },
+  {
+   "id": "w:Cuttlefish",
+   "name": "Cuttlefish",
+   "title": "Cuttlefish",
+   "tier": "uncommon",
+   "accept": [
+    "cuttlefish"
+   ]
+  },
+  {
+   "id": "w:Giant squid",
+   "name": "Giant squid",
+   "title": "Giant squid",
+   "tier": "uncommon",
+   "accept": [
+    "giant squid"
+   ]
+  },
+  {
+   "id": "w:Colossal squid",
+   "name": "Colossal squid",
+   "title": "Colossal squid",
+   "tier": "uncommon",
+   "accept": [
+    "colossal squid"
+   ]
+  },
+  {
+   "id": "w:Portuguese man o' war",
+   "name": "Portuguese man o' war",
+   "title": "Portuguese man o' war",
+   "tier": "uncommon",
+   "accept": [
+    "man o war",
+    "man of war",
+    "portuguese man o war",
+    "portuguese man of war"
+   ]
+  },
+  {
+   "id": "w:Box jellyfish",
+   "name": "Box jellyfish",
+   "title": "Box jellyfish",
+   "tier": "uncommon",
+   "accept": [
+    "box jelly",
+    "box jellyfish",
+    "sea wasp"
+   ]
+  },
+  {
+   "id": "w:Sea slug",
+   "name": "Sea slug",
+   "title": "Sea slug",
+   "tier": "uncommon",
+   "accept": [
+    "sea slug",
+    "sea slugs"
+   ]
+  },
+  {
+   "id": "w:Nudibranch",
+   "name": "Nudibranch",
+   "title": "Nudibranch",
+   "tier": "uncommon",
+   "accept": [
+    "nudibranch",
+    "nudibranchs"
+   ]
+  },
+  {
+   "id": "w:Brittle star",
+   "name": "Brittle star",
+   "title": "Brittle star",
+   "tier": "uncommon",
+   "accept": [
+    "brittle star"
+   ]
+  },
+  {
+   "id": "w:Sand dollar",
+   "name": "Sand dollar",
+   "title": "Sand dollar",
+   "tier": "uncommon",
+   "accept": [
+    "sand dollar"
+   ]
+  },
+  {
+   "id": "w:Sea snail",
+   "name": "Sea snail",
+   "title": "Sea snail",
+   "tier": "uncommon",
+   "accept": [
+    "sea snail"
+   ]
+  },
+  {
+   "id": "w:Conch",
+   "name": "Conch",
+   "title": "Conch",
+   "tier": "uncommon",
+   "accept": [
+    "conch"
+   ]
+  },
+  {
+   "id": "w:Abalone",
+   "name": "Abalone",
+   "title": "Abalone",
+   "tier": "uncommon",
+   "accept": [
+    "abalone"
+   ]
+  },
+  {
+   "id": "w:Cowrie",
+   "name": "Cowrie",
+   "title": "Cowrie",
+   "tier": "uncommon",
+   "accept": [
+    "cowrie"
+   ]
+  },
+  {
+   "id": "w:Limpet",
+   "name": "Limpet",
+   "title": "Limpet",
+   "tier": "uncommon",
+   "accept": [
+    "limpet"
+   ]
+  },
+  {
+   "id": "w:Krill",
+   "name": "Krill",
+   "title": "Krill",
+   "tier": "uncommon",
+   "accept": [
+    "krill"
+   ]
+  },
+  {
+   "id": "w:Copepod",
+   "name": "Copepod",
+   "title": "Copepod",
+   "tier": "uncommon",
+   "accept": [
+    "copepod"
+   ]
+  },
+  {
+   "id": "w:Plankton",
+   "name": "Plankton",
+   "title": "Plankton",
+   "tier": "uncommon",
+   "accept": [
+    "phytoplankton",
+    "plankton",
+    "zooplankton"
+   ]
+  },
+  {
+   "id": "w:Horseshoe crab",
+   "name": "Horseshoe crab",
+   "title": "Horseshoe crab",
+   "tier": "uncommon",
+   "accept": [
+    "horseshoe crab",
+    "horseshoe crabs"
+   ]
+  },
+  {
+   "id": "w:King crab",
+   "name": "King crab",
+   "title": "King crab",
+   "tier": "uncommon",
+   "accept": [
+    "king crab"
+   ]
+  },
+  {
+   "id": "w:Spider crab",
+   "name": "Spider crab",
+   "title": "Spider crab",
+   "tier": "uncommon",
+   "accept": [
+    "spider crab"
+   ]
+  },
+  {
+   "id": "w:Blue crab",
+   "name": "Blue crab",
+   "title": "Blue crab",
+   "tier": "uncommon",
+   "accept": [
+    "blue crab"
+   ]
+  },
+  {
+   "id": "w:Fiddler crab",
+   "name": "Fiddler crab",
+   "title": "Fiddler crab",
+   "tier": "uncommon",
+   "accept": [
+    "fiddler crab"
+   ]
+  },
+  {
+   "id": "w:Coconut crab",
+   "name": "Coconut crab",
+   "title": "Coconut crab",
+   "tier": "uncommon",
+   "accept": [
+    "coconut crab"
+   ]
+  },
+  {
+   "id": "w:Mantis shrimp",
+   "name": "Mantis shrimp",
+   "title": "Mantis shrimp",
+   "tier": "uncommon",
+   "accept": [
+    "mantis shrimp",
+    "mantis shrimps"
+   ]
+  },
+  {
+   "id": "w:Pistol shrimp",
+   "name": "Pistol shrimp",
+   "title": "Pistol shrimp",
+   "tier": "uncommon",
+   "accept": [
+    "pistol shrimp"
+   ]
+  },
+  {
+   "id": "w:Anglerfish",
+   "name": "Anglerfish",
+   "title": "Anglerfish",
+   "tier": "uncommon",
+   "accept": [
+    "angler fish",
+    "anglerfish"
+   ]
+  },
+  {
+   "id": "w:Oarfish",
+   "name": "Oarfish",
+   "title": "Oarfish",
+   "tier": "uncommon",
+   "accept": [
+    "oarfish"
+   ]
+  },
+  {
+   "id": "w:Ocean sunfish",
+   "name": "Ocean sunfish",
+   "title": "Ocean sunfish",
+   "tier": "uncommon",
+   "accept": [
+    "mola",
+    "mola mola",
+    "ocean sunfish",
+    "sunfish"
+   ]
+  },
+  {
+   "id": "w:Remora",
+   "name": "Remora",
+   "title": "Remora",
+   "tier": "uncommon",
+   "accept": [
+    "remora"
+   ]
+  },
+  {
+   "id": "w:Dugong",
+   "name": "Dugong",
+   "title": "Dugong",
+   "tier": "uncommon",
+   "accept": [
+    "dugong"
+   ]
+  },
+  {
+   "id": "w:Leopard seal",
+   "name": "Leopard seal",
+   "title": "Leopard seal",
+   "tier": "uncommon",
+   "accept": [
+    "leopard seal",
+    "leopard seals"
+   ]
+  },
+  {
+   "id": "w:Elephant seal",
+   "name": "Elephant seal",
+   "title": "Elephant seal",
+   "tier": "uncommon",
+   "accept": [
+    "elephant seal",
+    "elephant seals"
+   ]
+  },
+  {
+   "id": "w:Beluga whale",
+   "name": "Beluga whale",
+   "title": "Beluga whale",
+   "tier": "uncommon",
+   "accept": [
+    "beluga whale"
+   ]
+  },
+  {
+   "id": "w:Bowhead whale",
+   "name": "Bowhead whale",
+   "title": "Bowhead whale",
+   "tier": "uncommon",
+   "accept": [
+    "bowhead whale"
+   ]
+  },
+  {
+   "id": "w:Fin whale",
+   "name": "Fin whale",
+   "title": "Fin whale",
+   "tier": "uncommon",
+   "accept": [
+    "fin whale"
+   ]
+  },
+  {
+   "id": "w:Minke whale",
+   "name": "Minke whale",
+   "title": "Minke whale",
+   "tier": "uncommon",
+   "accept": [
+    "minke whale"
+   ]
+  },
+  {
+   "id": "w:Pilot whale",
+   "name": "Pilot whale",
+   "title": "Pilot whale",
+   "tier": "uncommon",
+   "accept": [
+    "pilot whale"
+   ]
+  },
+  {
+   "id": "w:Bottlenose dolphin",
+   "name": "Bottlenose dolphin",
+   "title": "Bottlenose dolphin",
+   "tier": "uncommon",
+   "accept": [
+    "bottlenose",
+    "bottlenose dolphin"
+   ]
+  },
+  {
+   "id": "w:Porpoise",
+   "name": "Porpoise",
+   "title": "Porpoise",
+   "tier": "uncommon",
+   "accept": [
+    "porpoise",
+    "porpoises"
+   ]
+  },
+  {
+   "id": "w:Tiger shark",
+   "name": "Tiger shark",
+   "title": "Tiger shark",
+   "tier": "uncommon",
+   "accept": [
+    "tiger shark",
+    "tiger sharks"
+   ]
+  },
+  {
+   "id": "w:Bull shark",
+   "name": "Bull shark",
+   "title": "Bull shark",
+   "tier": "uncommon",
+   "accept": [
+    "bull shark",
+    "bull sharks"
+   ]
+  },
+  {
+   "id": "w:Mako shark",
+   "name": "Mako shark",
+   "title": "Mako shark",
+   "tier": "uncommon",
+   "accept": [
+    "mako",
+    "mako shark"
+   ]
+  },
+  {
+   "id": "w:Nurse shark",
+   "name": "Nurse shark",
+   "title": "Nurse shark",
+   "tier": "uncommon",
+   "accept": [
+    "nurse shark",
+    "nurse sharks"
+   ]
+  },
+  {
+   "id": "w:Basking shark",
+   "name": "Basking shark",
+   "title": "Basking shark",
+   "tier": "uncommon",
+   "accept": [
+    "basking shark",
+    "basking sharks"
+   ]
+  },
+  {
+   "id": "w:Megamouth shark",
+   "name": "Megamouth shark",
+   "title": "Megamouth shark",
+   "tier": "uncommon",
+   "accept": [
+    "megamouth shark"
+   ]
+  },
+  {
+   "id": "w:Goblin shark",
+   "name": "Goblin shark",
+   "title": "Goblin shark",
+   "tier": "uncommon",
+   "accept": [
+    "goblin shark"
+   ]
+  },
+  {
+   "id": "w:Cookiecutter shark",
+   "name": "Cookiecutter shark",
+   "title": "Cookiecutter shark",
+   "tier": "uncommon",
+   "accept": [
+    "cookiecutter shark"
+   ]
+  },
+  {
+   "id": "w:Greenland shark",
+   "name": "Greenland shark",
+   "title": "Greenland shark",
+   "tier": "uncommon",
+   "accept": [
+    "greenland shark",
+    "greenland sharks"
+   ]
+  },
+  {
+   "id": "w:Vampire squid",
+   "name": "Vampire squid",
+   "title": "Vampire squid",
+   "tier": "rare",
+   "accept": [
+    "vampire squid",
+    "vampire squid from hell"
+   ]
+  },
+  {
+   "id": "w:Dumbo octopus",
+   "name": "Dumbo octopus",
+   "title": "Dumbo octopus",
+   "tier": "rare",
+   "accept": [
+    "dumbo",
+    "dumbo octopus"
+   ]
+  },
+  {
+   "id": "w:Blue-ringed octopus",
+   "name": "Blue-ringed octopus",
+   "title": "Blue-ringed octopus",
+   "tier": "rare",
+   "accept": [
+    "blue ringed octopus"
+   ]
+  },
+  {
+   "id": "w:Mimic octopus",
+   "name": "Mimic octopus",
+   "title": "Mimic octopus",
+   "tier": "rare",
+   "accept": [
+    "mimic",
+    "mimic octopus"
+   ]
+  },
+  {
+   "id": "w:Flapjack octopus",
+   "name": "Flapjack octopus",
+   "title": "Flapjack octopus",
+   "tier": "rare",
+   "accept": [
+    "flapjack octopus"
+   ]
+  },
+  {
+   "id": "w:Sea spider",
+   "name": "Sea spider",
+   "title": "Sea spider",
+   "tier": "rare",
+   "accept": [
+    "sea spider"
+   ]
+  },
+  {
+   "id": "w:Giant isopod",
+   "name": "Giant isopod",
+   "title": "Giant isopod",
+   "tier": "rare",
+   "accept": [
+    "giant isopod"
+   ]
+  },
+  {
+   "id": "w:Tube worm",
+   "name": "Tube worm",
+   "title": "Tube worm",
+   "tier": "rare",
+   "accept": [
+    "tube worm"
+   ]
+  },
+  {
+   "id": "w:Giant tube worm",
+   "name": "Giant tube worm",
+   "title": "Giant tube worm",
+   "tier": "rare",
+   "accept": [
+    "giant tube worm",
+    "tube worms"
+   ]
+  },
+  {
+   "id": "w:Yeti crab",
+   "name": "Yeti crab",
+   "title": "Yeti crab",
+   "tier": "rare",
+   "accept": [
+    "yeti",
+    "yeti crab"
+   ]
+  },
+  {
+   "id": "w:Pom-pom crab",
+   "name": "Pom-pom crab",
+   "title": "Pom-pom crab",
+   "tier": "rare",
+   "accept": [
+    "pom pom crab"
+   ]
+  },
+  {
+   "id": "w:Decorator crab",
+   "name": "Decorator crab",
+   "title": "Decorator crab",
+   "tier": "rare",
+   "accept": [
+    "decorator crab"
+   ]
+  },
+  {
+   "id": "w:Sea angel",
+   "name": "Sea angel",
+   "title": "Sea angel",
+   "tier": "rare",
+   "accept": [
+    "sea angel"
+   ]
+  },
+  {
+   "id": "w:Salp",
+   "name": "Salp",
+   "title": "Salp",
+   "tier": "rare",
+   "accept": [
+    "salp"
+   ]
+  },
+  {
+   "id": "w:Siphonophore",
+   "name": "Siphonophore",
+   "title": "Siphonophore",
+   "tier": "rare",
+   "accept": [
+    "siphonophore"
+   ]
+  },
+  {
+   "id": "w:Comb jelly",
+   "name": "Comb jelly",
+   "title": "Comb jelly",
+   "tier": "rare",
+   "accept": [
+    "comb jelly"
+   ]
+  },
+  {
+   "id": "w:Moon jellyfish",
+   "name": "Moon jellyfish",
+   "title": "Moon jellyfish",
+   "tier": "rare",
+   "accept": [
+    "moon jelly",
+    "moon jellyfish"
+   ]
+  },
+  {
+   "id": "w:Lion's mane jellyfish",
+   "name": "Lion's mane jellyfish",
+   "title": "Lion's mane jellyfish",
+   "tier": "rare",
+   "accept": [
+    "lions mane",
+    "lions mane jellyfish"
+   ]
+  },
+  {
+   "id": "w:Immortal jellyfish",
+   "name": "Immortal jellyfish",
+   "title": "Immortal jellyfish",
+   "tier": "rare",
+   "accept": [
+    "immortal jellyfish",
+    "turritopsis dohrnii"
+   ]
+  },
+  {
+   "id": "w:Irukandji jellyfish",
+   "name": "Irukandji jellyfish",
+   "title": "Irukandji jellyfish",
+   "tier": "rare",
+   "accept": [
+    "irukandji jellyfish"
+   ]
+  },
+  {
+   "id": "w:Cannonball jellyfish",
+   "name": "Cannonball jellyfish",
+   "title": "Cannonball jellyfish",
+   "tier": "rare",
+   "accept": [
+    "cannonball jellyfish"
+   ]
+  },
+  {
+   "id": "w:Crown-of-thorns starfish",
+   "name": "Crown-of-thorns starfish",
+   "title": "Crown-of-thorns starfish",
+   "tier": "rare",
+   "accept": [
+    "cots",
+    "crown of thorns",
+    "crown of thorns starfish"
+   ]
+  },
+  {
+   "id": "w:Feather star",
+   "name": "Feather star",
+   "title": "Feather star",
+   "tier": "rare",
+   "accept": [
+    "feather star"
+   ]
+  },
+  {
+   "id": "w:Sea lily",
+   "name": "Sea lily",
+   "title": "Sea lily",
+   "tier": "rare",
+   "accept": [
+    "sea lily"
+   ]
+  },
+  {
+   "id": "w:Sea fan",
+   "name": "Sea fan",
+   "title": "Sea fan",
+   "tier": "rare",
+   "accept": [
+    "sea fan"
+   ]
+  },
+  {
+   "id": "w:Brain coral",
+   "name": "Brain coral",
+   "title": "Brain coral",
+   "tier": "rare",
+   "accept": [
+    "brain coral",
+    "brain corals"
+   ]
+  },
+  {
+   "id": "w:Staghorn coral",
+   "name": "Staghorn coral",
+   "title": "Staghorn coral",
+   "tier": "rare",
+   "accept": [
+    "staghorn coral"
+   ]
+  },
+  {
+   "id": "w:Elkhorn coral",
+   "name": "Elkhorn coral",
+   "title": "Elkhorn coral",
+   "tier": "rare",
+   "accept": [
+    "elkhorn coral"
+   ]
+  },
+  {
+   "id": "w:Fire coral",
+   "name": "Fire coral",
+   "title": "Fire coral",
+   "tier": "rare",
+   "accept": [
+    "fire coral"
+   ]
+  },
+  {
+   "id": "w:Blue coral",
+   "name": "Blue coral",
+   "title": "Blue coral",
+   "tier": "rare",
+   "accept": [
+    "blue coral"
+   ]
+  },
+  {
+   "id": "w:Bobbit worm",
+   "name": "Bobbit worm",
+   "title": "Bobbit worm",
+   "tier": "buried",
+   "accept": [
+    "bobbit",
+    "bobbit worm"
+   ]
+  },
+  {
+   "id": "w:Peacock mantis shrimp",
+   "name": "Peacock mantis shrimp",
+   "title": "Peacock mantis shrimp",
+   "tier": "buried",
+   "accept": [
+    "peacock mantis shrimp"
+   ]
+  },
+  {
+   "id": "w:Tardigrade",
+   "name": "Tardigrade",
+   "title": "Tardigrade",
+   "tier": "buried",
+   "accept": [
+    "moss piglet",
+    "tardigrade",
+    "tardigrades",
+    "water bear"
+   ]
+  },
+  {
+   "id": "w:Sea sponge",
+   "name": "Sea sponge",
+   "title": "Sea sponge",
+   "tier": "buried",
+   "accept": [
+    "sea sponge",
+    "sponge",
+    "sponges"
+   ]
+  },
+  {
+   "id": "w:Giant clam",
+   "name": "Giant clam",
+   "title": "Giant clam",
+   "tier": "buried",
+   "accept": [
+    "giant clam",
+    "giant clams"
+   ]
+  },
+  {
+   "id": "w:Geoduck",
+   "name": "Geoduck",
+   "title": "Geoduck",
+   "tier": "buried",
+   "accept": [
+    "geoduck"
+   ]
+  },
+  {
+   "id": "w:Paper nautilus",
+   "name": "Paper nautilus",
+   "title": "Paper nautilus",
+   "tier": "buried",
+   "accept": [
+    "paper nautilus"
+   ]
+  },
+  {
+   "id": "w:Argonaut",
+   "name": "Argonaut",
+   "title": "Argonaut",
+   "tier": "buried",
+   "accept": [
+    "argonaut"
+   ]
+  },
+  {
+   "id": "w:Glass squid",
+   "name": "Glass squid",
+   "title": "Glass squid",
+   "tier": "buried",
+   "accept": [
+    "glass squid"
+   ]
+  },
+  {
+   "id": "w:Firefly squid",
+   "name": "Firefly squid",
+   "title": "Firefly squid",
+   "tier": "buried",
+   "accept": [
+    "firefly squid"
+   ]
+  },
+  {
+   "id": "w:Humboldt squid",
+   "name": "Humboldt squid",
+   "title": "Humboldt squid",
+   "tier": "buried",
+   "accept": [
+    "humboldt squid"
+   ]
+  },
+  {
+   "id": "w:Cock-eyed squid",
+   "name": "Cock-eyed squid",
+   "title": "Cock-eyed squid",
+   "tier": "buried",
+   "accept": [
+    "cock eyed squid"
+   ]
+  },
+  {
+   "id": "w:Bigfin squid",
+   "name": "Bigfin squid",
+   "title": "Bigfin squid",
+   "tier": "buried",
+   "accept": [
+    "bigfin squid"
+   ]
+  },
+  {
+   "id": "w:Barreleye",
+   "name": "Barreleye",
+   "title": "Barreleye",
+   "tier": "buried",
+   "accept": [
+    "barreleye"
+   ]
+  },
+  {
+   "id": "w:Gulper eel",
+   "name": "Gulper eel",
+   "title": "Gulper eel",
+   "tier": "buried",
+   "accept": [
+    "gulper eel"
+   ]
+  },
+  {
+   "id": "w:Fangtooth",
+   "name": "Fangtooth",
+   "title": "Fangtooth",
+   "tier": "buried",
+   "accept": [
+    "fangtooth"
+   ]
+  },
+  {
+   "id": "w:Viperfish",
+   "name": "Viperfish",
+   "title": "Viperfish",
+   "tier": "buried",
+   "accept": [
+    "viperfish"
+   ]
+  },
+  {
+   "id": "w:Hatchetfish",
+   "name": "Hatchetfish",
+   "title": "Hatchetfish",
+   "tier": "buried",
+   "accept": [
+    "hatchetfish"
+   ]
+  },
+  {
+   "id": "w:Dragonfish",
+   "name": "Dragonfish",
+   "title": "Dragonfish",
+   "tier": "buried",
+   "accept": [
+    "dragonfish"
+   ]
+  },
+  {
+   "id": "w:Lanternfish",
+   "name": "Lanternfish",
+   "title": "Lanternfish",
+   "tier": "buried",
+   "accept": [
+    "lanternfish"
+   ]
+  },
+  {
+   "id": "w:Black swallower",
+   "name": "Black swallower",
+   "title": "Black swallower",
+   "tier": "buried",
+   "accept": [
+    "black swallower"
+   ]
+  },
+  {
+   "id": "w:Football fish",
+   "name": "Football fish",
+   "title": "Football fish",
+   "tier": "buried",
+   "accept": [
+    "football fish"
+   ]
+  },
+  {
+   "id": "w:Blobfish",
+   "name": "Blobfish",
+   "title": "Blobfish",
+   "tier": "buried",
+   "accept": [
+    "blob fish",
+    "blobfish"
+   ]
+  },
+  {
+   "id": "w:Coelacanth",
+   "name": "Coelacanth",
+   "title": "Coelacanth",
+   "tier": "buried",
+   "accept": [
+    "coelacanth"
+   ]
+  },
+  {
+   "id": "w:Noctiluca",
+   "name": "Noctiluca",
+   "title": "Noctiluca",
+   "tier": "gem",
+   "accept": [
+    "noctiluca"
+   ]
+  },
+  {
+   "id": "w:Sea gooseberry",
+   "name": "Sea gooseberry",
+   "title": "Sea gooseberry",
+   "tier": "gem",
+   "accept": [
+    "sea gooseberry"
+   ]
+  },
+  {
+   "id": "w:Pyrosome",
+   "name": "Pyrosome",
+   "title": "Pyrosome",
+   "tier": "gem",
+   "accept": [
+    "pyrosome"
+   ]
+  },
+  {
+   "id": "w:Blue dragon",
+   "name": "Blue dragon",
+   "title": "Blue dragon",
+   "tier": "gem",
+   "accept": [
+    "blue dragon",
+    "blue sea dragon",
+    "glaucus atlanticus",
+    "sea swallow"
+   ]
+  },
+  {
+   "id": "w:Spanish dancer",
+   "name": "Spanish dancer",
+   "title": "Spanish dancer",
+   "tier": "gem",
+   "accept": [
+    "spanish dancer",
+    "spanish dancer nudibranch"
+   ]
+  },
+  {
+   "id": "w:Sea hare",
+   "name": "Sea hare",
+   "title": "Sea hare",
+   "tier": "gem",
+   "accept": [
+    "sea hare",
+    "sea hares"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1860 @@
+{
+ "id": "tv-show",
+ "prompt": "Name a TV show",
+ "answers": [
+  {
+   "id": "w:Friends",
+   "name": "Friends",
+   "title": "Friends",
+   "tier": "common",
+   "accept": [
+    "friends"
+   ]
+  },
+  {
+   "id": "w:The Simpsons",
+   "name": "The Simpsons",
+   "title": "The Simpsons",
+   "tier": "common",
+   "accept": [
+    "simpsons"
+   ]
+  },
+  {
+   "id": "w:Game of Thrones",
+   "name": "Game of Thrones",
+   "title": "Game of Thrones",
+   "tier": "common",
+   "accept": [
+    "game of thrones",
+    "got"
+   ]
+  },
+  {
+   "id": "w:Breaking Bad",
+   "name": "Breaking Bad",
+   "title": "Breaking Bad",
+   "tier": "common",
+   "accept": [
+    "breaking bad",
+    "breakingbad"
+   ]
+  },
+  {
+   "id": "w:Stranger Things",
+   "name": "Stranger Things",
+   "title": "Stranger Things",
+   "tier": "common",
+   "accept": [
+    "stranger things",
+    "strangerthings"
+   ]
+  },
+  {
+   "id": "w:The Office (American TV series)",
+   "name": "The Office",
+   "title": "The Office (American TV series)",
+   "tier": "common",
+   "accept": [
+    "office",
+    "office us",
+    "office usa"
+   ]
+  },
+  {
+   "id": "w:Squid Game",
+   "name": "Squid Game",
+   "title": "Squid Game",
+   "tier": "common",
+   "accept": [
+    "squid game"
+   ]
+  },
+  {
+   "id": "w:Money Heist",
+   "name": "Money Heist",
+   "title": "Money Heist",
+   "tier": "common",
+   "accept": [
+    "casa de papel",
+    "la casa de papel",
+    "money heist"
+   ]
+  },
+  {
+   "id": "w:The Big Bang Theory",
+   "name": "The Big Bang Theory",
+   "title": "The Big Bang Theory",
+   "tier": "common",
+   "accept": [
+    "big bang theory"
+   ]
+  },
+  {
+   "id": "w:Sherlock (TV series)",
+   "name": "Sherlock",
+   "title": "Sherlock (TV series)",
+   "tier": "common",
+   "accept": [
+    "sherlock"
+   ]
+  },
+  {
+   "id": "w:Doctor Who",
+   "name": "Doctor Who",
+   "title": "Doctor Who",
+   "tier": "common",
+   "accept": [
+    "doctor who"
+   ]
+  },
+  {
+   "id": "w:The Crown (TV series)",
+   "name": "The Crown",
+   "title": "The Crown (TV series)",
+   "tier": "common",
+   "accept": [
+    "crown"
+   ]
+  },
+  {
+   "id": "w:Peaky Blinders (TV series)",
+   "name": "Peaky Blinders",
+   "title": "Peaky Blinders (TV series)",
+   "tier": "common",
+   "accept": [
+    "peaky blinders"
+   ]
+  },
+  {
+   "id": "w:SpongeBob SquarePants",
+   "name": "SpongeBob SquarePants",
+   "title": "SpongeBob SquarePants",
+   "tier": "common",
+   "accept": [
+    "spongebob squarepants"
+   ]
+  },
+  {
+   "id": "w:Family Guy",
+   "name": "Family Guy",
+   "title": "Family Guy",
+   "tier": "common",
+   "accept": [
+    "family guy"
+   ]
+  },
+  {
+   "id": "w:South Park",
+   "name": "South Park",
+   "title": "South Park",
+   "tier": "common",
+   "accept": [
+    "south park"
+   ]
+  },
+  {
+   "id": "w:Seinfeld",
+   "name": "Seinfeld",
+   "title": "Seinfeld",
+   "tier": "common",
+   "accept": [
+    "seinfeld"
+   ]
+  },
+  {
+   "id": "w:The Walking Dead",
+   "name": "The Walking Dead",
+   "title": "The Walking Dead",
+   "tier": "common",
+   "accept": [
+    "walking dead"
+   ]
+  },
+  {
+   "id": "w:Prison Break",
+   "name": "Prison Break",
+   "title": "Prison Break",
+   "tier": "known",
+   "accept": [
+    "prison break"
+   ]
+  },
+  {
+   "id": "w:Lost (TV series)",
+   "name": "Lost",
+   "title": "Lost (TV series)",
+   "tier": "known",
+   "accept": [
+    "lost"
+   ]
+  },
+  {
+   "id": "w:House (TV series)",
+   "name": "House",
+   "title": "House (TV series)",
+   "tier": "known",
+   "accept": [
+    "house",
+    "house md"
+   ]
+  },
+  {
+   "id": "w:Grey's Anatomy",
+   "name": "Grey's Anatomy",
+   "title": "Grey's Anatomy",
+   "tier": "known",
+   "accept": [
+    "greys anatomy"
+   ]
+  },
+  {
+   "id": "w:Modern Family",
+   "name": "Modern Family",
+   "title": "Modern Family",
+   "tier": "known",
+   "accept": [
+    "modern family"
+   ]
+  },
+  {
+   "id": "w:How I Met Your Mother",
+   "name": "How I Met Your Mother",
+   "title": "How I Met Your Mother",
+   "tier": "known",
+   "accept": [
+    "how i met your mother"
+   ]
+  },
+  {
+   "id": "w:Brooklyn Nine-Nine",
+   "name": "Brooklyn Nine-Nine",
+   "title": "Brooklyn Nine-Nine",
+   "tier": "known",
+   "accept": [
+    "brooklyn nine nine"
+   ]
+  },
+  {
+   "id": "w:Parks and Recreation",
+   "name": "Parks and Recreation",
+   "title": "Parks and Recreation",
+   "tier": "known",
+   "accept": [
+    "parks and recreation"
+   ]
+  },
+  {
+   "id": "w:Arrested Development",
+   "name": "Arrested Development",
+   "title": "Arrested Development",
+   "tier": "known",
+   "accept": [
+    "arrested development"
+   ]
+  },
+  {
+   "id": "w:The Sopranos",
+   "name": "The Sopranos",
+   "title": "The Sopranos",
+   "tier": "known",
+   "accept": [
+    "sopranos"
+   ]
+  },
+  {
+   "id": "w:The Wire",
+   "name": "The Wire",
+   "title": "The Wire",
+   "tier": "known",
+   "accept": [
+    "wire"
+   ]
+  },
+  {
+   "id": "w:Mad Men",
+   "name": "Mad Men",
+   "title": "Mad Men",
+   "tier": "known",
+   "accept": [
+    "mad men"
+   ]
+  },
+  {
+   "id": "w:Better Call Saul",
+   "name": "Better Call Saul",
+   "title": "Better Call Saul",
+   "tier": "known",
+   "accept": [
+    "better call saul"
+   ]
+  },
+  {
+   "id": "w:The Mandalorian",
+   "name": "The Mandalorian",
+   "title": "The Mandalorian",
+   "tier": "known",
+   "accept": [
+    "mandalorian"
+   ]
+  },
+  {
+   "id": "w:Westworld (TV series)",
+   "name": "Westworld",
+   "title": "Westworld (TV series)",
+   "tier": "known",
+   "accept": [
+    "westworld"
+   ]
+  },
+  {
+   "id": "w:The Boys (TV series)",
+   "name": "The Boys",
+   "title": "The Boys (TV series)",
+   "tier": "known",
+   "accept": [
+    "boys"
+   ]
+  },
+  {
+   "id": "w:Wednesday (TV series)",
+   "name": "Wednesday",
+   "title": "Wednesday (TV series)",
+   "tier": "known",
+   "accept": [
+    "wednesday"
+   ]
+  },
+  {
+   "id": "w:The Witcher (TV series)",
+   "name": "The Witcher",
+   "title": "The Witcher (TV series)",
+   "tier": "known",
+   "accept": [
+    "witcher"
+   ]
+  },
+  {
+   "id": "w:Bridgerton",
+   "name": "Bridgerton",
+   "title": "Bridgerton",
+   "tier": "known",
+   "accept": [
+    "bridgerton"
+   ]
+  },
+  {
+   "id": "w:Narcos",
+   "name": "Narcos",
+   "title": "Narcos",
+   "tier": "known",
+   "accept": [
+    "narcos"
+   ]
+  },
+  {
+   "id": "w:Ozark",
+   "name": "Ozark",
+   "title": "Ozark",
+   "tier": "known",
+   "accept": [
+    "ozark"
+   ]
+  },
+  {
+   "id": "w:Black Mirror",
+   "name": "Black Mirror",
+   "title": "Black Mirror",
+   "tier": "known",
+   "accept": [
+    "black mirror"
+   ]
+  },
+  {
+   "id": "w:Dark (TV series)",
+   "name": "Dark",
+   "title": "Dark (TV series)",
+   "tier": "known",
+   "accept": [
+    "dark"
+   ]
+  },
+  {
+   "id": "w:Vikings (TV series)",
+   "name": "Vikings",
+   "title": "Vikings (TV series)",
+   "tier": "known",
+   "accept": [
+    "vikings"
+   ]
+  },
+  {
+   "id": "w:Downton Abbey",
+   "name": "Downton Abbey",
+   "title": "Downton Abbey",
+   "tier": "known",
+   "accept": [
+    "downton abbey"
+   ]
+  },
+  {
+   "id": "w:Line of Duty",
+   "name": "Line of Duty",
+   "title": "Line of Duty",
+   "tier": "known",
+   "accept": [
+    "line of duty"
+   ]
+  },
+  {
+   "id": "w:Top Gear",
+   "name": "Top Gear",
+   "title": "Top Gear",
+   "tier": "known",
+   "accept": [
+    "top gear"
+   ]
+  },
+  {
+   "id": "w:Planet Earth (2006 TV series)",
+   "name": "Planet Earth",
+   "title": "Planet Earth (2006 TV series)",
+   "tier": "known",
+   "accept": [
+    "planet earth"
+   ]
+  },
+  {
+   "id": "w:Blue Planet",
+   "name": "Blue Planet",
+   "title": "Blue Planet",
+   "tier": "known",
+   "accept": [
+    "blue planet"
+   ]
+  },
+  {
+   "id": "w:Cosmos (1980 TV series)",
+   "name": "Cosmos",
+   "title": "Cosmos (1980 TV series)",
+   "tier": "known",
+   "accept": [
+    "cosmos"
+   ]
+  },
+  {
+   "id": "w:Dexter (TV series)",
+   "name": "Dexter",
+   "title": "Dexter (TV series)",
+   "tier": "known",
+   "accept": [
+    "dexter"
+   ]
+  },
+  {
+   "id": "w:Supernatural (American TV series)",
+   "name": "Supernatural",
+   "title": "Supernatural (American TV series)",
+   "tier": "known",
+   "accept": [
+    "supernatural"
+   ]
+  },
+  {
+   "id": "w:The Vampire Diaries",
+   "name": "The Vampire Diaries",
+   "title": "The Vampire Diaries",
+   "tier": "known",
+   "accept": [
+    "vampire diaries"
+   ]
+  },
+  {
+   "id": "w:Gossip Girl",
+   "name": "Gossip Girl",
+   "title": "Gossip Girl",
+   "tier": "known",
+   "accept": [
+    "gossip girl"
+   ]
+  },
+  {
+   "id": "w:Riverdale",
+   "name": "Riverdale",
+   "title": "Riverdale",
+   "tier": "known",
+   "accept": [
+    "riverdale"
+   ]
+  },
+  {
+   "id": "w:Gilmore Girls",
+   "name": "Gilmore Girls",
+   "title": "Gilmore Girls",
+   "tier": "known",
+   "accept": [
+    "gilmore girls"
+   ]
+  },
+  {
+   "id": "w:Buffy the Vampire Slayer",
+   "name": "Buffy the Vampire Slayer",
+   "title": "Buffy the Vampire Slayer",
+   "tier": "known",
+   "accept": [
+    "buffy the vampire slayer"
+   ]
+  },
+  {
+   "id": "w:The X-Files",
+   "name": "The X-Files",
+   "title": "The X-Files",
+   "tier": "known",
+   "accept": [
+    "x files"
+   ]
+  },
+  {
+   "id": "w:24 (TV series)",
+   "name": "24",
+   "title": "24 (TV series)",
+   "tier": "known",
+   "accept": [
+    "24"
+   ]
+  },
+  {
+   "id": "w:Homeland (TV series)",
+   "name": "Homeland",
+   "title": "Homeland (TV series)",
+   "tier": "known",
+   "accept": [
+    "homeland"
+   ]
+  },
+  {
+   "id": "w:Scrubs (TV series)",
+   "name": "Scrubs",
+   "title": "Scrubs (TV series)",
+   "tier": "known",
+   "accept": [
+    "scrubs"
+   ]
+  },
+  {
+   "id": "w:Two and a Half Men",
+   "name": "Two and a Half Men",
+   "title": "Two and a Half Men",
+   "tier": "known",
+   "accept": [
+    "two and a half men"
+   ]
+  },
+  {
+   "id": "w:Rick and Morty",
+   "name": "Rick and Morty",
+   "title": "Rick and Morty",
+   "tier": "known",
+   "accept": [
+    "rick and morty"
+   ]
+  },
+  {
+   "id": "w:Futurama",
+   "name": "Futurama",
+   "title": "Futurama",
+   "tier": "known",
+   "accept": [
+    "futurama"
+   ]
+  },
+  {
+   "id": "w:Avatar: The Last Airbender",
+   "name": "Avatar: The Last Airbender",
+   "title": "Avatar: The Last Airbender",
+   "tier": "known",
+   "accept": [
+    "avatar the last airbender"
+   ]
+  },
+  {
+   "id": "w:Naruto",
+   "name": "Naruto",
+   "title": "Naruto",
+   "tier": "known",
+   "accept": [
+    "naruto"
+   ]
+  },
+  {
+   "id": "w:Dragon Ball Z",
+   "name": "Dragon Ball Z",
+   "title": "Dragon Ball Z",
+   "tier": "known",
+   "accept": [
+    "dragon ball z"
+   ]
+  },
+  {
+   "id": "w:One Piece",
+   "name": "One Piece",
+   "title": "One Piece",
+   "tier": "known",
+   "accept": [
+    "one piece"
+   ]
+  },
+  {
+   "id": "w:Attack on Titan",
+   "name": "Attack on Titan",
+   "title": "Attack on Titan",
+   "tier": "known",
+   "accept": [
+    "attack on titan"
+   ]
+  },
+  {
+   "id": "w:Death Note",
+   "name": "Death Note",
+   "title": "Death Note",
+   "tier": "known",
+   "accept": [
+    "death note"
+   ]
+  },
+  {
+   "id": "w:Dallas (1978 TV series)",
+   "name": "Dallas",
+   "title": "Dallas (1978 TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "dallas"
+   ]
+  },
+  {
+   "id": "w:Dynasty (1981 TV series)",
+   "name": "Dynasty",
+   "title": "Dynasty (1981 TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "dynasty"
+   ]
+  },
+  {
+   "id": "w:Cheers",
+   "name": "Cheers",
+   "title": "Cheers",
+   "tier": "uncommon",
+   "accept": [
+    "cheers"
+   ]
+  },
+  {
+   "id": "w:Frasier",
+   "name": "Frasier",
+   "title": "Frasier",
+   "tier": "uncommon",
+   "accept": [
+    "frasier"
+   ]
+  },
+  {
+   "id": "w:M*A*S*H (TV series)",
+   "name": "M*A*S*H",
+   "title": "M*A*S*H (TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "m a s h",
+    "mash"
+   ]
+  },
+  {
+   "id": "w:Happy Days",
+   "name": "Happy Days",
+   "title": "Happy Days",
+   "tier": "uncommon",
+   "accept": [
+    "happy days"
+   ]
+  },
+  {
+   "id": "w:I Love Lucy",
+   "name": "I Love Lucy",
+   "title": "I Love Lucy",
+   "tier": "uncommon",
+   "accept": [
+    "i love lucy"
+   ]
+  },
+  {
+   "id": "w:The Twilight Zone (1959 TV series)",
+   "name": "The Twilight Zone",
+   "title": "The Twilight Zone (1959 TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "twilight zone"
+   ]
+  },
+  {
+   "id": "w:Star Trek: The Original Series",
+   "name": "Star Trek: The Original Series",
+   "title": "Star Trek: The Original Series",
+   "tier": "uncommon",
+   "accept": [
+    "star trek",
+    "star trek the original series",
+    "star trek tos"
+   ]
+  },
+  {
+   "id": "w:Star Trek: The Next Generation",
+   "name": "Star Trek: The Next Generation",
+   "title": "Star Trek: The Next Generation",
+   "tier": "uncommon",
+   "accept": [
+    "next generation",
+    "star trek the next generation",
+    "star trek tng",
+    "tng"
+   ]
+  },
+  {
+   "id": "w:Battlestar Galactica (2004 TV series)",
+   "name": "Battlestar Galactica",
+   "title": "Battlestar Galactica (2004 TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "battlestar galactica"
+   ]
+  },
+  {
+   "id": "w:The Fresh Prince of Bel-Air",
+   "name": "The Fresh Prince of Bel-Air",
+   "title": "The Fresh Prince of Bel-Air",
+   "tier": "uncommon",
+   "accept": [
+    "fresh prince of bel air"
+   ]
+  },
+  {
+   "id": "w:Saved by the Bell",
+   "name": "Saved by the Bell",
+   "title": "Saved by the Bell",
+   "tier": "uncommon",
+   "accept": [
+    "saved by the bell"
+   ]
+  },
+  {
+   "id": "w:Full House",
+   "name": "Full House",
+   "title": "Full House",
+   "tier": "uncommon",
+   "accept": [
+    "full house"
+   ]
+  },
+  {
+   "id": "w:Home Improvement",
+   "name": "Home Improvement",
+   "title": "Home Improvement",
+   "tier": "uncommon",
+   "accept": [
+    "home improvement"
+   ]
+  },
+  {
+   "id": "w:The Cosby Show",
+   "name": "The Cosby Show",
+   "title": "The Cosby Show",
+   "tier": "uncommon",
+   "accept": [
+    "cosby show"
+   ]
+  },
+  {
+   "id": "w:Roseanne",
+   "name": "Roseanne",
+   "title": "Roseanne",
+   "tier": "uncommon",
+   "accept": [
+    "roseanne"
+   ]
+  },
+  {
+   "id": "w:Married... with Children",
+   "name": "Married... with Children",
+   "title": "Married... with Children",
+   "tier": "uncommon",
+   "accept": [
+    "married with children"
+   ]
+  },
+  {
+   "id": "w:Beverly Hills, 90210",
+   "name": "Beverly Hills, 90210",
+   "title": "Beverly Hills, 90210",
+   "tier": "uncommon",
+   "accept": [
+    "90210",
+    "beverly hills 90210"
+   ]
+  },
+  {
+   "id": "w:Baywatch",
+   "name": "Baywatch",
+   "title": "Baywatch",
+   "tier": "uncommon",
+   "accept": [
+    "baywatch"
+   ]
+  },
+  {
+   "id": "w:Knight Rider",
+   "name": "Knight Rider",
+   "title": "Knight Rider",
+   "tier": "uncommon",
+   "accept": [
+    "knight rider"
+   ]
+  },
+  {
+   "id": "w:The A-Team",
+   "name": "The A-Team",
+   "title": "The A-Team",
+   "tier": "uncommon",
+   "accept": [
+    "a team"
+   ]
+  },
+  {
+   "id": "w:Miami Vice",
+   "name": "Miami Vice",
+   "title": "Miami Vice",
+   "tier": "uncommon",
+   "accept": [
+    "miami vice"
+   ]
+  },
+  {
+   "id": "w:MacGyver",
+   "name": "MacGyver",
+   "title": "MacGyver",
+   "tier": "uncommon",
+   "accept": [
+    "macgyver"
+   ]
+  },
+  {
+   "id": "w:Magnum, P.I.",
+   "name": "Magnum, P.I.",
+   "title": "Magnum, P.I.",
+   "tier": "uncommon",
+   "accept": [
+    "magnum pi"
+   ]
+  },
+  {
+   "id": "w:The Muppet Show",
+   "name": "The Muppet Show",
+   "title": "The Muppet Show",
+   "tier": "uncommon",
+   "accept": [
+    "muppet show"
+   ]
+  },
+  {
+   "id": "w:Sesame Street",
+   "name": "Sesame Street",
+   "title": "Sesame Street",
+   "tier": "uncommon",
+   "accept": [
+    "sesame street"
+   ]
+  },
+  {
+   "id": "w:Mister Rogers' Neighborhood",
+   "name": "Mister Rogers' Neighborhood",
+   "title": "Mister Rogers' Neighborhood",
+   "tier": "uncommon",
+   "accept": [
+    "mister rogers neighborhood",
+    "mr rogers",
+    "mr rogers neighborhood"
+   ]
+  },
+  {
+   "id": "w:Fawlty Towers",
+   "name": "Fawlty Towers",
+   "title": "Fawlty Towers",
+   "tier": "uncommon",
+   "accept": [
+    "fawlty towers"
+   ]
+  },
+  {
+   "id": "w:Only Fools and Horses",
+   "name": "Only Fools and Horses",
+   "title": "Only Fools and Horses",
+   "tier": "uncommon",
+   "accept": [
+    "only fools and horses"
+   ]
+  },
+  {
+   "id": "w:Blackadder",
+   "name": "Blackadder",
+   "title": "Blackadder",
+   "tier": "uncommon",
+   "accept": [
+    "blackadder"
+   ]
+  },
+  {
+   "id": "w:Yes Minister",
+   "name": "Yes Minister",
+   "title": "Yes Minister",
+   "tier": "uncommon",
+   "accept": [
+    "yes minister"
+   ]
+  },
+  {
+   "id": "w:Monty Python's Flying Circus",
+   "name": "Monty Python's Flying Circus",
+   "title": "Monty Python's Flying Circus",
+   "tier": "uncommon",
+   "accept": [
+    "monty pythons flying circus"
+   ]
+  },
+  {
+   "id": "w:Dad's Army",
+   "name": "Dad's Army",
+   "title": "Dad's Army",
+   "tier": "uncommon",
+   "accept": [
+    "dads army"
+   ]
+  },
+  {
+   "id": "w:Porridge (TV series)",
+   "name": "Porridge",
+   "title": "Porridge (TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "porridge"
+   ]
+  },
+  {
+   "id": "w:The Vicar of Dibley",
+   "name": "The Vicar of Dibley",
+   "title": "The Vicar of Dibley",
+   "tier": "uncommon",
+   "accept": [
+    "vicar of dibley"
+   ]
+  },
+  {
+   "id": "w:Absolutely Fabulous",
+   "name": "Absolutely Fabulous",
+   "title": "Absolutely Fabulous",
+   "tier": "uncommon",
+   "accept": [
+    "absolutely fabulous"
+   ]
+  },
+  {
+   "id": "w:The IT Crowd",
+   "name": "The IT Crowd",
+   "title": "The IT Crowd",
+   "tier": "uncommon",
+   "accept": [
+    "it crowd"
+   ]
+  },
+  {
+   "id": "w:Peep Show",
+   "name": "Peep Show",
+   "title": "Peep Show",
+   "tier": "uncommon",
+   "accept": [
+    "peep show"
+   ]
+  },
+  {
+   "id": "w:The Inbetweeners",
+   "name": "The Inbetweeners",
+   "title": "The Inbetweeners",
+   "tier": "uncommon",
+   "accept": [
+    "inbetweeners"
+   ]
+  },
+  {
+   "id": "w:Gavin & Stacey",
+   "name": "Gavin & Stacey",
+   "title": "Gavin & Stacey",
+   "tier": "uncommon",
+   "accept": [
+    "gavin and stacey"
+   ]
+  },
+  {
+   "id": "w:Derry Girls",
+   "name": "Derry Girls",
+   "title": "Derry Girls",
+   "tier": "uncommon",
+   "accept": [
+    "derry girls"
+   ]
+  },
+  {
+   "id": "w:Fleabag",
+   "name": "Fleabag",
+   "title": "Fleabag",
+   "tier": "uncommon",
+   "accept": [
+    "fleabag"
+   ]
+  },
+  {
+   "id": "w:Ted Lasso",
+   "name": "Ted Lasso",
+   "title": "Ted Lasso",
+   "tier": "uncommon",
+   "accept": [
+    "ted lasso"
+   ]
+  },
+  {
+   "id": "w:Succession (TV series)",
+   "name": "Succession",
+   "title": "Succession (TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "succession"
+   ]
+  },
+  {
+   "id": "w:Severance (TV series)",
+   "name": "Severance",
+   "title": "Severance (TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "severance"
+   ]
+  },
+  {
+   "id": "w:The Bear (TV series)",
+   "name": "The Bear",
+   "title": "The Bear (TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "bear"
+   ]
+  },
+  {
+   "id": "w:Yellowstone (American TV series)",
+   "name": "Yellowstone",
+   "title": "Yellowstone (American TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "yellowstone"
+   ]
+  },
+  {
+   "id": "w:Euphoria (American TV series)",
+   "name": "Euphoria",
+   "title": "Euphoria (American TV series)",
+   "tier": "uncommon",
+   "accept": [
+    "euphoria"
+   ]
+  },
+  {
+   "id": "w:White Lotus",
+   "name": "White Lotus",
+   "title": "White Lotus",
+   "tier": "uncommon",
+   "accept": [
+    "white lotus"
+   ]
+  },
+  {
+   "id": "w:Mare of Easttown",
+   "name": "Mare of Easttown",
+   "title": "Mare of Easttown",
+   "tier": "uncommon",
+   "accept": [
+    "mare of easttown"
+   ]
+  },
+  {
+   "id": "w:Chernobyl (miniseries)",
+   "name": "Chernobyl",
+   "title": "Chernobyl (miniseries)",
+   "tier": "uncommon",
+   "accept": [
+    "chernobyl"
+   ]
+  },
+  {
+   "id": "w:Band of Brothers (miniseries)",
+   "name": "Band of Brothers",
+   "title": "Band of Brothers (miniseries)",
+   "tier": "uncommon",
+   "accept": [
+    "band of brothers"
+   ]
+  },
+  {
+   "id": "w:The Pacific (miniseries)",
+   "name": "The Pacific",
+   "title": "The Pacific (miniseries)",
+   "tier": "uncommon",
+   "accept": [
+    "pacific"
+   ]
+  },
+  {
+   "id": "w:Ertugrul",
+   "name": "Ertugrul",
+   "title": "Ertugrul",
+   "tier": "rare",
+   "accept": [
+    "ertugrul"
+   ]
+  },
+  {
+   "id": "w:Dirilis: Ertugrul",
+   "name": "Dirilis: Ertugrul",
+   "title": "Dirilis: Ertugrul",
+   "tier": "rare",
+   "accept": [
+    "dirilis ertugrul"
+   ]
+  },
+  {
+   "id": "w:Kurulus: Osman",
+   "name": "Kurulus: Osman",
+   "title": "Kurulus: Osman",
+   "tier": "rare",
+   "accept": [
+    "kurulus osman",
+    "osman"
+   ]
+  },
+  {
+   "id": "w:Magnificent Century",
+   "name": "Magnificent Century",
+   "title": "Magnificent Century",
+   "tier": "rare",
+   "accept": [
+    "magnificent century",
+    "muhtesem yuzyil"
+   ]
+  },
+  {
+   "id": "w:Fatmagul",
+   "name": "Fatmagul",
+   "title": "Fatmagul",
+   "tier": "rare",
+   "accept": [
+    "fatmagul"
+   ]
+  },
+  {
+   "id": "w:Sultan Suleyman",
+   "name": "Sultan Suleyman",
+   "title": "Sultan Suleyman",
+   "tier": "rare",
+   "accept": [
+    "suleiman",
+    "sultan suleyman"
+   ]
+  },
+  {
+   "id": "w:Dhoop Kinare",
+   "name": "Dhoop Kinare",
+   "title": "Dhoop Kinare",
+   "tier": "rare",
+   "accept": [
+    "dhoop kinare"
+   ]
+  },
+  {
+   "id": "w:Waris (TV series)",
+   "name": "Waris",
+   "title": "Waris (TV series)",
+   "tier": "rare",
+   "accept": [
+    "waris"
+   ]
+  },
+  {
+   "id": "w:Ankahi",
+   "name": "Ankahi",
+   "title": "Ankahi",
+   "tier": "rare",
+   "accept": [
+    "ankahi"
+   ]
+  },
+  {
+   "id": "w:Tanhaiyan",
+   "name": "Tanhaiyan",
+   "title": "Tanhaiyan",
+   "tier": "rare",
+   "accept": [
+    "tanhaiyan"
+   ]
+  },
+  {
+   "id": "w:Dastaan",
+   "name": "Dastaan",
+   "title": "Dastaan",
+   "tier": "rare",
+   "accept": [
+    "dastaan"
+   ]
+  },
+  {
+   "id": "w:Humsafar (Pakistani TV series)",
+   "name": "Humsafar",
+   "title": "Humsafar (Pakistani TV series)",
+   "tier": "rare",
+   "accept": [
+    "humsafar"
+   ]
+  },
+  {
+   "id": "w:Zindagi Gulzar Hai",
+   "name": "Zindagi Gulzar Hai",
+   "title": "Zindagi Gulzar Hai",
+   "tier": "rare",
+   "accept": [
+    "zindagi gulzar hai"
+   ]
+  },
+  {
+   "id": "w:Mera Naam Yusuf Hai",
+   "name": "Mera Naam Yusuf Hai",
+   "title": "Mera Naam Yusuf Hai",
+   "tier": "rare",
+   "accept": [
+    "mera naam yusuf hai"
+   ]
+  },
+  {
+   "id": "w:Alpha Bravo Charlie",
+   "name": "Alpha Bravo Charlie",
+   "title": "Alpha Bravo Charlie",
+   "tier": "rare",
+   "accept": [
+    "abc",
+    "alpha bravo charlie"
+   ]
+  },
+  {
+   "id": "w:Sunehray Din",
+   "name": "Sunehray Din",
+   "title": "Sunehray Din",
+   "tier": "rare",
+   "accept": [
+    "sunehray din"
+   ]
+  },
+  {
+   "id": "w:Fifty Fifty",
+   "name": "Fifty Fifty",
+   "title": "Fifty Fifty",
+   "tier": "rare",
+   "accept": [
+    "50 50",
+    "fifty fifty"
+   ]
+  },
+  {
+   "id": "w:Ainak Wala Jin",
+   "name": "Ainak Wala Jin",
+   "title": "Ainak Wala Jin",
+   "tier": "rare",
+   "accept": [
+    "ainak wala jin"
+   ]
+  },
+  {
+   "id": "w:Uncle Sargam",
+   "name": "Uncle Sargam",
+   "title": "Uncle Sargam",
+   "tier": "rare",
+   "accept": [
+    "uncle sargam"
+   ]
+  },
+  {
+   "id": "w:Kaun Banega Crorepati",
+   "name": "Kaun Banega Crorepati",
+   "title": "Kaun Banega Crorepati",
+   "tier": "rare",
+   "accept": [
+    "kaun banega crorepati"
+   ]
+  },
+  {
+   "id": "w:Sacred Games (TV series)",
+   "name": "Sacred Games",
+   "title": "Sacred Games (TV series)",
+   "tier": "rare",
+   "accept": [
+    "sacred games"
+   ]
+  },
+  {
+   "id": "w:Mirzapur (TV series)",
+   "name": "Mirzapur",
+   "title": "Mirzapur (TV series)",
+   "tier": "rare",
+   "accept": [
+    "mirzapur"
+   ]
+  },
+  {
+   "id": "w:Scam 1992",
+   "name": "Scam 1992",
+   "title": "Scam 1992",
+   "tier": "rare",
+   "accept": [
+    "scam 1992"
+   ]
+  },
+  {
+   "id": "w:The Family Man",
+   "name": "The Family Man",
+   "title": "The Family Man",
+   "tier": "rare",
+   "accept": [
+    "family man"
+   ]
+  },
+  {
+   "id": "w:Panchayat",
+   "name": "Panchayat",
+   "title": "Panchayat",
+   "tier": "rare",
+   "accept": [
+    "panchayat"
+   ]
+  },
+  {
+   "id": "w:Kota Factory",
+   "name": "Kota Factory",
+   "title": "Kota Factory",
+   "tier": "rare",
+   "accept": [
+    "kota factory"
+   ]
+  },
+  {
+   "id": "w:Asur",
+   "name": "Asur",
+   "title": "Asur",
+   "tier": "rare",
+   "accept": [
+    "asur"
+   ]
+  },
+  {
+   "id": "w:Delhi Crime",
+   "name": "Delhi Crime",
+   "title": "Delhi Crime",
+   "tier": "rare",
+   "accept": [
+    "delhi crime"
+   ]
+  },
+  {
+   "id": "w:Taarak Mehta Ka Ooltah Chashmah",
+   "name": "Taarak Mehta Ka Ooltah Chashmah",
+   "title": "Taarak Mehta Ka Ooltah Chashmah",
+   "tier": "rare",
+   "accept": [
+    "taarak mehta",
+    "taarak mehta ka ooltah chashmah",
+    "taarak mehta ka ulta chashma",
+    "tmkoc"
+   ]
+  },
+  {
+   "id": "w:Kyunki Saas Bhi Kabhi Bahu Thi",
+   "name": "Kyunki Saas Bhi Kabhi Bahu Thi",
+   "title": "Kyunki Saas Bhi Kabhi Bahu Thi",
+   "tier": "rare",
+   "accept": [
+    "kyunki",
+    "kyunki saas bhi kabhi bahu thi"
+   ]
+  },
+  {
+   "id": "w:Kahaani Ghar Ghar Kii",
+   "name": "Kahaani Ghar Ghar Kii",
+   "title": "Kahaani Ghar Ghar Kii",
+   "tier": "rare",
+   "accept": [
+    "kahaani ghar ghar kii"
+   ]
+  },
+  {
+   "id": "w:Ramayan",
+   "name": "Ramayan",
+   "title": "Ramayan",
+   "tier": "rare",
+   "accept": [
+    "ramayan"
+   ]
+  },
+  {
+   "id": "w:Mahabharat",
+   "name": "Mahabharat",
+   "title": "Mahabharat",
+   "tier": "rare",
+   "accept": [
+    "mahabharat"
+   ]
+  },
+  {
+   "id": "w:Malgudi Days",
+   "name": "Malgudi Days",
+   "title": "Malgudi Days",
+   "tier": "rare",
+   "accept": [
+    "malgudi days"
+   ]
+  },
+  {
+   "id": "w:Hum Log",
+   "name": "Hum Log",
+   "title": "Hum Log",
+   "tier": "rare",
+   "accept": [
+    "hum log"
+   ]
+  },
+  {
+   "id": "w:Buniyaad",
+   "name": "Buniyaad",
+   "title": "Buniyaad",
+   "tier": "rare",
+   "accept": [
+    "buniyaad"
+   ]
+  },
+  {
+   "id": "w:Byomkesh Bakshi",
+   "name": "Byomkesh Bakshi",
+   "title": "Byomkesh Bakshi",
+   "tier": "rare",
+   "accept": [
+    "byomkesh bakshi"
+   ]
+  },
+  {
+   "id": "w:Tamas",
+   "name": "Tamas",
+   "title": "Tamas",
+   "tier": "rare",
+   "accept": [
+    "tamas"
+   ]
+  },
+  {
+   "id": "w:Dekh Bhai Dekh",
+   "name": "Dekh Bhai Dekh",
+   "title": "Dekh Bhai Dekh",
+   "tier": "rare",
+   "accept": [
+    "dekh bhai dekh"
+   ]
+  },
+  {
+   "id": "w:Twin Peaks",
+   "name": "Twin Peaks",
+   "title": "Twin Peaks",
+   "tier": "buried",
+   "accept": [
+    "twin peaks"
+   ]
+  },
+  {
+   "id": "w:Hannibal (TV series)",
+   "name": "Hannibal",
+   "title": "Hannibal (TV series)",
+   "tier": "buried",
+   "accept": [
+    "hannibal"
+   ]
+  },
+  {
+   "id": "w:Mindhunter (TV series)",
+   "name": "Mindhunter",
+   "title": "Mindhunter (TV series)",
+   "tier": "buried",
+   "accept": [
+    "mindhunter"
+   ]
+  },
+  {
+   "id": "w:Fargo (TV series)",
+   "name": "Fargo",
+   "title": "Fargo (TV series)",
+   "tier": "buried",
+   "accept": [
+    "fargo"
+   ]
+  },
+  {
+   "id": "w:True Detective",
+   "name": "True Detective",
+   "title": "True Detective",
+   "tier": "buried",
+   "accept": [
+    "true detective"
+   ]
+  },
+  {
+   "id": "w:Mr. Robot",
+   "name": "Mr. Robot",
+   "title": "Mr. Robot",
+   "tier": "buried",
+   "accept": [
+    "mr robot"
+   ]
+  },
+  {
+   "id": "w:Halt and Catch Fire",
+   "name": "Halt and Catch Fire",
+   "title": "Halt and Catch Fire",
+   "tier": "buried",
+   "accept": [
+    "halt and catch fire"
+   ]
+  },
+  {
+   "id": "w:Deadwood (TV series)",
+   "name": "Deadwood",
+   "title": "Deadwood (TV series)",
+   "tier": "buried",
+   "accept": [
+    "deadwood"
+   ]
+  },
+  {
+   "id": "w:Boardwalk Empire",
+   "name": "Boardwalk Empire",
+   "title": "Boardwalk Empire",
+   "tier": "buried",
+   "accept": [
+    "boardwalk empire"
+   ]
+  },
+  {
+   "id": "w:Oz (TV series)",
+   "name": "Oz",
+   "title": "Oz (TV series)",
+   "tier": "buried",
+   "accept": [
+    "oz"
+   ]
+  },
+  {
+   "id": "w:Six Feet Under",
+   "name": "Six Feet Under",
+   "title": "Six Feet Under",
+   "tier": "buried",
+   "accept": [
+    "six feet under"
+   ]
+  },
+  {
+   "id": "w:The Leftovers (TV series)",
+   "name": "The Leftovers",
+   "title": "The Leftovers (TV series)",
+   "tier": "buried",
+   "accept": [
+    "leftovers"
+   ]
+  },
+  {
+   "id": "w:Treme",
+   "name": "Treme",
+   "title": "Treme",
+   "tier": "buried",
+   "accept": [
+    "treme"
+   ]
+  },
+  {
+   "id": "w:Rectify",
+   "name": "Rectify",
+   "title": "Rectify",
+   "tier": "buried",
+   "accept": [
+    "rectify"
+   ]
+  },
+  {
+   "id": "w:Carnivàle",
+   "name": "Carnivàle",
+   "title": "Carnivàle",
+   "tier": "buried",
+   "accept": [
+    "carnivale"
+   ]
+  },
+  {
+   "id": "w:Firefly (TV series)",
+   "name": "Firefly",
+   "title": "Firefly (TV series)",
+   "tier": "buried",
+   "accept": [
+    "firefly"
+   ]
+  },
+  {
+   "id": "w:Farscape",
+   "name": "Farscape",
+   "title": "Farscape",
+   "tier": "buried",
+   "accept": [
+    "farscape"
+   ]
+  },
+  {
+   "id": "w:Babylon 5",
+   "name": "Babylon 5",
+   "title": "Babylon 5",
+   "tier": "buried",
+   "accept": [
+    "babylon 5"
+   ]
+  },
+  {
+   "id": "w:Stargate SG-1",
+   "name": "Stargate SG-1",
+   "title": "Stargate SG-1",
+   "tier": "buried",
+   "accept": [
+    "stargate sg 1"
+   ]
+  },
+  {
+   "id": "w:The Expanse (TV series)",
+   "name": "The Expanse",
+   "title": "The Expanse (TV series)",
+   "tier": "buried",
+   "accept": [
+    "expanse"
+   ]
+  },
+  {
+   "id": "w:Altered Carbon (TV series)",
+   "name": "Altered Carbon",
+   "title": "Altered Carbon (TV series)",
+   "tier": "buried",
+   "accept": [
+    "altered carbon"
+   ]
+  },
+  {
+   "id": "w:Dark Matter (TV series)",
+   "name": "Dark Matter",
+   "title": "Dark Matter (TV series)",
+   "tier": "buried",
+   "accept": [
+    "dark matter"
+   ]
+  },
+  {
+   "id": "w:Counterpart (TV series)",
+   "name": "Counterpart",
+   "title": "Counterpart (TV series)",
+   "tier": "buried",
+   "accept": [
+    "counterpart"
+   ]
+  },
+  {
+   "id": "w:Legion (TV series)",
+   "name": "Legion",
+   "title": "Legion (TV series)",
+   "tier": "buried",
+   "accept": [
+    "legion"
+   ]
+  },
+  {
+   "id": "w:Maniac (miniseries)",
+   "name": "Maniac",
+   "title": "Maniac (miniseries)",
+   "tier": "buried",
+   "accept": [
+    "maniac"
+   ]
+  },
+  {
+   "id": "w:Soap (TV series)",
+   "name": "Soap",
+   "title": "Soap (TV series)",
+   "tier": "gem",
+   "accept": [
+    "soap"
+   ]
+  },
+  {
+   "id": "w:Police Squad!",
+   "name": "Police Squad!",
+   "title": "Police Squad!",
+   "tier": "gem",
+   "accept": [
+    "police squad"
+   ]
+  },
+  {
+   "id": "w:Get Smart",
+   "name": "Get Smart",
+   "title": "Get Smart",
+   "tier": "gem",
+   "accept": [
+    "get smart"
+   ]
+  },
+  {
+   "id": "w:Hogan's Heroes",
+   "name": "Hogan's Heroes",
+   "title": "Hogan's Heroes",
+   "tier": "gem",
+   "accept": [
+    "hogans heroes"
+   ]
+  },
+  {
+   "id": "w:F Troop",
+   "name": "F Troop",
+   "title": "F Troop",
+   "tier": "gem",
+   "accept": [
+    "f troop"
+   ]
+  },
+  {
+   "id": "w:Gilligan's Island",
+   "name": "Gilligan's Island",
+   "title": "Gilligan's Island",
+   "tier": "gem",
+   "accept": [
+    "gilligans island"
+   ]
+  },
+  {
+   "id": "w:The Munsters",
+   "name": "The Munsters",
+   "title": "The Munsters",
+   "tier": "gem",
+   "accept": [
+    "munsters"
+   ]
+  },
+  {
+   "id": "w:The Addams Family (1964 TV series)",
+   "name": "The Addams Family",
+   "title": "The Addams Family (1964 TV series)",
+   "tier": "gem",
+   "accept": [
+    "addams family"
+   ]
+  },
+  {
+   "id": "w:Bewitched",
+   "name": "Bewitched",
+   "title": "Bewitched",
+   "tier": "gem",
+   "accept": [
+    "bewitched"
+   ]
+  },
+  {
+   "id": "w:I Dream of Jeannie",
+   "name": "I Dream of Jeannie",
+   "title": "I Dream of Jeannie",
+   "tier": "gem",
+   "accept": [
+    "i dream of jeannie"
+   ]
+  },
+  {
+   "id": "w:Mister Ed",
+   "name": "Mister Ed",
+   "title": "Mister Ed",
+   "tier": "gem",
+   "accept": [
+    "mister ed"
+   ]
+  },
+  {
+   "id": "w:Green Acres",
+   "name": "Green Acres",
+   "title": "Green Acres",
+   "tier": "gem",
+   "accept": [
+    "green acres"
+   ]
+  },
+  {
+   "id": "w:The Beverly Hillbillies",
+   "name": "The Beverly Hillbillies",
+   "title": "The Beverly Hillbillies",
+   "tier": "gem",
+   "accept": [
+    "beverly hillbillies"
+   ]
+  },
+  {
+   "id": "w:Petticoat Junction",
+   "name": "Petticoat Junction",
+   "title": "Petticoat Junction",
+   "tier": "gem",
+   "accept": [
+    "petticoat junction"
+   ]
+  },
+  {
+   "id": "w:Gomer Pyle, U.S.M.C.",
+   "name": "Gomer Pyle, U.S.M.C.",
+   "title": "Gomer Pyle, U.S.M.C.",
+   "tier": "gem",
+   "accept": [
+    "gomer pyle",
+    "gomer pyle usmc"
+   ]
+  },
+  {
+   "id": "w:The Phil Silvers Show",
+   "name": "The Phil Silvers Show",
+   "title": "The Phil Silvers Show",
+   "tier": "gem",
+   "accept": [
+    "phil silvers show"
+   ]
+  },
+  {
+   "id": "w:The Honeymooners",
+   "name": "The Honeymooners",
+   "title": "The Honeymooners",
+   "tier": "gem",
+   "accept": [
+    "honeymooners"
+   ]
+  }
+ ]
+}

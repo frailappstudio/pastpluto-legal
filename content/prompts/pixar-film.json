@@ -1,0 +1,391 @@
+{
+ "id": "pixar-film",
+ "prompt": "Name a Pixar film",
+ "answers": [
+  {
+   "id": "Q113641997",
+   "name": "Toy Story 5",
+   "title": "Toy Story 5",
+   "tier": "uncommon",
+   "views": 6036824,
+   "accept": [
+    "toy story 5",
+    "toy story five",
+    "toy story v"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q128798957",
+   "name": "Hoppers",
+   "title": "Hoppers (film)",
+   "tier": "rare",
+   "views": 3910949,
+   "accept": [
+    "hoppers"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q171048",
+   "name": "Toy Story",
+   "title": "Toy Story",
+   "tier": "common",
+   "views": 1572861,
+   "accept": [
+    "a toy story",
+    "toy sotry",
+    "toy story",
+    "toy story 1",
+    "toy story 3 d",
+    "toystory"
+   ]
+  },
+  {
+   "id": "Q18517638",
+   "name": "Toy Story 4",
+   "title": "Toy Story 4",
+   "tier": "uncommon",
+   "views": 1474691,
+   "accept": [
+    "toy story 4",
+    "toy story four",
+    "toy story iv"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q182153",
+   "name": "Cars",
+   "title": "Cars (film)",
+   "tier": "common",
+   "views": 1189514,
+   "accept": [
+    "cars",
+    "cars 1"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q187278",
+   "name": "Toy Story 3",
+   "title": "Toy Story 3",
+   "tier": "known",
+   "views": 1123565,
+   "accept": [
+    "toy story 3",
+    "toy story iii",
+    "toy story3",
+    "toystory 3"
+   ]
+  },
+  {
+   "id": "Q170035",
+   "name": "Ratatouille",
+   "title": "Ratatouille (film)",
+   "tier": "known",
+   "views": 981383,
+   "accept": [
+    "ratatouille",
+    "ratatouille film"
+   ]
+  },
+  {
+   "id": "Q5815826",
+   "name": "Coco",
+   "title": "Coco (2017 film)",
+   "tier": "known",
+   "views": 970703,
+   "accept": [
+    "coco"
+   ]
+  },
+  {
+   "id": "Q187266",
+   "name": "Toy Story 2",
+   "title": "Toy Story 2",
+   "tier": "uncommon",
+   "views": 866835,
+   "accept": [
+    "toy story 2",
+    "toy story ii",
+    "toy story two"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q113877606",
+   "name": "Inside Out 2",
+   "title": "Inside Out 2",
+   "tier": "uncommon",
+   "views": 849126,
+   "accept": [
+    "inside out 2"
+   ]
+  },
+  {
+   "id": "Q113879962",
+   "name": "Elio",
+   "title": "Elio (film)",
+   "tier": "buried",
+   "views": 816486,
+   "accept": [
+    "elio"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q187726",
+   "name": "Monsters, Inc.",
+   "title": "Monsters, Inc.",
+   "tier": "common",
+   "views": 799563,
+   "accept": [
+    "monsters inc",
+    "monsters inc 3d"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q132863",
+   "name": "Finding Nemo",
+   "title": "Finding Nemo",
+   "tier": "common",
+   "views": 784563,
+   "accept": [
+    "finding nemo",
+    "nemo"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q213326",
+   "name": "The Incredibles",
+   "title": "The Incredibles",
+   "tier": "known",
+   "views": 761277,
+   "accept": [
+    "incrdibles",
+    "incrediball",
+    "incredible",
+    "incredibles",
+    "incredibles 1",
+    "incredibles i",
+    "incredibles the",
+    "increibles"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q104905",
+   "name": "WALL-E",
+   "title": "WALL-E",
+   "tier": "known",
+   "views": 757366,
+   "accept": [
+    "wal e",
+    "wall e",
+    "walle",
+    "wally"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q174811",
+   "name": "Up",
+   "title": "Up (2009 film)",
+   "tier": "known",
+   "views": 730858,
+   "accept": [
+    "up"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q216153",
+   "name": "A Bug's Life",
+   "title": "A Bug's Life",
+   "tier": "uncommon",
+   "views": 695921,
+   "accept": [
+    "a bugs life",
+    "bugs life"
+   ]
+  },
+  {
+   "id": "Q112801489",
+   "name": "Elemental",
+   "title": "Elemental (2023 film)",
+   "tier": "rare",
+   "views": 611742,
+   "accept": [
+    "elemental"
+   ]
+  },
+  {
+   "id": "Q64744044",
+   "name": "Soul",
+   "title": "Soul (2020 film)",
+   "tier": "uncommon",
+   "views": 557750,
+   "accept": [
+    "soul"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q126796",
+   "name": "Brave",
+   "title": "Brave (2012 film)",
+   "tier": "uncommon",
+   "views": 546831,
+   "accept": [
+    "bear and the bow",
+    "brave"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q24832112",
+   "name": "Incredibles 2",
+   "title": "Incredibles 2",
+   "tier": "rare",
+   "views": 542367,
+   "accept": [
+    "incredibles 2",
+    "incredibles ii"
+   ]
+  },
+  {
+   "id": "Q97925311",
+   "name": "Luca",
+   "title": "Luca (2021 film)",
+   "tier": "rare",
+   "views": 515771,
+   "accept": [
+    "luca"
+   ]
+  },
+  {
+   "id": "Q104409060",
+   "name": "Lightyear",
+   "title": "Lightyear (film)",
+   "tier": "uncommon",
+   "views": 505423,
+   "accept": [
+    "lightyear"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q104845027",
+   "name": "Turning Red",
+   "title": "Turning Red",
+   "tier": "rare",
+   "views": 500158,
+   "accept": [
+    "turning red"
+   ]
+  },
+  {
+   "id": "Q21079862",
+   "name": "Cars 3",
+   "title": "Cars 3",
+   "tier": "buried",
+   "views": 478442,
+   "accept": [
+    "cars 3"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q192212",
+   "name": "Cars 2",
+   "title": "Cars 2",
+   "tier": "rare",
+   "views": 473648,
+   "accept": [
+    "cars 2",
+    "cars2"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q9321426",
+   "name": "Finding Dory",
+   "title": "Finding Dory",
+   "tier": "uncommon",
+   "views": 427469,
+   "accept": [
+    "dory",
+    "finding dory",
+    "finding nemo 2"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q59690895",
+   "name": "Onward",
+   "title": "Onward (film)",
+   "tier": "buried",
+   "views": 424773,
+   "accept": [
+    "onward"
+   ]
+  },
+  {
+   "id": "Q641362",
+   "name": "Monsters University",
+   "title": "Monsters University",
+   "tier": "rare",
+   "views": 398436,
+   "accept": [
+    "monster university",
+    "monsters university"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q7737199",
+   "name": "The Good Dinosaur",
+   "title": "The Good Dinosaur",
+   "tier": "gem",
+   "views": 366700,
+   "accept": [
+    "good dinosaur",
+    "good dinosaur the"
+   ]
+  },
+  {
+   "id": "Q6144664",
+   "name": "Inside Out",
+   "title": "Inside Out",
+   "tier": "known",
+   "views": 360051,
+   "accept": [
+    "inside out",
+    "inside out 1"
+   ],
+   "note": "new releases inflate pageviews",
+   "autoTier": "gem"
+  }
+ ]
+}

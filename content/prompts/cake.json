@@ -1,0 +1,1052 @@
+{
+ "id": "cake",
+ "prompt": "Name a type of cake",
+ "answers": [
+  {
+   "id": "w:Chocolate cake",
+   "name": "Chocolate cake",
+   "title": "Chocolate cake",
+   "tier": "common",
+   "accept": [
+    "choc cake",
+    "chocolate cake",
+    "chocolate gateau"
+   ]
+  },
+  {
+   "id": "w:Cheesecake",
+   "name": "Cheesecake",
+   "title": "Cheesecake",
+   "tier": "common",
+   "accept": [
+    "cheese cake",
+    "cheesecake",
+    "new york cheesecake"
+   ]
+  },
+  {
+   "id": "w:Carrot cake",
+   "name": "Carrot cake",
+   "title": "Carrot cake",
+   "tier": "common",
+   "accept": [
+    "carrot",
+    "carrot cake"
+   ]
+  },
+  {
+   "id": "w:Red velvet cake",
+   "name": "Red velvet cake",
+   "title": "Red velvet cake",
+   "tier": "common",
+   "accept": [
+    "red velvet",
+    "red velvet cake"
+   ]
+  },
+  {
+   "id": "w:Birthday cake",
+   "name": "Birthday cake",
+   "title": "Birthday cake",
+   "tier": "common",
+   "accept": [
+    "birthday",
+    "birthday cake"
+   ]
+  },
+  {
+   "id": "w:Sponge cake",
+   "name": "Sponge cake",
+   "title": "Sponge cake",
+   "tier": "common",
+   "accept": [
+    "plain sponge",
+    "sponge",
+    "sponge cake"
+   ]
+  },
+  {
+   "id": "w:Cupcake",
+   "name": "Cupcake",
+   "title": "Cupcake",
+   "tier": "common",
+   "accept": [
+    "cup cake",
+    "cupcake",
+    "fairy cake"
+   ]
+  },
+  {
+   "id": "w:Fruitcake",
+   "name": "Fruitcake",
+   "title": "Fruitcake",
+   "tier": "common",
+   "accept": [
+    "fruit cake",
+    "fruitcake"
+   ]
+  },
+  {
+   "id": "w:Pound cake",
+   "name": "Pound cake",
+   "title": "Pound cake",
+   "tier": "common",
+   "accept": [
+    "loaf cake",
+    "pound cake"
+   ]
+  },
+  {
+   "id": "w:Black Forest gateau",
+   "name": "Black Forest gateau",
+   "title": "Black Forest gateau",
+   "tier": "common",
+   "accept": [
+    "black forest",
+    "black forest cake",
+    "black forest gateau",
+    "schwarzwalder kirschtorte"
+   ]
+  },
+  {
+   "id": "w:Lemon drizzle cake",
+   "name": "Lemon drizzle cake",
+   "title": "Lemon drizzle cake",
+   "tier": "known",
+   "accept": [
+    "lemon cake",
+    "lemon drizzle",
+    "lemon drizzle cake"
+   ]
+  },
+  {
+   "id": "w:Victoria sponge",
+   "name": "Victoria sponge",
+   "title": "Victoria sponge",
+   "tier": "known",
+   "accept": [
+    "victoria sandwich",
+    "victoria sponge",
+    "victoria sponge cake"
+   ]
+  },
+  {
+   "id": "w:Angel food cake",
+   "name": "Angel food cake",
+   "title": "Angel food cake",
+   "tier": "known",
+   "accept": [
+    "angel cake",
+    "angel food",
+    "angel food cake"
+   ]
+  },
+  {
+   "id": "w:Banana bread",
+   "name": "Banana bread",
+   "title": "Banana bread",
+   "tier": "known",
+   "accept": [
+    "banana bread",
+    "banana cake"
+   ]
+  },
+  {
+   "id": "w:Coffee cake",
+   "name": "Coffee cake",
+   "title": "Coffee cake",
+   "tier": "known",
+   "accept": [
+    "coffee and walnut cake",
+    "coffee cake",
+    "coffee walnut cake"
+   ]
+  },
+  {
+   "id": "w:Brownie",
+   "name": "Brownie",
+   "title": "Brownie",
+   "tier": "known",
+   "accept": [
+    "brownie",
+    "brownies"
+   ]
+  },
+  {
+   "id": "w:Swiss roll",
+   "name": "Swiss roll",
+   "title": "Swiss roll",
+   "tier": "known",
+   "accept": [
+    "jelly roll",
+    "roll cake",
+    "roulade",
+    "swiss roll"
+   ]
+  },
+  {
+   "id": "w:Wedding cake",
+   "name": "Wedding cake",
+   "title": "Wedding cake",
+   "tier": "known",
+   "accept": [
+    "wedding",
+    "wedding cake"
+   ]
+  },
+  {
+   "id": "w:Lava cake",
+   "name": "Lava cake",
+   "title": "Lava cake",
+   "tier": "known",
+   "accept": [
+    "chocolate lava cake",
+    "fondant au chocolat",
+    "lava cake",
+    "molten lava cake"
+   ]
+  },
+  {
+   "id": "w:Cake pop",
+   "name": "Cake pop",
+   "title": "Cake pop",
+   "tier": "known",
+   "accept": [
+    "cake pop",
+    "cake pops"
+   ]
+  },
+  {
+   "id": "w:Pineapple upside-down cake",
+   "name": "Pineapple upside-down cake",
+   "title": "Pineapple upside-down cake",
+   "tier": "known",
+   "accept": [
+    "pineapple upside down cake",
+    "upside down cake"
+   ]
+  },
+  {
+   "id": "w:Bundt cake",
+   "name": "Bundt cake",
+   "title": "Bundt cake",
+   "tier": "known",
+   "accept": [
+    "bundt",
+    "bundt cake"
+   ]
+  },
+  {
+   "id": "w:Battenberg cake",
+   "name": "Battenberg cake",
+   "title": "Battenberg cake",
+   "tier": "known",
+   "accept": [
+    "battenberg",
+    "battenberg cake",
+    "battenburg",
+    "battenburg cake"
+   ]
+  },
+  {
+   "id": "w:Eccles cake",
+   "name": "Eccles cake",
+   "title": "Eccles cake",
+   "tier": "known",
+   "accept": [
+    "eccles",
+    "eccles cake"
+   ]
+  },
+  {
+   "id": "w:Simnel cake",
+   "name": "Simnel cake",
+   "title": "Simnel cake",
+   "tier": "known",
+   "accept": [
+    "simnel",
+    "simnel cake"
+   ]
+  },
+  {
+   "id": "w:Christmas cake",
+   "name": "Christmas cake",
+   "title": "Christmas cake",
+   "tier": "known",
+   "accept": [
+    "christmas cake",
+    "xmas cake"
+   ]
+  },
+  {
+   "id": "w:Yule log",
+   "name": "Yule log",
+   "title": "Yule log",
+   "tier": "known",
+   "accept": [
+    "buche de noel",
+    "chocolate log",
+    "yule log"
+   ]
+  },
+  {
+   "id": "w:Madeira cake",
+   "name": "Madeira cake",
+   "title": "Madeira cake",
+   "tier": "known",
+   "accept": [
+    "madeira",
+    "madeira cake"
+   ]
+  },
+  {
+   "id": "w:Marble cake",
+   "name": "Marble cake",
+   "title": "Marble cake",
+   "tier": "known",
+   "accept": [
+    "marble cake",
+    "marbled cake"
+   ]
+  },
+  {
+   "id": "w:Ice cream cake",
+   "name": "Ice cream cake",
+   "title": "Ice cream cake",
+   "tier": "known",
+   "accept": [
+    "ice cream cake",
+    "icecream cake"
+   ]
+  },
+  {
+   "id": "w:Strawberry shortcake",
+   "name": "Strawberry shortcake",
+   "title": "Strawberry shortcake",
+   "tier": "known",
+   "accept": [
+    "shortcake",
+    "strawberry shortcake"
+   ]
+  },
+  {
+   "id": "w:Tiramisu",
+   "name": "Tiramisu",
+   "title": "Tiramisu",
+   "tier": "known",
+   "accept": [
+    "tiramisu"
+   ]
+  },
+  {
+   "id": "w:Pavlova",
+   "name": "Pavlova",
+   "title": "Pavlova",
+   "tier": "known",
+   "accept": [
+    "pav",
+    "pavlova"
+   ]
+  },
+  {
+   "id": "w:Lamington",
+   "name": "Lamington",
+   "title": "Lamington",
+   "tier": "known",
+   "accept": [
+    "lamington",
+    "lamingtons"
+   ]
+  },
+  {
+   "id": "w:Rum cake",
+   "name": "Rum cake",
+   "title": "Rum cake",
+   "tier": "uncommon",
+   "accept": [
+    "baba au rhum",
+    "rum baba",
+    "rum cake"
+   ]
+  },
+  {
+   "id": "w:Opera cake",
+   "name": "Opera cake",
+   "title": "Opera cake",
+   "tier": "uncommon",
+   "accept": [
+    "gateau opera",
+    "opera",
+    "opera cake"
+   ]
+  },
+  {
+   "id": "w:Mille-feuille",
+   "name": "Mille-feuille",
+   "title": "Mille-feuille",
+   "tier": "uncommon",
+   "accept": [
+    "mille feuille",
+    "millefeuille",
+    "napoleon",
+    "vanilla slice"
+   ]
+  },
+  {
+   "id": "w:Éclair",
+   "name": "Éclair",
+   "title": "Éclair",
+   "tier": "uncommon",
+   "accept": [
+    "eclair"
+   ]
+  },
+  {
+   "id": "w:Profiterole",
+   "name": "Profiterole",
+   "title": "Profiterole",
+   "tier": "uncommon",
+   "accept": [
+    "cream puff",
+    "profiterole",
+    "profiteroles"
+   ]
+  },
+  {
+   "id": "w:Sachertorte",
+   "name": "Sachertorte",
+   "title": "Sachertorte",
+   "tier": "uncommon",
+   "accept": [
+    "sacher cake",
+    "sacher torte",
+    "sachertorte"
+   ]
+  },
+  {
+   "id": "w:Panettone",
+   "name": "Panettone",
+   "title": "Panettone",
+   "tier": "uncommon",
+   "accept": [
+    "panetone",
+    "panettone"
+   ]
+  },
+  {
+   "id": "w:Stollen",
+   "name": "Stollen",
+   "title": "Stollen",
+   "tier": "uncommon",
+   "accept": [
+    "christstollen",
+    "stollen"
+   ]
+  },
+  {
+   "id": "w:Mooncake",
+   "name": "Mooncake",
+   "title": "Mooncake",
+   "tier": "uncommon",
+   "accept": [
+    "moon cake",
+    "mooncake"
+   ]
+  },
+  {
+   "id": "w:Tres leches cake",
+   "name": "Tres leches cake",
+   "title": "Tres leches cake",
+   "tier": "uncommon",
+   "accept": [
+    "three milk cake",
+    "tres leches",
+    "tres leches cake"
+   ]
+  },
+  {
+   "id": "w:Funnel cake",
+   "name": "Funnel cake",
+   "title": "Funnel cake",
+   "tier": "uncommon",
+   "accept": [
+    "funnel cake",
+    "funnel cakes"
+   ]
+  },
+  {
+   "id": "w:Dundee cake",
+   "name": "Dundee cake",
+   "title": "Dundee cake",
+   "tier": "uncommon",
+   "accept": [
+    "dundee",
+    "dundee cake"
+   ]
+  },
+  {
+   "id": "w:Ginger cake",
+   "name": "Ginger cake",
+   "title": "Ginger cake",
+   "tier": "uncommon",
+   "accept": [
+    "ginger cake",
+    "gingerbread cake"
+   ]
+  },
+  {
+   "id": "w:Parkin",
+   "name": "Parkin",
+   "title": "Parkin",
+   "tier": "uncommon",
+   "accept": [
+    "parkin",
+    "yorkshire parkin"
+   ]
+  },
+  {
+   "id": "w:Bakewell tart",
+   "name": "Bakewell tart",
+   "title": "Bakewell tart",
+   "tier": "uncommon",
+   "accept": [
+    "bakewell",
+    "bakewell pudding",
+    "bakewell tart",
+    "cherry bakewell"
+   ]
+  },
+  {
+   "id": "w:Chiffon cake",
+   "name": "Chiffon cake",
+   "title": "Chiffon cake",
+   "tier": "uncommon",
+   "accept": [
+    "chiffon cake"
+   ]
+  },
+  {
+   "id": "w:Mud cake",
+   "name": "Mud cake",
+   "title": "Mud cake",
+   "tier": "uncommon",
+   "accept": [
+    "chocolate mud cake",
+    "mud cake"
+   ]
+  },
+  {
+   "id": "w:Hummingbird cake",
+   "name": "Hummingbird cake",
+   "title": "Hummingbird cake",
+   "tier": "uncommon",
+   "accept": [
+    "hummingbird",
+    "hummingbird cake"
+   ]
+  },
+  {
+   "id": "w:Boston cream pie",
+   "name": "Boston cream pie",
+   "title": "Boston cream pie",
+   "tier": "uncommon",
+   "accept": [
+    "boston cream",
+    "boston cream cake",
+    "boston cream pie"
+   ]
+  },
+  {
+   "id": "w:Whoopie pie",
+   "name": "Whoopie pie",
+   "title": "Whoopie pie",
+   "tier": "uncommon",
+   "accept": [
+    "whoopee pie",
+    "whoopie pie"
+   ]
+  },
+  {
+   "id": "w:Devil's food cake",
+   "name": "Devil's food cake",
+   "title": "Devil's food cake",
+   "tier": "uncommon",
+   "accept": [
+    "devils food",
+    "devils food cake"
+   ]
+  },
+  {
+   "id": "w:Gajar halwa",
+   "name": "Gajar halwa",
+   "title": "Gajar halwa",
+   "tier": "uncommon",
+   "accept": [
+    "carrot halwa",
+    "gajar halwa",
+    "gajar ka halwa"
+   ]
+  },
+  {
+   "id": "w:Mawa cake",
+   "name": "Mawa cake",
+   "title": "Mawa cake",
+   "tier": "uncommon",
+   "accept": [
+    "khoya cake",
+    "mawa cake"
+   ]
+  },
+  {
+   "id": "w:Plum cake",
+   "name": "Plum cake",
+   "title": "Plum cake",
+   "tier": "uncommon",
+   "accept": [
+    "plum",
+    "plum cake"
+   ]
+  },
+  {
+   "id": "w:Cake rusk",
+   "name": "Cake rusk",
+   "title": "Cake rusk",
+   "tier": "uncommon",
+   "accept": [
+    "cake rusk",
+    "cake rusks",
+    "rusk"
+   ]
+  },
+  {
+   "id": "w:Kransekake",
+   "name": "Kransekake",
+   "title": "Kransekake",
+   "tier": "rare",
+   "accept": [
+    "kransekake"
+   ]
+  },
+  {
+   "id": "w:Prinsesstårta",
+   "name": "Prinsesstårta",
+   "title": "Prinsesstårta",
+   "tier": "rare",
+   "accept": [
+    "princess cake",
+    "prinsesstarta"
+   ]
+  },
+  {
+   "id": "w:Linzer torte",
+   "name": "Linzer torte",
+   "title": "Linzer torte",
+   "tier": "rare",
+   "accept": [
+    "linzer",
+    "linzer cake",
+    "linzer torte"
+   ]
+  },
+  {
+   "id": "w:Dobos torte",
+   "name": "Dobos torte",
+   "title": "Dobos torte",
+   "tier": "rare",
+   "accept": [
+    "dobos",
+    "dobos cake",
+    "dobos torte",
+    "dobosh cake"
+   ]
+  },
+  {
+   "id": "w:Medovik",
+   "name": "Medovik",
+   "title": "Medovik",
+   "tier": "rare",
+   "accept": [
+    "honey cake",
+    "medovik",
+    "russian honey cake"
+   ]
+  },
+  {
+   "id": "w:Napoleon cake",
+   "name": "Napoleon cake",
+   "title": "Napoleon cake",
+   "tier": "rare",
+   "accept": [
+    "napoleon cake",
+    "napoleon torte"
+   ]
+  },
+  {
+   "id": "w:Spekkoek",
+   "name": "Spekkoek",
+   "title": "Spekkoek",
+   "tier": "rare",
+   "accept": [
+    "lapis legit",
+    "spekkoek",
+    "thousand layer cake"
+   ]
+  },
+  {
+   "id": "w:Kue lapis",
+   "name": "Kue lapis",
+   "title": "Kue lapis",
+   "tier": "rare",
+   "accept": [
+    "kue lapis",
+    "layer cake"
+   ]
+  },
+  {
+   "id": "w:Torta caprese",
+   "name": "Torta caprese",
+   "title": "Torta caprese",
+   "tier": "rare",
+   "accept": [
+    "caprese cake",
+    "torta caprese"
+   ]
+  },
+  {
+   "id": "w:Castella",
+   "name": "Castella",
+   "title": "Castella",
+   "tier": "rare",
+   "accept": [
+    "castella",
+    "kasutera",
+    "kasutera cake"
+   ]
+  },
+  {
+   "id": "w:Mochi",
+   "name": "Mochi",
+   "title": "Mochi",
+   "tier": "rare",
+   "accept": [
+    "daifuku",
+    "mochi"
+   ]
+  },
+  {
+   "id": "w:Basbousa",
+   "name": "Basbousa",
+   "title": "Basbousa",
+   "tier": "rare",
+   "accept": [
+    "basbosa",
+    "basbousa",
+    "namoura",
+    "semolina cake"
+   ]
+  },
+  {
+   "id": "w:Kunafa",
+   "name": "Kunafa",
+   "title": "Kunafa",
+   "tier": "rare",
+   "accept": [
+    "kanafeh",
+    "knafeh",
+    "kunafa",
+    "kunafeh"
+   ]
+  },
+  {
+   "id": "w:Bara brith",
+   "name": "Bara brith",
+   "title": "Bara brith",
+   "tier": "rare",
+   "accept": [
+    "bara brith",
+    "speckled bread",
+    "welsh fruit loaf"
+   ]
+  },
+  {
+   "id": "w:Welsh cake",
+   "name": "Welsh cake",
+   "title": "Welsh cake",
+   "tier": "rare",
+   "accept": [
+    "welsh cake",
+    "welsh cakes"
+   ]
+  },
+  {
+   "id": "w:Lardy cake",
+   "name": "Lardy cake",
+   "title": "Lardy cake",
+   "tier": "rare",
+   "accept": [
+    "lardy",
+    "lardy cake"
+   ]
+  },
+  {
+   "id": "w:Genoise",
+   "name": "Genoise",
+   "title": "Genoise",
+   "tier": "rare",
+   "accept": [
+    "genoese sponge",
+    "genoise"
+   ]
+  },
+  {
+   "id": "w:Kugelhopf",
+   "name": "Kugelhopf",
+   "title": "Kugelhopf",
+   "tier": "rare",
+   "accept": [
+    "gugelhopf",
+    "gugelhupf",
+    "kouglof",
+    "kugelhopf"
+   ]
+  },
+  {
+   "id": "w:Smith Island cake",
+   "name": "Smith Island cake",
+   "title": "Smith Island cake",
+   "tier": "rare",
+   "accept": [
+    "smith island cake"
+   ]
+  },
+  {
+   "id": "w:King cake",
+   "name": "King cake",
+   "title": "King cake",
+   "tier": "rare",
+   "accept": [
+    "galette des rois",
+    "king cake",
+    "kings cake",
+    "rosca de reyes",
+    "three kings cake"
+   ]
+  },
+  {
+   "id": "w:Tosca cake",
+   "name": "Tosca cake",
+   "title": "Tosca cake",
+   "tier": "buried",
+   "accept": [
+    "tosca cake"
+   ]
+  },
+  {
+   "id": "w:Kladdkaka",
+   "name": "Kladdkaka",
+   "title": "Kladdkaka",
+   "tier": "buried",
+   "accept": [
+    "kladdkaka",
+    "sticky chocolate cake",
+    "swedish chocolate cake"
+   ]
+  },
+  {
+   "id": "w:Semla",
+   "name": "Semla",
+   "title": "Semla",
+   "tier": "buried",
+   "accept": [
+    "cream bun",
+    "semla",
+    "semlor"
+   ]
+  },
+  {
+   "id": "w:Tebirkes",
+   "name": "Tebirkes",
+   "title": "Tebirkes",
+   "tier": "buried",
+   "accept": [
+    "tebirkes"
+   ]
+  },
+  {
+   "id": "w:Esterházy torte",
+   "name": "Esterházy torte",
+   "title": "Esterházy torte",
+   "tier": "buried",
+   "accept": [
+    "esterhazy cake",
+    "esterhazy torte"
+   ]
+  },
+  {
+   "id": "w:Pandoro",
+   "name": "Pandoro",
+   "title": "Pandoro",
+   "tier": "buried",
+   "accept": [
+    "pandoro"
+   ]
+  },
+  {
+   "id": "w:Colomba di Pasqua",
+   "name": "Colomba di Pasqua",
+   "title": "Colomba di Pasqua",
+   "tier": "buried",
+   "accept": [
+    "colomba di pasqua"
+   ]
+  },
+  {
+   "id": "w:Torta della nonna",
+   "name": "Torta della nonna",
+   "title": "Torta della nonna",
+   "tier": "buried",
+   "accept": [
+    "torta della nonna"
+   ]
+  },
+  {
+   "id": "w:Kurnik",
+   "name": "Kurnik",
+   "title": "Kurnik",
+   "tier": "buried",
+   "accept": [
+    "kurnik"
+   ]
+  },
+  {
+   "id": "w:Anthill cake",
+   "name": "Anthill cake",
+   "title": "Anthill cake",
+   "tier": "buried",
+   "accept": [
+    "anthill cake",
+    "muraveinik",
+    "muraveynik"
+   ]
+  },
+  {
+   "id": "w:Bolo de rolo",
+   "name": "Bolo de rolo",
+   "title": "Bolo de rolo",
+   "tier": "buried",
+   "accept": [
+    "bolo de rolo",
+    "roll cake pernambuco"
+   ]
+  },
+  {
+   "id": "w:Bolo de bolacha",
+   "name": "Bolo de bolacha",
+   "title": "Bolo de bolacha",
+   "tier": "buried",
+   "accept": [
+    "bolo de bolacha"
+   ]
+  },
+  {
+   "id": "w:Ischler",
+   "name": "Ischler",
+   "title": "Ischler",
+   "tier": "buried",
+   "accept": [
+    "ischl",
+    "ischl cake",
+    "ischler"
+   ]
+  },
+  {
+   "id": "w:Rigó Jancsi",
+   "name": "Rigó Jancsi",
+   "title": "Rigó Jancsi",
+   "tier": "buried",
+   "accept": [
+    "rigo jancsi"
+   ]
+  },
+  {
+   "id": "w:Baumkuchen",
+   "name": "Baumkuchen",
+   "title": "Baumkuchen",
+   "tier": "gem",
+   "accept": [
+    "baumkuchen",
+    "german tree cake",
+    "tree cake"
+   ]
+  },
+  {
+   "id": "w:Prinzregententorte",
+   "name": "Prinzregententorte",
+   "title": "Prinzregententorte",
+   "tier": "gem",
+   "accept": [
+    "prinzregententorte"
+   ]
+  },
+  {
+   "id": "w:Frankfurter Kranz",
+   "name": "Frankfurter Kranz",
+   "title": "Frankfurter Kranz",
+   "tier": "gem",
+   "accept": [
+    "frankfurt wreath cake",
+    "frankfurter kranz"
+   ]
+  },
+  {
+   "id": "w:Bienenstich",
+   "name": "Bienenstich",
+   "title": "Bienenstich",
+   "tier": "gem",
+   "accept": [
+    "bee sting cake",
+    "beesting cake",
+    "bienenstich"
+   ]
+  },
+  {
+   "id": "w:Streuselkuchen",
+   "name": "Streuselkuchen",
+   "title": "Streuselkuchen",
+   "tier": "gem",
+   "accept": [
+    "crumb cake",
+    "streusel cake",
+    "streuselkuchen"
+   ]
+  },
+  {
+   "id": "w:Zwetschgenkuchen",
+   "name": "Zwetschgenkuchen",
+   "title": "Zwetschgenkuchen",
+   "tier": "gem",
+   "accept": [
+    "zwetschgenkuchen"
+   ]
+  },
+  {
+   "id": "w:Mohnkuchen",
+   "name": "Mohnkuchen",
+   "title": "Mohnkuchen",
+   "tier": "gem",
+   "accept": [
+    "mohnkuchen",
+    "poppy seed cake"
+   ]
+  },
+  {
+   "id": "w:Rehrücken",
+   "name": "Rehrücken",
+   "title": "Rehrücken",
+   "tier": "gem",
+   "accept": [
+    "rehrucken"
+   ]
+  }
+ ]
+}

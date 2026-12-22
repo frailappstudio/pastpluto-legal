@@ -1,0 +1,1831 @@
+{
+ "id": "app",
+ "prompt": "Name a popular app or website",
+ "answers": [
+  {
+   "id": "w:Facebook",
+   "name": "Facebook",
+   "title": "Facebook",
+   "tier": "common",
+   "accept": [
+    "face book",
+    "facebook",
+    "fb"
+   ]
+  },
+  {
+   "id": "w:Instagram",
+   "name": "Instagram",
+   "title": "Instagram",
+   "tier": "common",
+   "accept": [
+    "ig",
+    "insta",
+    "instagram"
+   ]
+  },
+  {
+   "id": "w:YouTube",
+   "name": "YouTube",
+   "title": "YouTube",
+   "tier": "common",
+   "accept": [
+    "you tube",
+    "youtube",
+    "yt"
+   ]
+  },
+  {
+   "id": "w:WhatsApp",
+   "name": "WhatsApp",
+   "title": "WhatsApp",
+   "tier": "common",
+   "accept": [
+    "whats app",
+    "whatsapp"
+   ]
+  },
+  {
+   "id": "w:TikTok",
+   "name": "TikTok",
+   "title": "TikTok",
+   "tier": "common",
+   "accept": [
+    "tik tok",
+    "tiktok"
+   ]
+  },
+  {
+   "id": "w:Google",
+   "name": "Google",
+   "title": "Google",
+   "tier": "common",
+   "accept": [
+    "google"
+   ]
+  },
+  {
+   "id": "w:Twitter",
+   "name": "Twitter",
+   "title": "Twitter",
+   "tier": "common",
+   "accept": [
+    "twitter",
+    "x"
+   ]
+  },
+  {
+   "id": "w:Snapchat",
+   "name": "Snapchat",
+   "title": "Snapchat",
+   "tier": "common",
+   "accept": [
+    "snapchat"
+   ]
+  },
+  {
+   "id": "w:Netflix",
+   "name": "Netflix",
+   "title": "Netflix",
+   "tier": "common",
+   "accept": [
+    "netflix"
+   ]
+  },
+  {
+   "id": "w:Amazon",
+   "name": "Amazon",
+   "title": "Amazon",
+   "tier": "common",
+   "accept": [
+    "amazon",
+    "amazoncom"
+   ]
+  },
+  {
+   "id": "w:Spotify",
+   "name": "Spotify",
+   "title": "Spotify",
+   "tier": "common",
+   "accept": [
+    "spotify"
+   ]
+  },
+  {
+   "id": "w:Wikipedia",
+   "name": "Wikipedia",
+   "title": "Wikipedia",
+   "tier": "common",
+   "accept": [
+    "wiki",
+    "wikipedia"
+   ]
+  },
+  {
+   "id": "w:Gmail",
+   "name": "Gmail",
+   "title": "Gmail",
+   "tier": "common",
+   "accept": [
+    "g mail",
+    "gmail",
+    "google mail"
+   ]
+  },
+  {
+   "id": "w:Zoom",
+   "name": "Zoom",
+   "title": "Zoom",
+   "tier": "common",
+   "accept": [
+    "zoom"
+   ]
+  },
+  {
+   "id": "w:Uber",
+   "name": "Uber",
+   "title": "Uber",
+   "tier": "common",
+   "accept": [
+    "uber"
+   ]
+  },
+  {
+   "id": "w:Pinterest",
+   "name": "Pinterest",
+   "title": "Pinterest",
+   "tier": "known",
+   "accept": [
+    "pinterest"
+   ]
+  },
+  {
+   "id": "w:LinkedIn",
+   "name": "LinkedIn",
+   "title": "LinkedIn",
+   "tier": "known",
+   "accept": [
+    "linkedin"
+   ]
+  },
+  {
+   "id": "w:Reddit",
+   "name": "Reddit",
+   "title": "Reddit",
+   "tier": "known",
+   "accept": [
+    "reddit"
+   ]
+  },
+  {
+   "id": "w:Telegram",
+   "name": "Telegram",
+   "title": "Telegram",
+   "tier": "known",
+   "accept": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "w:Discord",
+   "name": "Discord",
+   "title": "Discord",
+   "tier": "known",
+   "accept": [
+    "discord"
+   ]
+  },
+  {
+   "id": "w:Twitch",
+   "name": "Twitch",
+   "title": "Twitch",
+   "tier": "known",
+   "accept": [
+    "twitch"
+   ]
+  },
+  {
+   "id": "w:Skype",
+   "name": "Skype",
+   "title": "Skype",
+   "tier": "known",
+   "accept": [
+    "skype"
+   ]
+  },
+  {
+   "id": "w:Google Maps",
+   "name": "Google Maps",
+   "title": "Google Maps",
+   "tier": "known",
+   "accept": [
+    "google maps",
+    "maps"
+   ]
+  },
+  {
+   "id": "w:Google Chrome",
+   "name": "Google Chrome",
+   "title": "Google Chrome",
+   "tier": "known",
+   "accept": [
+    "chrome",
+    "google chrome"
+   ]
+  },
+  {
+   "id": "w:Safari",
+   "name": "Safari",
+   "title": "Safari",
+   "tier": "known",
+   "accept": [
+    "safari"
+   ]
+  },
+  {
+   "id": "w:Microsoft Word",
+   "name": "Microsoft Word",
+   "title": "Microsoft Word",
+   "tier": "known",
+   "accept": [
+    "microsoft word",
+    "word"
+   ]
+  },
+  {
+   "id": "w:Excel",
+   "name": "Excel",
+   "title": "Excel",
+   "tier": "known",
+   "accept": [
+    "excel",
+    "microsoft excel"
+   ]
+  },
+  {
+   "id": "w:PowerPoint",
+   "name": "PowerPoint",
+   "title": "PowerPoint",
+   "tier": "known",
+   "accept": [
+    "microsoft powerpoint",
+    "power point",
+    "powerpoint"
+   ]
+  },
+  {
+   "id": "w:Outlook",
+   "name": "Outlook",
+   "title": "Outlook",
+   "tier": "known",
+   "accept": [
+    "microsoft outlook",
+    "outlook"
+   ]
+  },
+  {
+   "id": "w:Dropbox",
+   "name": "Dropbox",
+   "title": "Dropbox",
+   "tier": "known",
+   "accept": [
+    "dropbox"
+   ]
+  },
+  {
+   "id": "w:PayPal",
+   "name": "PayPal",
+   "title": "PayPal",
+   "tier": "known",
+   "accept": [
+    "paypal"
+   ]
+  },
+  {
+   "id": "w:eBay",
+   "name": "eBay",
+   "title": "eBay",
+   "tier": "known",
+   "accept": [
+    "ebay"
+   ]
+  },
+  {
+   "id": "w:Airbnb",
+   "name": "Airbnb",
+   "title": "Airbnb",
+   "tier": "known",
+   "accept": [
+    "airbnb"
+   ]
+  },
+  {
+   "id": "w:Tinder",
+   "name": "Tinder",
+   "title": "Tinder",
+   "tier": "known",
+   "accept": [
+    "tinder"
+   ]
+  },
+  {
+   "id": "w:Duolingo",
+   "name": "Duolingo",
+   "title": "Duolingo",
+   "tier": "known",
+   "accept": [
+    "duolingo"
+   ]
+  },
+  {
+   "id": "w:Shazam",
+   "name": "Shazam",
+   "title": "Shazam",
+   "tier": "known",
+   "accept": [
+    "shazam"
+   ]
+  },
+  {
+   "id": "w:Candy Crush Saga",
+   "name": "Candy Crush Saga",
+   "title": "Candy Crush Saga",
+   "tier": "known",
+   "accept": [
+    "candy crush",
+    "candy crush saga"
+   ]
+  },
+  {
+   "id": "w:Temple Run",
+   "name": "Temple Run",
+   "title": "Temple Run",
+   "tier": "known",
+   "accept": [
+    "temple run"
+   ]
+  },
+  {
+   "id": "w:Angry Birds",
+   "name": "Angry Birds",
+   "title": "Angry Birds",
+   "tier": "known",
+   "accept": [
+    "angry birds"
+   ]
+  },
+  {
+   "id": "w:Minecraft",
+   "name": "Minecraft",
+   "title": "Minecraft",
+   "tier": "known",
+   "accept": [
+    "minecraft"
+   ]
+  },
+  {
+   "id": "w:Roblox",
+   "name": "Roblox",
+   "title": "Roblox",
+   "tier": "known",
+   "accept": [
+    "roblox"
+   ]
+  },
+  {
+   "id": "w:Fortnite",
+   "name": "Fortnite",
+   "title": "Fortnite",
+   "tier": "known",
+   "accept": [
+    "fortnite"
+   ]
+  },
+  {
+   "id": "w:Clash of Clans",
+   "name": "Clash of Clans",
+   "title": "Clash of Clans",
+   "tier": "known",
+   "accept": [
+    "clash of clans"
+   ]
+  },
+  {
+   "id": "w:Pokémon Go",
+   "name": "Pokémon Go",
+   "title": "Pokémon Go",
+   "tier": "known",
+   "accept": [
+    "pokemon go"
+   ]
+  },
+  {
+   "id": "w:Subway Surfers",
+   "name": "Subway Surfers",
+   "title": "Subway Surfers",
+   "tier": "known",
+   "accept": [
+    "subway surfers"
+   ]
+  },
+  {
+   "id": "w:Waze",
+   "name": "Waze",
+   "title": "Waze",
+   "tier": "known",
+   "accept": [
+    "waze"
+   ]
+  },
+  {
+   "id": "w:Uber Eats",
+   "name": "Uber Eats",
+   "title": "Uber Eats",
+   "tier": "known",
+   "accept": [
+    "uber eats",
+    "ubereats"
+   ]
+  },
+  {
+   "id": "w:DoorDash",
+   "name": "DoorDash",
+   "title": "DoorDash",
+   "tier": "known",
+   "accept": [
+    "door dash",
+    "doordash"
+   ]
+  },
+  {
+   "id": "w:Booking.com",
+   "name": "Booking.com",
+   "title": "Booking.com",
+   "tier": "known",
+   "accept": [
+    "booking",
+    "bookingcom"
+   ]
+  },
+  {
+   "id": "w:Tripadvisor",
+   "name": "Tripadvisor",
+   "title": "Tripadvisor",
+   "tier": "known",
+   "accept": [
+    "trip advisor",
+    "tripadvisor"
+   ]
+  },
+  {
+   "id": "w:Yelp",
+   "name": "Yelp",
+   "title": "Yelp",
+   "tier": "known",
+   "accept": [
+    "yelp"
+   ]
+  },
+  {
+   "id": "w:Venmo",
+   "name": "Venmo",
+   "title": "Venmo",
+   "tier": "known",
+   "accept": [
+    "venmo"
+   ]
+  },
+  {
+   "id": "w:Cash App",
+   "name": "Cash App",
+   "title": "Cash App",
+   "tier": "known",
+   "accept": [
+    "cash app",
+    "cashapp"
+   ]
+  },
+  {
+   "id": "w:Bumble",
+   "name": "Bumble",
+   "title": "Bumble",
+   "tier": "known",
+   "accept": [
+    "bumble"
+   ]
+  },
+  {
+   "id": "w:Threads",
+   "name": "Threads",
+   "title": "Threads",
+   "tier": "known",
+   "accept": [
+    "threads"
+   ]
+  },
+  {
+   "id": "w:ChatGPT",
+   "name": "ChatGPT",
+   "title": "ChatGPT",
+   "tier": "known",
+   "accept": [
+    "chat gpt",
+    "chatgpt",
+    "gpt",
+    "openai"
+   ]
+  },
+  {
+   "id": "w:Claude",
+   "name": "Claude",
+   "title": "Claude",
+   "tier": "known",
+   "accept": [
+    "claude",
+    "claude ai"
+   ]
+  },
+  {
+   "id": "w:Gemini",
+   "name": "Gemini",
+   "title": "Gemini",
+   "tier": "known",
+   "accept": [
+    "bard",
+    "gemini",
+    "google gemini"
+   ]
+  },
+  {
+   "id": "w:Trello",
+   "name": "Trello",
+   "title": "Trello",
+   "tier": "uncommon",
+   "accept": [
+    "trello"
+   ]
+  },
+  {
+   "id": "w:Slack",
+   "name": "Slack",
+   "title": "Slack",
+   "tier": "uncommon",
+   "accept": [
+    "slack"
+   ]
+  },
+  {
+   "id": "w:Notion",
+   "name": "Notion",
+   "title": "Notion",
+   "tier": "uncommon",
+   "accept": [
+    "notion"
+   ]
+  },
+  {
+   "id": "w:Evernote",
+   "name": "Evernote",
+   "title": "Evernote",
+   "tier": "uncommon",
+   "accept": [
+    "evernote"
+   ]
+  },
+  {
+   "id": "w:Asana",
+   "name": "Asana",
+   "title": "Asana",
+   "tier": "uncommon",
+   "accept": [
+    "asana"
+   ]
+  },
+  {
+   "id": "w:Canva",
+   "name": "Canva",
+   "title": "Canva",
+   "tier": "uncommon",
+   "accept": [
+    "canva"
+   ]
+  },
+  {
+   "id": "w:Figma",
+   "name": "Figma",
+   "title": "Figma",
+   "tier": "uncommon",
+   "accept": [
+    "figma"
+   ]
+  },
+  {
+   "id": "w:Photoshop",
+   "name": "Photoshop",
+   "title": "Photoshop",
+   "tier": "uncommon",
+   "accept": [
+    "adobe photoshop",
+    "photoshop"
+   ]
+  },
+  {
+   "id": "w:Lightroom",
+   "name": "Lightroom",
+   "title": "Lightroom",
+   "tier": "uncommon",
+   "accept": [
+    "adobe lightroom",
+    "lightroom"
+   ]
+  },
+  {
+   "id": "w:Snapseed",
+   "name": "Snapseed",
+   "title": "Snapseed",
+   "tier": "uncommon",
+   "accept": [
+    "snapseed"
+   ]
+  },
+  {
+   "id": "w:VSCO",
+   "name": "VSCO",
+   "title": "VSCO",
+   "tier": "uncommon",
+   "accept": [
+    "vsco"
+   ]
+  },
+  {
+   "id": "w:Clubhouse",
+   "name": "Clubhouse",
+   "title": "Clubhouse",
+   "tier": "uncommon",
+   "accept": [
+    "clubhouse"
+   ]
+  },
+  {
+   "id": "w:BeReal",
+   "name": "BeReal",
+   "title": "BeReal",
+   "tier": "uncommon",
+   "accept": [
+    "bereal"
+   ]
+  },
+  {
+   "id": "w:Vine",
+   "name": "Vine",
+   "title": "Vine",
+   "tier": "uncommon",
+   "accept": [
+    "vine"
+   ]
+  },
+  {
+   "id": "w:Tumblr",
+   "name": "Tumblr",
+   "title": "Tumblr",
+   "tier": "uncommon",
+   "accept": [
+    "tumblr"
+   ]
+  },
+  {
+   "id": "w:Flickr",
+   "name": "Flickr",
+   "title": "Flickr",
+   "tier": "uncommon",
+   "accept": [
+    "flickr"
+   ]
+  },
+  {
+   "id": "w:MySpace",
+   "name": "MySpace",
+   "title": "MySpace",
+   "tier": "uncommon",
+   "accept": [
+    "my space",
+    "myspace"
+   ]
+  },
+  {
+   "id": "w:Bing",
+   "name": "Bing",
+   "title": "Bing",
+   "tier": "uncommon",
+   "accept": [
+    "bing",
+    "microsoft bing"
+   ]
+  },
+  {
+   "id": "w:Yahoo",
+   "name": "Yahoo",
+   "title": "Yahoo",
+   "tier": "uncommon",
+   "accept": [
+    "yahoo"
+   ]
+  },
+  {
+   "id": "w:DuckDuckGo",
+   "name": "DuckDuckGo",
+   "title": "DuckDuckGo",
+   "tier": "uncommon",
+   "accept": [
+    "ddg",
+    "duck duck go",
+    "duckduckgo"
+   ]
+  },
+  {
+   "id": "w:Firefox",
+   "name": "Firefox",
+   "title": "Firefox",
+   "tier": "uncommon",
+   "accept": [
+    "firefox",
+    "mozilla",
+    "mozilla firefox"
+   ]
+  },
+  {
+   "id": "w:Opera",
+   "name": "Opera",
+   "title": "Opera",
+   "tier": "uncommon",
+   "accept": [
+    "opera",
+    "opera browser"
+   ]
+  },
+  {
+   "id": "w:Brave",
+   "name": "Brave",
+   "title": "Brave",
+   "tier": "uncommon",
+   "accept": [
+    "brave",
+    "brave browser"
+   ]
+  },
+  {
+   "id": "w:WeChat",
+   "name": "WeChat",
+   "title": "WeChat",
+   "tier": "uncommon",
+   "accept": [
+    "wechat"
+   ]
+  },
+  {
+   "id": "w:Weibo",
+   "name": "Weibo",
+   "title": "Weibo",
+   "tier": "uncommon",
+   "accept": [
+    "sina weibo",
+    "weibo"
+   ]
+  },
+  {
+   "id": "w:Douyin",
+   "name": "Douyin",
+   "title": "Douyin",
+   "tier": "uncommon",
+   "accept": [
+    "douyin"
+   ]
+  },
+  {
+   "id": "w:Bilibili",
+   "name": "Bilibili",
+   "title": "Bilibili",
+   "tier": "uncommon",
+   "accept": [
+    "bilibili"
+   ]
+  },
+  {
+   "id": "w:LINE",
+   "name": "LINE",
+   "title": "LINE",
+   "tier": "uncommon",
+   "accept": [
+    "line"
+   ]
+  },
+  {
+   "id": "w:KakaoTalk",
+   "name": "KakaoTalk",
+   "title": "KakaoTalk",
+   "tier": "uncommon",
+   "accept": [
+    "kakao",
+    "kakao talk",
+    "kakaotalk"
+   ]
+  },
+  {
+   "id": "w:Viber",
+   "name": "Viber",
+   "title": "Viber",
+   "tier": "uncommon",
+   "accept": [
+    "viber"
+   ]
+  },
+  {
+   "id": "w:Signal",
+   "name": "Signal",
+   "title": "Signal",
+   "tier": "uncommon",
+   "accept": [
+    "signal"
+   ]
+  },
+  {
+   "id": "w:Careem",
+   "name": "Careem",
+   "title": "Careem",
+   "tier": "uncommon",
+   "accept": [
+    "careem"
+   ]
+  },
+  {
+   "id": "w:Daraz",
+   "name": "Daraz",
+   "title": "Daraz",
+   "tier": "uncommon",
+   "accept": [
+    "daraz",
+    "darazpk"
+   ]
+  },
+  {
+   "id": "w:Foodpanda",
+   "name": "Foodpanda",
+   "title": "Foodpanda",
+   "tier": "uncommon",
+   "accept": [
+    "food panda",
+    "foodpanda"
+   ]
+  },
+  {
+   "id": "w:Easypaisa",
+   "name": "Easypaisa",
+   "title": "Easypaisa",
+   "tier": "uncommon",
+   "accept": [
+    "easy paisa",
+    "easypaisa"
+   ]
+  },
+  {
+   "id": "w:JazzCash",
+   "name": "JazzCash",
+   "title": "JazzCash",
+   "tier": "uncommon",
+   "accept": [
+    "jazz cash",
+    "jazzcash"
+   ]
+  },
+  {
+   "id": "w:Bykea",
+   "name": "Bykea",
+   "title": "Bykea",
+   "tier": "uncommon",
+   "accept": [
+    "bykea"
+   ]
+  },
+  {
+   "id": "w:Olx",
+   "name": "Olx",
+   "title": "Olx",
+   "tier": "uncommon",
+   "accept": [
+    "olx",
+    "olx pakistan"
+   ]
+  },
+  {
+   "id": "w:Pakwheels",
+   "name": "Pakwheels",
+   "title": "Pakwheels",
+   "tier": "uncommon",
+   "accept": [
+    "pak wheels",
+    "pakwheels"
+   ]
+  },
+  {
+   "id": "w:Zameen.com",
+   "name": "Zameen.com",
+   "title": "Zameen.com",
+   "tier": "uncommon",
+   "accept": [
+    "zameen",
+    "zameencom"
+   ]
+  },
+  {
+   "id": "w:Grab",
+   "name": "Grab",
+   "title": "Grab",
+   "tier": "uncommon",
+   "accept": [
+    "grab"
+   ]
+  },
+  {
+   "id": "w:Gojek",
+   "name": "Gojek",
+   "title": "Gojek",
+   "tier": "uncommon",
+   "accept": [
+    "go jek",
+    "gojek"
+   ]
+  },
+  {
+   "id": "w:Shopee",
+   "name": "Shopee",
+   "title": "Shopee",
+   "tier": "uncommon",
+   "accept": [
+    "shopee"
+   ]
+  },
+  {
+   "id": "w:Lazada",
+   "name": "Lazada",
+   "title": "Lazada",
+   "tier": "uncommon",
+   "accept": [
+    "lazada"
+   ]
+  },
+  {
+   "id": "w:Flipkart",
+   "name": "Flipkart",
+   "title": "Flipkart",
+   "tier": "uncommon",
+   "accept": [
+    "flipkart"
+   ]
+  },
+  {
+   "id": "w:Paytm",
+   "name": "Paytm",
+   "title": "Paytm",
+   "tier": "uncommon",
+   "accept": [
+    "paytm"
+   ]
+  },
+  {
+   "id": "w:Zomato",
+   "name": "Zomato",
+   "title": "Zomato",
+   "tier": "uncommon",
+   "accept": [
+    "zomato"
+   ]
+  },
+  {
+   "id": "w:Swiggy",
+   "name": "Swiggy",
+   "title": "Swiggy",
+   "tier": "uncommon",
+   "accept": [
+    "swiggy"
+   ]
+  },
+  {
+   "id": "w:Ola Cabs",
+   "name": "Ola Cabs",
+   "title": "Ola Cabs",
+   "tier": "uncommon",
+   "accept": [
+    "ola",
+    "ola cabs"
+   ]
+  },
+  {
+   "id": "w:PhonePe",
+   "name": "PhonePe",
+   "title": "PhonePe",
+   "tier": "uncommon",
+   "accept": [
+    "phone pe",
+    "phonepe"
+   ]
+  },
+  {
+   "id": "w:Goodreads",
+   "name": "Goodreads",
+   "title": "Goodreads",
+   "tier": "rare",
+   "accept": [
+    "goodreads"
+   ]
+  },
+  {
+   "id": "w:Quora",
+   "name": "Quora",
+   "title": "Quora",
+   "tier": "rare",
+   "accept": [
+    "quora"
+   ]
+  },
+  {
+   "id": "w:Medium",
+   "name": "Medium",
+   "title": "Medium",
+   "tier": "rare",
+   "accept": [
+    "medium"
+   ]
+  },
+  {
+   "id": "w:Substack",
+   "name": "Substack",
+   "title": "Substack",
+   "tier": "rare",
+   "accept": [
+    "substack"
+   ]
+  },
+  {
+   "id": "w:Patreon",
+   "name": "Patreon",
+   "title": "Patreon",
+   "tier": "rare",
+   "accept": [
+    "patreon"
+   ]
+  },
+  {
+   "id": "w:Kickstarter",
+   "name": "Kickstarter",
+   "title": "Kickstarter",
+   "tier": "rare",
+   "accept": [
+    "kickstarter"
+   ]
+  },
+  {
+   "id": "w:GoFundMe",
+   "name": "GoFundMe",
+   "title": "GoFundMe",
+   "tier": "rare",
+   "accept": [
+    "gofundme"
+   ]
+  },
+  {
+   "id": "w:Etsy",
+   "name": "Etsy",
+   "title": "Etsy",
+   "tier": "rare",
+   "accept": [
+    "etsy"
+   ]
+  },
+  {
+   "id": "w:Wish",
+   "name": "Wish",
+   "title": "Wish",
+   "tier": "rare",
+   "accept": [
+    "wish"
+   ]
+  },
+  {
+   "id": "w:AliExpress",
+   "name": "AliExpress",
+   "title": "AliExpress",
+   "tier": "rare",
+   "accept": [
+    "aliexpress"
+   ]
+  },
+  {
+   "id": "w:Temu",
+   "name": "Temu",
+   "title": "Temu",
+   "tier": "rare",
+   "accept": [
+    "temu"
+   ]
+  },
+  {
+   "id": "w:Shein",
+   "name": "Shein",
+   "title": "Shein",
+   "tier": "rare",
+   "accept": [
+    "shein"
+   ]
+  },
+  {
+   "id": "w:Wayfair",
+   "name": "Wayfair",
+   "title": "Wayfair",
+   "tier": "rare",
+   "accept": [
+    "wayfair"
+   ]
+  },
+  {
+   "id": "w:IKEA",
+   "name": "IKEA",
+   "title": "IKEA",
+   "tier": "rare",
+   "accept": [
+    "ikea"
+   ]
+  },
+  {
+   "id": "w:Craigslist",
+   "name": "Craigslist",
+   "title": "Craigslist",
+   "tier": "rare",
+   "accept": [
+    "craigslist"
+   ]
+  },
+  {
+   "id": "w:Gumtree",
+   "name": "Gumtree",
+   "title": "Gumtree",
+   "tier": "rare",
+   "accept": [
+    "gumtree"
+   ]
+  },
+  {
+   "id": "w:Vinted",
+   "name": "Vinted",
+   "title": "Vinted",
+   "tier": "rare",
+   "accept": [
+    "vinted"
+   ]
+  },
+  {
+   "id": "w:Depop",
+   "name": "Depop",
+   "title": "Depop",
+   "tier": "rare",
+   "accept": [
+    "depop"
+   ]
+  },
+  {
+   "id": "w:Poshmark",
+   "name": "Poshmark",
+   "title": "Poshmark",
+   "tier": "rare",
+   "accept": [
+    "poshmark"
+   ]
+  },
+  {
+   "id": "w:Mercari",
+   "name": "Mercari",
+   "title": "Mercari",
+   "tier": "rare",
+   "accept": [
+    "mercari"
+   ]
+  },
+  {
+   "id": "w:Strava",
+   "name": "Strava",
+   "title": "Strava",
+   "tier": "rare",
+   "accept": [
+    "strava"
+   ]
+  },
+  {
+   "id": "w:MyFitnessPal",
+   "name": "MyFitnessPal",
+   "title": "MyFitnessPal",
+   "tier": "rare",
+   "accept": [
+    "myfitnesspal"
+   ]
+  },
+  {
+   "id": "w:Fitbit",
+   "name": "Fitbit",
+   "title": "Fitbit",
+   "tier": "rare",
+   "accept": [
+    "fitbit"
+   ]
+  },
+  {
+   "id": "w:Headspace",
+   "name": "Headspace",
+   "title": "Headspace",
+   "tier": "rare",
+   "accept": [
+    "headspace"
+   ]
+  },
+  {
+   "id": "w:Calm",
+   "name": "Calm",
+   "title": "Calm",
+   "tier": "rare",
+   "accept": [
+    "calm"
+   ]
+  },
+  {
+   "id": "w:Peloton",
+   "name": "Peloton",
+   "title": "Peloton",
+   "tier": "rare",
+   "accept": [
+    "peloton"
+   ]
+  },
+  {
+   "id": "w:Nike Run Club",
+   "name": "Nike Run Club",
+   "title": "Nike Run Club",
+   "tier": "rare",
+   "accept": [
+    "nike run club",
+    "nrc"
+   ]
+  },
+  {
+   "id": "w:Citymapper",
+   "name": "Citymapper",
+   "title": "Citymapper",
+   "tier": "rare",
+   "accept": [
+    "city mapper",
+    "citymapper"
+   ]
+  },
+  {
+   "id": "w:Moovit",
+   "name": "Moovit",
+   "title": "Moovit",
+   "tier": "rare",
+   "accept": [
+    "moovit"
+   ]
+  },
+  {
+   "id": "w:Maps.me",
+   "name": "Maps.me",
+   "title": "Maps.me",
+   "tier": "rare",
+   "accept": [
+    "maps me",
+    "mapsme"
+   ]
+  },
+  {
+   "id": "w:Komoot",
+   "name": "Komoot",
+   "title": "Komoot",
+   "tier": "rare",
+   "accept": [
+    "komoot"
+   ]
+  },
+  {
+   "id": "w:AllTrails",
+   "name": "AllTrails",
+   "title": "AllTrails",
+   "tier": "rare",
+   "accept": [
+    "alltrails"
+   ]
+  },
+  {
+   "id": "w:Genius",
+   "name": "Genius",
+   "title": "Genius",
+   "tier": "rare",
+   "accept": [
+    "genius",
+    "rap genius"
+   ]
+  },
+  {
+   "id": "w:SoundCloud",
+   "name": "SoundCloud",
+   "title": "SoundCloud",
+   "tier": "rare",
+   "accept": [
+    "soundcloud"
+   ]
+  },
+  {
+   "id": "w:Bandcamp",
+   "name": "Bandcamp",
+   "title": "Bandcamp",
+   "tier": "rare",
+   "accept": [
+    "bandcamp"
+   ]
+  },
+  {
+   "id": "w:Deezer",
+   "name": "Deezer",
+   "title": "Deezer",
+   "tier": "rare",
+   "accept": [
+    "deezer"
+   ]
+  },
+  {
+   "id": "w:Tidal",
+   "name": "Tidal",
+   "title": "Tidal",
+   "tier": "rare",
+   "accept": [
+    "tidal"
+   ]
+  },
+  {
+   "id": "w:Pandora",
+   "name": "Pandora",
+   "title": "Pandora",
+   "tier": "rare",
+   "accept": [
+    "pandora"
+   ]
+  },
+  {
+   "id": "w:Napster",
+   "name": "Napster",
+   "title": "Napster",
+   "tier": "rare",
+   "accept": [
+    "napster"
+   ]
+  },
+  {
+   "id": "w:Last.fm",
+   "name": "Last.fm",
+   "title": "Last.fm",
+   "tier": "rare",
+   "accept": [
+    "last fm",
+    "lastfm"
+   ]
+  },
+  {
+   "id": "w:Archive.org",
+   "name": "Archive.org",
+   "title": "Archive.org",
+   "tier": "buried",
+   "accept": [
+    "archiveorg",
+    "internet archive",
+    "wayback machine"
+   ]
+  },
+  {
+   "id": "w:Stack Overflow",
+   "name": "Stack Overflow",
+   "title": "Stack Overflow",
+   "tier": "buried",
+   "accept": [
+    "stack overflow",
+    "stackoverflow"
+   ]
+  },
+  {
+   "id": "w:GitHub",
+   "name": "GitHub",
+   "title": "GitHub",
+   "tier": "buried",
+   "accept": [
+    "git hub",
+    "github"
+   ]
+  },
+  {
+   "id": "w:GitLab",
+   "name": "GitLab",
+   "title": "GitLab",
+   "tier": "buried",
+   "accept": [
+    "git lab",
+    "gitlab"
+   ]
+  },
+  {
+   "id": "w:Bitbucket",
+   "name": "Bitbucket",
+   "title": "Bitbucket",
+   "tier": "buried",
+   "accept": [
+    "bit bucket",
+    "bitbucket"
+   ]
+  },
+  {
+   "id": "w:CodePen",
+   "name": "CodePen",
+   "title": "CodePen",
+   "tier": "buried",
+   "accept": [
+    "code pen",
+    "codepen"
+   ]
+  },
+  {
+   "id": "w:Replit",
+   "name": "Replit",
+   "title": "Replit",
+   "tier": "buried",
+   "accept": [
+    "repl it",
+    "replit"
+   ]
+  },
+  {
+   "id": "w:Glitch",
+   "name": "Glitch",
+   "title": "Glitch",
+   "tier": "buried",
+   "accept": [
+    "glitch",
+    "glitchcom"
+   ]
+  },
+  {
+   "id": "w:Heroku",
+   "name": "Heroku",
+   "title": "Heroku",
+   "tier": "buried",
+   "accept": [
+    "heroku"
+   ]
+  },
+  {
+   "id": "w:Vercel",
+   "name": "Vercel",
+   "title": "Vercel",
+   "tier": "buried",
+   "accept": [
+    "vercel"
+   ]
+  },
+  {
+   "id": "w:Netlify",
+   "name": "Netlify",
+   "title": "Netlify",
+   "tier": "buried",
+   "accept": [
+    "netlify"
+   ]
+  },
+  {
+   "id": "w:Cloudflare",
+   "name": "Cloudflare",
+   "title": "Cloudflare",
+   "tier": "buried",
+   "accept": [
+    "cloudflare"
+   ]
+  },
+  {
+   "id": "w:Hacker News",
+   "name": "Hacker News",
+   "title": "Hacker News",
+   "tier": "buried",
+   "accept": [
+    "hacker news",
+    "hn",
+    "ycombinator"
+   ]
+  },
+  {
+   "id": "w:Product Hunt",
+   "name": "Product Hunt",
+   "title": "Product Hunt",
+   "tier": "buried",
+   "accept": [
+    "product hunt",
+    "producthunt"
+   ]
+  },
+  {
+   "id": "w:Indie Hackers",
+   "name": "Indie Hackers",
+   "title": "Indie Hackers",
+   "tier": "buried",
+   "accept": [
+    "indie hackers",
+    "indiehackers"
+   ]
+  },
+  {
+   "id": "w:Dev.to",
+   "name": "Dev.to",
+   "title": "Dev.to",
+   "tier": "buried",
+   "accept": [
+    "dev to",
+    "devto"
+   ]
+  },
+  {
+   "id": "w:Hashnode",
+   "name": "Hashnode",
+   "title": "Hashnode",
+   "tier": "buried",
+   "accept": [
+    "hashnode"
+   ]
+  },
+  {
+   "id": "w:Lobsters",
+   "name": "Lobsters",
+   "title": "Lobsters",
+   "tier": "buried",
+   "accept": [
+    "lobsters"
+   ]
+  },
+  {
+   "id": "w:Slashdot",
+   "name": "Slashdot",
+   "title": "Slashdot",
+   "tier": "buried",
+   "accept": [
+    "slashdot"
+   ]
+  },
+  {
+   "id": "w:Digg",
+   "name": "Digg",
+   "title": "Digg",
+   "tier": "buried",
+   "accept": [
+    "digg"
+   ]
+  },
+  {
+   "id": "w:Fark",
+   "name": "Fark",
+   "title": "Fark",
+   "tier": "buried",
+   "accept": [
+    "fark"
+   ]
+  },
+  {
+   "id": "w:Something Awful",
+   "name": "Something Awful",
+   "title": "Something Awful",
+   "tier": "buried",
+   "accept": [
+    "something awful",
+    "somethingawful"
+   ]
+  },
+  {
+   "id": "w:4chan",
+   "name": "4chan",
+   "title": "4chan",
+   "tier": "buried",
+   "accept": [
+    "4chan",
+    "fourchan"
+   ]
+  },
+  {
+   "id": "w:Newgrounds",
+   "name": "Newgrounds",
+   "title": "Newgrounds",
+   "tier": "buried",
+   "accept": [
+    "new grounds",
+    "newgrounds"
+   ]
+  },
+  {
+   "id": "w:Kongregate",
+   "name": "Kongregate",
+   "title": "Kongregate",
+   "tier": "buried",
+   "accept": [
+    "kongregate"
+   ]
+  },
+  {
+   "id": "w:Miniclip",
+   "name": "Miniclip",
+   "title": "Miniclip",
+   "tier": "buried",
+   "accept": [
+    "mini clip",
+    "miniclip"
+   ]
+  },
+  {
+   "id": "w:Addicting Games",
+   "name": "Addicting Games",
+   "title": "Addicting Games",
+   "tier": "buried",
+   "accept": [
+    "addicting games",
+    "addictinggames"
+   ]
+  },
+  {
+   "id": "w:Neopets",
+   "name": "Neopets",
+   "title": "Neopets",
+   "tier": "buried",
+   "accept": [
+    "neopets"
+   ]
+  },
+  {
+   "id": "w:Habbo",
+   "name": "Habbo",
+   "title": "Habbo",
+   "tier": "buried",
+   "accept": [
+    "habbo",
+    "habbo hotel"
+   ]
+  },
+  {
+   "id": "w:Club Penguin",
+   "name": "Club Penguin",
+   "title": "Club Penguin",
+   "tier": "buried",
+   "accept": [
+    "club penguin",
+    "clubpenguin"
+   ]
+  },
+  {
+   "id": "w:Webkinz",
+   "name": "Webkinz",
+   "title": "Webkinz",
+   "tier": "buried",
+   "accept": [
+    "webkinz"
+   ]
+  },
+  {
+   "id": "w:Runescape",
+   "name": "Runescape",
+   "title": "Runescape",
+   "tier": "buried",
+   "accept": [
+    "old school runescape",
+    "osrs",
+    "runescape"
+   ]
+  },
+  {
+   "id": "w:Friendster",
+   "name": "Friendster",
+   "title": "Friendster",
+   "tier": "gem",
+   "accept": [
+    "friendster"
+   ]
+  },
+  {
+   "id": "w:Orkut",
+   "name": "Orkut",
+   "title": "Orkut",
+   "tier": "gem",
+   "accept": [
+    "orkut"
+   ]
+  },
+  {
+   "id": "w:Bebo",
+   "name": "Bebo",
+   "title": "Bebo",
+   "tier": "gem",
+   "accept": [
+    "bebo"
+   ]
+  },
+  {
+   "id": "w:Xanga",
+   "name": "Xanga",
+   "title": "Xanga",
+   "tier": "gem",
+   "accept": [
+    "xanga"
+   ]
+  },
+  {
+   "id": "w:LiveJournal",
+   "name": "LiveJournal",
+   "title": "LiveJournal",
+   "tier": "gem",
+   "accept": [
+    "live journal",
+    "livejournal"
+   ]
+  },
+  {
+   "id": "w:Delicious",
+   "name": "Delicious",
+   "title": "Delicious",
+   "tier": "gem",
+   "accept": [
+    "delicious"
+   ]
+  },
+  {
+   "id": "w:StumbleUpon",
+   "name": "StumbleUpon",
+   "title": "StumbleUpon",
+   "tier": "gem",
+   "accept": [
+    "stumble upon",
+    "stumbleupon"
+   ]
+  },
+  {
+   "id": "w:Limewire",
+   "name": "Limewire",
+   "title": "Limewire",
+   "tier": "gem",
+   "accept": [
+    "lime wire",
+    "limewire"
+   ]
+  },
+  {
+   "id": "w:Kazaa",
+   "name": "Kazaa",
+   "title": "Kazaa",
+   "tier": "gem",
+   "accept": [
+    "kazaa"
+   ]
+  },
+  {
+   "id": "w:AltaVista",
+   "name": "AltaVista",
+   "title": "AltaVista",
+   "tier": "gem",
+   "accept": [
+    "alta vista",
+    "altavista"
+   ]
+  },
+  {
+   "id": "w:Ask Jeeves",
+   "name": "Ask Jeeves",
+   "title": "Ask Jeeves",
+   "tier": "gem",
+   "accept": [
+    "ask jeeves",
+    "askcom"
+   ]
+  },
+  {
+   "id": "w:Lycos",
+   "name": "Lycos",
+   "title": "Lycos",
+   "tier": "gem",
+   "accept": [
+    "lycos"
+   ]
+  },
+  {
+   "id": "w:Excite",
+   "name": "Excite",
+   "title": "Excite",
+   "tier": "gem",
+   "accept": [
+    "excite"
+   ]
+  }
+ ]
+}

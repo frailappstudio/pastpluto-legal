@@ -1,0 +1,642 @@
+{
+ "id": "nfl-team",
+ "prompt": "Name an NFL team",
+ "answers": [
+  {
+   "id": "Q204862",
+   "name": "Dallas Cowboys",
+   "title": "Dallas Cowboys",
+   "tier": "common",
+   "accept": [
+    "cowboys",
+    "dallas cowboy",
+    "dallas cowboys",
+    "dallas cowboys super bowls",
+    "dallas football team",
+    "dallascowboyscom",
+    "dallax cowboy",
+    "how bout dem cowboys",
+    "logos and uniforms of the dallas cowboys",
+    "uniforms and logos of the dallas cowboys"
+   ]
+  },
+  {
+   "id": "Q193390",
+   "name": "New England Patriots",
+   "title": "New England Patriots",
+   "tier": "common",
+   "accept": [
+    "bay state patriots",
+    "boston football team",
+    "boston patriots",
+    "flying elvis",
+    "ne patriots",
+    "ne pats",
+    "new england football team",
+    "new england patriot",
+    "new england patriots",
+    "new england patroits",
+    "new england pats",
+    "patriots",
+    "patriots new england",
+    "pats",
+    "pawts"
+   ]
+  },
+  {
+   "id": "Q213837",
+   "name": "Green Bay Packers",
+   "title": "Green Bay Packers",
+   "tier": "common",
+   "accept": [
+    "2022 green bay packers football team",
+    "acme packers",
+    "gb packers",
+    "gnb",
+    "green bay",
+    "green bay blues",
+    "green bay football team",
+    "green bay packer",
+    "green bay packers",
+    "greenbay packers",
+    "packers",
+    "packers fan",
+    "packerscom"
+   ]
+  },
+  {
+   "id": "Q223522",
+   "name": "Kansas City Chiefs",
+   "title": "Kansas City Chiefs",
+   "tier": "common",
+   "accept": [
+    "chiefs",
+    "chiefs kansas city",
+    "dallas texans",
+    "kansas city cheifs",
+    "kansas city chiefs",
+    "kansas city chiefs statistics",
+    "kansas city football team",
+    "kc chiefs"
+   ]
+  },
+  {
+   "id": "Q337758",
+   "name": "San Francisco 49ers",
+   "title": "San Francisco 49ers",
+   "tier": "common",
+   "accept": [
+    "49ers",
+    "49erscom",
+    "forty niners",
+    "forty niners football co llc",
+    "forty niners football company llc",
+    "niners",
+    "san francisco 49er",
+    "san francisco 49ers",
+    "san francisco football team",
+    "san francisco forty niners",
+    "san francisco niners",
+    "san fransisco 49ers",
+    "santa clara 49ers",
+    "sf 49ers",
+    "sf49"
+   ]
+  },
+  {
+   "id": "Q191477",
+   "name": "Pittsburgh Steelers",
+   "title": "Pittsburgh Steelers",
+   "tier": "common",
+   "accept": [
+    "pittsburg steelers",
+    "pittsburgh football team",
+    "pittsburgh pirates",
+    "pittsburgh steeler",
+    "pittsburgh steelers",
+    "pittsburgh steelers stadiums",
+    "pittsburth steelers",
+    "rooneymen",
+    "stealers",
+    "steelers",
+    "steelers pittsburgh",
+    "stillers"
+   ]
+  },
+  {
+   "id": "Q190618",
+   "name": "New York Giants",
+   "title": "New York Giants",
+   "tier": "known",
+   "accept": [
+    "football giants",
+    "giants",
+    "new jersey giants",
+    "new york football giants",
+    "new york giant",
+    "new york giants",
+    "new york giants fc",
+    "newyorkgiants",
+    "nj giants",
+    "ny football giants",
+    "ny giants",
+    "ny jints",
+    "nyg"
+   ]
+  },
+  {
+   "id": "Q205033",
+   "name": "Chicago Bears",
+   "title": "Chicago Bears",
+   "tier": "known",
+   "accept": [
+    "2022 chicago bears football team",
+    "bears",
+    "chicago bear",
+    "chicago bears",
+    "chicago bears football",
+    "chicago bears network",
+    "chicago football team",
+    "da bears",
+    "gary bears",
+    "hammond bears",
+    "los kundes",
+    "monsters of the midway",
+    "save da planet"
+   ]
+  },
+  {
+   "id": "Q219714",
+   "name": "Philadelphia Eagles",
+   "title": "Philadelphia Eagles",
+   "tier": "known",
+   "accept": [
+    "birds",
+    "eagles",
+    "eagles football",
+    "elgses",
+    "iggles",
+    "logos and uniforms of the philadelphia eagles",
+    "phila eagles",
+    "philadelphia eagles",
+    "philadelphia football team",
+    "philidelphia eagles",
+    "philly eagles"
+   ]
+  },
+  {
+   "id": "Q221878",
+   "name": "Seattle Seahawks",
+   "title": "Seattle Seahawks",
+   "tier": "known",
+   "accept": [
+    "logos and uniforms of the seattle seahawks",
+    "seahawks",
+    "seahwaks",
+    "seattle football team",
+    "seattle professional football",
+    "seattle sea hawks",
+    "seattle seahakws",
+    "seattle seahawk",
+    "seattle seahawks",
+    "seattle seahawks 35th anniversary team",
+    "seattle seahwaks"
+   ]
+  },
+  {
+   "id": "Q223507",
+   "name": "Denver Broncos",
+   "title": "Denver Broncos",
+   "tier": "known",
+   "accept": [
+    "broncos",
+    "colorado broncos",
+    "denver bronco",
+    "denver broncos",
+    "denver football team",
+    "lets ride"
+   ]
+  },
+  {
+   "id": "Q223243",
+   "name": "Miami Dolphins",
+   "title": "Miami Dolphins",
+   "tier": "known",
+   "accept": [
+    "dolfan",
+    "dolphins",
+    "dolphins football",
+    "logos and uniforms of the miami dolphins",
+    "maimi dolphins",
+    "miami",
+    "miami dolphin",
+    "miami dolphins",
+    "miami dolphins logos"
+   ]
+  },
+  {
+   "id": "Q276539",
+   "name": "Baltimore Ravens",
+   "title": "Baltimore Ravens",
+   "tier": "known",
+   "accept": [
+    "bal ravens",
+    "baltimore ratbirds",
+    "baltimore ravens",
+    "baltimoreravens",
+    "baltmore ravens",
+    "ravens",
+    "ravens baltimore"
+   ]
+  },
+  {
+   "id": "Q324523",
+   "name": "Las Vegas Raiders",
+   "title": "Las Vegas Raiders",
+   "tier": "known",
+   "accept": [
+    "da raidahs",
+    "intermountain healthcare performance center",
+    "just win baby",
+    "las vegas football team",
+    "las vegas nfl team",
+    "las vegas raiders",
+    "logos and uniforms of the oakland raiders",
+    "los angeles raiders",
+    "los vegas raiders",
+    "lv raiders",
+    "oakland las vegas raiders",
+    "oakland los angeles raiders",
+    "oakland raiders",
+    "raidahs",
+    "raiders",
+    "raiders nfl team",
+    "san antonio raiders",
+    "silver and black",
+    "vegas raiders"
+   ]
+  },
+  {
+   "id": "Q337377",
+   "name": "Los Angeles Rams",
+   "title": "Los Angeles Rams",
+   "tier": "known",
+   "accept": [
+    "cleveland rams",
+    "l a rams",
+    "la rams",
+    "las angeles rams",
+    "los angeles ram",
+    "los angeles rams",
+    "los angelos rams",
+    "los angles rams",
+    "rams",
+    "st louis los angeles rams",
+    "st louis rams",
+    "st louis rams cheerleaders"
+   ]
+  },
+  {
+   "id": "Q221626",
+   "name": "Buffalo Bills",
+   "title": "Buffalo Bills",
+   "tier": "uncommon",
+   "accept": [
+    "bills",
+    "bufallo bills",
+    "buffalo bills",
+    "buffalo ny bills",
+    "logos and uniforms of the buffalo bills"
+   ]
+  },
+  {
+   "id": "Q219602",
+   "name": "New York Jets",
+   "title": "New York Jets",
+   "tier": "uncommon",
+   "accept": [
+    "jets",
+    "jets new york",
+    "new jersey jets",
+    "new york j e t s",
+    "new york jet",
+    "new york jets",
+    "new york titans",
+    "ny jets",
+    "nyj",
+    "titans of new york"
+   ]
+  },
+  {
+   "id": "Q221150",
+   "name": "Minnesota Vikings",
+   "title": "Minnesota Vikings",
+   "tier": "uncommon",
+   "accept": [
+    "logos and uniforms of the minnesota vikings",
+    "minneapolis football team",
+    "minneapolis vikings",
+    "minnesota viking",
+    "minnesota vikings",
+    "mn vikings",
+    "vikes",
+    "vikings",
+    "viqueens"
+   ]
+  },
+  {
+   "id": "Q320476",
+   "name": "Tampa Bay Buccaneers",
+   "title": "Tampa Bay Buccaneers",
+   "tier": "uncommon",
+   "accept": [
+    "2022 tampa bay buccaneers football team",
+    "buccaneers",
+    "bucs",
+    "logos and uniforms of the tampa bay buccaneers",
+    "new one buc place",
+    "one buc place",
+    "one buccaneer place",
+    "tampa bay bucaneers",
+    "tampa bay bucanneers",
+    "tampa bay buccaneer",
+    "tampa bay buccaneers",
+    "tampa bay buccanneers",
+    "tampa bay bucs",
+    "tampa bay bucs football",
+    "tampa bay football team",
+    "tampa buccaneers",
+    "tampa bucs",
+    "tb buccaneers"
+   ]
+  },
+  {
+   "id": "Q223527",
+   "name": "Cleveland Browns",
+   "title": "Cleveland Browns",
+   "tier": "uncommon",
+   "accept": [
+    "browns",
+    "chomps the labrador",
+    "cleaveland browns",
+    "cleveland bronz",
+    "cleveland browns",
+    "cleveland browns archives",
+    "cleveland brwns",
+    "cleveland football team",
+    "clevelandbrowns",
+    "clevland browns"
+   ]
+  },
+  {
+   "id": "Q223514",
+   "name": "Houston Texans",
+   "title": "Houston Texans",
+   "tier": "uncommon",
+   "accept": [
+    "houston texans",
+    "logos and uniforms of the houston texans",
+    "texans"
+   ]
+  },
+  {
+   "id": "Q271880",
+   "name": "Detroit Lions",
+   "title": "Detroit Lions",
+   "tier": "uncommon",
+   "accept": [
+    "det lions",
+    "detoit lions",
+    "detriot lions",
+    "detroit football team",
+    "detroit lion",
+    "detroit lions",
+    "detroit nfl",
+    "gridiron heroes",
+    "lions"
+   ]
+  },
+  {
+   "id": "Q272220",
+   "name": "Los Angeles Chargers",
+   "title": "Los Angeles Chargers",
+   "tier": "uncommon",
+   "accept": [
+    "chargers",
+    "costa mesa chargers",
+    "la chargers",
+    "las angeles chargers",
+    "logos and uniforms of the san diego chargers",
+    "los angeles charger",
+    "los angeles chargers",
+    "los angeles san diego chargers",
+    "los angles chargers",
+    "san diego chargers",
+    "san diego los angeles chargers"
+   ]
+  },
+  {
+   "id": "Q223511",
+   "name": "Cincinnati Bengals",
+   "title": "Cincinnati Bengals",
+   "tier": "rare",
+   "accept": [
+    "ben gals",
+    "bengalized",
+    "bengals",
+    "bengels",
+    "cincinati bengals",
+    "cincinatti bengals",
+    "cincinnati ben gals",
+    "cincinnati bengal",
+    "cincinnati bengals",
+    "cincinnati bengals cheerleaders",
+    "cincinnati bengals football team",
+    "cincinnatti bengals",
+    "cincy bengals",
+    "cinncinati bengals",
+    "cinncinatti bengals",
+    "cinncinnati bengals",
+    "cinncinnatti bengals",
+    "cinti bengals",
+    "da bungles",
+    "hu dey",
+    "hudey",
+    "logos and uniforms of the cincinnati bengals",
+    "who dey",
+    "who dey think gonna beat dem bengals"
+   ]
+  },
+  {
+   "id": "Q272059",
+   "name": "Atlanta Falcons",
+   "title": "Atlanta Falcons",
+   "tier": "rare",
+   "accept": [
+    "atl falcons",
+    "atlanta falcon",
+    "atlanta falcons",
+    "atlanta falcons cheerleaders",
+    "atlanta falcons fake crowd noise investigation",
+    "atlunacy",
+    "falconettes",
+    "falcons",
+    "nicole duncan"
+   ]
+  },
+  {
+   "id": "Q172435",
+   "name": "New Orleans Saints",
+   "title": "New Orleans Saints",
+   "tier": "rare",
+   "accept": [
+    "logos and uniforms of the new orleans saints",
+    "nawlins saints",
+    "new orlean saints",
+    "new orleans football team",
+    "new orleans saints",
+    "no saints",
+    "nola saints",
+    "saints",
+    "san antonio new orleans saints",
+    "san antonio saints"
+   ]
+  },
+  {
+   "id": "Q193753",
+   "name": "Indianapolis Colts",
+   "title": "Indianapolis Colts",
+   "tier": "rare",
+   "accept": [
+    "baltimore colts cheerleaders",
+    "baltimore indianapolis colts",
+    "colts",
+    "colts football",
+    "colts inc",
+    "coltscom",
+    "indiana colts",
+    "indiana football team",
+    "indianapolis",
+    "indianapolis colt",
+    "indianapolis colts",
+    "indianapolis colts cheerleaders",
+    "indianapolis football team",
+    "indianapoliscolts",
+    "indy colts",
+    "logos and uniforms of the indianapolis colts"
+   ]
+  },
+  {
+   "id": "Q320484",
+   "name": "Tennessee Titans",
+   "title": "Tennessee Titans",
+   "tier": "rare",
+   "accept": [
+    "baptist sports park",
+    "houston oilers",
+    "houston tennessee oilers titans",
+    "jonathan willard",
+    "logos and uniforms of the tennessee titans",
+    "nashville football team",
+    "nashville oilers",
+    "nashville titans",
+    "tenessee titans",
+    "tennesee titans",
+    "tennessee oilers",
+    "tennessee titans",
+    "titans"
+   ]
+  },
+  {
+   "id": "Q212654",
+   "name": "Washington Commanders",
+   "title": "Washington Commanders",
+   "tier": "buried",
+   "accept": [
+    "boston braves",
+    "boston redskins",
+    "commanders",
+    "commanders washington",
+    "logos and uniforms of the washington redskins",
+    "redskins",
+    "redskins park",
+    "redskinscom",
+    "washington",
+    "washington comanders",
+    "washington commander",
+    "washington commanders",
+    "washington football team",
+    "washington football team commanders",
+    "washington ft",
+    "washington nfl",
+    "washington nfl club",
+    "washington nfl team",
+    "washington redskin",
+    "washington redskins",
+    "washington redskins commanders",
+    "washington redskins football team",
+    "washington redskins football team commanders",
+    "wasington redskins"
+   ]
+  },
+  {
+   "id": "Q330120",
+   "name": "Carolina Panthers",
+   "title": "Carolina Panthers",
+   "tier": "buried",
+   "accept": [
+    "carolina anthem",
+    "carolina panther",
+    "carolina panthers",
+    "charlotte panthers",
+    "logos and uniforms of the carolina panthers",
+    "north carolina panthers",
+    "panther football llc",
+    "panthers"
+   ]
+  },
+  {
+   "id": "Q224164",
+   "name": "Arizona Cardinals",
+   "title": "Arizona Cardinals",
+   "tier": "buried",
+   "accept": [
+    "arizona cardinal",
+    "arizona cardinals",
+    "arizona cardinals 1988 present",
+    "arizona cardinals cheerleaders",
+    "arizona cardinals football club",
+    "arizona caridnals",
+    "az cardinals",
+    "cardinals",
+    "chicago cardinals",
+    "chicago st louis cardinals",
+    "logos and uniforms of the arizona cardinals",
+    "morgan athletic club",
+    "phoenix arizona cardinals",
+    "phoenix cardinals",
+    "phoenix cardinals cheerleaders",
+    "phoenix football team",
+    "racine cardinals",
+    "st louis cardinals",
+    "st louis cardinals cheerleaders"
+   ]
+  },
+  {
+   "id": "Q272223",
+   "name": "Jacksonville Jaguars",
+   "title": "Jacksonville Jaguars",
+   "tier": "gem",
+   "accept": [
+    "duuuval",
+    "jacksonville football team",
+    "jacksonville jags",
+    "jacksonville jaguar",
+    "jacksonville jaguars",
+    "jags",
+    "jaguars",
+    "touchdown jacksonville"
+   ]
+  }
+ ]
+}

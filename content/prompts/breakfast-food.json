@@ -1,0 +1,1242 @@
+{
+ "id": "breakfast-food",
+ "prompt": "Name a breakfast food",
+ "answers": [
+  {
+   "id": "w:Eggs",
+   "name": "Eggs",
+   "title": "Eggs",
+   "tier": "common",
+   "accept": [
+    "egg",
+    "eggs"
+   ]
+  },
+  {
+   "id": "w:Cereal",
+   "name": "Cereal",
+   "title": "Cereal",
+   "tier": "common",
+   "accept": [
+    "breakfast cereal",
+    "cereal",
+    "cereals"
+   ]
+  },
+  {
+   "id": "w:Toast",
+   "name": "Toast",
+   "title": "Toast",
+   "tier": "common",
+   "accept": [
+    "toast"
+   ]
+  },
+  {
+   "id": "w:Bacon",
+   "name": "Bacon",
+   "title": "Bacon",
+   "tier": "common",
+   "accept": [
+    "bacon"
+   ]
+  },
+  {
+   "id": "w:Pancakes",
+   "name": "Pancakes",
+   "title": "Pancakes",
+   "tier": "common",
+   "accept": [
+    "pancake",
+    "pancakes"
+   ]
+  },
+  {
+   "id": "w:Waffles",
+   "name": "Waffles",
+   "title": "Waffles",
+   "tier": "common",
+   "accept": [
+    "waffle",
+    "waffles"
+   ]
+  },
+  {
+   "id": "w:Oatmeal",
+   "name": "Oatmeal",
+   "title": "Oatmeal",
+   "tier": "common",
+   "accept": [
+    "oatmeal",
+    "oats"
+   ]
+  },
+  {
+   "id": "w:Porridge",
+   "name": "Porridge",
+   "title": "Porridge",
+   "tier": "common",
+   "accept": [
+    "porage",
+    "porridge"
+   ]
+  },
+  {
+   "id": "w:Coffee",
+   "name": "Coffee",
+   "title": "Coffee",
+   "tier": "common",
+   "accept": [
+    "coffee"
+   ]
+  },
+  {
+   "id": "w:Orange juice",
+   "name": "Orange juice",
+   "title": "Orange juice",
+   "tier": "common",
+   "accept": [
+    "oj",
+    "orange juice"
+   ]
+  },
+  {
+   "id": "w:Bread",
+   "name": "Bread",
+   "title": "Bread",
+   "tier": "common",
+   "accept": [
+    "bread"
+   ]
+  },
+  {
+   "id": "w:Butter",
+   "name": "Butter",
+   "title": "Butter",
+   "tier": "common",
+   "accept": [
+    "butter"
+   ]
+  },
+  {
+   "id": "w:Jam",
+   "name": "Jam",
+   "title": "Jam",
+   "tier": "common",
+   "accept": [
+    "jam"
+   ]
+  },
+  {
+   "id": "w:Milk",
+   "name": "Milk",
+   "title": "Milk",
+   "tier": "common",
+   "accept": [
+    "milk"
+   ]
+  },
+  {
+   "id": "w:Yogurt",
+   "name": "Yogurt",
+   "title": "Yogurt",
+   "tier": "common",
+   "accept": [
+    "yogurt"
+   ]
+  },
+  {
+   "id": "w:Fruit",
+   "name": "Fruit",
+   "title": "Fruit",
+   "tier": "common",
+   "accept": [
+    "fruit"
+   ]
+  },
+  {
+   "id": "w:Omelette",
+   "name": "Omelette",
+   "title": "Omelette",
+   "tier": "known",
+   "accept": [
+    "omelet",
+    "omelette"
+   ]
+  },
+  {
+   "id": "w:Sausage",
+   "name": "Sausage",
+   "title": "Sausage",
+   "tier": "known",
+   "accept": [
+    "sausage",
+    "sausages"
+   ]
+  },
+  {
+   "id": "w:Muffin",
+   "name": "Muffin",
+   "title": "Muffin",
+   "tier": "known",
+   "accept": [
+    "muffin",
+    "muffins"
+   ]
+  },
+  {
+   "id": "w:Croissant",
+   "name": "Croissant",
+   "title": "Croissant",
+   "tier": "known",
+   "accept": [
+    "croissant"
+   ]
+  },
+  {
+   "id": "w:Bagel",
+   "name": "Bagel",
+   "title": "Bagel",
+   "tier": "known",
+   "accept": [
+    "bagel"
+   ]
+  },
+  {
+   "id": "w:Granola",
+   "name": "Granola",
+   "title": "Granola",
+   "tier": "known",
+   "accept": [
+    "granola"
+   ]
+  },
+  {
+   "id": "w:Cornflakes",
+   "name": "Cornflakes",
+   "title": "Cornflakes",
+   "tier": "known",
+   "accept": [
+    "corn flakes",
+    "cornflakes"
+   ]
+  },
+  {
+   "id": "w:Hash browns",
+   "name": "Hash browns",
+   "title": "Hash browns",
+   "tier": "known",
+   "accept": [
+    "hash brown",
+    "hash browns"
+   ]
+  },
+  {
+   "id": "w:Scrambled eggs",
+   "name": "Scrambled eggs",
+   "title": "Scrambled eggs",
+   "tier": "known",
+   "accept": [
+    "scrambled egg",
+    "scrambled eggs"
+   ]
+  },
+  {
+   "id": "w:Fried egg",
+   "name": "Fried egg",
+   "title": "Fried egg",
+   "tier": "known",
+   "accept": [
+    "fried egg",
+    "fried eggs"
+   ]
+  },
+  {
+   "id": "w:Boiled egg",
+   "name": "Boiled egg",
+   "title": "Boiled egg",
+   "tier": "known",
+   "accept": [
+    "boiled egg",
+    "boiled eggs"
+   ]
+  },
+  {
+   "id": "w:French toast",
+   "name": "French toast",
+   "title": "French toast",
+   "tier": "known",
+   "accept": [
+    "eggy bread",
+    "french toast"
+   ]
+  },
+  {
+   "id": "w:Cheese",
+   "name": "Cheese",
+   "title": "Cheese",
+   "tier": "known",
+   "accept": [
+    "cheese"
+   ]
+  },
+  {
+   "id": "w:Tea",
+   "name": "Tea",
+   "title": "Tea",
+   "tier": "known",
+   "accept": [
+    "tea"
+   ]
+  },
+  {
+   "id": "w:Honey",
+   "name": "Honey",
+   "title": "Honey",
+   "tier": "known",
+   "accept": [
+    "honey"
+   ]
+  },
+  {
+   "id": "w:Banana",
+   "name": "Banana",
+   "title": "Banana",
+   "tier": "known",
+   "accept": [
+    "banana"
+   ]
+  },
+  {
+   "id": "w:Muesli",
+   "name": "Muesli",
+   "title": "Muesli",
+   "tier": "known",
+   "accept": [
+    "muesli",
+    "museli"
+   ]
+  },
+  {
+   "id": "w:Smoothie",
+   "name": "Smoothie",
+   "title": "Smoothie",
+   "tier": "known",
+   "accept": [
+    "smoothie"
+   ]
+  },
+  {
+   "id": "w:Doughnut",
+   "name": "Doughnut",
+   "title": "Doughnut",
+   "tier": "known",
+   "accept": [
+    "donut",
+    "donuts",
+    "doughnut",
+    "doughnuts"
+   ]
+  },
+  {
+   "id": "w:Pop-Tarts",
+   "name": "Pop-Tarts",
+   "title": "Pop-Tarts",
+   "tier": "known",
+   "accept": [
+    "pop tarts",
+    "poptarts"
+   ]
+  },
+  {
+   "id": "w:Biscuits and gravy",
+   "name": "Biscuits and gravy",
+   "title": "Biscuits and gravy",
+   "tier": "known",
+   "accept": [
+    "biscuits and gravy"
+   ]
+  },
+  {
+   "id": "w:Baked beans",
+   "name": "Baked beans",
+   "title": "Baked beans",
+   "tier": "known",
+   "accept": [
+    "baked beans",
+    "beans"
+   ]
+  },
+  {
+   "id": "w:Black pudding",
+   "name": "Black pudding",
+   "title": "Black pudding",
+   "tier": "known",
+   "accept": [
+    "black pudding"
+   ]
+  },
+  {
+   "id": "w:Kippers",
+   "name": "Kippers",
+   "title": "Kippers",
+   "tier": "known",
+   "accept": [
+    "kippers"
+   ]
+  },
+  {
+   "id": "w:Crumpets",
+   "name": "Crumpets",
+   "title": "Crumpets",
+   "tier": "known",
+   "accept": [
+    "crumpet",
+    "crumpets"
+   ]
+  },
+  {
+   "id": "w:Peanut butter",
+   "name": "Peanut butter",
+   "title": "Peanut butter",
+   "tier": "known",
+   "accept": [
+    "peanut butter"
+   ]
+  },
+  {
+   "id": "w:Avocado toast",
+   "name": "Avocado toast",
+   "title": "Avocado toast",
+   "tier": "known",
+   "accept": [
+    "avocado toast"
+   ]
+  },
+  {
+   "id": "w:Fruit salad",
+   "name": "Fruit salad",
+   "title": "Fruit salad",
+   "tier": "known",
+   "accept": [
+    "fruit salad"
+   ]
+  },
+  {
+   "id": "w:Paratha",
+   "name": "Paratha",
+   "title": "Paratha",
+   "tier": "uncommon",
+   "accept": [
+    "paratha"
+   ]
+  },
+  {
+   "id": "w:Halwa puri",
+   "name": "Halwa puri",
+   "title": "Halwa puri",
+   "tier": "uncommon",
+   "accept": [
+    "halwa poori",
+    "halwa puri"
+   ]
+  },
+  {
+   "id": "w:Nihari",
+   "name": "Nihari",
+   "title": "Nihari",
+   "tier": "uncommon",
+   "accept": [
+    "nehari",
+    "nihari"
+   ]
+  },
+  {
+   "id": "w:Chana",
+   "name": "Chana",
+   "title": "Chana",
+   "tier": "uncommon",
+   "accept": [
+    "chana",
+    "channa",
+    "chole"
+   ]
+  },
+  {
+   "id": "w:Naan",
+   "name": "Naan",
+   "title": "Naan",
+   "tier": "uncommon",
+   "accept": [
+    "naan"
+   ]
+  },
+  {
+   "id": "w:Lassi",
+   "name": "Lassi",
+   "title": "Lassi",
+   "tier": "uncommon",
+   "accept": [
+    "lasi",
+    "lassi"
+   ]
+  },
+  {
+   "id": "w:Chai",
+   "name": "Chai",
+   "title": "Chai",
+   "tier": "uncommon",
+   "accept": [
+    "chai"
+   ]
+  },
+  {
+   "id": "w:Idli",
+   "name": "Idli",
+   "title": "Idli",
+   "tier": "uncommon",
+   "accept": [
+    "idli"
+   ]
+  },
+  {
+   "id": "w:Dosa",
+   "name": "Dosa",
+   "title": "Dosa",
+   "tier": "uncommon",
+   "accept": [
+    "dosa",
+    "dosai"
+   ]
+  },
+  {
+   "id": "w:Poha",
+   "name": "Poha",
+   "title": "Poha",
+   "tier": "uncommon",
+   "accept": [
+    "poha"
+   ]
+  },
+  {
+   "id": "w:Upma",
+   "name": "Upma",
+   "title": "Upma",
+   "tier": "uncommon",
+   "accept": [
+    "upma"
+   ]
+  },
+  {
+   "id": "w:Aloo paratha",
+   "name": "Aloo paratha",
+   "title": "Aloo paratha",
+   "tier": "uncommon",
+   "accept": [
+    "aloo paratha"
+   ]
+  },
+  {
+   "id": "w:Cheela",
+   "name": "Cheela",
+   "title": "Cheela",
+   "tier": "uncommon",
+   "accept": [
+    "cheela"
+   ]
+  },
+  {
+   "id": "w:Congee",
+   "name": "Congee",
+   "title": "Congee",
+   "tier": "uncommon",
+   "accept": [
+    "congee",
+    "jook",
+    "rice porridge"
+   ]
+  },
+  {
+   "id": "w:Dim sum",
+   "name": "Dim sum",
+   "title": "Dim sum",
+   "tier": "uncommon",
+   "accept": [
+    "dim sum"
+   ]
+  },
+  {
+   "id": "w:Miso soup",
+   "name": "Miso soup",
+   "title": "Miso soup",
+   "tier": "uncommon",
+   "accept": [
+    "miso soup"
+   ]
+  },
+  {
+   "id": "w:Natto",
+   "name": "Natto",
+   "title": "Natto",
+   "tier": "uncommon",
+   "accept": [
+    "natto"
+   ]
+  },
+  {
+   "id": "w:Shakshuka",
+   "name": "Shakshuka",
+   "title": "Shakshuka",
+   "tier": "uncommon",
+   "accept": [
+    "shakshouka",
+    "shakshuka"
+   ]
+  },
+  {
+   "id": "w:Ful medames",
+   "name": "Ful medames",
+   "title": "Ful medames",
+   "tier": "uncommon",
+   "accept": [
+    "ful medames"
+   ]
+  },
+  {
+   "id": "w:Menemen",
+   "name": "Menemen",
+   "title": "Menemen",
+   "tier": "uncommon",
+   "accept": [
+    "menemen"
+   ]
+  },
+  {
+   "id": "w:Simit",
+   "name": "Simit",
+   "title": "Simit",
+   "tier": "uncommon",
+   "accept": [
+    "simit"
+   ]
+  },
+  {
+   "id": "w:Börek",
+   "name": "Börek",
+   "title": "Börek",
+   "tier": "uncommon",
+   "accept": [
+    "borek"
+   ]
+  },
+  {
+   "id": "w:Manakish",
+   "name": "Manakish",
+   "title": "Manakish",
+   "tier": "uncommon",
+   "accept": [
+    "manakish"
+   ]
+  },
+  {
+   "id": "w:Labneh",
+   "name": "Labneh",
+   "title": "Labneh",
+   "tier": "uncommon",
+   "accept": [
+    "labneh"
+   ]
+  },
+  {
+   "id": "w:Croque monsieur",
+   "name": "Croque monsieur",
+   "title": "Croque monsieur",
+   "tier": "uncommon",
+   "accept": [
+    "croque monsieur"
+   ]
+  },
+  {
+   "id": "w:Pain au chocolat",
+   "name": "Pain au chocolat",
+   "title": "Pain au chocolat",
+   "tier": "uncommon",
+   "accept": [
+    "pain au chocolat"
+   ]
+  },
+  {
+   "id": "w:Churros",
+   "name": "Churros",
+   "title": "Churros",
+   "tier": "uncommon",
+   "accept": [
+    "churro",
+    "churros"
+   ]
+  },
+  {
+   "id": "w:Huevos rancheros",
+   "name": "Huevos rancheros",
+   "title": "Huevos rancheros",
+   "tier": "uncommon",
+   "accept": [
+    "huevos rancheros"
+   ]
+  },
+  {
+   "id": "w:Chilaquiles",
+   "name": "Chilaquiles",
+   "title": "Chilaquiles",
+   "tier": "uncommon",
+   "accept": [
+    "chilaquiles"
+   ]
+  },
+  {
+   "id": "w:Eggs Benedict",
+   "name": "Eggs Benedict",
+   "title": "Eggs Benedict",
+   "tier": "uncommon",
+   "accept": [
+    "eggs benedict"
+   ]
+  },
+  {
+   "id": "w:Full breakfast",
+   "name": "Full breakfast",
+   "title": "Full breakfast",
+   "tier": "uncommon",
+   "accept": [
+    "english breakfast",
+    "fry up",
+    "full breakfast",
+    "full english",
+    "full english breakfast"
+   ]
+  },
+  {
+   "id": "w:Grits",
+   "name": "Grits",
+   "title": "Grits",
+   "tier": "uncommon",
+   "accept": [
+    "grits"
+   ]
+  },
+  {
+   "id": "w:Scones",
+   "name": "Scones",
+   "title": "Scones",
+   "tier": "uncommon",
+   "accept": [
+    "scones"
+   ]
+  },
+  {
+   "id": "w:Crepes",
+   "name": "Crepes",
+   "title": "Crepes",
+   "tier": "uncommon",
+   "accept": [
+    "crepe",
+    "crepes"
+   ]
+  },
+  {
+   "id": "w:Brioche",
+   "name": "Brioche",
+   "title": "Brioche",
+   "tier": "uncommon",
+   "accept": [
+    "brioche"
+   ]
+  },
+  {
+   "id": "w:Bubble and squeak",
+   "name": "Bubble and squeak",
+   "title": "Bubble and squeak",
+   "tier": "rare",
+   "accept": [
+    "bubble and squeak"
+   ]
+  },
+  {
+   "id": "w:Laverbread",
+   "name": "Laverbread",
+   "title": "Laverbread",
+   "tier": "rare",
+   "accept": [
+    "laverbread"
+   ]
+  },
+  {
+   "id": "w:Haggis",
+   "name": "Haggis",
+   "title": "Haggis",
+   "tier": "rare",
+   "accept": [
+    "haggis"
+   ]
+  },
+  {
+   "id": "w:Stottie",
+   "name": "Stottie",
+   "title": "Stottie",
+   "tier": "rare",
+   "accept": [
+    "stottie"
+   ]
+  },
+  {
+   "id": "w:Kedgeree",
+   "name": "Kedgeree",
+   "title": "Kedgeree",
+   "tier": "rare",
+   "accept": [
+    "kedgeree"
+   ]
+  },
+  {
+   "id": "w:Arbroath smokie",
+   "name": "Arbroath smokie",
+   "title": "Arbroath smokie",
+   "tier": "rare",
+   "accept": [
+    "arbroath smokie"
+   ]
+  },
+  {
+   "id": "w:Scrapple",
+   "name": "Scrapple",
+   "title": "Scrapple",
+   "tier": "rare",
+   "accept": [
+    "scrapple"
+   ]
+  },
+  {
+   "id": "w:Chicken and waffles",
+   "name": "Chicken and waffles",
+   "title": "Chicken and waffles",
+   "tier": "rare",
+   "accept": [
+    "chicken and waffles"
+   ]
+  },
+  {
+   "id": "w:Steak and eggs",
+   "name": "Steak and eggs",
+   "title": "Steak and eggs",
+   "tier": "rare",
+   "accept": [
+    "steak and eggs"
+   ]
+  },
+  {
+   "id": "w:Lox",
+   "name": "Lox",
+   "title": "Lox",
+   "tier": "rare",
+   "accept": [
+    "lox"
+   ]
+  },
+  {
+   "id": "w:Gravlax",
+   "name": "Gravlax",
+   "title": "Gravlax",
+   "tier": "rare",
+   "accept": [
+    "gravlax"
+   ]
+  },
+  {
+   "id": "w:Rösti",
+   "name": "Rösti",
+   "title": "Rösti",
+   "tier": "rare",
+   "accept": [
+    "rosti"
+   ]
+  },
+  {
+   "id": "w:Bircher muesli",
+   "name": "Bircher muesli",
+   "title": "Bircher muesli",
+   "tier": "rare",
+   "accept": [
+    "bircher muesli"
+   ]
+  },
+  {
+   "id": "w:Shrikhand",
+   "name": "Shrikhand",
+   "title": "Shrikhand",
+   "tier": "rare",
+   "accept": [
+    "shrikhand"
+   ]
+  },
+  {
+   "id": "w:Appam",
+   "name": "Appam",
+   "title": "Appam",
+   "tier": "rare",
+   "accept": [
+    "appam"
+   ]
+  },
+  {
+   "id": "w:Pesarattu",
+   "name": "Pesarattu",
+   "title": "Pesarattu",
+   "tier": "rare",
+   "accept": [
+    "pesarattu"
+   ]
+  },
+  {
+   "id": "w:Bhatura",
+   "name": "Bhatura",
+   "title": "Bhatura",
+   "tier": "rare",
+   "accept": [
+    "bhatura"
+   ]
+  },
+  {
+   "id": "w:Kachori",
+   "name": "Kachori",
+   "title": "Kachori",
+   "tier": "rare",
+   "accept": [
+    "kachori"
+   ]
+  },
+  {
+   "id": "w:Jalebi",
+   "name": "Jalebi",
+   "title": "Jalebi",
+   "tier": "rare",
+   "accept": [
+    "jalebi"
+   ]
+  },
+  {
+   "id": "w:Sheer khurma",
+   "name": "Sheer khurma",
+   "title": "Sheer khurma",
+   "tier": "rare",
+   "accept": [
+    "sheer khurma"
+   ]
+  },
+  {
+   "id": "w:Anda paratha",
+   "name": "Anda paratha",
+   "title": "Anda paratha",
+   "tier": "rare",
+   "accept": [
+    "anda paratha"
+   ]
+  },
+  {
+   "id": "w:Lahori channay",
+   "name": "Lahori channay",
+   "title": "Lahori channay",
+   "tier": "rare",
+   "accept": [
+    "channay",
+    "lahori chanay",
+    "lahori channay"
+   ]
+  },
+  {
+   "id": "w:Siri paye",
+   "name": "Siri paye",
+   "title": "Siri paye",
+   "tier": "rare",
+   "accept": [
+    "paya",
+    "siri paya",
+    "siri paye"
+   ]
+  },
+  {
+   "id": "w:Khichdi",
+   "name": "Khichdi",
+   "title": "Khichdi",
+   "tier": "rare",
+   "accept": [
+    "khichdi"
+   ]
+  },
+  {
+   "id": "w:Dutch baby pancake",
+   "name": "Dutch baby pancake",
+   "title": "Dutch baby pancake",
+   "tier": "rare",
+   "accept": [
+    "dutch baby",
+    "dutch baby pancake"
+   ]
+  },
+  {
+   "id": "w:Tamagoyaki",
+   "name": "Tamagoyaki",
+   "title": "Tamagoyaki",
+   "tier": "rare",
+   "accept": [
+    "tamagoyaki"
+   ]
+  },
+  {
+   "id": "w:Okayu",
+   "name": "Okayu",
+   "title": "Okayu",
+   "tier": "rare",
+   "accept": [
+    "okayu"
+   ]
+  },
+  {
+   "id": "w:Nasi lemak",
+   "name": "Nasi lemak",
+   "title": "Nasi lemak",
+   "tier": "rare",
+   "accept": [
+    "nasi lemak"
+   ]
+  },
+  {
+   "id": "w:Kaya toast",
+   "name": "Kaya toast",
+   "title": "Kaya toast",
+   "tier": "rare",
+   "accept": [
+    "kaya",
+    "kaya toast"
+   ]
+  },
+  {
+   "id": "w:Roti canai",
+   "name": "Roti canai",
+   "title": "Roti canai",
+   "tier": "rare",
+   "accept": [
+    "roti canai"
+   ]
+  },
+  {
+   "id": "w:Mohinga",
+   "name": "Mohinga",
+   "title": "Mohinga",
+   "tier": "rare",
+   "accept": [
+    "mohinga"
+   ]
+  },
+  {
+   "id": "w:Khao tom",
+   "name": "Khao tom",
+   "title": "Khao tom",
+   "tier": "rare",
+   "accept": [
+    "khao tom"
+   ]
+  },
+  {
+   "id": "w:Tsampa",
+   "name": "Tsampa",
+   "title": "Tsampa",
+   "tier": "buried",
+   "accept": [
+    "tsampa"
+   ]
+  },
+  {
+   "id": "w:Butter tea",
+   "name": "Butter tea",
+   "title": "Butter tea",
+   "tier": "buried",
+   "accept": [
+    "butter tea"
+   ]
+  },
+  {
+   "id": "w:Youtiao",
+   "name": "Youtiao",
+   "title": "Youtiao",
+   "tier": "buried",
+   "accept": [
+    "you tiao",
+    "youtiao"
+   ]
+  },
+  {
+   "id": "w:Doujiang",
+   "name": "Doujiang",
+   "title": "Doujiang",
+   "tier": "buried",
+   "accept": [
+    "doujiang",
+    "soy milk"
+   ]
+  },
+  {
+   "id": "w:Baozi",
+   "name": "Baozi",
+   "title": "Baozi",
+   "tier": "buried",
+   "accept": [
+    "bao",
+    "baozi"
+   ]
+  },
+  {
+   "id": "w:Zongzi",
+   "name": "Zongzi",
+   "title": "Zongzi",
+   "tier": "buried",
+   "accept": [
+    "zongzi"
+   ]
+  },
+  {
+   "id": "w:Bak kut teh",
+   "name": "Bak kut teh",
+   "title": "Bak kut teh",
+   "tier": "buried",
+   "accept": [
+    "bak kut teh"
+   ]
+  },
+  {
+   "id": "w:Kueh",
+   "name": "Kueh",
+   "title": "Kueh",
+   "tier": "buried",
+   "accept": [
+    "kueh"
+   ]
+  },
+  {
+   "id": "w:Mangú",
+   "name": "Mangú",
+   "title": "Mangú",
+   "tier": "buried",
+   "accept": [
+    "mangu"
+   ]
+  },
+  {
+   "id": "w:Tostones",
+   "name": "Tostones",
+   "title": "Tostones",
+   "tier": "buried",
+   "accept": [
+    "tostones"
+   ]
+  },
+  {
+   "id": "w:Arepas",
+   "name": "Arepas",
+   "title": "Arepas",
+   "tier": "buried",
+   "accept": [
+    "arepas"
+   ]
+  },
+  {
+   "id": "w:Pão de queijo",
+   "name": "Pão de queijo",
+   "title": "Pão de queijo",
+   "tier": "buried",
+   "accept": [
+    "pao de queijo"
+   ]
+  },
+  {
+   "id": "w:Açaí bowl",
+   "name": "Açaí bowl",
+   "title": "Açaí bowl",
+   "tier": "buried",
+   "accept": [
+    "acai bowl"
+   ]
+  },
+  {
+   "id": "w:Tapioca",
+   "name": "Tapioca",
+   "title": "Tapioca",
+   "tier": "buried",
+   "accept": [
+    "tapioca"
+   ]
+  },
+  {
+   "id": "w:Fufu",
+   "name": "Fufu",
+   "title": "Fufu",
+   "tier": "buried",
+   "accept": [
+    "fufu"
+   ]
+  },
+  {
+   "id": "w:Injera",
+   "name": "Injera",
+   "title": "Injera",
+   "tier": "buried",
+   "accept": [
+    "injera"
+   ]
+  },
+  {
+   "id": "w:Genfo",
+   "name": "Genfo",
+   "title": "Genfo",
+   "tier": "buried",
+   "accept": [
+    "genfo"
+   ]
+  },
+  {
+   "id": "w:Ful",
+   "name": "Ful",
+   "title": "Ful",
+   "tier": "buried",
+   "accept": [
+    "ful"
+   ]
+  },
+  {
+   "id": "w:Marmite on toast",
+   "name": "Marmite on toast",
+   "title": "Marmite on toast",
+   "tier": "gem",
+   "accept": [
+    "marmite on toast"
+   ]
+  },
+  {
+   "id": "w:Vegemite on toast",
+   "name": "Vegemite on toast",
+   "title": "Vegemite on toast",
+   "tier": "gem",
+   "accept": [
+    "vegemite on toast"
+   ]
+  },
+  {
+   "id": "w:Fairy bread",
+   "name": "Fairy bread",
+   "title": "Fairy bread",
+   "tier": "gem",
+   "accept": [
+    "fairy bread"
+   ]
+  }
+ ]
+}

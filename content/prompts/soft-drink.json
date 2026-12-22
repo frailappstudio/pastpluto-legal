@@ -1,0 +1,596 @@
+{
+ "id": "soft-drink",
+ "prompt": "Name a soft drink brand",
+ "answers": [
+  {
+   "id": "w:Coca-Cola",
+   "name": "Coca-Cola",
+   "title": "Coca-Cola",
+   "tier": "common",
+   "accept": [
+    "coca cola",
+    "cocacola",
+    "coke"
+   ]
+  },
+  {
+   "id": "w:Pepsi",
+   "name": "Pepsi",
+   "title": "Pepsi",
+   "tier": "common",
+   "accept": [
+    "pepsi"
+   ]
+  },
+  {
+   "id": "w:Sprite",
+   "name": "Sprite",
+   "title": "Sprite",
+   "tier": "common",
+   "accept": [
+    "sprite"
+   ]
+  },
+  {
+   "id": "w:Fanta",
+   "name": "Fanta",
+   "title": "Fanta",
+   "tier": "common",
+   "accept": [
+    "fanta"
+   ]
+  },
+  {
+   "id": "w:7 Up",
+   "name": "7 Up",
+   "title": "7 Up",
+   "tier": "common",
+   "accept": [
+    "7 up",
+    "7up",
+    "seven up"
+   ]
+  },
+  {
+   "id": "w:Dr Pepper",
+   "name": "Dr Pepper",
+   "title": "Dr Pepper",
+   "tier": "common",
+   "accept": [
+    "doctor pepper",
+    "dr pepper"
+   ]
+  },
+  {
+   "id": "w:Mountain Dew",
+   "name": "Mountain Dew",
+   "title": "Mountain Dew",
+   "tier": "common",
+   "accept": [
+    "mountain dew",
+    "mtn dew"
+   ]
+  },
+  {
+   "id": "w:Red Bull",
+   "name": "Red Bull",
+   "title": "Red Bull",
+   "tier": "common",
+   "accept": [
+    "red bull",
+    "redbull"
+   ]
+  },
+  {
+   "id": "w:Schweppes",
+   "name": "Schweppes",
+   "title": "Schweppes",
+   "tier": "known",
+   "accept": [
+    "schweppes"
+   ]
+  },
+  {
+   "id": "w:Mirinda",
+   "name": "Mirinda",
+   "title": "Mirinda",
+   "tier": "known",
+   "accept": [
+    "mirinda"
+   ]
+  },
+  {
+   "id": "w:Canada Dry",
+   "name": "Canada Dry",
+   "title": "Canada Dry",
+   "tier": "known",
+   "accept": [
+    "canada dry"
+   ]
+  },
+  {
+   "id": "w:Irn-Bru",
+   "name": "Irn-Bru",
+   "title": "Irn-Bru",
+   "tier": "known",
+   "accept": [
+    "irn bru"
+   ]
+  },
+  {
+   "id": "w:Lucozade",
+   "name": "Lucozade",
+   "title": "Lucozade",
+   "tier": "known",
+   "accept": [
+    "lucozade"
+   ]
+  },
+  {
+   "id": "w:Vimto",
+   "name": "Vimto",
+   "title": "Vimto",
+   "tier": "known",
+   "accept": [
+    "vimto"
+   ]
+  },
+  {
+   "id": "w:Ribena",
+   "name": "Ribena",
+   "title": "Ribena",
+   "tier": "known",
+   "accept": [
+    "ribena"
+   ]
+  },
+  {
+   "id": "w:Monster Energy",
+   "name": "Monster Energy",
+   "title": "Monster Energy",
+   "tier": "known",
+   "accept": [
+    "monster",
+    "monster energy"
+   ]
+  },
+  {
+   "id": "w:Fresca",
+   "name": "Fresca",
+   "title": "Fresca",
+   "tier": "known",
+   "accept": [
+    "fresca"
+   ]
+  },
+  {
+   "id": "w:Sunkist (soft drink)",
+   "name": "Sunkist",
+   "title": "Sunkist (soft drink)",
+   "tier": "known",
+   "accept": [
+    "sunkist"
+   ]
+  },
+  {
+   "id": "w:Gatorade",
+   "name": "Gatorade",
+   "title": "Gatorade",
+   "tier": "known",
+   "accept": [
+    "gatorade"
+   ]
+  },
+  {
+   "id": "w:Powerade",
+   "name": "Powerade",
+   "title": "Powerade",
+   "tier": "known",
+   "accept": [
+    "powerade"
+   ]
+  },
+  {
+   "id": "w:Thums Up",
+   "name": "Thums Up",
+   "title": "Thums Up",
+   "tier": "known",
+   "accept": [
+    "thums up"
+   ]
+  },
+  {
+   "id": "w:Limca",
+   "name": "Limca",
+   "title": "Limca",
+   "tier": "known",
+   "accept": [
+    "limca"
+   ]
+  },
+  {
+   "id": "w:A&W Root Beer",
+   "name": "A&W Root Beer",
+   "title": "A&W Root Beer",
+   "tier": "uncommon",
+   "accept": [
+    "a and w",
+    "a and w root beer",
+    "root beer"
+   ]
+  },
+  {
+   "id": "w:Mello Yello",
+   "name": "Mello Yello",
+   "title": "Mello Yello",
+   "tier": "uncommon",
+   "accept": [
+    "mello yello",
+    "mellow yellow"
+   ]
+  },
+  {
+   "id": "w:Tango (drink)",
+   "name": "Tango",
+   "title": "Tango (drink)",
+   "tier": "uncommon",
+   "accept": [
+    "tango"
+   ]
+  },
+  {
+   "id": "w:Lilt",
+   "name": "Lilt",
+   "title": "Lilt",
+   "tier": "uncommon",
+   "accept": [
+    "lilt"
+   ]
+  },
+  {
+   "id": "w:Appletiser",
+   "name": "Appletiser",
+   "title": "Appletiser",
+   "tier": "uncommon",
+   "accept": [
+    "appletiser"
+   ]
+  },
+  {
+   "id": "w:Rockstar Energy",
+   "name": "Rockstar Energy",
+   "title": "Rockstar Energy",
+   "tier": "uncommon",
+   "accept": [
+    "rockstar",
+    "rockstar energy"
+   ]
+  },
+  {
+   "id": "w:Barq's",
+   "name": "Barq's",
+   "title": "Barq's",
+   "tier": "uncommon",
+   "accept": [
+    "barqs"
+   ]
+  },
+  {
+   "id": "w:Squirt (soft drink)",
+   "name": "Squirt",
+   "title": "Squirt (soft drink)",
+   "tier": "uncommon",
+   "accept": [
+    "squirt"
+   ]
+  },
+  {
+   "id": "w:Sierra Mist",
+   "name": "Sierra Mist",
+   "title": "Sierra Mist",
+   "tier": "uncommon",
+   "accept": [
+    "sierra mist"
+   ]
+  },
+  {
+   "id": "w:RC Cola",
+   "name": "RC Cola",
+   "title": "RC Cola",
+   "tier": "uncommon",
+   "accept": [
+    "rc cola"
+   ]
+  },
+  {
+   "id": "w:Inca Kola",
+   "name": "Inca Kola",
+   "title": "Inca Kola",
+   "tier": "uncommon",
+   "accept": [
+    "inca kola"
+   ]
+  },
+  {
+   "id": "w:Orangina",
+   "name": "Orangina",
+   "title": "Orangina",
+   "tier": "uncommon",
+   "accept": [
+    "orangina"
+   ]
+  },
+  {
+   "id": "w:Jarritos",
+   "name": "Jarritos",
+   "title": "Jarritos",
+   "tier": "uncommon",
+   "accept": [
+    "jarritos"
+   ]
+  },
+  {
+   "id": "w:Ramune",
+   "name": "Ramune",
+   "title": "Ramune",
+   "tier": "uncommon",
+   "accept": [
+    "ramune"
+   ]
+  },
+  {
+   "id": "w:Pocari Sweat",
+   "name": "Pocari Sweat",
+   "title": "Pocari Sweat",
+   "tier": "uncommon",
+   "accept": [
+    "pocari sweat"
+   ]
+  },
+  {
+   "id": "w:Maaza",
+   "name": "Maaza",
+   "title": "Maaza",
+   "tier": "uncommon",
+   "accept": [
+    "maaza"
+   ]
+  },
+  {
+   "id": "w:Tizer",
+   "name": "Tizer",
+   "title": "Tizer",
+   "tier": "uncommon",
+   "accept": [
+    "tizer"
+   ]
+  },
+  {
+   "id": "w:Faygo",
+   "name": "Faygo",
+   "title": "Faygo",
+   "tier": "rare",
+   "accept": [
+    "faygo"
+   ]
+  },
+  {
+   "id": "w:Cheerwine",
+   "name": "Cheerwine",
+   "title": "Cheerwine",
+   "tier": "rare",
+   "accept": [
+    "cheerwine"
+   ]
+  },
+  {
+   "id": "w:Moxie",
+   "name": "Moxie",
+   "title": "Moxie",
+   "tier": "rare",
+   "accept": [
+    "moxie"
+   ]
+  },
+  {
+   "id": "w:Sun Drop",
+   "name": "Sun Drop",
+   "title": "Sun Drop",
+   "tier": "rare",
+   "accept": [
+    "sun drop"
+   ]
+  },
+  {
+   "id": "w:Guaraná Antarctica",
+   "name": "Guaraná Antarctica",
+   "title": "Guaraná Antarctica",
+   "tier": "rare",
+   "accept": [
+    "guarana antarctica"
+   ]
+  },
+  {
+   "id": "w:Kola Champagne",
+   "name": "Kola Champagne",
+   "title": "Kola Champagne",
+   "tier": "rare",
+   "accept": [
+    "kola champagne"
+   ]
+  },
+  {
+   "id": "w:Calpis",
+   "name": "Calpis",
+   "title": "Calpis",
+   "tier": "rare",
+   "accept": [
+    "calpis"
+   ]
+  },
+  {
+   "id": "w:Almdudler",
+   "name": "Almdudler",
+   "title": "Almdudler",
+   "tier": "rare",
+   "accept": [
+    "almdudler"
+   ]
+  },
+  {
+   "id": "w:Club-Mate",
+   "name": "Club-Mate",
+   "title": "Club-Mate",
+   "tier": "rare",
+   "accept": [
+    "club mate"
+   ]
+  },
+  {
+   "id": "w:Fritz-Kola",
+   "name": "Fritz-Kola",
+   "title": "Fritz-Kola",
+   "tier": "rare",
+   "accept": [
+    "fritz kola"
+   ]
+  },
+  {
+   "id": "w:Afri-Cola",
+   "name": "Afri-Cola",
+   "title": "Afri-Cola",
+   "tier": "rare",
+   "accept": [
+    "afri cola"
+   ]
+  },
+  {
+   "id": "w:Mezzo Mix",
+   "name": "Mezzo Mix",
+   "title": "Mezzo Mix",
+   "tier": "rare",
+   "accept": [
+    "mezzo mix"
+   ]
+  },
+  {
+   "id": "w:Kofola",
+   "name": "Kofola",
+   "title": "Kofola",
+   "tier": "rare",
+   "accept": [
+    "kofola"
+   ]
+  },
+  {
+   "id": "w:Kvass",
+   "name": "Kvass",
+   "title": "Kvass",
+   "tier": "rare",
+   "accept": [
+    "kvass"
+   ]
+  },
+  {
+   "id": "w:Surge (drink)",
+   "name": "Surge",
+   "title": "Surge (drink)",
+   "tier": "buried",
+   "accept": [
+    "surge"
+   ]
+  },
+  {
+   "id": "w:Crystal Pepsi",
+   "name": "Crystal Pepsi",
+   "title": "Crystal Pepsi",
+   "tier": "buried",
+   "accept": [
+    "crystal pepsi"
+   ]
+  },
+  {
+   "id": "w:Jolt Cola",
+   "name": "Jolt Cola",
+   "title": "Jolt Cola",
+   "tier": "buried",
+   "accept": [
+    "jolt cola"
+   ]
+  },
+  {
+   "id": "w:Tab (soft drink)",
+   "name": "Tab",
+   "title": "Tab (soft drink)",
+   "tier": "buried",
+   "accept": [
+    "tab"
+   ]
+  },
+  {
+   "id": "w:OK Soda",
+   "name": "OK Soda",
+   "title": "OK Soda",
+   "tier": "buried",
+   "accept": [
+    "ok soda"
+   ]
+  },
+  {
+   "id": "w:Josta",
+   "name": "Josta",
+   "title": "Josta",
+   "tier": "buried",
+   "accept": [
+    "josta"
+   ]
+  },
+  {
+   "id": "w:Pepsi Blue",
+   "name": "Pepsi Blue",
+   "title": "Pepsi Blue",
+   "tier": "buried",
+   "accept": [
+    "pepsi blue"
+   ]
+  },
+  {
+   "id": "w:Big Red (drink)",
+   "name": "Big Red",
+   "title": "Big Red (drink)",
+   "tier": "gem",
+   "accept": [
+    "big red"
+   ]
+  },
+  {
+   "id": "w:Mug Root Beer",
+   "name": "Mug Root Beer",
+   "title": "Mug Root Beer",
+   "tier": "gem",
+   "accept": [
+    "mug",
+    "mug root beer"
+   ]
+  },
+  {
+   "id": "w:Bundaberg Brewed Drinks",
+   "name": "Bundaberg Brewed Drinks",
+   "title": "Bundaberg Brewed Drinks",
+   "tier": "gem",
+   "accept": [
+    "bundaberg",
+    "bundaberg brewed drinks"
+   ]
+  },
+  {
+   "id": "w:Dandelion and burdock",
+   "name": "Dandelion and burdock",
+   "title": "Dandelion and burdock",
+   "tier": "gem",
+   "accept": [
+    "dandelion and burdock"
+   ]
+  }
+ ]
+}

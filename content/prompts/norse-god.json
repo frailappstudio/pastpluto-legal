@@ -1,0 +1,1050 @@
+{
+ "id": "norse-god",
+ "prompt": "Name a figure from Norse mythology",
+ "answers": [
+  {
+   "id": "w:Thor",
+   "name": "Thor",
+   "title": "Thor",
+   "tier": "common",
+   "accept": [
+    "thor"
+   ]
+  },
+  {
+   "id": "w:Odin",
+   "name": "Odin",
+   "title": "Odin",
+   "tier": "common",
+   "accept": [
+    "odin"
+   ]
+  },
+  {
+   "id": "w:Loki",
+   "name": "Loki",
+   "title": "Loki",
+   "tier": "common",
+   "accept": [
+    "loki"
+   ]
+  },
+  {
+   "id": "w:Freyja",
+   "name": "Freyja",
+   "title": "Freyja",
+   "tier": "known",
+   "accept": [
+    "freya",
+    "freyja"
+   ]
+  },
+  {
+   "id": "w:Hel (mythological being)",
+   "name": "Hel",
+   "title": "Hel (mythological being)",
+   "tier": "known",
+   "accept": [
+    "hel",
+    "hela"
+   ]
+  },
+  {
+   "id": "w:Baldr",
+   "name": "Baldr",
+   "title": "Baldr",
+   "tier": "known",
+   "accept": [
+    "balder",
+    "baldr",
+    "baldur"
+   ]
+  },
+  {
+   "id": "w:Heimdall",
+   "name": "Heimdall",
+   "title": "Heimdall",
+   "tier": "known",
+   "accept": [
+    "heimdall"
+   ]
+  },
+  {
+   "id": "w:Fenrir",
+   "name": "Fenrir",
+   "title": "Fenrir",
+   "tier": "known",
+   "accept": [
+    "fenrir"
+   ]
+  },
+  {
+   "id": "w:Frigg",
+   "name": "Frigg",
+   "title": "Frigg",
+   "tier": "known",
+   "accept": [
+    "frigg"
+   ]
+  },
+  {
+   "id": "w:Týr",
+   "name": "Týr",
+   "title": "Týr",
+   "tier": "known",
+   "accept": [
+    "tyr"
+   ]
+  },
+  {
+   "id": "w:Freyr",
+   "name": "Freyr",
+   "title": "Freyr",
+   "tier": "known",
+   "accept": [
+    "freyr"
+   ]
+  },
+  {
+   "id": "w:Valkyrie",
+   "name": "Valkyrie",
+   "title": "Valkyrie",
+   "tier": "known",
+   "accept": [
+    "valkyrie"
+   ]
+  },
+  {
+   "id": "w:Sleipnir",
+   "name": "Sleipnir",
+   "title": "Sleipnir",
+   "tier": "known",
+   "accept": [
+    "sleipnir"
+   ]
+  },
+  {
+   "id": "w:Jörmungandr",
+   "name": "Jörmungandr",
+   "title": "Jörmungandr",
+   "tier": "known",
+   "accept": [
+    "jormungandr",
+    "midgard serpent",
+    "world serpent"
+   ]
+  },
+  {
+   "id": "w:Sif",
+   "name": "Sif",
+   "title": "Sif",
+   "tier": "uncommon",
+   "accept": [
+    "sif"
+   ]
+  },
+  {
+   "id": "w:Mímir",
+   "name": "Mímir",
+   "title": "Mímir",
+   "tier": "uncommon",
+   "accept": [
+    "mimir"
+   ]
+  },
+  {
+   "id": "w:Surtr",
+   "name": "Surtr",
+   "title": "Surtr",
+   "tier": "uncommon",
+   "accept": [
+    "surt",
+    "surtr"
+   ]
+  },
+  {
+   "id": "w:Ymir",
+   "name": "Ymir",
+   "title": "Ymir",
+   "tier": "uncommon",
+   "accept": [
+    "ymir"
+   ]
+  },
+  {
+   "id": "w:Fafnir",
+   "name": "Fafnir",
+   "title": "Fafnir",
+   "tier": "uncommon",
+   "accept": [
+    "fafnir"
+   ]
+  },
+  {
+   "id": "w:Njörðr",
+   "name": "Njörðr",
+   "title": "Njörðr",
+   "tier": "uncommon",
+   "accept": [
+    "njord",
+    "njordr"
+   ]
+  },
+  {
+   "id": "w:Bragi",
+   "name": "Bragi",
+   "title": "Bragi",
+   "tier": "uncommon",
+   "accept": [
+    "bragi"
+   ]
+  },
+  {
+   "id": "w:Skaði",
+   "name": "Skaði",
+   "title": "Skaði",
+   "tier": "uncommon",
+   "accept": [
+    "skadi"
+   ]
+  },
+  {
+   "id": "w:Iðunn",
+   "name": "Iðunn",
+   "title": "Iðunn",
+   "tier": "uncommon",
+   "accept": [
+    "idun",
+    "idunn"
+   ]
+  },
+  {
+   "id": "w:Huginn and Muninn",
+   "name": "Huginn and Muninn",
+   "title": "Huginn and Muninn",
+   "tier": "uncommon",
+   "accept": [
+    "huginn",
+    "huginn and muninn",
+    "muninn"
+   ]
+  },
+  {
+   "id": "w:Höðr",
+   "name": "Höðr",
+   "title": "Höðr",
+   "tier": "uncommon",
+   "accept": [
+    "hod",
+    "hodr"
+   ]
+  },
+  {
+   "id": "w:Vidar",
+   "name": "Vidar",
+   "title": "Vidar",
+   "tier": "uncommon",
+   "accept": [
+    "vidar"
+   ]
+  },
+  {
+   "id": "w:Norns",
+   "name": "Norns",
+   "title": "Norns",
+   "tier": "uncommon",
+   "accept": [
+    "norn",
+    "norns"
+   ]
+  },
+  {
+   "id": "w:Ratatoskr",
+   "name": "Ratatoskr",
+   "title": "Ratatoskr",
+   "tier": "uncommon",
+   "accept": [
+    "ratatoskr"
+   ]
+  },
+  {
+   "id": "w:Sigurd",
+   "name": "Sigurd",
+   "title": "Sigurd",
+   "tier": "uncommon",
+   "accept": [
+    "siegfried",
+    "sigurd"
+   ]
+  },
+  {
+   "id": "w:Níðhöggr",
+   "name": "Níðhöggr",
+   "title": "Níðhöggr",
+   "tier": "rare",
+   "accept": [
+    "nidhoggr"
+   ]
+  },
+  {
+   "id": "w:Bor (mythology)",
+   "name": "Bor",
+   "title": "Bor (mythology)",
+   "tier": "rare",
+   "accept": [
+    "bor"
+   ]
+  },
+  {
+   "id": "w:Forseti",
+   "name": "Forseti",
+   "title": "Forseti",
+   "tier": "rare",
+   "accept": [
+    "forseti"
+   ]
+  },
+  {
+   "id": "w:Magni and Móði",
+   "name": "Magni and Móði",
+   "title": "Magni and Móði",
+   "tier": "rare",
+   "accept": [
+    "magni",
+    "magni and modi",
+    "modi"
+   ]
+  },
+  {
+   "id": "w:Váli",
+   "name": "Váli",
+   "title": "Váli",
+   "tier": "rare",
+   "accept": [
+    "vali"
+   ]
+  },
+  {
+   "id": "w:Ægir",
+   "name": "Ægir",
+   "title": "Ægir",
+   "tier": "rare",
+   "accept": [
+    "aegir"
+   ]
+  },
+  {
+   "id": "w:Rán",
+   "name": "Rán",
+   "title": "Rán",
+   "tier": "rare",
+   "accept": [
+    "ran"
+   ]
+  },
+  {
+   "id": "w:Ullr",
+   "name": "Ullr",
+   "title": "Ullr",
+   "tier": "rare",
+   "accept": [
+    "ullr"
+   ]
+  },
+  {
+   "id": "w:Sigyn",
+   "name": "Sigyn",
+   "title": "Sigyn",
+   "tier": "rare",
+   "accept": [
+    "sigyn"
+   ]
+  },
+  {
+   "id": "w:Angrboða",
+   "name": "Angrboða",
+   "title": "Angrboða",
+   "tier": "rare",
+   "accept": [
+    "angrboda"
+   ]
+  },
+  {
+   "id": "w:Audhumla",
+   "name": "Audhumla",
+   "title": "Audhumla",
+   "tier": "rare",
+   "accept": [
+    "audhumla"
+   ]
+  },
+  {
+   "id": "w:Brynhildr",
+   "name": "Brynhildr",
+   "title": "Brynhildr",
+   "tier": "rare",
+   "accept": [
+    "brunhild",
+    "brunhilde",
+    "brynhildr"
+   ]
+  },
+  {
+   "id": "w:Garmr",
+   "name": "Garmr",
+   "title": "Garmr",
+   "tier": "rare",
+   "accept": [
+    "garmr"
+   ]
+  },
+  {
+   "id": "w:Skuld",
+   "name": "Skuld",
+   "title": "Skuld",
+   "tier": "rare",
+   "accept": [
+    "skuld"
+   ]
+  },
+  {
+   "id": "w:Laufey (mythology)",
+   "name": "Laufey",
+   "title": "Laufey (mythology)",
+   "tier": "rare",
+   "accept": [
+    "laufey"
+   ]
+  },
+  {
+   "id": "w:Thrymr",
+   "name": "Thrymr",
+   "title": "Thrymr",
+   "tier": "rare",
+   "accept": [
+    "thrymr"
+   ]
+  },
+  {
+   "id": "w:Útgarða-Loki",
+   "name": "Útgarða-Loki",
+   "title": "Útgarða-Loki",
+   "tier": "rare",
+   "accept": [
+    "utgarda loki"
+   ]
+  },
+  {
+   "id": "w:Buri",
+   "name": "Buri",
+   "title": "Buri",
+   "tier": "rare",
+   "accept": [
+    "buri"
+   ]
+  },
+  {
+   "id": "w:Gullinbursti",
+   "name": "Gullinbursti",
+   "title": "Gullinbursti",
+   "tier": "rare",
+   "accept": [
+    "gullinbursti"
+   ]
+  },
+  {
+   "id": "w:Hermóðr",
+   "name": "Hermóðr",
+   "title": "Hermóðr",
+   "tier": "rare",
+   "accept": [
+    "hermodr"
+   ]
+  },
+  {
+   "id": "w:Sköll",
+   "name": "Sköll",
+   "title": "Sköll",
+   "tier": "rare",
+   "accept": [
+    "skoll"
+   ]
+  },
+  {
+   "id": "w:Hati Hróðvitnisson",
+   "name": "Hati Hróðvitnisson",
+   "title": "Hati Hróðvitnisson",
+   "tier": "rare",
+   "accept": [
+    "hati",
+    "hati hrodvitnisson"
+   ]
+  },
+  {
+   "id": "w:Nanna (Norse deity)",
+   "name": "Nanna",
+   "title": "Nanna (Norse deity)",
+   "tier": "rare",
+   "accept": [
+    "nanna"
+   ]
+  },
+  {
+   "id": "w:Geri and Freki",
+   "name": "Geri and Freki",
+   "title": "Geri and Freki",
+   "tier": "rare",
+   "accept": [
+    "freki",
+    "geri",
+    "geri and freki"
+   ]
+  },
+  {
+   "id": "w:Sól (Germanic mythology)",
+   "name": "Sól",
+   "title": "Sól (Germanic mythology)",
+   "tier": "rare",
+   "accept": [
+    "sol"
+   ]
+  },
+  {
+   "id": "w:Máni",
+   "name": "Máni",
+   "title": "Máni",
+   "tier": "rare",
+   "accept": [
+    "mani"
+   ]
+  },
+  {
+   "id": "w:Jörð",
+   "name": "Jörð",
+   "title": "Jörð",
+   "tier": "rare",
+   "accept": [
+    "jord"
+   ]
+  },
+  {
+   "id": "w:Vili and Vé",
+   "name": "Vili and Vé",
+   "title": "Vili and Vé",
+   "tier": "rare",
+   "accept": [
+    "ve",
+    "vili",
+    "vili and ve"
+   ]
+  },
+  {
+   "id": "w:Andvari",
+   "name": "Andvari",
+   "title": "Andvari",
+   "tier": "rare",
+   "accept": [
+    "andvari"
+   ]
+  },
+  {
+   "id": "w:Kvasir",
+   "name": "Kvasir",
+   "title": "Kvasir",
+   "tier": "buried",
+   "accept": [
+    "kvasir"
+   ]
+  },
+  {
+   "id": "w:Hœnir",
+   "name": "Hœnir",
+   "title": "Hœnir",
+   "tier": "buried",
+   "accept": [
+    "hoenir"
+   ]
+  },
+  {
+   "id": "w:Dellingr",
+   "name": "Dellingr",
+   "title": "Dellingr",
+   "tier": "buried",
+   "accept": [
+    "dellingr"
+   ]
+  },
+  {
+   "id": "w:Nótt",
+   "name": "Nótt",
+   "title": "Nótt",
+   "tier": "buried",
+   "accept": [
+    "nott"
+   ]
+  },
+  {
+   "id": "w:Dagr",
+   "name": "Dagr",
+   "title": "Dagr",
+   "tier": "buried",
+   "accept": [
+    "dagr"
+   ]
+  },
+  {
+   "id": "w:Gefjon",
+   "name": "Gefjon",
+   "title": "Gefjon",
+   "tier": "buried",
+   "accept": [
+    "gefjon"
+   ]
+  },
+  {
+   "id": "w:Eir",
+   "name": "Eir",
+   "title": "Eir",
+   "tier": "buried",
+   "accept": [
+    "eir"
+   ]
+  },
+  {
+   "id": "w:Fulla",
+   "name": "Fulla",
+   "title": "Fulla",
+   "tier": "buried",
+   "accept": [
+    "fulla"
+   ]
+  },
+  {
+   "id": "w:Gná and Hófvarpnir",
+   "name": "Gná and Hófvarpnir",
+   "title": "Gná and Hófvarpnir",
+   "tier": "buried",
+   "accept": [
+    "gna and hofvarpnir"
+   ]
+  },
+  {
+   "id": "w:Lofn",
+   "name": "Lofn",
+   "title": "Lofn",
+   "tier": "buried",
+   "accept": [
+    "lofn"
+   ]
+  },
+  {
+   "id": "w:Sága and Sökkvabekkr",
+   "name": "Sága and Sökkvabekkr",
+   "title": "Sága and Sökkvabekkr",
+   "tier": "buried",
+   "accept": [
+    "saga and sokkvabekkr"
+   ]
+  },
+  {
+   "id": "w:Snotra",
+   "name": "Snotra",
+   "title": "Snotra",
+   "tier": "buried",
+   "accept": [
+    "snotra"
+   ]
+  },
+  {
+   "id": "w:Hrungnir",
+   "name": "Hrungnir",
+   "title": "Hrungnir",
+   "tier": "buried",
+   "accept": [
+    "hrungnir"
+   ]
+  },
+  {
+   "id": "w:Þjazi",
+   "name": "Þjazi",
+   "title": "Þjazi",
+   "tier": "buried",
+   "accept": [
+    "thjazi"
+   ]
+  },
+  {
+   "id": "w:Hymir",
+   "name": "Hymir",
+   "title": "Hymir",
+   "tier": "buried",
+   "accept": [
+    "hymir"
+   ]
+  },
+  {
+   "id": "w:Hyrrokkin",
+   "name": "Hyrrokkin",
+   "title": "Hyrrokkin",
+   "tier": "buried",
+   "accept": [
+    "hyrrokkin"
+   ]
+  },
+  {
+   "id": "w:Elli",
+   "name": "Elli",
+   "title": "Elli",
+   "tier": "buried",
+   "accept": [
+    "elli"
+   ]
+  },
+  {
+   "id": "w:Urðr",
+   "name": "Urðr",
+   "title": "Urðr",
+   "tier": "buried",
+   "accept": [
+    "urdr"
+   ]
+  },
+  {
+   "id": "w:Verðandi",
+   "name": "Verðandi",
+   "title": "Verðandi",
+   "tier": "buried",
+   "accept": [
+    "verdandi"
+   ]
+  },
+  {
+   "id": "w:Gerðr",
+   "name": "Gerðr",
+   "title": "Gerðr",
+   "tier": "buried",
+   "accept": [
+    "gerdr"
+   ]
+  },
+  {
+   "id": "w:Bestla",
+   "name": "Bestla",
+   "title": "Bestla",
+   "tier": "buried",
+   "accept": [
+    "bestla"
+   ]
+  },
+  {
+   "id": "w:Ask and Embla",
+   "name": "Ask and Embla",
+   "title": "Ask and Embla",
+   "tier": "buried",
+   "accept": [
+    "ask",
+    "ask and embla",
+    "embla"
+   ]
+  },
+  {
+   "id": "w:Heiðrún",
+   "name": "Heiðrún",
+   "title": "Heiðrún",
+   "tier": "buried",
+   "accept": [
+    "heidrun"
+   ]
+  },
+  {
+   "id": "w:Lóðurr",
+   "name": "Lóðurr",
+   "title": "Lóðurr",
+   "tier": "buried",
+   "accept": [
+    "lodurr"
+   ]
+  },
+  {
+   "id": "w:Gullveig",
+   "name": "Gullveig",
+   "title": "Gullveig",
+   "tier": "buried",
+   "accept": [
+    "gullveig"
+   ]
+  },
+  {
+   "id": "w:Mundilfari",
+   "name": "Mundilfari",
+   "title": "Mundilfari",
+   "tier": "buried",
+   "accept": [
+    "mundilfari"
+   ]
+  },
+  {
+   "id": "w:Líf and Lífþrasir",
+   "name": "Líf and Lífþrasir",
+   "title": "Líf and Lífþrasir",
+   "tier": "buried",
+   "accept": [
+    "lif",
+    "lif and lifthrasir",
+    "lifthrasir"
+   ]
+  },
+  {
+   "id": "w:Vár",
+   "name": "Vár",
+   "title": "Vár",
+   "tier": "buried",
+   "accept": [
+    "var"
+   ]
+  },
+  {
+   "id": "w:Fjörgyn and Fjörgynn",
+   "name": "Fjörgyn and Fjörgynn",
+   "title": "Fjörgyn and Fjörgynn",
+   "tier": "buried",
+   "accept": [
+    "fjorgyn and fjorgynn"
+   ]
+  },
+  {
+   "id": "w:Veðrfölnir and eagle",
+   "name": "Veðrfölnir and eagle",
+   "title": "Veðrfölnir and eagle",
+   "tier": "buried",
+   "accept": [
+    "vedrfolnir and eagle"
+   ]
+  },
+  {
+   "id": "w:Gunnlöð",
+   "name": "Gunnlöð",
+   "title": "Gunnlöð",
+   "tier": "buried",
+   "accept": [
+    "gunnlod"
+   ]
+  },
+  {
+   "id": "w:Suttungr",
+   "name": "Suttungr",
+   "title": "Suttungr",
+   "tier": "buried",
+   "accept": [
+    "suttungr"
+   ]
+  },
+  {
+   "id": "w:Brokkr",
+   "name": "Brokkr",
+   "title": "Brokkr",
+   "tier": "buried",
+   "accept": [
+    "brokkr"
+   ]
+  },
+  {
+   "id": "w:Geirröðr",
+   "name": "Geirröðr",
+   "title": "Geirröðr",
+   "tier": "buried",
+   "accept": [
+    "geirrodr"
+   ]
+  },
+  {
+   "id": "w:Meili",
+   "name": "Meili",
+   "title": "Meili",
+   "tier": "buried",
+   "accept": [
+    "meili"
+   ]
+  },
+  {
+   "id": "w:Hildr",
+   "name": "Hildr",
+   "title": "Hildr",
+   "tier": "buried",
+   "accept": [
+    "hildr"
+   ]
+  },
+  {
+   "id": "w:Svaðilfari",
+   "name": "Svaðilfari",
+   "title": "Svaðilfari",
+   "tier": "buried",
+   "accept": [
+    "svadilfari"
+   ]
+  },
+  {
+   "id": "w:Eikþyrnir",
+   "name": "Eikþyrnir",
+   "title": "Eikþyrnir",
+   "tier": "buried",
+   "accept": [
+    "eikthyrnir"
+   ]
+  },
+  {
+   "id": "w:Þrúðr",
+   "name": "Þrúðr",
+   "title": "Þrúðr",
+   "tier": "buried",
+   "accept": [
+    "thrudr"
+   ]
+  },
+  {
+   "id": "w:Farbauti",
+   "name": "Farbauti",
+   "title": "Farbauti",
+   "tier": "gem",
+   "accept": [
+    "farbauti"
+   ]
+  },
+  {
+   "id": "w:Býleistr",
+   "name": "Býleistr",
+   "title": "Býleistr",
+   "tier": "gem",
+   "accept": [
+    "byleistr"
+   ]
+  },
+  {
+   "id": "w:Hnoss",
+   "name": "Hnoss",
+   "title": "Hnoss",
+   "tier": "gem",
+   "accept": [
+    "hnoss"
+   ]
+  },
+  {
+   "id": "w:Gersemi",
+   "name": "Gersemi",
+   "title": "Gersemi",
+   "tier": "gem",
+   "accept": [
+    "gersemi"
+   ]
+  },
+  {
+   "id": "w:Syn (goddess)",
+   "name": "Syn",
+   "title": "Syn (goddess)",
+   "tier": "gem",
+   "accept": [
+    "syn"
+   ]
+  },
+  {
+   "id": "w:Sjöfn",
+   "name": "Sjöfn",
+   "title": "Sjöfn",
+   "tier": "gem",
+   "accept": [
+    "sjofn"
+   ]
+  },
+  {
+   "id": "w:Hlín",
+   "name": "Hlín",
+   "title": "Hlín",
+   "tier": "gem",
+   "accept": [
+    "hlin"
+   ]
+  },
+  {
+   "id": "w:Vörr",
+   "name": "Vörr",
+   "title": "Vörr",
+   "tier": "gem",
+   "accept": [
+    "vorr"
+   ]
+  },
+  {
+   "id": "w:Gríðr",
+   "name": "Gríðr",
+   "title": "Gríðr",
+   "tier": "gem",
+   "accept": [
+    "gridr"
+   ]
+  },
+  {
+   "id": "w:Glenr",
+   "name": "Glenr",
+   "title": "Glenr",
+   "tier": "gem",
+   "accept": [
+    "glenr"
+   ]
+  },
+  {
+   "id": "w:Vafþrúðnir",
+   "name": "Vafþrúðnir",
+   "title": "Vafþrúðnir",
+   "tier": "gem",
+   "accept": [
+    "vafthrudnir"
+   ]
+  },
+  {
+   "id": "w:Fenja and Menja",
+   "name": "Fenja and Menja",
+   "title": "Fenja and Menja",
+   "tier": "gem",
+   "accept": [
+    "fenja and menja"
+   ]
+  },
+  {
+   "id": "w:Járnsaxa",
+   "name": "Járnsaxa",
+   "title": "Járnsaxa",
+   "tier": "gem",
+   "accept": [
+    "jarnsaxa"
+   ]
+  },
+  {
+   "id": "w:Byggvir",
+   "name": "Byggvir",
+   "title": "Byggvir",
+   "tier": "gem",
+   "accept": [
+    "byggvir"
+   ]
+  },
+  {
+   "id": "w:Aurvandill",
+   "name": "Aurvandill",
+   "title": "Aurvandill",
+   "tier": "gem",
+   "accept": [
+    "aurvandill"
+   ]
+  },
+  {
+   "id": "w:Skírnir",
+   "name": "Skírnir",
+   "title": "Skírnir",
+   "tier": "gem",
+   "accept": [
+    "skirnir"
+   ]
+  }
+ ]
+}

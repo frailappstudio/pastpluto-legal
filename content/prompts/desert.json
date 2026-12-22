@@ -1,0 +1,865 @@
+{
+ "id": "desert",
+ "prompt": "Name a desert",
+ "answers": [
+  {
+   "id": "w:Sahara",
+   "name": "Sahara",
+   "title": "Sahara",
+   "tier": "common",
+   "accept": [
+    "sahara",
+    "sahara desert"
+   ]
+  },
+  {
+   "id": "w:Gobi Desert",
+   "name": "Gobi Desert",
+   "title": "Gobi Desert",
+   "tier": "common",
+   "accept": [
+    "gobi",
+    "gobi desert"
+   ]
+  },
+  {
+   "id": "w:Mojave Desert",
+   "name": "Mojave Desert",
+   "title": "Mojave Desert",
+   "tier": "common",
+   "accept": [
+    "mojave",
+    "mojave desert"
+   ]
+  },
+  {
+   "id": "w:Arabian Desert",
+   "name": "Arabian Desert",
+   "title": "Arabian Desert",
+   "tier": "common",
+   "accept": [
+    "arabian",
+    "arabian desert"
+   ]
+  },
+  {
+   "id": "w:Kalahari Desert",
+   "name": "Kalahari Desert",
+   "title": "Kalahari Desert",
+   "tier": "known",
+   "accept": [
+    "kalahari",
+    "kalahari desert"
+   ]
+  },
+  {
+   "id": "w:Atacama Desert",
+   "name": "Atacama Desert",
+   "title": "Atacama Desert",
+   "tier": "known",
+   "accept": [
+    "atacama",
+    "atacama desert"
+   ]
+  },
+  {
+   "id": "w:Sonoran Desert",
+   "name": "Sonoran Desert",
+   "title": "Sonoran Desert",
+   "tier": "known",
+   "accept": [
+    "sonoran",
+    "sonoran desert"
+   ]
+  },
+  {
+   "id": "w:Namib",
+   "name": "Namib",
+   "title": "Namib",
+   "tier": "known",
+   "accept": [
+    "namib",
+    "namib desert"
+   ]
+  },
+  {
+   "id": "w:Antarctica",
+   "name": "Antarctica",
+   "title": "Antarctica",
+   "tier": "known",
+   "accept": [
+    "antarctic",
+    "antarctic desert",
+    "antarctica"
+   ]
+  },
+  {
+   "id": "w:Thar Desert",
+   "name": "Thar Desert",
+   "title": "Thar Desert",
+   "tier": "known",
+   "accept": [
+    "thar",
+    "thar desert"
+   ]
+  },
+  {
+   "id": "w:Great Victoria Desert",
+   "name": "Great Victoria Desert",
+   "title": "Great Victoria Desert",
+   "tier": "known",
+   "accept": [
+    "great victoria",
+    "great victoria desert"
+   ]
+  },
+  {
+   "id": "w:Syrian Desert",
+   "name": "Syrian Desert",
+   "title": "Syrian Desert",
+   "tier": "known",
+   "accept": [
+    "syrian",
+    "syrian desert"
+   ]
+  },
+  {
+   "id": "w:Negev",
+   "name": "Negev",
+   "title": "Negev",
+   "tier": "uncommon",
+   "accept": [
+    "negev"
+   ]
+  },
+  {
+   "id": "w:Great Basin Desert",
+   "name": "Great Basin Desert",
+   "title": "Great Basin Desert",
+   "tier": "uncommon",
+   "accept": [
+    "great basin",
+    "great basin desert"
+   ]
+  },
+  {
+   "id": "w:Chihuahuan Desert",
+   "name": "Chihuahuan Desert",
+   "title": "Chihuahuan Desert",
+   "tier": "uncommon",
+   "accept": [
+    "chihuahuan",
+    "chihuahuan desert"
+   ]
+  },
+  {
+   "id": "w:Arctic",
+   "name": "Arctic",
+   "title": "Arctic",
+   "tier": "uncommon",
+   "accept": [
+    "arctic",
+    "arctic desert"
+   ]
+  },
+  {
+   "id": "w:Patagonian Desert",
+   "name": "Patagonian Desert",
+   "title": "Patagonian Desert",
+   "tier": "uncommon",
+   "accept": [
+    "patagonian",
+    "patagonian desert"
+   ]
+  },
+  {
+   "id": "w:Death Valley",
+   "name": "Death Valley",
+   "title": "Death Valley",
+   "tier": "uncommon",
+   "accept": [
+    "death valley"
+   ]
+  },
+  {
+   "id": "w:Sinai Peninsula",
+   "name": "Sinai Peninsula",
+   "title": "Sinai Peninsula",
+   "tier": "uncommon",
+   "accept": [
+    "sinai",
+    "sinai desert",
+    "sinai peninsula"
+   ]
+  },
+  {
+   "id": "w:Rub' al Khali",
+   "name": "Rub' al Khali",
+   "title": "Rub' al Khali",
+   "tier": "uncommon",
+   "accept": [
+    "empty quarter",
+    "rub al khali"
+   ]
+  },
+  {
+   "id": "w:Gibson Desert",
+   "name": "Gibson Desert",
+   "title": "Gibson Desert",
+   "tier": "uncommon",
+   "accept": [
+    "gibson",
+    "gibson desert"
+   ]
+  },
+  {
+   "id": "w:Simpson Desert",
+   "name": "Simpson Desert",
+   "title": "Simpson Desert",
+   "tier": "uncommon",
+   "accept": [
+    "simpson",
+    "simpson desert"
+   ]
+  },
+  {
+   "id": "w:Taklamakan Desert",
+   "name": "Taklamakan Desert",
+   "title": "Taklamakan Desert",
+   "tier": "uncommon",
+   "accept": [
+    "taklamakan",
+    "taklamakan desert"
+   ]
+  },
+  {
+   "id": "w:Karakum Desert",
+   "name": "Karakum Desert",
+   "title": "Karakum Desert",
+   "tier": "uncommon",
+   "accept": [
+    "karakum",
+    "karakum desert"
+   ]
+  },
+  {
+   "id": "w:Great Sandy Desert",
+   "name": "Great Sandy Desert",
+   "title": "Great Sandy Desert",
+   "tier": "uncommon",
+   "accept": [
+    "great sandy",
+    "great sandy desert"
+   ]
+  },
+  {
+   "id": "w:Black Rock Desert",
+   "name": "Black Rock Desert",
+   "title": "Black Rock Desert",
+   "tier": "rare",
+   "accept": [
+    "black rock",
+    "black rock desert"
+   ]
+  },
+  {
+   "id": "w:Painted Desert (Arizona)",
+   "name": "Painted Desert",
+   "title": "Painted Desert (Arizona)",
+   "tier": "rare",
+   "accept": [
+    "painted",
+    "painted desert"
+   ]
+  },
+  {
+   "id": "w:Kyzylkum Desert",
+   "name": "Kyzylkum Desert",
+   "title": "Kyzylkum Desert",
+   "tier": "rare",
+   "accept": [
+    "kyzylkum",
+    "kyzylkum desert"
+   ]
+  },
+  {
+   "id": "w:Judaean Desert",
+   "name": "Judaean Desert",
+   "title": "Judaean Desert",
+   "tier": "rare",
+   "accept": [
+    "judaean",
+    "judaean desert"
+   ]
+  },
+  {
+   "id": "w:Dasht-e Kavir",
+   "name": "Dasht-e Kavir",
+   "title": "Dasht-e Kavir",
+   "tier": "rare",
+   "accept": [
+    "dasht e kavir"
+   ]
+  },
+  {
+   "id": "w:Dasht-e Lut",
+   "name": "Dasht-e Lut",
+   "title": "Dasht-e Lut",
+   "tier": "rare",
+   "accept": [
+    "dasht e lut"
+   ]
+  },
+  {
+   "id": "w:Colorado Desert",
+   "name": "Colorado Desert",
+   "title": "Colorado Desert",
+   "tier": "rare",
+   "accept": [
+    "colorado",
+    "colorado desert"
+   ]
+  },
+  {
+   "id": "w:Tanami Desert",
+   "name": "Tanami Desert",
+   "title": "Tanami Desert",
+   "tier": "rare",
+   "accept": [
+    "tanami",
+    "tanami desert"
+   ]
+  },
+  {
+   "id": "w:Libyan Desert",
+   "name": "Libyan Desert",
+   "title": "Libyan Desert",
+   "tier": "rare",
+   "accept": [
+    "libyan",
+    "libyan desert"
+   ]
+  },
+  {
+   "id": "w:Nubian Desert",
+   "name": "Nubian Desert",
+   "title": "Nubian Desert",
+   "tier": "rare",
+   "accept": [
+    "nubian",
+    "nubian desert"
+   ]
+  },
+  {
+   "id": "w:Wadi Rum",
+   "name": "Wadi Rum",
+   "title": "Wadi Rum",
+   "tier": "rare",
+   "accept": [
+    "wadi rum"
+   ]
+  },
+  {
+   "id": "w:Cholistan Desert",
+   "name": "Cholistan Desert",
+   "title": "Cholistan Desert",
+   "tier": "rare",
+   "accept": [
+    "cholistan",
+    "cholistan desert"
+   ]
+  },
+  {
+   "id": "w:Karoo",
+   "name": "Karoo",
+   "title": "Karoo",
+   "tier": "rare",
+   "accept": [
+    "karoo"
+   ]
+  },
+  {
+   "id": "w:Yuma Desert",
+   "name": "Yuma Desert",
+   "title": "Yuma Desert",
+   "tier": "rare",
+   "accept": [
+    "yuma",
+    "yuma desert"
+   ]
+  },
+  {
+   "id": "w:White Desert (Egypt)",
+   "name": "White Desert",
+   "title": "White Desert (Egypt)",
+   "tier": "rare",
+   "accept": [
+    "white",
+    "white desert"
+   ]
+  },
+  {
+   "id": "w:Eastern Desert",
+   "name": "Eastern Desert",
+   "title": "Eastern Desert",
+   "tier": "rare",
+   "accept": [
+    "eastern",
+    "eastern desert"
+   ]
+  },
+  {
+   "id": "w:Western Desert (Egypt)",
+   "name": "Western Desert",
+   "title": "Western Desert (Egypt)",
+   "tier": "rare",
+   "accept": [
+    "western",
+    "western desert"
+   ]
+  },
+  {
+   "id": "w:Tabernas Desert",
+   "name": "Tabernas Desert",
+   "title": "Tabernas Desert",
+   "tier": "buried",
+   "accept": [
+    "tabernas",
+    "tabernas desert"
+   ]
+  },
+  {
+   "id": "w:Sturt Stony Desert",
+   "name": "Sturt Stony Desert",
+   "title": "Sturt Stony Desert",
+   "tier": "buried",
+   "accept": [
+    "sturt stony",
+    "sturt stony desert"
+   ]
+  },
+  {
+   "id": "w:Little Sandy Desert",
+   "name": "Little Sandy Desert",
+   "title": "Little Sandy Desert",
+   "tier": "buried",
+   "accept": [
+    "little sandy",
+    "little sandy desert"
+   ]
+  },
+  {
+   "id": "w:Strzelecki Desert",
+   "name": "Strzelecki Desert",
+   "title": "Strzelecki Desert",
+   "tier": "buried",
+   "accept": [
+    "strzelecki",
+    "strzelecki desert"
+   ]
+  },
+  {
+   "id": "w:Ténéré",
+   "name": "Ténéré",
+   "title": "Ténéré",
+   "tier": "buried",
+   "accept": [
+    "tenere"
+   ]
+  },
+  {
+   "id": "w:Danakil Desert",
+   "name": "Danakil Desert",
+   "title": "Danakil Desert",
+   "tier": "buried",
+   "accept": [
+    "danakil",
+    "danakil desert"
+   ]
+  },
+  {
+   "id": "w:Ordos Desert",
+   "name": "Ordos Desert",
+   "title": "Ordos Desert",
+   "tier": "buried",
+   "accept": [
+    "ordos",
+    "ordos desert"
+   ]
+  },
+  {
+   "id": "w:Badain Jaran Desert",
+   "name": "Badain Jaran Desert",
+   "title": "Badain Jaran Desert",
+   "tier": "buried",
+   "accept": [
+    "badain jaran",
+    "badain jaran desert"
+   ]
+  },
+  {
+   "id": "w:Tengger Desert",
+   "name": "Tengger Desert",
+   "title": "Tengger Desert",
+   "tier": "buried",
+   "accept": [
+    "tengger",
+    "tengger desert"
+   ]
+  },
+  {
+   "id": "w:Tihamah",
+   "name": "Tihamah",
+   "title": "Tihamah",
+   "tier": "buried",
+   "accept": [
+    "tihamah"
+   ]
+  },
+  {
+   "id": "w:Nafud",
+   "name": "Nafud",
+   "title": "Nafud",
+   "tier": "buried",
+   "accept": [
+    "nafud"
+   ]
+  },
+  {
+   "id": "w:Sechura Desert",
+   "name": "Sechura Desert",
+   "title": "Sechura Desert",
+   "tier": "buried",
+   "accept": [
+    "sechura",
+    "sechura desert"
+   ]
+  },
+  {
+   "id": "w:Monte Desert",
+   "name": "Monte Desert",
+   "title": "Monte Desert",
+   "tier": "buried",
+   "accept": [
+    "monte",
+    "monte desert"
+   ]
+  },
+  {
+   "id": "w:Accona Desert",
+   "name": "Accona Desert",
+   "title": "Accona Desert",
+   "tier": "buried",
+   "accept": [
+    "accona",
+    "accona desert"
+   ]
+  },
+  {
+   "id": "w:Tirari Desert",
+   "name": "Tirari Desert",
+   "title": "Tirari Desert",
+   "tier": "buried",
+   "accept": [
+    "tirari",
+    "tirari desert"
+   ]
+  },
+  {
+   "id": "w:Kharan Desert",
+   "name": "Kharan Desert",
+   "title": "Kharan Desert",
+   "tier": "buried",
+   "accept": [
+    "kharan",
+    "kharan desert"
+   ]
+  },
+  {
+   "id": "w:Registan Desert",
+   "name": "Registan Desert",
+   "title": "Registan Desert",
+   "tier": "buried",
+   "accept": [
+    "registan",
+    "registan desert"
+   ]
+  },
+  {
+   "id": "w:Dasht-e Margo",
+   "name": "Dasht-e Margo",
+   "title": "Dasht-e Margo",
+   "tier": "buried",
+   "accept": [
+    "dasht e margo"
+   ]
+  },
+  {
+   "id": "w:Ogaden",
+   "name": "Ogaden",
+   "title": "Ogaden",
+   "tier": "buried",
+   "accept": [
+    "ogaden"
+   ]
+  },
+  {
+   "id": "w:Carcross Desert",
+   "name": "Carcross Desert",
+   "title": "Carcross Desert",
+   "tier": "buried",
+   "accept": [
+    "carcross",
+    "carcross desert"
+   ]
+  },
+  {
+   "id": "w:Guajira Desert",
+   "name": "Guajira Desert",
+   "title": "Guajira Desert",
+   "tier": "buried",
+   "accept": [
+    "guajira",
+    "guajira desert"
+   ]
+  },
+  {
+   "id": "w:Great Salt Lake Desert",
+   "name": "Great Salt Lake Desert",
+   "title": "Great Salt Lake Desert",
+   "tier": "buried",
+   "accept": [
+    "great salt lake",
+    "great salt lake desert"
+   ]
+  },
+  {
+   "id": "w:Escalante Desert",
+   "name": "Escalante Desert",
+   "title": "Escalante Desert",
+   "tier": "buried",
+   "accept": [
+    "escalante",
+    "escalante desert"
+   ]
+  },
+  {
+   "id": "w:Kaʻū Desert",
+   "name": "Kaʻū Desert",
+   "title": "Kaʻū Desert",
+   "tier": "buried",
+   "accept": [
+    "ka u",
+    "ka u desert"
+   ]
+  },
+  {
+   "id": "w:Alvord Desert",
+   "name": "Alvord Desert",
+   "title": "Alvord Desert",
+   "tier": "buried",
+   "accept": [
+    "alvord",
+    "alvord desert"
+   ]
+  },
+  {
+   "id": "w:Red Desert (Wyoming)",
+   "name": "Red Desert",
+   "title": "Red Desert (Wyoming)",
+   "tier": "buried",
+   "accept": [
+    "red",
+    "red desert"
+   ]
+  },
+  {
+   "id": "w:Ad-Dahna Desert",
+   "name": "Ad-Dahna Desert",
+   "title": "Ad-Dahna Desert",
+   "tier": "buried",
+   "accept": [
+    "ad dahna",
+    "ad dahna desert"
+   ]
+  },
+  {
+   "id": "w:Wahiba Sands",
+   "name": "Wahiba Sands",
+   "title": "Wahiba Sands",
+   "tier": "buried",
+   "accept": [
+    "wahiba sands"
+   ]
+  },
+  {
+   "id": "w:Tatacoa Desert",
+   "name": "Tatacoa Desert",
+   "title": "Tatacoa Desert",
+   "tier": "buried",
+   "accept": [
+    "tatacoa",
+    "tatacoa desert"
+   ]
+  },
+  {
+   "id": "w:Błędów Desert",
+   "name": "Błędów Desert",
+   "title": "Błędów Desert",
+   "tier": "buried",
+   "accept": [
+    "bledow",
+    "bledow desert"
+   ]
+  },
+  {
+   "id": "w:Gurbantünggüt Desert",
+   "name": "Gurbantünggüt Desert",
+   "title": "Gurbantünggüt Desert",
+   "tier": "gem",
+   "accept": [
+    "gurbantunggut",
+    "gurbantunggut desert"
+   ]
+  },
+  {
+   "id": "w:Lop Desert",
+   "name": "Lop Desert",
+   "title": "Lop Desert",
+   "tier": "gem",
+   "accept": [
+    "lop",
+    "lop desert"
+   ]
+  },
+  {
+   "id": "w:Kumtag Desert",
+   "name": "Kumtag Desert",
+   "title": "Kumtag Desert",
+   "tier": "gem",
+   "accept": [
+    "kumtag",
+    "kumtag desert"
+   ]
+  },
+  {
+   "id": "w:Chalbi Desert",
+   "name": "Chalbi Desert",
+   "title": "Chalbi Desert",
+   "tier": "gem",
+   "accept": [
+    "chalbi",
+    "chalbi desert"
+   ]
+  },
+  {
+   "id": "w:Grand Bara",
+   "name": "Grand Bara",
+   "title": "Grand Bara",
+   "tier": "gem",
+   "accept": [
+    "grand bara"
+   ]
+  },
+  {
+   "id": "w:Pedirka Desert",
+   "name": "Pedirka Desert",
+   "title": "Pedirka Desert",
+   "tier": "gem",
+   "accept": [
+    "pedirka",
+    "pedirka desert"
+   ]
+  },
+  {
+   "id": "w:Djurab Desert",
+   "name": "Djurab Desert",
+   "title": "Djurab Desert",
+   "tier": "gem",
+   "accept": [
+    "djurab",
+    "djurab desert"
+   ]
+  },
+  {
+   "id": "w:Moçâmedes Desert",
+   "name": "Moçâmedes Desert",
+   "title": "Moçâmedes Desert",
+   "tier": "gem",
+   "accept": [
+    "mocamedes",
+    "mocamedes desert"
+   ]
+  },
+  {
+   "id": "w:Maranjab Desert",
+   "name": "Maranjab Desert",
+   "title": "Maranjab Desert",
+   "tier": "gem",
+   "accept": [
+    "maranjab",
+    "maranjab desert"
+   ]
+  },
+  {
+   "id": "w:Polond Desert",
+   "name": "Polond Desert",
+   "title": "Polond Desert",
+   "tier": "gem",
+   "accept": [
+    "polond",
+    "polond desert"
+   ]
+  },
+  {
+   "id": "w:Thal Desert",
+   "name": "Thal Desert",
+   "title": "Thal Desert",
+   "tier": "gem",
+   "accept": [
+    "thal",
+    "thal desert"
+   ]
+  },
+  {
+   "id": "w:Indus Valley Desert",
+   "name": "Indus Valley Desert",
+   "title": "Indus Valley Desert",
+   "tier": "gem",
+   "accept": [
+    "indus valley",
+    "indus valley desert"
+   ]
+  },
+  {
+   "id": "w:Hami Desert",
+   "name": "Hami Desert",
+   "title": "Hami Desert",
+   "tier": "gem",
+   "accept": [
+    "hami",
+    "hami desert"
+   ]
+  },
+  {
+   "id": "w:Lompoul desert",
+   "name": "Lompoul desert",
+   "title": "Lompoul desert",
+   "tier": "gem",
+   "accept": [
+    "lompoul",
+    "lompoul desert"
+   ]
+  },
+  {
+   "id": "w:Ryn Desert",
+   "name": "Ryn Desert",
+   "title": "Ryn Desert",
+   "tier": "gem",
+   "accept": [
+    "ryn",
+    "ryn desert"
+   ]
+  }
+ ]
+}

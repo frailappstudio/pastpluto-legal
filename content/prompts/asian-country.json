@@ -1,0 +1,470 @@
+{
+ "id": "asian-country",
+ "prompt": "Name a country in Asia",
+ "answers": [
+  {
+   "id": "w:China",
+   "name": "China",
+   "title": "China",
+   "tier": "common",
+   "accept": [
+    "china"
+   ]
+  },
+  {
+   "id": "w:India",
+   "name": "India",
+   "title": "India",
+   "tier": "common",
+   "accept": [
+    "india"
+   ]
+  },
+  {
+   "id": "w:Japan",
+   "name": "Japan",
+   "title": "Japan",
+   "tier": "common",
+   "accept": [
+    "japan"
+   ]
+  },
+  {
+   "id": "w:Thailand",
+   "name": "Thailand",
+   "title": "Thailand",
+   "tier": "common",
+   "accept": [
+    "thailand"
+   ]
+  },
+  {
+   "id": "w:South Korea",
+   "name": "South Korea",
+   "title": "South Korea",
+   "tier": "common",
+   "accept": [
+    "korea",
+    "south korea"
+   ]
+  },
+  {
+   "id": "w:Vietnam",
+   "name": "Vietnam",
+   "title": "Vietnam",
+   "tier": "common",
+   "accept": [
+    "vietnam"
+   ]
+  },
+  {
+   "id": "w:Indonesia",
+   "name": "Indonesia",
+   "title": "Indonesia",
+   "tier": "known",
+   "accept": [
+    "indonesia"
+   ]
+  },
+  {
+   "id": "w:Pakistan",
+   "name": "Pakistan",
+   "title": "Pakistan",
+   "tier": "known",
+   "accept": [
+    "pakistan"
+   ]
+  },
+  {
+   "id": "w:Russia",
+   "name": "Russia",
+   "title": "Russia",
+   "tier": "known",
+   "accept": [
+    "russia"
+   ]
+  },
+  {
+   "id": "w:Iran",
+   "name": "Iran",
+   "title": "Iran",
+   "tier": "known",
+   "accept": [
+    "iran"
+   ]
+  },
+  {
+   "id": "w:Iraq",
+   "name": "Iraq",
+   "title": "Iraq",
+   "tier": "known",
+   "accept": [
+    "iraq"
+   ]
+  },
+  {
+   "id": "w:Philippines",
+   "name": "Philippines",
+   "title": "Philippines",
+   "tier": "known",
+   "accept": [
+    "philippines"
+   ]
+  },
+  {
+   "id": "w:Malaysia",
+   "name": "Malaysia",
+   "title": "Malaysia",
+   "tier": "known",
+   "accept": [
+    "malaysia"
+   ]
+  },
+  {
+   "id": "w:Singapore",
+   "name": "Singapore",
+   "title": "Singapore",
+   "tier": "known",
+   "accept": [
+    "singapore"
+   ]
+  },
+  {
+   "id": "w:Saudi Arabia",
+   "name": "Saudi Arabia",
+   "title": "Saudi Arabia",
+   "tier": "known",
+   "accept": [
+    "saudi arabia"
+   ]
+  },
+  {
+   "id": "w:Afghanistan",
+   "name": "Afghanistan",
+   "title": "Afghanistan",
+   "tier": "known",
+   "accept": [
+    "afghanistan"
+   ]
+  },
+  {
+   "id": "w:Turkey",
+   "name": "Turkey",
+   "title": "Turkey",
+   "tier": "known",
+   "accept": [
+    "turkey",
+    "turkiye"
+   ]
+  },
+  {
+   "id": "w:Israel",
+   "name": "Israel",
+   "title": "Israel",
+   "tier": "known",
+   "accept": [
+    "israel"
+   ]
+  },
+  {
+   "id": "w:North Korea",
+   "name": "North Korea",
+   "title": "North Korea",
+   "tier": "known",
+   "accept": [
+    "north korea"
+   ]
+  },
+  {
+   "id": "w:Nepal",
+   "name": "Nepal",
+   "title": "Nepal",
+   "tier": "known",
+   "accept": [
+    "nepal"
+   ]
+  },
+  {
+   "id": "w:Bangladesh",
+   "name": "Bangladesh",
+   "title": "Bangladesh",
+   "tier": "uncommon",
+   "accept": [
+    "bangladesh"
+   ]
+  },
+  {
+   "id": "w:Sri Lanka",
+   "name": "Sri Lanka",
+   "title": "Sri Lanka",
+   "tier": "uncommon",
+   "accept": [
+    "sri lanka"
+   ]
+  },
+  {
+   "id": "w:Cambodia",
+   "name": "Cambodia",
+   "title": "Cambodia",
+   "tier": "uncommon",
+   "accept": [
+    "cambodia"
+   ]
+  },
+  {
+   "id": "w:Mongolia",
+   "name": "Mongolia",
+   "title": "Mongolia",
+   "tier": "uncommon",
+   "accept": [
+    "mongolia"
+   ]
+  },
+  {
+   "id": "w:Syria",
+   "name": "Syria",
+   "title": "Syria",
+   "tier": "uncommon",
+   "accept": [
+    "syria"
+   ]
+  },
+  {
+   "id": "w:Lebanon",
+   "name": "Lebanon",
+   "title": "Lebanon",
+   "tier": "uncommon",
+   "accept": [
+    "lebanon"
+   ]
+  },
+  {
+   "id": "w:Jordan",
+   "name": "Jordan",
+   "title": "Jordan",
+   "tier": "uncommon",
+   "accept": [
+    "jordan"
+   ]
+  },
+  {
+   "id": "w:United Arab Emirates",
+   "name": "United Arab Emirates",
+   "title": "United Arab Emirates",
+   "tier": "uncommon",
+   "accept": [
+    "uae",
+    "united arab emirates"
+   ]
+  },
+  {
+   "id": "w:Qatar",
+   "name": "Qatar",
+   "title": "Qatar",
+   "tier": "uncommon",
+   "accept": [
+    "qatar"
+   ]
+  },
+  {
+   "id": "w:Yemen",
+   "name": "Yemen",
+   "title": "Yemen",
+   "tier": "uncommon",
+   "accept": [
+    "yemen"
+   ]
+  },
+  {
+   "id": "w:Kazakhstan",
+   "name": "Kazakhstan",
+   "title": "Kazakhstan",
+   "tier": "uncommon",
+   "accept": [
+    "kazakhstan"
+   ]
+  },
+  {
+   "id": "w:Myanmar",
+   "name": "Myanmar",
+   "title": "Myanmar",
+   "tier": "uncommon",
+   "accept": [
+    "burma",
+    "myanmar"
+   ]
+  },
+  {
+   "id": "w:Laos",
+   "name": "Laos",
+   "title": "Laos",
+   "tier": "uncommon",
+   "accept": [
+    "laos"
+   ]
+  },
+  {
+   "id": "w:Taiwan",
+   "name": "Taiwan",
+   "title": "Taiwan",
+   "tier": "uncommon",
+   "accept": [
+    "taiwan"
+   ]
+  },
+  {
+   "id": "w:Kuwait",
+   "name": "Kuwait",
+   "title": "Kuwait",
+   "tier": "rare",
+   "accept": [
+    "kuwait"
+   ]
+  },
+  {
+   "id": "w:Oman",
+   "name": "Oman",
+   "title": "Oman",
+   "tier": "rare",
+   "accept": [
+    "oman"
+   ]
+  },
+  {
+   "id": "w:Maldives",
+   "name": "Maldives",
+   "title": "Maldives",
+   "tier": "rare",
+   "accept": [
+    "maldives"
+   ]
+  },
+  {
+   "id": "w:Bhutan",
+   "name": "Bhutan",
+   "title": "Bhutan",
+   "tier": "rare",
+   "accept": [
+    "bhutan"
+   ]
+  },
+  {
+   "id": "w:Uzbekistan",
+   "name": "Uzbekistan",
+   "title": "Uzbekistan",
+   "tier": "rare",
+   "accept": [
+    "uzbekistan"
+   ]
+  },
+  {
+   "id": "w:Georgia (country)",
+   "name": "Georgia",
+   "title": "Georgia (country)",
+   "tier": "rare",
+   "accept": [
+    "georgia"
+   ]
+  },
+  {
+   "id": "w:Palestine",
+   "name": "Palestine",
+   "title": "Palestine",
+   "tier": "rare",
+   "accept": [
+    "palestine"
+   ]
+  },
+  {
+   "id": "w:Bahrain",
+   "name": "Bahrain",
+   "title": "Bahrain",
+   "tier": "rare",
+   "accept": [
+    "bahrain"
+   ]
+  },
+  {
+   "id": "w:Armenia",
+   "name": "Armenia",
+   "title": "Armenia",
+   "tier": "rare",
+   "accept": [
+    "armenia"
+   ]
+  },
+  {
+   "id": "w:Azerbaijan",
+   "name": "Azerbaijan",
+   "title": "Azerbaijan",
+   "tier": "rare",
+   "accept": [
+    "azerbaijan"
+   ]
+  },
+  {
+   "id": "w:Egypt",
+   "name": "Egypt",
+   "title": "Egypt",
+   "tier": "rare",
+   "accept": [
+    "egypt"
+   ]
+  },
+  {
+   "id": "w:Cyprus",
+   "name": "Cyprus",
+   "title": "Cyprus",
+   "tier": "rare",
+   "accept": [
+    "cyprus"
+   ]
+  },
+  {
+   "id": "w:Turkmenistan",
+   "name": "Turkmenistan",
+   "title": "Turkmenistan",
+   "tier": "buried",
+   "accept": [
+    "turkmenistan"
+   ]
+  },
+  {
+   "id": "w:Tajikistan",
+   "name": "Tajikistan",
+   "title": "Tajikistan",
+   "tier": "buried",
+   "accept": [
+    "tajikistan"
+   ]
+  },
+  {
+   "id": "w:Kyrgyzstan",
+   "name": "Kyrgyzstan",
+   "title": "Kyrgyzstan",
+   "tier": "buried",
+   "accept": [
+    "kyrgyzstan"
+   ]
+  },
+  {
+   "id": "w:Brunei",
+   "name": "Brunei",
+   "title": "Brunei",
+   "tier": "gem",
+   "accept": [
+    "brunei"
+   ]
+  },
+  {
+   "id": "w:Timor-Leste",
+   "name": "Timor-Leste",
+   "title": "Timor-Leste",
+   "tier": "gem",
+   "accept": [
+    "east timor",
+    "timor leste"
+   ]
+  }
+ ]
+}

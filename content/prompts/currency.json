@@ -1,0 +1,1677 @@
+{
+ "id": "currency",
+ "prompt": "Name a currency",
+ "answers": [
+  {
+   "id": "w:United States dollar",
+   "name": "United States dollar",
+   "title": "United States dollar",
+   "tier": "common",
+   "accept": [
+    "american dollar",
+    "dollar",
+    "united states dollar",
+    "us dollar",
+    "usd"
+   ]
+  },
+  {
+   "id": "w:Euro",
+   "name": "Euro",
+   "title": "Euro",
+   "tier": "common",
+   "accept": [
+    "euro"
+   ]
+  },
+  {
+   "id": "w:Pound sterling",
+   "name": "Pound sterling",
+   "title": "Pound sterling",
+   "tier": "common",
+   "accept": [
+    "british pound",
+    "gbp",
+    "pound",
+    "pound sterling",
+    "quid",
+    "sterling"
+   ]
+  },
+  {
+   "id": "w:Japanese yen",
+   "name": "Japanese yen",
+   "title": "Japanese yen",
+   "tier": "common",
+   "accept": [
+    "japanese yen",
+    "yen"
+   ]
+  },
+  {
+   "id": "w:Indian rupee",
+   "name": "Indian rupee",
+   "title": "Indian rupee",
+   "tier": "common",
+   "accept": [
+    "indian rupee",
+    "rupee"
+   ]
+  },
+  {
+   "id": "w:Renminbi",
+   "name": "Renminbi",
+   "title": "Renminbi",
+   "tier": "known",
+   "accept": [
+    "chinese yuan",
+    "renminbi",
+    "rmb",
+    "yuan"
+   ]
+  },
+  {
+   "id": "w:Mexican peso",
+   "name": "Mexican peso",
+   "title": "Mexican peso",
+   "tier": "known",
+   "accept": [
+    "mexican peso",
+    "peso"
+   ]
+  },
+  {
+   "id": "w:Swiss franc",
+   "name": "Swiss franc",
+   "title": "Swiss franc",
+   "tier": "known",
+   "accept": [
+    "franc",
+    "swiss franc"
+   ]
+  },
+  {
+   "id": "w:Russian ruble",
+   "name": "Russian ruble",
+   "title": "Russian ruble",
+   "tier": "known",
+   "accept": [
+    "rouble",
+    "ruble",
+    "russian ruble"
+   ]
+  },
+  {
+   "id": "w:South Korean won",
+   "name": "South Korean won",
+   "title": "South Korean won",
+   "tier": "known",
+   "accept": [
+    "south korean won",
+    "won"
+   ]
+  },
+  {
+   "id": "w:Canadian dollar",
+   "name": "Canadian dollar",
+   "title": "Canadian dollar",
+   "tier": "known",
+   "accept": [
+    "canadian dollar"
+   ]
+  },
+  {
+   "id": "w:Australian dollar",
+   "name": "Australian dollar",
+   "title": "Australian dollar",
+   "tier": "known",
+   "accept": [
+    "australian dollar"
+   ]
+  },
+  {
+   "id": "w:Bitcoin",
+   "name": "Bitcoin",
+   "title": "Bitcoin",
+   "tier": "known",
+   "accept": [
+    "bitcoin"
+   ]
+  },
+  {
+   "id": "w:South African rand",
+   "name": "South African rand",
+   "title": "South African rand",
+   "tier": "known",
+   "accept": [
+    "rand",
+    "south african rand"
+   ]
+  },
+  {
+   "id": "w:Brazilian real",
+   "name": "Brazilian real",
+   "title": "Brazilian real",
+   "tier": "known",
+   "accept": [
+    "brazilian real",
+    "real"
+   ]
+  },
+  {
+   "id": "w:Turkish lira",
+   "name": "Turkish lira",
+   "title": "Turkish lira",
+   "tier": "known",
+   "accept": [
+    "lira",
+    "turkish lira"
+   ]
+  },
+  {
+   "id": "w:Pakistani rupee",
+   "name": "Pakistani rupee",
+   "title": "Pakistani rupee",
+   "tier": "uncommon",
+   "accept": [
+    "pakistani rupee"
+   ]
+  },
+  {
+   "id": "w:Swedish krona",
+   "name": "Swedish krona",
+   "title": "Swedish krona",
+   "tier": "uncommon",
+   "accept": [
+    "krona",
+    "swedish krona"
+   ]
+  },
+  {
+   "id": "w:Danish krone",
+   "name": "Danish krone",
+   "title": "Danish krone",
+   "tier": "uncommon",
+   "accept": [
+    "danish krone"
+   ]
+  },
+  {
+   "id": "w:Norwegian krone",
+   "name": "Norwegian krone",
+   "title": "Norwegian krone",
+   "tier": "uncommon",
+   "accept": [
+    "krone",
+    "norwegian krone"
+   ]
+  },
+  {
+   "id": "w:Thai baht",
+   "name": "Thai baht",
+   "title": "Thai baht",
+   "tier": "uncommon",
+   "accept": [
+    "baht",
+    "thai baht"
+   ]
+  },
+  {
+   "id": "w:Vietnamese dong",
+   "name": "Vietnamese dong",
+   "title": "Vietnamese dong",
+   "tier": "uncommon",
+   "accept": [
+    "dong",
+    "vietnamese dong"
+   ]
+  },
+  {
+   "id": "w:Israeli new shekel",
+   "name": "Israeli new shekel",
+   "title": "Israeli new shekel",
+   "tier": "uncommon",
+   "accept": [
+    "israeli new shekel",
+    "shekel"
+   ]
+  },
+  {
+   "id": "w:United Arab Emirates dirham",
+   "name": "United Arab Emirates dirham",
+   "title": "United Arab Emirates dirham",
+   "tier": "uncommon",
+   "accept": [
+    "dirham",
+    "uae dirham",
+    "united arab emirates dirham"
+   ]
+  },
+  {
+   "id": "w:New Zealand dollar",
+   "name": "New Zealand dollar",
+   "title": "New Zealand dollar",
+   "tier": "uncommon",
+   "accept": [
+    "new zealand dollar"
+   ]
+  },
+  {
+   "id": "w:Philippine peso",
+   "name": "Philippine peso",
+   "title": "Philippine peso",
+   "tier": "uncommon",
+   "accept": [
+    "philippine peso"
+   ]
+  },
+  {
+   "id": "w:Deutsche Mark",
+   "name": "Deutsche Mark",
+   "title": "Deutsche Mark",
+   "tier": "uncommon",
+   "accept": [
+    "deutsche mark",
+    "german mark",
+    "mark"
+   ]
+  },
+  {
+   "id": "w:French franc",
+   "name": "French franc",
+   "title": "French franc",
+   "tier": "uncommon",
+   "accept": [
+    "french franc"
+   ]
+  },
+  {
+   "id": "w:Italian lira",
+   "name": "Italian lira",
+   "title": "Italian lira",
+   "tier": "uncommon",
+   "accept": [
+    "italian lira"
+   ]
+  },
+  {
+   "id": "w:Polish złoty",
+   "name": "Polish złoty",
+   "title": "Polish złoty",
+   "tier": "uncommon",
+   "accept": [
+    "polish zloty",
+    "zloty"
+   ]
+  },
+  {
+   "id": "w:Egyptian pound",
+   "name": "Egyptian pound",
+   "title": "Egyptian pound",
+   "tier": "uncommon",
+   "accept": [
+    "egyptian pound"
+   ]
+  },
+  {
+   "id": "w:Saudi riyal",
+   "name": "Saudi riyal",
+   "title": "Saudi riyal",
+   "tier": "uncommon",
+   "accept": [
+    "riyal",
+    "saudi riyal"
+   ]
+  },
+  {
+   "id": "w:Argentine peso",
+   "name": "Argentine peso",
+   "title": "Argentine peso",
+   "tier": "uncommon",
+   "accept": [
+    "argentine peso"
+   ]
+  },
+  {
+   "id": "w:Nigerian naira",
+   "name": "Nigerian naira",
+   "title": "Nigerian naira",
+   "tier": "uncommon",
+   "accept": [
+    "naira",
+    "nigerian naira"
+   ]
+  },
+  {
+   "id": "w:Singapore dollar",
+   "name": "Singapore dollar",
+   "title": "Singapore dollar",
+   "tier": "uncommon",
+   "accept": [
+    "singapore dollar"
+   ]
+  },
+  {
+   "id": "w:Hong Kong dollar",
+   "name": "Hong Kong dollar",
+   "title": "Hong Kong dollar",
+   "tier": "uncommon",
+   "accept": [
+    "hong kong dollar"
+   ]
+  },
+  {
+   "id": "w:Indonesian rupiah",
+   "name": "Indonesian rupiah",
+   "title": "Indonesian rupiah",
+   "tier": "uncommon",
+   "accept": [
+    "indonesian rupiah",
+    "rupiah"
+   ]
+  },
+  {
+   "id": "w:Kuwaiti dinar",
+   "name": "Kuwaiti dinar",
+   "title": "Kuwaiti dinar",
+   "tier": "uncommon",
+   "accept": [
+    "dinar",
+    "kuwaiti dinar"
+   ]
+  },
+  {
+   "id": "w:Spanish peseta",
+   "name": "Spanish peseta",
+   "title": "Spanish peseta",
+   "tier": "uncommon",
+   "accept": [
+    "peseta",
+    "spanish peseta"
+   ]
+  },
+  {
+   "id": "w:Hungarian forint",
+   "name": "Hungarian forint",
+   "title": "Hungarian forint",
+   "tier": "uncommon",
+   "accept": [
+    "forint",
+    "hungarian forint"
+   ]
+  },
+  {
+   "id": "w:Icelandic króna",
+   "name": "Icelandic króna",
+   "title": "Icelandic króna",
+   "tier": "rare",
+   "accept": [
+    "icelandic krona"
+   ]
+  },
+  {
+   "id": "w:Czech koruna",
+   "name": "Czech koruna",
+   "title": "Czech koruna",
+   "tier": "rare",
+   "accept": [
+    "czech koruna",
+    "koruna"
+   ]
+  },
+  {
+   "id": "w:Malaysian ringgit",
+   "name": "Malaysian ringgit",
+   "title": "Malaysian ringgit",
+   "tier": "rare",
+   "accept": [
+    "malaysian ringgit",
+    "ringgit"
+   ]
+  },
+  {
+   "id": "w:Kenyan shilling",
+   "name": "Kenyan shilling",
+   "title": "Kenyan shilling",
+   "tier": "rare",
+   "accept": [
+    "kenyan shilling",
+    "shilling"
+   ]
+  },
+  {
+   "id": "w:Greek drachma",
+   "name": "Greek drachma",
+   "title": "Greek drachma",
+   "tier": "rare",
+   "accept": [
+    "drachma",
+    "greek drachma"
+   ]
+  },
+  {
+   "id": "w:Ukrainian hryvnia",
+   "name": "Ukrainian hryvnia",
+   "title": "Ukrainian hryvnia",
+   "tier": "rare",
+   "accept": [
+    "hryvnia",
+    "ukrainian hryvnia"
+   ]
+  },
+  {
+   "id": "w:Bangladeshi taka",
+   "name": "Bangladeshi taka",
+   "title": "Bangladeshi taka",
+   "tier": "rare",
+   "accept": [
+    "bangladeshi taka",
+    "taka"
+   ]
+  },
+  {
+   "id": "w:Moroccan dirham",
+   "name": "Moroccan dirham",
+   "title": "Moroccan dirham",
+   "tier": "rare",
+   "accept": [
+    "moroccan dirham"
+   ]
+  },
+  {
+   "id": "w:Jordanian dinar",
+   "name": "Jordanian dinar",
+   "title": "Jordanian dinar",
+   "tier": "rare",
+   "accept": [
+    "jordanian dinar"
+   ]
+  },
+  {
+   "id": "w:Iraqi dinar",
+   "name": "Iraqi dinar",
+   "title": "Iraqi dinar",
+   "tier": "rare",
+   "accept": [
+    "iraqi dinar"
+   ]
+  },
+  {
+   "id": "w:Chilean peso",
+   "name": "Chilean peso",
+   "title": "Chilean peso",
+   "tier": "rare",
+   "accept": [
+    "chilean peso"
+   ]
+  },
+  {
+   "id": "w:Colombian peso",
+   "name": "Colombian peso",
+   "title": "Colombian peso",
+   "tier": "rare",
+   "accept": [
+    "colombian peso"
+   ]
+  },
+  {
+   "id": "w:Peruvian sol",
+   "name": "Peruvian sol",
+   "title": "Peruvian sol",
+   "tier": "rare",
+   "accept": [
+    "peruvian sol",
+    "sol"
+   ]
+  },
+  {
+   "id": "w:Iranian rial",
+   "name": "Iranian rial",
+   "title": "Iranian rial",
+   "tier": "rare",
+   "accept": [
+    "iranian rial",
+    "rial"
+   ]
+  },
+  {
+   "id": "w:Romanian leu",
+   "name": "Romanian leu",
+   "title": "Romanian leu",
+   "tier": "rare",
+   "accept": [
+    "leu",
+    "romanian leu"
+   ]
+  },
+  {
+   "id": "w:New Taiwan dollar",
+   "name": "New Taiwan dollar",
+   "title": "New Taiwan dollar",
+   "tier": "rare",
+   "accept": [
+    "new taiwan dollar"
+   ]
+  },
+  {
+   "id": "w:Sri Lankan rupee",
+   "name": "Sri Lankan rupee",
+   "title": "Sri Lankan rupee",
+   "tier": "rare",
+   "accept": [
+    "sri lankan rupee"
+   ]
+  },
+  {
+   "id": "w:Jamaican dollar",
+   "name": "Jamaican dollar",
+   "title": "Jamaican dollar",
+   "tier": "rare",
+   "accept": [
+    "jamaican dollar"
+   ]
+  },
+  {
+   "id": "w:Zimbabwean dollar",
+   "name": "Zimbabwean dollar",
+   "title": "Zimbabwean dollar",
+   "tier": "rare",
+   "accept": [
+    "zimbabwean dollar"
+   ]
+  },
+  {
+   "id": "w:Ethereum",
+   "name": "Ethereum",
+   "title": "Ethereum",
+   "tier": "rare",
+   "accept": [
+    "ethereum"
+   ]
+  },
+  {
+   "id": "w:Bulgarian lev",
+   "name": "Bulgarian lev",
+   "title": "Bulgarian lev",
+   "tier": "rare",
+   "accept": [
+    "bulgarian lev",
+    "lev"
+   ]
+  },
+  {
+   "id": "w:Ghanaian cedi",
+   "name": "Ghanaian cedi",
+   "title": "Ghanaian cedi",
+   "tier": "rare",
+   "accept": [
+    "cedi",
+    "ghanaian cedi"
+   ]
+  },
+  {
+   "id": "w:Serbian dinar",
+   "name": "Serbian dinar",
+   "title": "Serbian dinar",
+   "tier": "rare",
+   "accept": [
+    "serbian dinar"
+   ]
+  },
+  {
+   "id": "w:Dutch guilder",
+   "name": "Dutch guilder",
+   "title": "Dutch guilder",
+   "tier": "rare",
+   "accept": [
+    "dutch guilder",
+    "guilder"
+   ]
+  },
+  {
+   "id": "w:Irish pound",
+   "name": "Irish pound",
+   "title": "Irish pound",
+   "tier": "rare",
+   "accept": [
+    "irish pound"
+   ]
+  },
+  {
+   "id": "w:Portuguese escudo",
+   "name": "Portuguese escudo",
+   "title": "Portuguese escudo",
+   "tier": "rare",
+   "accept": [
+    "escudo",
+    "portuguese escudo"
+   ]
+  },
+  {
+   "id": "w:Nepalese rupee",
+   "name": "Nepalese rupee",
+   "title": "Nepalese rupee",
+   "tier": "rare",
+   "accept": [
+    "nepalese rupee"
+   ]
+  },
+  {
+   "id": "w:Cuban peso",
+   "name": "Cuban peso",
+   "title": "Cuban peso",
+   "tier": "rare",
+   "accept": [
+    "cuban peso"
+   ]
+  },
+  {
+   "id": "w:Lebanese pound",
+   "name": "Lebanese pound",
+   "title": "Lebanese pound",
+   "tier": "rare",
+   "accept": [
+    "lebanese pound"
+   ]
+  },
+  {
+   "id": "w:North Korean won",
+   "name": "North Korean won",
+   "title": "North Korean won",
+   "tier": "rare",
+   "accept": [
+    "north korean won"
+   ]
+  },
+  {
+   "id": "w:Qatari riyal",
+   "name": "Qatari riyal",
+   "title": "Qatari riyal",
+   "tier": "rare",
+   "accept": [
+    "qatari riyal"
+   ]
+  },
+  {
+   "id": "w:Omani rial",
+   "name": "Omani rial",
+   "title": "Omani rial",
+   "tier": "rare",
+   "accept": [
+    "omani rial"
+   ]
+  },
+  {
+   "id": "w:Bahraini dinar",
+   "name": "Bahraini dinar",
+   "title": "Bahraini dinar",
+   "tier": "rare",
+   "accept": [
+    "bahraini dinar"
+   ]
+  },
+  {
+   "id": "w:Dogecoin",
+   "name": "Dogecoin",
+   "title": "Dogecoin",
+   "tier": "rare",
+   "accept": [
+    "dogecoin"
+   ]
+  },
+  {
+   "id": "w:Ethiopian birr",
+   "name": "Ethiopian birr",
+   "title": "Ethiopian birr",
+   "tier": "buried",
+   "accept": [
+    "birr",
+    "ethiopian birr"
+   ]
+  },
+  {
+   "id": "w:Costa Rican colón",
+   "name": "Costa Rican colón",
+   "title": "Costa Rican colón",
+   "tier": "buried",
+   "accept": [
+    "colon",
+    "costa rican colon"
+   ]
+  },
+  {
+   "id": "w:Bolivian boliviano",
+   "name": "Bolivian boliviano",
+   "title": "Bolivian boliviano",
+   "tier": "buried",
+   "accept": [
+    "bolivian boliviano",
+    "boliviano"
+   ]
+  },
+  {
+   "id": "w:Georgian lari",
+   "name": "Georgian lari",
+   "title": "Georgian lari",
+   "tier": "buried",
+   "accept": [
+    "georgian lari",
+    "lari"
+   ]
+  },
+  {
+   "id": "w:Cambodian riel",
+   "name": "Cambodian riel",
+   "title": "Cambodian riel",
+   "tier": "buried",
+   "accept": [
+    "cambodian riel",
+    "riel"
+   ]
+  },
+  {
+   "id": "w:Mongolian tögrög",
+   "name": "Mongolian tögrög",
+   "title": "Mongolian tögrög",
+   "tier": "buried",
+   "accept": [
+    "mongolian togrog",
+    "togrog",
+    "tugrik"
+   ]
+  },
+  {
+   "id": "w:Venezuelan bolívar",
+   "name": "Venezuelan bolívar",
+   "title": "Venezuelan bolívar",
+   "tier": "buried",
+   "accept": [
+    "bolivar",
+    "venezuelan bolivar"
+   ]
+  },
+  {
+   "id": "w:Guatemalan quetzal",
+   "name": "Guatemalan quetzal",
+   "title": "Guatemalan quetzal",
+   "tier": "buried",
+   "accept": [
+    "guatemalan quetzal",
+    "quetzal"
+   ]
+  },
+  {
+   "id": "w:Kazakhstani tenge",
+   "name": "Kazakhstani tenge",
+   "title": "Kazakhstani tenge",
+   "tier": "buried",
+   "accept": [
+    "kazakhstani tenge",
+    "tenge"
+   ]
+  },
+  {
+   "id": "w:Armenian dram",
+   "name": "Armenian dram",
+   "title": "Armenian dram",
+   "tier": "buried",
+   "accept": [
+    "armenian dram",
+    "dram"
+   ]
+  },
+  {
+   "id": "w:Lao kip",
+   "name": "Lao kip",
+   "title": "Lao kip",
+   "tier": "buried",
+   "accept": [
+    "kip",
+    "lao kip"
+   ]
+  },
+  {
+   "id": "w:Burmese kyat",
+   "name": "Burmese kyat",
+   "title": "Burmese kyat",
+   "tier": "buried",
+   "accept": [
+    "burmese kyat",
+    "kyat"
+   ]
+  },
+  {
+   "id": "w:Albanian lek",
+   "name": "Albanian lek",
+   "title": "Albanian lek",
+   "tier": "buried",
+   "accept": [
+    "albanian lek",
+    "lek"
+   ]
+  },
+  {
+   "id": "w:Afghan afghani",
+   "name": "Afghan afghani",
+   "title": "Afghan afghani",
+   "tier": "buried",
+   "accept": [
+    "afghan afghani",
+    "afghani"
+   ]
+  },
+  {
+   "id": "w:Ugandan shilling",
+   "name": "Ugandan shilling",
+   "title": "Ugandan shilling",
+   "tier": "buried",
+   "accept": [
+    "ugandan shilling"
+   ]
+  },
+  {
+   "id": "w:Tanzanian shilling",
+   "name": "Tanzanian shilling",
+   "title": "Tanzanian shilling",
+   "tier": "buried",
+   "accept": [
+    "tanzanian shilling"
+   ]
+  },
+  {
+   "id": "w:Uruguayan peso",
+   "name": "Uruguayan peso",
+   "title": "Uruguayan peso",
+   "tier": "buried",
+   "accept": [
+    "uruguayan peso"
+   ]
+  },
+  {
+   "id": "w:Paraguayan guaraní",
+   "name": "Paraguayan guaraní",
+   "title": "Paraguayan guaraní",
+   "tier": "buried",
+   "accept": [
+    "guarani",
+    "paraguayan guarani"
+   ]
+  },
+  {
+   "id": "w:Honduran lempira",
+   "name": "Honduran lempira",
+   "title": "Honduran lempira",
+   "tier": "buried",
+   "accept": [
+    "honduran lempira",
+    "lempira"
+   ]
+  },
+  {
+   "id": "w:Azerbaijani manat",
+   "name": "Azerbaijani manat",
+   "title": "Azerbaijani manat",
+   "tier": "buried",
+   "accept": [
+    "azerbaijani manat",
+    "manat"
+   ]
+  },
+  {
+   "id": "w:Haitian gourde",
+   "name": "Haitian gourde",
+   "title": "Haitian gourde",
+   "tier": "buried",
+   "accept": [
+    "gourde",
+    "haitian gourde"
+   ]
+  },
+  {
+   "id": "w:Maldivian rufiyaa",
+   "name": "Maldivian rufiyaa",
+   "title": "Maldivian rufiyaa",
+   "tier": "buried",
+   "accept": [
+    "maldivian rufiyaa",
+    "rufiyaa"
+   ]
+  },
+  {
+   "id": "w:Algerian dinar",
+   "name": "Algerian dinar",
+   "title": "Algerian dinar",
+   "tier": "buried",
+   "accept": [
+    "algerian dinar"
+   ]
+  },
+  {
+   "id": "w:Tunisian dinar",
+   "name": "Tunisian dinar",
+   "title": "Tunisian dinar",
+   "tier": "buried",
+   "accept": [
+    "tunisian dinar"
+   ]
+  },
+  {
+   "id": "w:Libyan dinar",
+   "name": "Libyan dinar",
+   "title": "Libyan dinar",
+   "tier": "buried",
+   "accept": [
+    "libyan dinar"
+   ]
+  },
+  {
+   "id": "w:Zambian kwacha",
+   "name": "Zambian kwacha",
+   "title": "Zambian kwacha",
+   "tier": "buried",
+   "accept": [
+    "kwacha",
+    "zambian kwacha"
+   ]
+  },
+  {
+   "id": "w:Dominican peso",
+   "name": "Dominican peso",
+   "title": "Dominican peso",
+   "tier": "buried",
+   "accept": [
+    "dominican peso"
+   ]
+  },
+  {
+   "id": "w:Fijian dollar",
+   "name": "Fijian dollar",
+   "title": "Fijian dollar",
+   "tier": "buried",
+   "accept": [
+    "fijian dollar"
+   ]
+  },
+  {
+   "id": "w:Moldovan leu",
+   "name": "Moldovan leu",
+   "title": "Moldovan leu",
+   "tier": "buried",
+   "accept": [
+    "moldovan leu"
+   ]
+  },
+  {
+   "id": "w:Macedonian denar",
+   "name": "Macedonian denar",
+   "title": "Macedonian denar",
+   "tier": "buried",
+   "accept": [
+    "denar",
+    "macedonian denar"
+   ]
+  },
+  {
+   "id": "w:Belarusian ruble",
+   "name": "Belarusian ruble",
+   "title": "Belarusian ruble",
+   "tier": "buried",
+   "accept": [
+    "belarusian ruble"
+   ]
+  },
+  {
+   "id": "w:Uzbekistani sum",
+   "name": "Uzbekistani sum",
+   "title": "Uzbekistani sum",
+   "tier": "buried",
+   "accept": [
+    "sum",
+    "uzbekistani sum"
+   ]
+  },
+  {
+   "id": "w:Syrian pound",
+   "name": "Syrian pound",
+   "title": "Syrian pound",
+   "tier": "buried",
+   "accept": [
+    "syrian pound"
+   ]
+  },
+  {
+   "id": "w:Finnish markka",
+   "name": "Finnish markka",
+   "title": "Finnish markka",
+   "tier": "buried",
+   "accept": [
+    "finnish markka",
+    "markka"
+   ]
+  },
+  {
+   "id": "w:Austrian schilling",
+   "name": "Austrian schilling",
+   "title": "Austrian schilling",
+   "tier": "buried",
+   "accept": [
+    "austrian schilling",
+    "schilling"
+   ]
+  },
+  {
+   "id": "w:Belgian franc",
+   "name": "Belgian franc",
+   "title": "Belgian franc",
+   "tier": "buried",
+   "accept": [
+    "belgian franc"
+   ]
+  },
+  {
+   "id": "w:West African CFA franc",
+   "name": "West African CFA franc",
+   "title": "West African CFA franc",
+   "tier": "buried",
+   "accept": [
+    "cfa franc",
+    "west african cfa franc"
+   ]
+  },
+  {
+   "id": "w:Central African CFA franc",
+   "name": "Central African CFA franc",
+   "title": "Central African CFA franc",
+   "tier": "buried",
+   "accept": [
+    "central african cfa franc"
+   ]
+  },
+  {
+   "id": "w:CFP franc",
+   "name": "CFP franc",
+   "title": "CFP franc",
+   "tier": "buried",
+   "accept": [
+    "cfp franc"
+   ]
+  },
+  {
+   "id": "w:Yemeni rial",
+   "name": "Yemeni rial",
+   "title": "Yemeni rial",
+   "tier": "buried",
+   "accept": [
+    "yemeni rial"
+   ]
+  },
+  {
+   "id": "w:Sudanese pound",
+   "name": "Sudanese pound",
+   "title": "Sudanese pound",
+   "tier": "buried",
+   "accept": [
+    "sudanese pound"
+   ]
+  },
+  {
+   "id": "w:Barbadian dollar",
+   "name": "Barbadian dollar",
+   "title": "Barbadian dollar",
+   "tier": "buried",
+   "accept": [
+    "barbadian dollar"
+   ]
+  },
+  {
+   "id": "w:Bahamian dollar",
+   "name": "Bahamian dollar",
+   "title": "Bahamian dollar",
+   "tier": "buried",
+   "accept": [
+    "bahamian dollar"
+   ]
+  },
+  {
+   "id": "w:Trinidad and Tobago dollar",
+   "name": "Trinidad and Tobago dollar",
+   "title": "Trinidad and Tobago dollar",
+   "tier": "buried",
+   "accept": [
+    "trinidad and tobago dollar"
+   ]
+  },
+  {
+   "id": "w:Mauritian rupee",
+   "name": "Mauritian rupee",
+   "title": "Mauritian rupee",
+   "tier": "buried",
+   "accept": [
+    "mauritian rupee"
+   ]
+  },
+  {
+   "id": "w:Croatian kuna",
+   "name": "Croatian kuna",
+   "title": "Croatian kuna",
+   "tier": "buried",
+   "accept": [
+    "croatian kuna",
+    "kuna"
+   ]
+  },
+  {
+   "id": "w:Estonian kroon",
+   "name": "Estonian kroon",
+   "title": "Estonian kroon",
+   "tier": "buried",
+   "accept": [
+    "estonian kroon",
+    "kroon"
+   ]
+  },
+  {
+   "id": "w:Latvian lats",
+   "name": "Latvian lats",
+   "title": "Latvian lats",
+   "tier": "buried",
+   "accept": [
+    "lats",
+    "latvian lats"
+   ]
+  },
+  {
+   "id": "w:Lithuanian litas",
+   "name": "Lithuanian litas",
+   "title": "Lithuanian litas",
+   "tier": "buried",
+   "accept": [
+    "litas",
+    "lithuanian litas"
+   ]
+  },
+  {
+   "id": "w:Slovenian tolar",
+   "name": "Slovenian tolar",
+   "title": "Slovenian tolar",
+   "tier": "buried",
+   "accept": [
+    "slovenian tolar",
+    "tolar"
+   ]
+  },
+  {
+   "id": "w:Slovak koruna",
+   "name": "Slovak koruna",
+   "title": "Slovak koruna",
+   "tier": "buried",
+   "accept": [
+    "slovak koruna"
+   ]
+  },
+  {
+   "id": "w:Panamanian balboa",
+   "name": "Panamanian balboa",
+   "title": "Panamanian balboa",
+   "tier": "buried",
+   "accept": [
+    "balboa",
+    "panamanian balboa"
+   ]
+  },
+  {
+   "id": "w:Nicaraguan córdoba",
+   "name": "Nicaraguan córdoba",
+   "title": "Nicaraguan córdoba",
+   "tier": "buried",
+   "accept": [
+    "cordoba",
+    "nicaraguan cordoba"
+   ]
+  },
+  {
+   "id": "w:Salvadoran colón",
+   "name": "Salvadoran colón",
+   "title": "Salvadoran colón",
+   "tier": "buried",
+   "accept": [
+    "salvadoran colon"
+   ]
+  },
+  {
+   "id": "w:Ecuadorian sucre",
+   "name": "Ecuadorian sucre",
+   "title": "Ecuadorian sucre",
+   "tier": "buried",
+   "accept": [
+    "ecuadorian sucre",
+    "sucre"
+   ]
+  },
+  {
+   "id": "w:Eastern Caribbean dollar",
+   "name": "Eastern Caribbean dollar",
+   "title": "Eastern Caribbean dollar",
+   "tier": "buried",
+   "accept": [
+    "eastern caribbean dollar"
+   ]
+  },
+  {
+   "id": "w:Rwandan franc",
+   "name": "Rwandan franc",
+   "title": "Rwandan franc",
+   "tier": "buried",
+   "accept": [
+    "rwandan franc"
+   ]
+  },
+  {
+   "id": "w:Burundian franc",
+   "name": "Burundian franc",
+   "title": "Burundian franc",
+   "tier": "buried",
+   "accept": [
+    "burundian franc"
+   ]
+  },
+  {
+   "id": "w:Congolese franc",
+   "name": "Congolese franc",
+   "title": "Congolese franc",
+   "tier": "buried",
+   "accept": [
+    "congolese franc"
+   ]
+  },
+  {
+   "id": "w:Papua New Guinean kina",
+   "name": "Papua New Guinean kina",
+   "title": "Papua New Guinean kina",
+   "tier": "buried",
+   "accept": [
+    "kina",
+    "papua new guinean kina"
+   ]
+  },
+  {
+   "id": "w:Turkmenistan manat",
+   "name": "Turkmenistan manat",
+   "title": "Turkmenistan manat",
+   "tier": "buried",
+   "accept": [
+    "turkmenistan manat"
+   ]
+  },
+  {
+   "id": "w:Kyrgyz som",
+   "name": "Kyrgyz som",
+   "title": "Kyrgyz som",
+   "tier": "buried",
+   "accept": [
+    "kyrgyz som",
+    "som"
+   ]
+  },
+  {
+   "id": "w:Tajikistani somoni",
+   "name": "Tajikistani somoni",
+   "title": "Tajikistani somoni",
+   "tier": "buried",
+   "accept": [
+    "somoni",
+    "tajikistani somoni"
+   ]
+  },
+  {
+   "id": "w:Somali shilling",
+   "name": "Somali shilling",
+   "title": "Somali shilling",
+   "tier": "buried",
+   "accept": [
+    "somali shilling"
+   ]
+  },
+  {
+   "id": "w:Namibian dollar",
+   "name": "Namibian dollar",
+   "title": "Namibian dollar",
+   "tier": "buried",
+   "accept": [
+    "namibian dollar"
+   ]
+  },
+  {
+   "id": "w:Seychellois rupee",
+   "name": "Seychellois rupee",
+   "title": "Seychellois rupee",
+   "tier": "buried",
+   "accept": [
+    "seychellois rupee"
+   ]
+  },
+  {
+   "id": "w:Bermudian dollar",
+   "name": "Bermudian dollar",
+   "title": "Bermudian dollar",
+   "tier": "buried",
+   "accept": [
+    "bermudian dollar"
+   ]
+  },
+  {
+   "id": "w:Cayman Islands dollar",
+   "name": "Cayman Islands dollar",
+   "title": "Cayman Islands dollar",
+   "tier": "buried",
+   "accept": [
+    "cayman islands dollar"
+   ]
+  },
+  {
+   "id": "w:Belize dollar",
+   "name": "Belize dollar",
+   "title": "Belize dollar",
+   "tier": "buried",
+   "accept": [
+    "belize dollar"
+   ]
+  },
+  {
+   "id": "w:Liberian dollar",
+   "name": "Liberian dollar",
+   "title": "Liberian dollar",
+   "tier": "buried",
+   "accept": [
+    "liberian dollar"
+   ]
+  },
+  {
+   "id": "w:Guinean franc",
+   "name": "Guinean franc",
+   "title": "Guinean franc",
+   "tier": "buried",
+   "accept": [
+    "guinean franc"
+   ]
+  },
+  {
+   "id": "w:Malagasy ariary",
+   "name": "Malagasy ariary",
+   "title": "Malagasy ariary",
+   "tier": "buried",
+   "accept": [
+    "ariary",
+    "malagasy ariary"
+   ]
+  },
+  {
+   "id": "w:Bhutanese ngultrum",
+   "name": "Bhutanese ngultrum",
+   "title": "Bhutanese ngultrum",
+   "tier": "buried",
+   "accept": [
+    "bhutanese ngultrum",
+    "ngultrum"
+   ]
+  },
+  {
+   "id": "w:Brunei dollar",
+   "name": "Brunei dollar",
+   "title": "Brunei dollar",
+   "tier": "buried",
+   "accept": [
+    "brunei dollar"
+   ]
+  },
+  {
+   "id": "w:Macanese pataca",
+   "name": "Macanese pataca",
+   "title": "Macanese pataca",
+   "tier": "buried",
+   "accept": [
+    "macanese pataca",
+    "pataca"
+   ]
+  },
+  {
+   "id": "w:Samoan tālā",
+   "name": "Samoan tālā",
+   "title": "Samoan tālā",
+   "tier": "buried",
+   "accept": [
+    "samoan tala",
+    "tala"
+   ]
+  },
+  {
+   "id": "w:Gambian dalasi",
+   "name": "Gambian dalasi",
+   "title": "Gambian dalasi",
+   "tier": "gem",
+   "accept": [
+    "dalasi",
+    "gambian dalasi"
+   ]
+  },
+  {
+   "id": "w:Botswana pula",
+   "name": "Botswana pula",
+   "title": "Botswana pula",
+   "tier": "gem",
+   "accept": [
+    "botswana pula",
+    "pula"
+   ]
+  },
+  {
+   "id": "w:Malawian kwacha",
+   "name": "Malawian kwacha",
+   "title": "Malawian kwacha",
+   "tier": "gem",
+   "accept": [
+    "malawian kwacha"
+   ]
+  },
+  {
+   "id": "w:Mozambican metical",
+   "name": "Mozambican metical",
+   "title": "Mozambican metical",
+   "tier": "gem",
+   "accept": [
+    "metical",
+    "mozambican metical"
+   ]
+  },
+  {
+   "id": "w:Angolan kwanza",
+   "name": "Angolan kwanza",
+   "title": "Angolan kwanza",
+   "tier": "gem",
+   "accept": [
+    "angolan kwanza",
+    "kwanza"
+   ]
+  },
+  {
+   "id": "w:Sierra Leonean leone",
+   "name": "Sierra Leonean leone",
+   "title": "Sierra Leonean leone",
+   "tier": "gem",
+   "accept": [
+    "leone",
+    "sierra leonean leone"
+   ]
+  },
+  {
+   "id": "w:Lesotho loti",
+   "name": "Lesotho loti",
+   "title": "Lesotho loti",
+   "tier": "gem",
+   "accept": [
+    "lesotho loti",
+    "loti"
+   ]
+  },
+  {
+   "id": "w:Swazi lilangeni",
+   "name": "Swazi lilangeni",
+   "title": "Swazi lilangeni",
+   "tier": "gem",
+   "accept": [
+    "lilangeni",
+    "swazi lilangeni"
+   ]
+  },
+  {
+   "id": "w:Eritrean nakfa",
+   "name": "Eritrean nakfa",
+   "title": "Eritrean nakfa",
+   "tier": "gem",
+   "accept": [
+    "eritrean nakfa",
+    "nakfa"
+   ]
+  },
+  {
+   "id": "w:Mauritanian ouguiya",
+   "name": "Mauritanian ouguiya",
+   "title": "Mauritanian ouguiya",
+   "tier": "gem",
+   "accept": [
+    "mauritanian ouguiya",
+    "ouguiya"
+   ]
+  },
+  {
+   "id": "w:Cape Verdean escudo",
+   "name": "Cape Verdean escudo",
+   "title": "Cape Verdean escudo",
+   "tier": "gem",
+   "accept": [
+    "cape verdean escudo"
+   ]
+  },
+  {
+   "id": "w:Comorian franc",
+   "name": "Comorian franc",
+   "title": "Comorian franc",
+   "tier": "gem",
+   "accept": [
+    "comorian franc"
+   ]
+  },
+  {
+   "id": "w:Djiboutian franc",
+   "name": "Djiboutian franc",
+   "title": "Djiboutian franc",
+   "tier": "gem",
+   "accept": [
+    "djiboutian franc"
+   ]
+  },
+  {
+   "id": "w:São Tomé and Príncipe dobra",
+   "name": "São Tomé and Príncipe dobra",
+   "title": "São Tomé and Príncipe dobra",
+   "tier": "gem",
+   "accept": [
+    "dobra",
+    "sao tome and principe dobra"
+   ]
+  },
+  {
+   "id": "w:Vanuatu vatu",
+   "name": "Vanuatu vatu",
+   "title": "Vanuatu vatu",
+   "tier": "gem",
+   "accept": [
+    "vanuatu vatu",
+    "vatu"
+   ]
+  },
+  {
+   "id": "w:Tongan paʻanga",
+   "name": "Tongan paʻanga",
+   "title": "Tongan paʻanga",
+   "tier": "gem",
+   "accept": [
+    "paanga",
+    "tongan pa anga"
+   ]
+  },
+  {
+   "id": "w:Solomon Islands dollar",
+   "name": "Solomon Islands dollar",
+   "title": "Solomon Islands dollar",
+   "tier": "gem",
+   "accept": [
+    "solomon islands dollar"
+   ]
+  },
+  {
+   "id": "w:Surinamese dollar",
+   "name": "Surinamese dollar",
+   "title": "Surinamese dollar",
+   "tier": "gem",
+   "accept": [
+    "surinamese dollar"
+   ]
+  },
+  {
+   "id": "w:Guyanese dollar",
+   "name": "Guyanese dollar",
+   "title": "Guyanese dollar",
+   "tier": "gem",
+   "accept": [
+    "guyanese dollar"
+   ]
+  },
+  {
+   "id": "w:Aruban florin",
+   "name": "Aruban florin",
+   "title": "Aruban florin",
+   "tier": "gem",
+   "accept": [
+    "aruban florin",
+    "florin"
+   ]
+  },
+  {
+   "id": "w:South Sudanese pound",
+   "name": "South Sudanese pound",
+   "title": "South Sudanese pound",
+   "tier": "gem",
+   "accept": [
+    "south sudanese pound"
+   ]
+  },
+  {
+   "id": "w:Maltese lira",
+   "name": "Maltese lira",
+   "title": "Maltese lira",
+   "tier": "gem",
+   "accept": [
+    "maltese lira"
+   ]
+  },
+  {
+   "id": "w:Cypriot pound",
+   "name": "Cypriot pound",
+   "title": "Cypriot pound",
+   "tier": "gem",
+   "accept": [
+    "cypriot pound"
+   ]
+  },
+  {
+   "id": "w:Bosnia and Herzegovina convertible mark",
+   "name": "Bosnia and Herzegovina convertible mark",
+   "title": "Bosnia and Herzegovina convertible mark",
+   "tier": "gem",
+   "accept": [
+    "bosnia and herzegovina convertible mark"
+   ]
+  }
+ ]
+}

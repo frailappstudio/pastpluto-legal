@@ -1,0 +1,1314 @@
+{
+ "id": "disney-character",
+ "prompt": "Name a Disney character",
+ "answers": [
+  {
+   "id": "Q11934",
+   "name": "Mickey Mouse",
+   "title": "Mickey Mouse",
+   "tier": "common",
+   "accept": [
+    "mick mouse",
+    "mickey",
+    "mickey mouse",
+    "mickey the mouse",
+    "micky mouse",
+    "miki mouse"
+   ]
+  },
+  {
+   "id": "Q6550",
+   "name": "Donald Duck",
+   "title": "Donald Duck",
+   "tier": "common",
+   "accept": [
+    "don duck",
+    "donadl duck",
+    "donald",
+    "donald duck",
+    "donald fauntleroy duck",
+    "donuld duck"
+   ]
+  },
+  {
+   "id": "Q11936",
+   "name": "Minnie Mouse",
+   "title": "Minnie Mouse",
+   "tier": "common",
+   "accept": [
+    "minerva mouse",
+    "mini mouse",
+    "minnie",
+    "minnie mouse"
+   ]
+  },
+  {
+   "id": "Q111135",
+   "name": "Goofy",
+   "title": "Goofy",
+   "tier": "common",
+   "accept": [
+    "dippy dawg",
+    "george geef",
+    "gofy",
+    "goofey",
+    "goofi",
+    "goofy",
+    "goofy goof"
+   ]
+  },
+  {
+   "id": "Q1649583",
+   "name": "Simba",
+   "title": "Simba",
+   "tier": "common",
+   "accept": [
+    "simba"
+   ]
+  },
+  {
+   "id": "Q15620419",
+   "name": "Elsa",
+   "title": "Elsa (Frozen)",
+   "tier": "common",
+   "accept": [
+    "elsa",
+    "elsa of arendelle",
+    "princess elsa",
+    "princess elsa of arendelle",
+    "queen elsa",
+    "queen elsa of arendelle"
+   ]
+  },
+  {
+   "id": "Q188574",
+   "name": "Winnie the Pooh",
+   "title": "Winnie-the-Pooh",
+   "tier": "common",
+   "accept": [
+    "edward bear",
+    "pooh",
+    "pooh bear",
+    "whinnie the pooh",
+    "winney the pooh",
+    "winnie",
+    "winnie poo",
+    "winnie pooh",
+    "winnie the pooh",
+    "winny the pooh"
+   ]
+  },
+  {
+   "id": "Q11841",
+   "name": "Cinderella",
+   "title": "Cinderella",
+   "tier": "common",
+   "accept": [
+    "aschenputtel",
+    "atu 510a",
+    "atu510a",
+    "cendrillon",
+    "cendrillon ou la petite panto",
+    "cinder ella",
+    "cinderella",
+    "cindirella",
+    "cindrella",
+    "glass slipper",
+    "la cenicienta",
+    "little glass slipper",
+    "persecuted heroine"
+   ]
+  },
+  {
+   "id": "Q108732",
+   "name": "Pluto",
+   "title": "Pluto (Disney)",
+   "tier": "known",
+   "accept": [
+    "pluto",
+    "pluto the pup"
+   ]
+  },
+  {
+   "id": "Q11831",
+   "name": "Snow White",
+   "title": "Snow White",
+   "tier": "known",
+   "accept": [
+    "history of the snow maiden",
+    "khm 53",
+    "little snow white",
+    "snow drop",
+    "snow white",
+    "snow white and the seven dwarfs",
+    "snowdrop",
+    "snowhite",
+    "snowwhite"
+   ]
+  },
+  {
+   "id": "Q892442",
+   "name": "Ariel",
+   "title": "Ariel (The Little Mermaid)",
+   "tier": "known",
+   "accept": [
+    "ariel",
+    "ariel disney",
+    "little mermaid",
+    "princess ariel"
+   ]
+  },
+  {
+   "id": "Q2502489",
+   "name": "Belle",
+   "title": "Belle (Disney character)",
+   "tier": "known",
+   "accept": [
+    "belle"
+   ]
+  },
+  {
+   "id": "Q1358109",
+   "name": "Aladdin",
+   "title": "Aladdin (Disney character)",
+   "tier": "known",
+   "accept": [
+    "aladdin"
+   ]
+  },
+  {
+   "id": "Q273585",
+   "name": "Rapunzel",
+   "title": "Rapunzel",
+   "tier": "known",
+   "accept": [
+    "khm 12",
+    "rappunzel",
+    "rapunzel",
+    "repunzel"
+   ]
+  },
+  {
+   "id": "Q246838",
+   "name": "Mulan",
+   "title": "Mulan (Disney character)",
+   "tier": "known",
+   "accept": [
+    "fa mulan",
+    "mulan"
+   ]
+  },
+  {
+   "id": "Q853847",
+   "name": "Tinker Bell",
+   "title": "Tinker Bell",
+   "tier": "known",
+   "accept": [
+    "tinker bell",
+    "tinkerbell"
+   ]
+  },
+  {
+   "id": "Q226468",
+   "name": "Peter Pan",
+   "title": "Peter Pan",
+   "tier": "known",
+   "accept": [
+    "peter pan"
+   ]
+  },
+  {
+   "id": "Q40895",
+   "name": "Dumbo",
+   "title": "Dumbo",
+   "tier": "known",
+   "accept": [
+    "dumbo"
+   ]
+  },
+  {
+   "id": "Q27688665",
+   "name": "Bambi",
+   "title": "Bambi (character)",
+   "tier": "known",
+   "accept": [
+    "bambi"
+   ]
+  },
+  {
+   "id": "Q16253807",
+   "name": "Olaf",
+   "title": "Olaf (Frozen)",
+   "tier": "known",
+   "accept": [
+    "olaf"
+   ]
+  },
+  {
+   "id": "Q21233695",
+   "name": "Moana",
+   "title": "Moana (character)",
+   "tier": "known",
+   "accept": [
+    "moana",
+    "moana of motunui",
+    "moana waialiki",
+    "moana waialiki of motunui",
+    "vaiana"
+   ]
+  },
+  {
+   "id": "Q951483",
+   "name": "Jasmine",
+   "title": "Jasmine (Aladdin)",
+   "tier": "known",
+   "accept": [
+    "jasmine",
+    "princess jasmine"
+   ]
+  },
+  {
+   "id": "Q2625989",
+   "name": "Pocahontas",
+   "title": "Pocahontas (character)",
+   "tier": "known",
+   "accept": [
+    "pocahontas"
+   ]
+  },
+  {
+   "id": "Q1660555",
+   "name": "Maleficent",
+   "title": "Maleficent",
+   "tier": "known",
+   "accept": [
+    "maleficent",
+    "maleficient",
+    "malifecent",
+    "malificent"
+   ]
+  },
+  {
+   "id": "Q2345667",
+   "name": "Genie",
+   "title": "Genie (Disney)",
+   "tier": "known",
+   "accept": [
+    "genie"
+   ]
+  },
+  {
+   "id": "Q1073705",
+   "name": "Timon and Pumbaa",
+   "title": "Timon and Pumbaa",
+   "tier": "known",
+   "accept": [
+    "pumba",
+    "pumba1",
+    "pumbaa",
+    "timon and pumba",
+    "timon and pumbaa",
+    "timon pumbaa"
+   ]
+  },
+  {
+   "id": "Q602854",
+   "name": "Stitch",
+   "title": "Stitch (Lilo & Stitch)",
+   "tier": "known",
+   "accept": [
+    "626",
+    "experiment 626",
+    "stitch",
+    "stitch 626",
+    "x 626"
+   ]
+  },
+  {
+   "id": "Q15614636",
+   "name": "Anna",
+   "title": "Anna (Frozen)",
+   "tier": "known",
+   "accept": [
+    "anna",
+    "anna of arendelle",
+    "princess anna",
+    "princess anna of arendelle",
+    "queen anna",
+    "queen anna of arendelle"
+   ]
+  },
+  {
+   "id": "Q958289",
+   "name": "Tiana",
+   "title": "Tiana (The Princess and the Frog)",
+   "tier": "known",
+   "accept": [
+    "princess tiana",
+    "tiana",
+    "tiana rogers"
+   ]
+  },
+  {
+   "id": "Q2245378",
+   "name": "Baloo",
+   "title": "Baloo",
+   "tier": "uncommon",
+   "accept": [
+    "baloo"
+   ]
+  },
+  {
+   "id": "Q1381592",
+   "name": "Mowgli",
+   "title": "Mowgli",
+   "tier": "uncommon",
+   "accept": [
+    "mogli",
+    "mowgli"
+   ]
+  },
+  {
+   "id": "Q1977325",
+   "name": "Scar",
+   "title": "Scar (The Lion King)",
+   "tier": "uncommon",
+   "accept": [
+    "askari",
+    "scar",
+    "taka"
+   ]
+  },
+  {
+   "id": "Q6175066",
+   "name": "Ursula",
+   "title": "Ursula (The Little Mermaid)",
+   "tier": "uncommon",
+   "accept": [
+    "ursula"
+   ]
+  },
+  {
+   "id": "Q388605",
+   "name": "Cruella de Vil",
+   "title": "Cruella de Vil",
+   "tier": "uncommon",
+   "accept": [
+    "cruella de vil",
+    "cruella devil",
+    "cruella deville",
+    "ella de vil"
+   ]
+  },
+  {
+   "id": "Q1035128",
+   "name": "Captain Hook",
+   "title": "Captain Hook",
+   "tier": "uncommon",
+   "accept": [
+    "capt hook",
+    "captain hook",
+    "captain james hook",
+    "james hook"
+   ]
+  },
+  {
+   "id": "w:Pinocchio (Disney character)",
+   "name": "Pinocchio",
+   "title": "Pinocchio",
+   "tier": "uncommon",
+   "accept": [
+    "pinocchio"
+   ]
+  },
+  {
+   "id": "Q1028714",
+   "name": "Jiminy Cricket",
+   "title": "Jiminy Cricket",
+   "tier": "uncommon",
+   "accept": [
+    "jiminey cricket",
+    "jiminy cricket",
+    "jimmeny cricket",
+    "jimminy cricket"
+   ]
+  },
+  {
+   "id": "w:Sleeping Beauty (Disney character)",
+   "name": "Sleeping Beauty",
+   "title": "Sleeping Beauty",
+   "tier": "uncommon",
+   "accept": [
+    "aurora",
+    "sleeping beauty"
+   ]
+  },
+  {
+   "id": "w:Hercules (Disney character)",
+   "name": "Hercules",
+   "title": "List of Disney's Hercules characters",
+   "tier": "uncommon",
+   "accept": [
+    "hercules"
+   ]
+  },
+  {
+   "id": "w:Tarzan (Disney character)",
+   "name": "Tarzan",
+   "title": "Tarzan (Disney character)",
+   "tier": "uncommon",
+   "accept": [
+    "tarzan"
+   ]
+  },
+  {
+   "id": "Q715763",
+   "name": "Daisy Duck",
+   "title": "Daisy Duck",
+   "tier": "uncommon",
+   "accept": [
+    "daisy",
+    "daisy duck"
+   ]
+  },
+  {
+   "id": "Q403138",
+   "name": "Chip 'n' Dale",
+   "title": "Chip 'n' Dale",
+   "tier": "uncommon",
+   "accept": [
+    "chip an dale",
+    "chip and dale",
+    "chip n dale",
+    "chipndale"
+   ]
+  },
+  {
+   "id": "Q60619809",
+   "name": "Rafiki",
+   "title": "Rafiki",
+   "tier": "uncommon",
+   "accept": [
+    "raffiki",
+    "rafiki"
+   ]
+  },
+  {
+   "id": "w:Sebastian (The Little Mermaid)",
+   "name": "Sebastian",
+   "title": "List of The Little Mermaid characters",
+   "tier": "uncommon",
+   "accept": [
+    "sebastian"
+   ]
+  },
+  {
+   "id": "w:Flounder (The Little Mermaid)",
+   "name": "Flounder",
+   "title": "List of The Little Mermaid characters",
+   "tier": "uncommon",
+   "accept": [
+    "flounder"
+   ]
+  },
+  {
+   "id": "w:Lumière (Beauty and the Beast)",
+   "name": "Lumière",
+   "title": "List of Disney's Beauty and the Beast characters",
+   "tier": "uncommon",
+   "accept": [
+    "lumiere"
+   ]
+  },
+  {
+   "id": "w:Mrs. Potts",
+   "name": "Mrs. Potts",
+   "title": "List of Disney's Beauty and the Beast characters",
+   "tier": "uncommon",
+   "accept": [
+    "mrs potts"
+   ]
+  },
+  {
+   "id": "w:Hades (Disney)",
+   "name": "Hades",
+   "title": "List of Disney's Hercules characters",
+   "tier": "uncommon",
+   "accept": [
+    "hades"
+   ]
+  },
+  {
+   "id": "Q2269136",
+   "name": "Gaston",
+   "title": "Gaston (Beauty and the Beast)",
+   "tier": "uncommon",
+   "accept": [
+    "gaston",
+    "gaston legume"
+   ]
+  },
+  {
+   "id": "Q1261950",
+   "name": "Jafar",
+   "title": "Jaʽfar",
+   "tier": "uncommon",
+   "accept": [
+    "ja far",
+    "jaafar",
+    "jafar",
+    "jaffar"
+   ]
+  },
+  {
+   "id": "Q1799013",
+   "name": "Eeyore",
+   "title": "Eeyore",
+   "tier": "uncommon",
+   "accept": [
+    "eeyore",
+    "eyeore"
+   ]
+  },
+  {
+   "id": "Q4446039",
+   "name": "Tigger",
+   "title": "Tigger",
+   "tier": "uncommon",
+   "accept": [
+    "tigger",
+    "tiggers"
+   ]
+  },
+  {
+   "id": "Q836719",
+   "name": "Piglet",
+   "title": "Piglet (Winnie-the-Pooh)",
+   "tier": "uncommon",
+   "accept": [
+    "piglet",
+    "piglet disney"
+   ]
+  },
+  {
+   "id": "Q172284",
+   "name": "Lady and the Tramp",
+   "title": "Lady and the Tramp",
+   "tier": "uncommon",
+   "accept": [
+    "lady and the tramp",
+    "lady and the tramp 1"
+   ]
+  },
+  {
+   "id": "Q1247538",
+   "name": "Thumper",
+   "title": "Thumper",
+   "tier": "uncommon",
+   "accept": [
+    "thumper"
+   ]
+  },
+  {
+   "id": "Q2365445",
+   "name": "Nala",
+   "title": "Nala (The Lion King)",
+   "tier": "uncommon",
+   "accept": [
+    "nala"
+   ]
+  },
+  {
+   "id": "Q839484",
+   "name": "Mushu",
+   "title": "Mushu",
+   "tier": "uncommon",
+   "accept": [
+    "mushu"
+   ]
+  },
+  {
+   "id": "Q6819227",
+   "name": "Merida",
+   "title": "Merida (Brave)",
+   "tier": "uncommon",
+   "accept": [
+    "merida"
+   ]
+  },
+  {
+   "id": "Q107453681",
+   "name": "Mirabel Madrigal",
+   "title": "Mirabel Madrigal",
+   "tier": "uncommon",
+   "accept": [
+    "mirabel madrigal"
+   ]
+  },
+  {
+   "id": "Q11937",
+   "name": "Scrooge McDuck",
+   "title": "Scrooge McDuck",
+   "tier": "rare",
+   "accept": [
+    "crooge mcduck",
+    "mr mcd",
+    "scrooge duck",
+    "scrooge mcduck",
+    "unca scrooge",
+    "uncle scrooge"
+   ]
+  },
+  {
+   "id": "Q11965",
+   "name": "Huey, Dewey, and Louie",
+   "title": "Huey, Dewey, and Louie",
+   "tier": "rare",
+   "accept": [
+    "huey dewey and louie",
+    "huey dewey and louie duck",
+    "huey dewie and louie",
+    "huey duey and louie",
+    "huey duey and louis",
+    "huey louie and dewey"
+   ]
+  },
+  {
+   "id": "Q11947",
+   "name": "Pete",
+   "title": "Pete (Disney)",
+   "tier": "rare",
+   "accept": [
+    "big bad pete",
+    "black pete",
+    "peg leg pete",
+    "pete",
+    "pete disney",
+    "peter pete senior",
+    "peter pete sr"
+   ]
+  },
+  {
+   "id": "Q1860030",
+   "name": "Bagheera",
+   "title": "Bagheera",
+   "tier": "rare",
+   "accept": [
+    "bagheera"
+   ]
+  },
+  {
+   "id": "Q275475",
+   "name": "Kaa",
+   "title": "Kaa",
+   "tier": "rare",
+   "accept": [
+    "kaa",
+    "khaa"
+   ]
+  },
+  {
+   "id": "Q2720481",
+   "name": "King Louie",
+   "title": "King Louie",
+   "tier": "rare",
+   "accept": [
+    "king louie"
+   ]
+  },
+  {
+   "id": "w:Sid (Toy Story)",
+   "name": "Sid",
+   "title": "List of Toy Story characters",
+   "tier": "rare",
+   "accept": [
+    "sid"
+   ]
+  },
+  {
+   "id": "Q8067633",
+   "name": "Zazu",
+   "title": "Zazu",
+   "tier": "rare",
+   "accept": [
+    "zazu"
+   ]
+  },
+  {
+   "id": "Q240702",
+   "name": "Timon",
+   "title": "Timon",
+   "tier": "rare",
+   "accept": [
+    "timon",
+    "timon first name",
+    "timon given name"
+   ]
+  },
+  {
+   "id": "Q218894",
+   "name": "Meeko",
+   "title": "Pocahontas (1995 film)",
+   "tier": "rare",
+   "accept": [
+    "meeko"
+   ]
+  },
+  {
+   "id": "Q7295711",
+   "name": "Ratigan",
+   "title": "Ratigan",
+   "tier": "rare",
+   "accept": [
+    "ratigan"
+   ]
+  },
+  {
+   "id": "Q2886835",
+   "name": "Basil of Baker Street",
+   "title": "Basil of Baker Street",
+   "tier": "rare",
+   "accept": [
+    "basil of baker street",
+    "great mouse detective"
+   ]
+  },
+  {
+   "id": "Q216929",
+   "name": "Oliver and Company",
+   "title": "Oliver & Company",
+   "tier": "rare",
+   "accept": [
+    "oliver and co",
+    "oliver and company"
+   ]
+  },
+  {
+   "id": "w:Bernard and Bianca",
+   "name": "Bernard and Bianca",
+   "title": "Bernard and Bianca",
+   "tier": "rare",
+   "accept": [
+    "bernard and bianca"
+   ]
+  },
+  {
+   "id": "Q3437147",
+   "name": "Robin Hood",
+   "title": "Robin Hood (Disney character)",
+   "tier": "rare",
+   "accept": [
+    "robin hood"
+   ]
+  },
+  {
+   "id": "Q603292",
+   "name": "Little John",
+   "title": "Little John",
+   "tier": "rare",
+   "accept": [
+    "little john"
+   ]
+  },
+  {
+   "id": "w:Prince John (Robin Hood)",
+   "name": "Prince John",
+   "title": "Prince John (Robin Hood)",
+   "tier": "rare",
+   "accept": [
+    "prince john"
+   ]
+  },
+  {
+   "id": "Q934013",
+   "name": "Cheshire Cat",
+   "title": "Cheshire Cat",
+   "tier": "rare",
+   "accept": [
+    "cheshire cat",
+    "cheshire puss"
+   ]
+  },
+  {
+   "id": "Q864751",
+   "name": "Mad Hatter",
+   "title": "Mad Hatter",
+   "tier": "rare",
+   "accept": [
+    "hatta",
+    "hatter",
+    "mad hatter",
+    "madhatter"
+   ]
+  },
+  {
+   "id": "Q769715",
+   "name": "Queen of Hearts",
+   "title": "Queen of Hearts",
+   "tier": "rare",
+   "accept": [
+    "queen of hearts"
+   ]
+  },
+  {
+   "id": "Q178776",
+   "name": "White Rabbit",
+   "title": "White Rabbit",
+   "tier": "rare",
+   "accept": [
+    "w rabbit",
+    "white rabbit"
+   ]
+  },
+  {
+   "id": "Q1269082",
+   "name": "Alice",
+   "title": "Alice (Alice's Adventures in Wonderland)",
+   "tier": "rare",
+   "accept": [
+    "alice"
+   ]
+  },
+  {
+   "id": "Q1965933",
+   "name": "Tramp",
+   "title": "Tramp",
+   "tier": "rare",
+   "accept": [
+    "beggar",
+    "clochard",
+    "tramp",
+    "tramps",
+    "vagrant"
+   ]
+  },
+  {
+   "id": "Q728588",
+   "name": "Bolt",
+   "title": "Bolt (Disney character)",
+   "tier": "rare",
+   "accept": [
+    "bolt"
+   ]
+  },
+  {
+   "id": "w:Wreck-It Ralph (character)",
+   "name": "Wreck-It Ralph",
+   "title": "Wreck-It Ralph (franchise)",
+   "tier": "rare",
+   "accept": [
+    "wreck it ralph"
+   ]
+  },
+  {
+   "id": "w:Vanellope von Schweetz",
+   "name": "Vanellope von Schweetz",
+   "title": "Wreck-It Ralph (franchise)",
+   "tier": "rare",
+   "accept": [
+    "vanellope von schweetz"
+   ]
+  },
+  {
+   "id": "w:Hiro Hamada",
+   "name": "Hiro Hamada",
+   "title": "Hiro Takachiho",
+   "tier": "rare",
+   "accept": [
+    "hiro hamada"
+   ]
+  },
+  {
+   "id": "Q16839317",
+   "name": "Baymax",
+   "title": "Baymax",
+   "tier": "rare",
+   "accept": [
+    "baymax"
+   ]
+  },
+  {
+   "id": "Q24455661",
+   "name": "Maui",
+   "title": "Maui (Moana)",
+   "tier": "rare",
+   "accept": [
+    "maui",
+    "maui moana"
+   ]
+  },
+  {
+   "id": "Q109727369",
+   "name": "Heihei",
+   "title": "Heihei",
+   "tier": "rare",
+   "accept": [
+    "heihei"
+   ]
+  },
+  {
+   "id": "Q409919",
+   "name": "Pua",
+   "title": "PUA",
+   "tier": "rare",
+   "accept": [
+    "pua"
+   ]
+  },
+  {
+   "id": "w:Gus and Jaq",
+   "name": "Gus and Jaq",
+   "title": "List of Disney's Cinderella characters",
+   "tier": "buried",
+   "accept": [
+    "gus and jaq"
+   ]
+  },
+  {
+   "id": "w:Lucifer (Cinderella)",
+   "name": "Lucifer",
+   "title": "List of Disney's Cinderella characters",
+   "tier": "buried",
+   "accept": [
+    "lucifer"
+   ]
+  },
+  {
+   "id": "Q1141265",
+   "name": "Lady Tremaine",
+   "title": "Lady Tremaine",
+   "tier": "buried",
+   "accept": [
+    "lady tremaine",
+    "wicked stepmother"
+   ]
+  },
+  {
+   "id": "Q18636727",
+   "name": "Flynn Rider",
+   "title": "Flynn Rider",
+   "tier": "buried",
+   "accept": [
+    "eugene fitzherbert",
+    "eugene fitzherbert tangled",
+    "flynn rider"
+   ]
+  },
+  {
+   "id": "Q18152783",
+   "name": "Mother Gothel",
+   "title": "Mother Gothel",
+   "tier": "buried",
+   "accept": [
+    "mother gothel"
+   ]
+  },
+  {
+   "id": "Q18217084",
+   "name": "Pascal",
+   "title": "Pascal and Maximus",
+   "tier": "buried",
+   "accept": [
+    "maximus",
+    "pascal",
+    "pascal and maximus"
+   ]
+  },
+  {
+   "id": "Q16251007",
+   "name": "Hans",
+   "title": "Hans (Frozen)",
+   "tier": "buried",
+   "accept": [
+    "hans",
+    "hans westergaard",
+    "prince hans of the southern isles"
+   ]
+  },
+  {
+   "id": "Q17088661",
+   "name": "Kristoff",
+   "title": "Kristoff (Frozen)",
+   "tier": "buried",
+   "accept": [
+    "kristoff",
+    "kristoff bjorgman"
+   ]
+  },
+  {
+   "id": "Q28018915",
+   "name": "Sven",
+   "title": "Sven (Frozen)",
+   "tier": "buried",
+   "accept": [
+    "sven",
+    "sven frozen"
+   ]
+  },
+  {
+   "id": "Q7073827",
+   "name": "Oaken",
+   "title": "Oaken",
+   "tier": "buried",
+   "accept": [
+    "oaken",
+    "oaken staffordshire"
+   ]
+  },
+  {
+   "id": "w:Marshmallow (Frozen)",
+   "name": "Marshmallow",
+   "title": "List of Frozen characters",
+   "tier": "buried",
+   "accept": [
+    "marshmallow"
+   ]
+  },
+  {
+   "id": "w:Namaari",
+   "name": "Namaari",
+   "title": "Namaari",
+   "tier": "buried",
+   "accept": [
+    "namaari"
+   ]
+  },
+  {
+   "id": "Q115152605",
+   "name": "Raya",
+   "title": "Raya (Disney character)",
+   "tier": "buried",
+   "accept": [
+    "raya"
+   ]
+  },
+  {
+   "id": "Q4310647",
+   "name": "Sisu",
+   "title": "Sisu",
+   "tier": "buried",
+   "accept": [
+    "sisu"
+   ]
+  },
+  {
+   "id": "w:Luisa Madrigal",
+   "name": "Luisa Madrigal",
+   "title": "Encanto",
+   "tier": "buried",
+   "accept": [
+    "luisa madrigal"
+   ]
+  },
+  {
+   "id": "Q110876326",
+   "name": "Bruno Madrigal",
+   "title": "Bruno Madrigal",
+   "tier": "buried",
+   "accept": [
+    "bruno",
+    "bruno madrigal"
+   ]
+  },
+  {
+   "id": "w:Fauna, Flora, and Merryweather",
+   "name": "Fauna, Flora, and Merryweather",
+   "title": "Fauna, Flora, and Merryweather",
+   "tier": "gem",
+   "accept": [
+    "fauna flora and merryweather"
+   ]
+  },
+  {
+   "id": "w:Slinky Dog",
+   "name": "Slinky Dog",
+   "title": "Slinky",
+   "tier": "gem",
+   "accept": [
+    "slinky dog"
+   ]
+  },
+  {
+   "id": "w:Pain and Panic",
+   "name": "Pain and Panic",
+   "title": "List of Disney's Hercules characters",
+   "tier": "gem",
+   "accept": [
+    "pain and panic"
+   ]
+  },
+  {
+   "id": "w:Yzma",
+   "name": "Yzma",
+   "title": "List of The Emperor's New Groove characters",
+   "tier": "gem",
+   "accept": [
+    "yzma"
+   ]
+  },
+  {
+   "id": "Q20999505",
+   "name": "Kronk",
+   "title": "Kronk",
+   "tier": "gem",
+   "accept": [
+    "kronk"
+   ]
+  },
+  {
+   "id": "w:Kuzco",
+   "name": "Kuzco",
+   "title": "List of The Emperor's New Groove characters",
+   "tier": "gem",
+   "accept": [
+    "kuzco"
+   ]
+  },
+  {
+   "id": "Q1412843",
+   "name": "Pacha",
+   "title": "Pacha",
+   "tier": "gem",
+   "accept": [
+    "pacha"
+   ]
+  },
+  {
+   "id": "Q423784",
+   "name": "Lilo",
+   "title": "Lilo",
+   "tier": "gem",
+   "accept": [
+    "lilo"
+   ]
+  },
+  {
+   "id": "w:Nani Pelekai",
+   "name": "Nani Pelekai",
+   "title": "List of Lilo & Stitch characters",
+   "tier": "gem",
+   "accept": [
+    "nani pelekai"
+   ]
+  },
+  {
+   "id": "w:Jumba Jookiba",
+   "name": "Jumba Jookiba",
+   "title": "List of Lilo & Stitch characters",
+   "tier": "gem",
+   "accept": [
+    "jumba jookiba"
+   ]
+  },
+  {
+   "id": "w:Pleakley",
+   "name": "Pleakley",
+   "title": "List of Lilo & Stitch characters",
+   "tier": "gem",
+   "accept": [
+    "pleakley"
+   ]
+  },
+  {
+   "id": "Q6404567",
+   "name": "Kida",
+   "title": "Kida",
+   "tier": "gem",
+   "accept": [
+    "kida"
+   ]
+  },
+  {
+   "id": "Q318975",
+   "name": "Milo Thatch",
+   "title": "Atlantis: The Lost Empire",
+   "tier": "gem",
+   "accept": [
+    "atlantis the lost empire",
+    "milo thatch"
+   ]
+  },
+  {
+   "id": "Q232617",
+   "name": "Esmeralda",
+   "title": "Esmeralda",
+   "tier": "gem",
+   "accept": [
+    "esmeralda",
+    "esmerelda"
+   ]
+  },
+  {
+   "id": "Q1750634",
+   "name": "Quasimodo",
+   "title": "Quasimodo",
+   "tier": "gem",
+   "accept": [
+    "quasimado",
+    "quasimodo"
+   ]
+  },
+  {
+   "id": "Q37340",
+   "name": "Phoebus",
+   "title": "Apollo",
+   "tier": "gem",
+   "accept": [
+    "apeilon",
+    "apellon",
+    "aploun",
+    "apollo",
+    "apollon",
+    "phoebus",
+    "phoibus"
+   ]
+  },
+  {
+   "id": "Q1207914",
+   "name": "Frollo",
+   "title": "Frollo",
+   "tier": "gem",
+   "accept": [
+    "frollo"
+   ]
+  },
+  {
+   "id": "w:Hugo, Victor and Laverne",
+   "name": "Hugo, Victor and Laverne",
+   "title": "Hugo, Victor and Laverne",
+   "tier": "gem",
+   "accept": [
+    "hugo victor and laverne"
+   ]
+  },
+  {
+   "id": "Q12094271",
+   "name": "Meg",
+   "title": "Meg (Hercules)",
+   "tier": "gem",
+   "accept": [
+    "meg",
+    "megara",
+    "megara disney character"
+   ]
+  },
+  {
+   "id": "w:Phil (Hercules)",
+   "name": "Phil",
+   "title": "Phil (Hercules)",
+   "tier": "gem",
+   "accept": [
+    "phil"
+   ]
+  },
+  {
+   "id": "w:Pegasus (Disney)",
+   "name": "Pegasus",
+   "title": "List of Disney's Hercules characters",
+   "tier": "gem",
+   "accept": [
+    "pegasus"
+   ]
+  }
+ ]
+}

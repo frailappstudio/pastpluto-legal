@@ -1,0 +1,1241 @@
+{
+ "id": "shark",
+ "prompt": "Name a type of shark",
+ "answers": [
+  {
+   "id": "w:Great white shark",
+   "name": "Great white shark",
+   "title": "Great white shark",
+   "tier": "common",
+   "accept": [
+    "great white",
+    "great white shark",
+    "white",
+    "white shark"
+   ]
+  },
+  {
+   "id": "w:Hammerhead shark",
+   "name": "Hammerhead shark",
+   "title": "Hammerhead shark",
+   "tier": "common",
+   "accept": [
+    "hammerhead",
+    "hammerhead shark"
+   ]
+  },
+  {
+   "id": "w:Tiger shark",
+   "name": "Tiger shark",
+   "title": "Tiger shark",
+   "tier": "common",
+   "accept": [
+    "tiger",
+    "tiger shark"
+   ]
+  },
+  {
+   "id": "w:Bull shark",
+   "name": "Bull shark",
+   "title": "Bull shark",
+   "tier": "common",
+   "accept": [
+    "bull",
+    "bull shark"
+   ]
+  },
+  {
+   "id": "w:Whale shark",
+   "name": "Whale shark",
+   "title": "Whale shark",
+   "tier": "known",
+   "accept": [
+    "whale",
+    "whale shark"
+   ]
+  },
+  {
+   "id": "w:Megalodon",
+   "name": "Megalodon",
+   "title": "Megalodon",
+   "tier": "known",
+   "accept": [
+    "megalodon"
+   ]
+  },
+  {
+   "id": "w:Basking shark",
+   "name": "Basking shark",
+   "title": "Basking shark",
+   "tier": "known",
+   "accept": [
+    "basking",
+    "basking shark"
+   ]
+  },
+  {
+   "id": "w:Shortfin mako shark",
+   "name": "Shortfin mako shark",
+   "title": "Shortfin mako shark",
+   "tier": "known",
+   "accept": [
+    "mako",
+    "mako shark",
+    "shortfin mako",
+    "shortfin mako shark"
+   ]
+  },
+  {
+   "id": "w:Nurse shark",
+   "name": "Nurse shark",
+   "title": "Nurse shark",
+   "tier": "known",
+   "accept": [
+    "nurse",
+    "nurse shark"
+   ]
+  },
+  {
+   "id": "w:Leopard shark",
+   "name": "Leopard shark",
+   "title": "Leopard shark",
+   "tier": "known",
+   "accept": [
+    "leopard",
+    "leopard shark"
+   ]
+  },
+  {
+   "id": "w:Blue shark",
+   "name": "Blue shark",
+   "title": "Blue shark",
+   "tier": "known",
+   "accept": [
+    "blue",
+    "blue shark"
+   ]
+  },
+  {
+   "id": "w:Lemon shark",
+   "name": "Lemon shark",
+   "title": "Lemon shark",
+   "tier": "known",
+   "accept": [
+    "lemon",
+    "lemon shark"
+   ]
+  },
+  {
+   "id": "w:Goblin shark",
+   "name": "Goblin shark",
+   "title": "Goblin shark",
+   "tier": "uncommon",
+   "accept": [
+    "goblin",
+    "goblin shark"
+   ]
+  },
+  {
+   "id": "w:Blacktip reef shark",
+   "name": "Blacktip reef shark",
+   "title": "Blacktip reef shark",
+   "tier": "uncommon",
+   "accept": [
+    "blacktip reef",
+    "blacktip reef shark"
+   ]
+  },
+  {
+   "id": "w:Greenland shark",
+   "name": "Greenland shark",
+   "title": "Greenland shark",
+   "tier": "uncommon",
+   "accept": [
+    "greenland",
+    "greenland shark"
+   ]
+  },
+  {
+   "id": "w:Zebra shark",
+   "name": "Zebra shark",
+   "title": "Zebra shark",
+   "tier": "uncommon",
+   "accept": [
+    "zebra",
+    "zebra shark"
+   ]
+  },
+  {
+   "id": "w:Thresher shark",
+   "name": "Thresher shark",
+   "title": "Thresher shark",
+   "tier": "uncommon",
+   "accept": [
+    "thresher",
+    "thresher shark"
+   ]
+  },
+  {
+   "id": "w:Great hammerhead",
+   "name": "Great hammerhead",
+   "title": "Great hammerhead",
+   "tier": "uncommon",
+   "accept": [
+    "great hammerhead"
+   ]
+  },
+  {
+   "id": "w:Grey reef shark",
+   "name": "Grey reef shark",
+   "title": "Grey reef shark",
+   "tier": "uncommon",
+   "accept": [
+    "grey reef",
+    "grey reef shark"
+   ]
+  },
+  {
+   "id": "w:Wobbegong",
+   "name": "Wobbegong",
+   "title": "Wobbegong",
+   "tier": "uncommon",
+   "accept": [
+    "wobbegong"
+   ]
+  },
+  {
+   "id": "w:Whitetip reef shark",
+   "name": "Whitetip reef shark",
+   "title": "Whitetip reef shark",
+   "tier": "uncommon",
+   "accept": [
+    "whitetip reef",
+    "whitetip reef shark"
+   ]
+  },
+  {
+   "id": "w:Oceanic whitetip shark",
+   "name": "Oceanic whitetip shark",
+   "title": "Oceanic whitetip shark",
+   "tier": "uncommon",
+   "accept": [
+    "oceanic whitetip",
+    "oceanic whitetip shark"
+   ]
+  },
+  {
+   "id": "w:Sand tiger shark",
+   "name": "Sand tiger shark",
+   "title": "Sand tiger shark",
+   "tier": "uncommon",
+   "accept": [
+    "ragged tooth",
+    "ragged tooth shark",
+    "sand",
+    "sand shark",
+    "sand tiger",
+    "sand tiger shark"
+   ]
+  },
+  {
+   "id": "w:Caribbean reef shark",
+   "name": "Caribbean reef shark",
+   "title": "Caribbean reef shark",
+   "tier": "uncommon",
+   "accept": [
+    "caribbean reef",
+    "caribbean reef shark"
+   ]
+  },
+  {
+   "id": "w:Blacktip shark",
+   "name": "Blacktip shark",
+   "title": "Blacktip shark",
+   "tier": "uncommon",
+   "accept": [
+    "blacktip",
+    "blacktip shark"
+   ]
+  },
+  {
+   "id": "w:Megamouth shark",
+   "name": "Megamouth shark",
+   "title": "Megamouth shark",
+   "tier": "uncommon",
+   "accept": [
+    "megamouth",
+    "megamouth shark"
+   ]
+  },
+  {
+   "id": "w:Bonnethead",
+   "name": "Bonnethead",
+   "title": "Bonnethead",
+   "tier": "uncommon",
+   "accept": [
+    "bonnethead"
+   ]
+  },
+  {
+   "id": "w:Angelshark",
+   "name": "Angelshark",
+   "title": "Angelshark",
+   "tier": "uncommon",
+   "accept": [
+    "angel",
+    "angel shark",
+    "angelshark"
+   ]
+  },
+  {
+   "id": "w:Carpet shark",
+   "name": "Carpet shark",
+   "title": "Carpet shark",
+   "tier": "uncommon",
+   "accept": [
+    "carpet",
+    "carpet shark"
+   ]
+  },
+  {
+   "id": "w:Catshark",
+   "name": "Catshark",
+   "title": "Catshark",
+   "tier": "uncommon",
+   "accept": [
+    "catshark"
+   ]
+  },
+  {
+   "id": "w:Port Jackson shark",
+   "name": "Port Jackson shark",
+   "title": "Port Jackson shark",
+   "tier": "rare",
+   "accept": [
+    "port jackson",
+    "port jackson shark"
+   ]
+  },
+  {
+   "id": "w:Cookiecutter shark",
+   "name": "Cookiecutter shark",
+   "title": "Cookiecutter shark",
+   "tier": "rare",
+   "accept": [
+    "cookiecutter",
+    "cookiecutter shark"
+   ]
+  },
+  {
+   "id": "w:Frilled shark",
+   "name": "Frilled shark",
+   "title": "Frilled shark",
+   "tier": "rare",
+   "accept": [
+    "frilled",
+    "frilled shark"
+   ]
+  },
+  {
+   "id": "w:Sawshark",
+   "name": "Sawshark",
+   "title": "Sawshark",
+   "tier": "rare",
+   "accept": [
+    "sawshark"
+   ]
+  },
+  {
+   "id": "w:Dusky shark",
+   "name": "Dusky shark",
+   "title": "Dusky shark",
+   "tier": "rare",
+   "accept": [
+    "dusky",
+    "dusky shark"
+   ]
+  },
+  {
+   "id": "w:Sandbar shark",
+   "name": "Sandbar shark",
+   "title": "Sandbar shark",
+   "tier": "rare",
+   "accept": [
+    "sandbar",
+    "sandbar shark"
+   ]
+  },
+  {
+   "id": "w:Silky shark",
+   "name": "Silky shark",
+   "title": "Silky shark",
+   "tier": "rare",
+   "accept": [
+    "silky",
+    "silky shark"
+   ]
+  },
+  {
+   "id": "w:Spiny dogfish",
+   "name": "Spiny dogfish",
+   "title": "Spiny dogfish",
+   "tier": "rare",
+   "accept": [
+    "dogfish",
+    "spiny dogfish"
+   ]
+  },
+  {
+   "id": "w:Porbeagle",
+   "name": "Porbeagle",
+   "title": "Porbeagle",
+   "tier": "rare",
+   "accept": [
+    "porbeagle",
+    "porbeagle shark"
+   ]
+  },
+  {
+   "id": "w:Scalloped hammerhead",
+   "name": "Scalloped hammerhead",
+   "title": "Scalloped hammerhead",
+   "tier": "rare",
+   "accept": [
+    "scalloped hammerhead"
+   ]
+  },
+  {
+   "id": "w:Epaulette shark",
+   "name": "Epaulette shark",
+   "title": "Epaulette shark",
+   "tier": "rare",
+   "accept": [
+    "epaulette",
+    "epaulette shark"
+   ]
+  },
+  {
+   "id": "w:Smooth hammerhead",
+   "name": "Smooth hammerhead",
+   "title": "Smooth hammerhead",
+   "tier": "rare",
+   "accept": [
+    "smooth hammerhead"
+   ]
+  },
+  {
+   "id": "w:Spinner shark",
+   "name": "Spinner shark",
+   "title": "Spinner shark",
+   "tier": "rare",
+   "accept": [
+    "spinner",
+    "spinner shark"
+   ]
+  },
+  {
+   "id": "w:Bluntnose sixgill shark",
+   "name": "Bluntnose sixgill shark",
+   "title": "Bluntnose sixgill shark",
+   "tier": "rare",
+   "accept": [
+    "bluntnose sixgill",
+    "bluntnose sixgill shark",
+    "cow",
+    "cow shark",
+    "sixgill",
+    "sixgill shark"
+   ]
+  },
+  {
+   "id": "w:Horn shark",
+   "name": "Horn shark",
+   "title": "Horn shark",
+   "tier": "rare",
+   "accept": [
+    "horn",
+    "horn shark"
+   ]
+  },
+  {
+   "id": "w:Swellshark",
+   "name": "Swellshark",
+   "title": "Swellshark",
+   "tier": "rare",
+   "accept": [
+    "swellshark"
+   ]
+  },
+  {
+   "id": "w:Copper shark",
+   "name": "Copper shark",
+   "title": "Copper shark",
+   "tier": "rare",
+   "accept": [
+    "bronze whaler",
+    "copper",
+    "copper shark"
+   ]
+  },
+  {
+   "id": "w:Salmon shark",
+   "name": "Salmon shark",
+   "title": "Salmon shark",
+   "tier": "rare",
+   "accept": [
+    "salmon",
+    "salmon shark"
+   ]
+  },
+  {
+   "id": "w:Broadnose sevengill shark",
+   "name": "Broadnose sevengill shark",
+   "title": "Broadnose sevengill shark",
+   "tier": "rare",
+   "accept": [
+    "broadnose sevengill",
+    "broadnose sevengill shark",
+    "sevengill",
+    "sevengill shark"
+   ]
+  },
+  {
+   "id": "w:Small-spotted catshark",
+   "name": "Small-spotted catshark",
+   "title": "Small-spotted catshark",
+   "tier": "rare",
+   "accept": [
+    "small spotted catshark"
+   ]
+  },
+  {
+   "id": "w:Ganges shark",
+   "name": "Ganges shark",
+   "title": "Ganges shark",
+   "tier": "rare",
+   "accept": [
+    "ganges",
+    "ganges shark"
+   ]
+  },
+  {
+   "id": "w:Longfin mako shark",
+   "name": "Longfin mako shark",
+   "title": "Longfin mako shark",
+   "tier": "rare",
+   "accept": [
+    "longfin mako",
+    "longfin mako shark"
+   ]
+  },
+  {
+   "id": "w:Galapagos shark",
+   "name": "Galapagos shark",
+   "title": "Galapagos shark",
+   "tier": "buried",
+   "accept": [
+    "galapagos",
+    "galapagos shark"
+   ]
+  },
+  {
+   "id": "w:Silvertip shark",
+   "name": "Silvertip shark",
+   "title": "Silvertip shark",
+   "tier": "buried",
+   "accept": [
+    "silvertip",
+    "silvertip shark"
+   ]
+  },
+  {
+   "id": "w:Nursehound",
+   "name": "Nursehound",
+   "title": "Nursehound",
+   "tier": "buried",
+   "accept": [
+    "nursehound"
+   ]
+  },
+  {
+   "id": "w:Pyjama shark",
+   "name": "Pyjama shark",
+   "title": "Pyjama shark",
+   "tier": "buried",
+   "accept": [
+    "pyjama",
+    "pyjama shark"
+   ]
+  },
+  {
+   "id": "w:Puffadder shyshark",
+   "name": "Puffadder shyshark",
+   "title": "Puffadder shyshark",
+   "tier": "buried",
+   "accept": [
+    "puffadder shyshark"
+   ]
+  },
+  {
+   "id": "w:Gulper shark",
+   "name": "Gulper shark",
+   "title": "Gulper shark",
+   "tier": "buried",
+   "accept": [
+    "gulper",
+    "gulper shark"
+   ]
+  },
+  {
+   "id": "w:Kitefin shark",
+   "name": "Kitefin shark",
+   "title": "Kitefin shark",
+   "tier": "buried",
+   "accept": [
+    "kitefin",
+    "kitefin shark"
+   ]
+  },
+  {
+   "id": "w:Chain catshark",
+   "name": "Chain catshark",
+   "title": "Chain catshark",
+   "tier": "buried",
+   "accept": [
+    "chain catshark"
+   ]
+  },
+  {
+   "id": "w:Crested bullhead shark",
+   "name": "Crested bullhead shark",
+   "title": "Crested bullhead shark",
+   "tier": "buried",
+   "accept": [
+    "crested bullhead",
+    "crested bullhead shark"
+   ]
+  },
+  {
+   "id": "w:Tawny nurse shark",
+   "name": "Tawny nurse shark",
+   "title": "Tawny nurse shark",
+   "tier": "buried",
+   "accept": [
+    "tawny nurse",
+    "tawny nurse shark"
+   ]
+  },
+  {
+   "id": "w:Crocodile shark",
+   "name": "Crocodile shark",
+   "title": "Crocodile shark",
+   "tier": "buried",
+   "accept": [
+    "crocodile",
+    "crocodile shark"
+   ]
+  },
+  {
+   "id": "w:Tasselled wobbegong",
+   "name": "Tasselled wobbegong",
+   "title": "Tasselled wobbegong",
+   "tier": "buried",
+   "accept": [
+    "tasselled wobbegong"
+   ]
+  },
+  {
+   "id": "w:Dwarf lanternshark",
+   "name": "Dwarf lanternshark",
+   "title": "Dwarf lanternshark",
+   "tier": "buried",
+   "accept": [
+    "dwarf lanternshark"
+   ]
+  },
+  {
+   "id": "w:Pelagic thresher",
+   "name": "Pelagic thresher",
+   "title": "Pelagic thresher",
+   "tier": "buried",
+   "accept": [
+    "pelagic thresher"
+   ]
+  },
+  {
+   "id": "w:Bigeye thresher",
+   "name": "Bigeye thresher",
+   "title": "Bigeye thresher",
+   "tier": "buried",
+   "accept": [
+    "bigeye thresher"
+   ]
+  },
+  {
+   "id": "w:Sharpnose sevengill shark",
+   "name": "Sharpnose sevengill shark",
+   "title": "Sharpnose sevengill shark",
+   "tier": "buried",
+   "accept": [
+    "sharpnose sevengill",
+    "sharpnose sevengill shark"
+   ]
+  },
+  {
+   "id": "w:Night shark",
+   "name": "Night shark",
+   "title": "Night shark",
+   "tier": "buried",
+   "accept": [
+    "night",
+    "night shark"
+   ]
+  },
+  {
+   "id": "w:Sicklefin lemon shark",
+   "name": "Sicklefin lemon shark",
+   "title": "Sicklefin lemon shark",
+   "tier": "buried",
+   "accept": [
+    "sicklefin lemon",
+    "sicklefin lemon shark"
+   ]
+  },
+  {
+   "id": "w:Pacific sleeper shark",
+   "name": "Pacific sleeper shark",
+   "title": "Pacific sleeper shark",
+   "tier": "buried",
+   "accept": [
+    "pacific sleeper",
+    "pacific sleeper shark"
+   ]
+  },
+  {
+   "id": "w:Gummy shark",
+   "name": "Gummy shark",
+   "title": "Gummy shark",
+   "tier": "buried",
+   "accept": [
+    "gummy",
+    "gummy shark"
+   ]
+  },
+  {
+   "id": "w:School shark",
+   "name": "School shark",
+   "title": "School shark",
+   "tier": "buried",
+   "accept": [
+    "school",
+    "school shark"
+   ]
+  },
+  {
+   "id": "w:Velvet belly lanternshark",
+   "name": "Velvet belly lanternshark",
+   "title": "Velvet belly lanternshark",
+   "tier": "buried",
+   "accept": [
+    "velvet belly lanternshark"
+   ]
+  },
+  {
+   "id": "w:Banded houndshark",
+   "name": "Banded houndshark",
+   "title": "Banded houndshark",
+   "tier": "buried",
+   "accept": [
+    "banded houndshark"
+   ]
+  },
+  {
+   "id": "w:Coral catshark",
+   "name": "Coral catshark",
+   "title": "Coral catshark",
+   "tier": "buried",
+   "accept": [
+    "coral catshark"
+   ]
+  },
+  {
+   "id": "w:Common smooth-hound",
+   "name": "Common smooth-hound",
+   "title": "Common smooth-hound",
+   "tier": "buried",
+   "accept": [
+    "common smooth hound"
+   ]
+  },
+  {
+   "id": "w:Dusky smooth-hound",
+   "name": "Dusky smooth-hound",
+   "title": "Dusky smooth-hound",
+   "tier": "buried",
+   "accept": [
+    "dusky smooth hound"
+   ]
+  },
+  {
+   "id": "w:Brownbanded bamboo shark",
+   "name": "Brownbanded bamboo shark",
+   "title": "Brownbanded bamboo shark",
+   "tier": "buried",
+   "accept": [
+    "brownbanded bamboo",
+    "brownbanded bamboo shark"
+   ]
+  },
+  {
+   "id": "w:Necklace carpet shark",
+   "name": "Necklace carpet shark",
+   "title": "Necklace carpet shark",
+   "tier": "buried",
+   "accept": [
+    "necklace carpet",
+    "necklace carpet shark"
+   ]
+  },
+  {
+   "id": "w:Angular roughshark",
+   "name": "Angular roughshark",
+   "title": "Angular roughshark",
+   "tier": "buried",
+   "accept": [
+    "angular roughshark"
+   ]
+  },
+  {
+   "id": "w:Blind shark",
+   "name": "Blind shark",
+   "title": "Blind shark",
+   "tier": "buried",
+   "accept": [
+    "blind",
+    "blind shark"
+   ]
+  },
+  {
+   "id": "w:Ornate wobbegong",
+   "name": "Ornate wobbegong",
+   "title": "Ornate wobbegong",
+   "tier": "buried",
+   "accept": [
+    "ornate wobbegong"
+   ]
+  },
+  {
+   "id": "w:Borneo shark",
+   "name": "Borneo shark",
+   "title": "Borneo shark",
+   "tier": "buried",
+   "accept": [
+    "borneo",
+    "borneo shark"
+   ]
+  },
+  {
+   "id": "w:Pigeye shark",
+   "name": "Pigeye shark",
+   "title": "Pigeye shark",
+   "tier": "buried",
+   "accept": [
+    "pigeye",
+    "pigeye shark"
+   ]
+  },
+  {
+   "id": "w:Finetooth shark",
+   "name": "Finetooth shark",
+   "title": "Finetooth shark",
+   "tier": "buried",
+   "accept": [
+    "finetooth",
+    "finetooth shark"
+   ]
+  },
+  {
+   "id": "w:Blacknose shark",
+   "name": "Blacknose shark",
+   "title": "Blacknose shark",
+   "tier": "buried",
+   "accept": [
+    "blacknose",
+    "blacknose shark"
+   ]
+  },
+  {
+   "id": "w:Atlantic sharpnose shark",
+   "name": "Atlantic sharpnose shark",
+   "title": "Atlantic sharpnose shark",
+   "tier": "buried",
+   "accept": [
+    "atlantic sharpnose",
+    "atlantic sharpnose shark"
+   ]
+  },
+  {
+   "id": "w:Speartooth shark",
+   "name": "Speartooth shark",
+   "title": "Speartooth shark",
+   "tier": "buried",
+   "accept": [
+    "speartooth",
+    "speartooth shark"
+   ]
+  },
+  {
+   "id": "w:Spotted wobbegong",
+   "name": "Spotted wobbegong",
+   "title": "Spotted wobbegong",
+   "tier": "buried",
+   "accept": [
+    "spotted wobbegong"
+   ]
+  },
+  {
+   "id": "w:Pacific angelshark",
+   "name": "Pacific angelshark",
+   "title": "Pacific angelshark",
+   "tier": "buried",
+   "accept": [
+    "pacific angelshark"
+   ]
+  },
+  {
+   "id": "w:Draughtsboard shark",
+   "name": "Draughtsboard shark",
+   "title": "Draughtsboard shark",
+   "tier": "buried",
+   "accept": [
+    "draughtsboard",
+    "draughtsboard shark"
+   ]
+  },
+  {
+   "id": "w:Viper dogfish",
+   "name": "Viper dogfish",
+   "title": "Viper dogfish",
+   "tier": "buried",
+   "accept": [
+    "viper dogfish"
+   ]
+  },
+  {
+   "id": "w:Common thresher",
+   "name": "Common thresher",
+   "title": "Common thresher",
+   "tier": "buried",
+   "accept": [
+    "common thresher"
+   ]
+  },
+  {
+   "id": "w:Milk shark",
+   "name": "Milk shark",
+   "title": "Milk shark",
+   "tier": "buried",
+   "accept": [
+    "milk",
+    "milk shark"
+   ]
+  },
+  {
+   "id": "w:Whitespotted bamboo shark",
+   "name": "Whitespotted bamboo shark",
+   "title": "Whitespotted bamboo shark",
+   "tier": "buried",
+   "accept": [
+    "whitespotted bamboo",
+    "whitespotted bamboo shark"
+   ]
+  },
+  {
+   "id": "w:Winghead shark",
+   "name": "Winghead shark",
+   "title": "Winghead shark",
+   "tier": "buried",
+   "accept": [
+    "winghead",
+    "winghead shark"
+   ]
+  },
+  {
+   "id": "w:Scoophead",
+   "name": "Scoophead",
+   "title": "Scoophead",
+   "tier": "buried",
+   "accept": [
+    "scoophead"
+   ]
+  },
+  {
+   "id": "w:Smalleye hammerhead",
+   "name": "Smalleye hammerhead",
+   "title": "Smalleye hammerhead",
+   "tier": "buried",
+   "accept": [
+    "smalleye hammerhead"
+   ]
+  },
+  {
+   "id": "w:Bramble shark",
+   "name": "Bramble shark",
+   "title": "Bramble shark",
+   "tier": "buried",
+   "accept": [
+    "bramble",
+    "bramble shark"
+   ]
+  },
+  {
+   "id": "w:Prickly shark",
+   "name": "Prickly shark",
+   "title": "Prickly shark",
+   "tier": "buried",
+   "accept": [
+    "prickly",
+    "prickly shark"
+   ]
+  },
+  {
+   "id": "w:Ninja lanternshark",
+   "name": "Ninja lanternshark",
+   "title": "Ninja lanternshark",
+   "tier": "buried",
+   "accept": [
+    "ninja lanternshark"
+   ]
+  },
+  {
+   "id": "w:Pocket shark",
+   "name": "Pocket shark",
+   "title": "Pocket shark",
+   "tier": "buried",
+   "accept": [
+    "pocket",
+    "pocket shark"
+   ]
+  },
+  {
+   "id": "w:Grey bamboo shark",
+   "name": "Grey bamboo shark",
+   "title": "Grey bamboo shark",
+   "tier": "buried",
+   "accept": [
+    "grey bamboo",
+    "grey bamboo shark"
+   ]
+  },
+  {
+   "id": "w:Birdbeak dogfish",
+   "name": "Birdbeak dogfish",
+   "title": "Birdbeak dogfish",
+   "tier": "gem",
+   "accept": [
+    "birdbeak dogfish"
+   ]
+  },
+  {
+   "id": "w:Bignose shark",
+   "name": "Bignose shark",
+   "title": "Bignose shark",
+   "tier": "gem",
+   "accept": [
+    "bignose",
+    "bignose shark"
+   ]
+  },
+  {
+   "id": "w:Graceful shark",
+   "name": "Graceful shark",
+   "title": "Graceful shark",
+   "tier": "gem",
+   "accept": [
+    "graceful",
+    "graceful shark"
+   ]
+  },
+  {
+   "id": "w:Snaggletooth shark",
+   "name": "Snaggletooth shark",
+   "title": "Snaggletooth shark",
+   "tier": "gem",
+   "accept": [
+    "snaggletooth",
+    "snaggletooth shark"
+   ]
+  },
+  {
+   "id": "w:Daggernose shark",
+   "name": "Daggernose shark",
+   "title": "Daggernose shark",
+   "tier": "gem",
+   "accept": [
+    "daggernose",
+    "daggernose shark"
+   ]
+  },
+  {
+   "id": "w:Pygmy shark",
+   "name": "Pygmy shark",
+   "title": "Pygmy shark",
+   "tier": "gem",
+   "accept": [
+    "pygmy",
+    "pygmy shark"
+   ]
+  },
+  {
+   "id": "w:False catshark",
+   "name": "False catshark",
+   "title": "False catshark",
+   "tier": "gem",
+   "accept": [
+    "false catshark"
+   ]
+  },
+  {
+   "id": "w:Marbled catshark",
+   "name": "Marbled catshark",
+   "title": "Marbled catshark",
+   "tier": "gem",
+   "accept": [
+    "marbled catshark"
+   ]
+  },
+  {
+   "id": "w:Portuguese dogfish",
+   "name": "Portuguese dogfish",
+   "title": "Portuguese dogfish",
+   "tier": "gem",
+   "accept": [
+    "portuguese dogfish"
+   ]
+  },
+  {
+   "id": "w:Sailfin roughshark",
+   "name": "Sailfin roughshark",
+   "title": "Sailfin roughshark",
+   "tier": "gem",
+   "accept": [
+    "sailfin roughshark"
+   ]
+  },
+  {
+   "id": "w:Smalltooth sand tiger",
+   "name": "Smalltooth sand tiger",
+   "title": "Smalltooth sand tiger",
+   "tier": "gem",
+   "accept": [
+    "smalltooth sand tiger"
+   ]
+  },
+  {
+   "id": "w:Longnose sawshark",
+   "name": "Longnose sawshark",
+   "title": "Longnose sawshark",
+   "tier": "gem",
+   "accept": [
+    "longnose sawshark"
+   ]
+  },
+  {
+   "id": "w:Sixgill sawshark",
+   "name": "Sixgill sawshark",
+   "title": "Sixgill sawshark",
+   "tier": "gem",
+   "accept": [
+    "sixgill sawshark"
+   ]
+  },
+  {
+   "id": "w:Whiskery shark",
+   "name": "Whiskery shark",
+   "title": "Whiskery shark",
+   "tier": "gem",
+   "accept": [
+    "whiskery",
+    "whiskery shark"
+   ]
+  },
+  {
+   "id": "w:Broadfin shark",
+   "name": "Broadfin shark",
+   "title": "Broadfin shark",
+   "tier": "gem",
+   "accept": [
+    "broadfin",
+    "broadfin shark"
+   ]
+  },
+  {
+   "id": "w:Hooktooth shark",
+   "name": "Hooktooth shark",
+   "title": "Hooktooth shark",
+   "tier": "gem",
+   "accept": [
+    "hooktooth",
+    "hooktooth shark"
+   ]
+  },
+  {
+   "id": "w:Arabian carpetshark",
+   "name": "Arabian carpetshark",
+   "title": "Arabian carpetshark",
+   "tier": "gem",
+   "accept": [
+    "arabian carpetshark"
+   ]
+  },
+  {
+   "id": "w:Colclough's shark",
+   "name": "Colclough's shark",
+   "title": "Colclough's shark",
+   "tier": "gem",
+   "accept": [
+    "colcloughs",
+    "colcloughs shark"
+   ]
+  },
+  {
+   "id": "w:Southern lanternshark",
+   "name": "Southern lanternshark",
+   "title": "Southern lanternshark",
+   "tier": "gem",
+   "accept": [
+    "southern lanternshark"
+   ]
+  },
+  {
+   "id": "w:Taillight shark",
+   "name": "Taillight shark",
+   "title": "Taillight shark",
+   "tier": "gem",
+   "accept": [
+    "taillight",
+    "taillight shark"
+   ]
+  },
+  {
+   "id": "w:Spined pygmy shark",
+   "name": "Spined pygmy shark",
+   "title": "Spined pygmy shark",
+   "tier": "gem",
+   "accept": [
+    "spined pygmy",
+    "spined pygmy shark"
+   ]
+  },
+  {
+   "id": "w:Sliteye shark",
+   "name": "Sliteye shark",
+   "title": "Sliteye shark",
+   "tier": "gem",
+   "accept": [
+    "sliteye",
+    "sliteye shark"
+   ]
+  }
+ ]
+}

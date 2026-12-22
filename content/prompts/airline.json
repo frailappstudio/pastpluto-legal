@@ -1,0 +1,1689 @@
+{
+ "id": "airline",
+ "prompt": "Name an airline",
+ "answers": [
+  {
+   "id": "w:Emirates (airline)",
+   "name": "Emirates",
+   "title": "Emirates (airline)",
+   "tier": "common",
+   "accept": [
+    "emirates"
+   ]
+  },
+  {
+   "id": "w:Qatar Airways",
+   "name": "Qatar Airways",
+   "title": "Qatar Airways",
+   "tier": "common",
+   "accept": [
+    "qatar",
+    "qatar airways"
+   ]
+  },
+  {
+   "id": "w:British Airways",
+   "name": "British Airways",
+   "title": "British Airways",
+   "tier": "common",
+   "accept": [
+    "ba",
+    "british airways"
+   ]
+  },
+  {
+   "id": "w:American Airlines",
+   "name": "American Airlines",
+   "title": "American Airlines",
+   "tier": "common",
+   "accept": [
+    "american",
+    "american airlines"
+   ]
+  },
+  {
+   "id": "w:Delta Air Lines",
+   "name": "Delta Air Lines",
+   "title": "Delta Air Lines",
+   "tier": "common",
+   "accept": [
+    "delta",
+    "delta air lines",
+    "delta airlines"
+   ]
+  },
+  {
+   "id": "w:United Airlines",
+   "name": "United Airlines",
+   "title": "United Airlines",
+   "tier": "common",
+   "accept": [
+    "united",
+    "united airlines"
+   ]
+  },
+  {
+   "id": "w:Lufthansa",
+   "name": "Lufthansa",
+   "title": "Lufthansa",
+   "tier": "common",
+   "accept": [
+    "lufthansa"
+   ]
+  },
+  {
+   "id": "w:Air France",
+   "name": "Air France",
+   "title": "Air France",
+   "tier": "common",
+   "accept": [
+    "air france"
+   ]
+  },
+  {
+   "id": "w:Turkish Airlines",
+   "name": "Turkish Airlines",
+   "title": "Turkish Airlines",
+   "tier": "common",
+   "accept": [
+    "thy",
+    "turkish",
+    "turkish airlines"
+   ]
+  },
+  {
+   "id": "w:Singapore Airlines",
+   "name": "Singapore Airlines",
+   "title": "Singapore Airlines",
+   "tier": "common",
+   "accept": [
+    "sia",
+    "singapore airlines"
+   ]
+  },
+  {
+   "id": "w:Ryanair",
+   "name": "Ryanair",
+   "title": "Ryanair",
+   "tier": "common",
+   "accept": [
+    "ryanair"
+   ]
+  },
+  {
+   "id": "w:easyJet",
+   "name": "easyJet",
+   "title": "easyJet",
+   "tier": "common",
+   "accept": [
+    "easyjet"
+   ]
+  },
+  {
+   "id": "w:Etihad Airways",
+   "name": "Etihad Airways",
+   "title": "Etihad Airways",
+   "tier": "known",
+   "accept": [
+    "etihad",
+    "etihad airways"
+   ]
+  },
+  {
+   "id": "w:KLM",
+   "name": "KLM",
+   "title": "KLM",
+   "tier": "known",
+   "accept": [
+    "klm",
+    "klm royal dutch airlines",
+    "royal dutch airlines"
+   ]
+  },
+  {
+   "id": "w:Southwest Airlines",
+   "name": "Southwest Airlines",
+   "title": "Southwest Airlines",
+   "tier": "known",
+   "accept": [
+    "southwest",
+    "southwest airlines"
+   ]
+  },
+  {
+   "id": "w:Air India",
+   "name": "Air India",
+   "title": "Air India",
+   "tier": "known",
+   "accept": [
+    "air india"
+   ]
+  },
+  {
+   "id": "w:Cathay Pacific",
+   "name": "Cathay Pacific",
+   "title": "Cathay Pacific",
+   "tier": "known",
+   "accept": [
+    "cathay pacific"
+   ]
+  },
+  {
+   "id": "w:Japan Airlines",
+   "name": "Japan Airlines",
+   "title": "Japan Airlines",
+   "tier": "known",
+   "accept": [
+    "jal",
+    "japan airlines"
+   ]
+  },
+  {
+   "id": "w:All Nippon Airways",
+   "name": "All Nippon Airways",
+   "title": "All Nippon Airways",
+   "tier": "known",
+   "accept": [
+    "all nippon airways",
+    "ana"
+   ]
+  },
+  {
+   "id": "w:Virgin Atlantic",
+   "name": "Virgin Atlantic",
+   "title": "Virgin Atlantic",
+   "tier": "known",
+   "accept": [
+    "virgin",
+    "virgin atlantic"
+   ]
+  },
+  {
+   "id": "w:Pakistan International Airlines",
+   "name": "Pakistan International Airlines",
+   "title": "Pakistan International Airlines",
+   "tier": "known",
+   "accept": [
+    "pakistan international",
+    "pakistan international airlines",
+    "pia"
+   ]
+  },
+  {
+   "id": "w:Saudia",
+   "name": "Saudia",
+   "title": "Saudia",
+   "tier": "known",
+   "accept": [
+    "saudia"
+   ]
+  },
+  {
+   "id": "w:Air Canada",
+   "name": "Air Canada",
+   "title": "Air Canada",
+   "tier": "known",
+   "accept": [
+    "air canada"
+   ]
+  },
+  {
+   "id": "w:Jet2",
+   "name": "Jet2",
+   "title": "Jet2",
+   "tier": "known",
+   "accept": [
+    "jet2"
+   ]
+  },
+  {
+   "id": "w:Wizz Air",
+   "name": "Wizz Air",
+   "title": "Wizz Air",
+   "tier": "known",
+   "accept": [
+    "wizz air"
+   ]
+  },
+  {
+   "id": "w:Spirit Airlines",
+   "name": "Spirit Airlines",
+   "title": "Spirit Airlines",
+   "tier": "known",
+   "accept": [
+    "spirit airlines"
+   ]
+  },
+  {
+   "id": "w:JetBlue",
+   "name": "JetBlue",
+   "title": "JetBlue",
+   "tier": "known",
+   "accept": [
+    "jetblue"
+   ]
+  },
+  {
+   "id": "w:Alaska Airlines",
+   "name": "Alaska Airlines",
+   "title": "Alaska Airlines",
+   "tier": "known",
+   "accept": [
+    "alaska",
+    "alaska airlines"
+   ]
+  },
+  {
+   "id": "w:Swiss International Air Lines",
+   "name": "Swiss International Air Lines",
+   "title": "Swiss International Air Lines",
+   "tier": "known",
+   "accept": [
+    "swiss international air lines"
+   ]
+  },
+  {
+   "id": "w:Iberia (airline)",
+   "name": "Iberia",
+   "title": "Iberia (airline)",
+   "tier": "known",
+   "accept": [
+    "iberia"
+   ]
+  },
+  {
+   "id": "w:Finnair",
+   "name": "Finnair",
+   "title": "Finnair",
+   "tier": "known",
+   "accept": [
+    "finnair"
+   ]
+  },
+  {
+   "id": "w:Korean Air",
+   "name": "Korean Air",
+   "title": "Korean Air",
+   "tier": "known",
+   "accept": [
+    "korean air"
+   ]
+  },
+  {
+   "id": "w:China Southern Airlines",
+   "name": "China Southern Airlines",
+   "title": "China Southern Airlines",
+   "tier": "known",
+   "accept": [
+    "china southern airlines"
+   ]
+  },
+  {
+   "id": "w:Thai Airways",
+   "name": "Thai Airways",
+   "title": "Thai Airways",
+   "tier": "known",
+   "accept": [
+    "thai airways"
+   ]
+  },
+  {
+   "id": "w:Malaysia Airlines",
+   "name": "Malaysia Airlines",
+   "title": "Malaysia Airlines",
+   "tier": "known",
+   "accept": [
+    "malaysia airlines"
+   ]
+  },
+  {
+   "id": "w:EgyptAir",
+   "name": "EgyptAir",
+   "title": "EgyptAir",
+   "tier": "known",
+   "accept": [
+    "egyptair"
+   ]
+  },
+  {
+   "id": "w:Ethiopian Airlines",
+   "name": "Ethiopian Airlines",
+   "title": "Ethiopian Airlines",
+   "tier": "known",
+   "accept": [
+    "ethiopian",
+    "ethiopian airlines"
+   ]
+  },
+  {
+   "id": "w:LATAM Airlines Group",
+   "name": "LATAM Airlines Group",
+   "title": "LATAM Airlines Group",
+   "tier": "known",
+   "accept": [
+    "latam",
+    "latam airlines group"
+   ]
+  },
+  {
+   "id": "w:Aeroméxico",
+   "name": "Aeroméxico",
+   "title": "Aeroméxico",
+   "tier": "known",
+   "accept": [
+    "aeromexico"
+   ]
+  },
+  {
+   "id": "w:IndiGo",
+   "name": "IndiGo",
+   "title": "IndiGo",
+   "tier": "known",
+   "accept": [
+    "indigo"
+   ]
+  },
+  {
+   "id": "w:SpiceJet",
+   "name": "SpiceJet",
+   "title": "SpiceJet",
+   "tier": "known",
+   "accept": [
+    "spicejet"
+   ]
+  },
+  {
+   "id": "w:flydubai",
+   "name": "flydubai",
+   "title": "flydubai",
+   "tier": "known",
+   "accept": [
+    "flydubai"
+   ]
+  },
+  {
+   "id": "w:Air Arabia",
+   "name": "Air Arabia",
+   "title": "Air Arabia",
+   "tier": "known",
+   "accept": [
+    "air arabia"
+   ]
+  },
+  {
+   "id": "w:Gulf Air",
+   "name": "Gulf Air",
+   "title": "Gulf Air",
+   "tier": "known",
+   "accept": [
+    "gulf air"
+   ]
+  },
+  {
+   "id": "w:Oman Air",
+   "name": "Oman Air",
+   "title": "Oman Air",
+   "tier": "known",
+   "accept": [
+    "oman air"
+   ]
+  },
+  {
+   "id": "w:Kuwait Airways",
+   "name": "Kuwait Airways",
+   "title": "Kuwait Airways",
+   "tier": "known",
+   "accept": [
+    "kuwait airways"
+   ]
+  },
+  {
+   "id": "w:Royal Jordanian",
+   "name": "Royal Jordanian",
+   "title": "Royal Jordanian",
+   "tier": "known",
+   "accept": [
+    "royal jordanian"
+   ]
+  },
+  {
+   "id": "w:Alitalia",
+   "name": "Alitalia",
+   "title": "Alitalia",
+   "tier": "uncommon",
+   "accept": [
+    "alitalia"
+   ]
+  },
+  {
+   "id": "w:Aer Lingus",
+   "name": "Aer Lingus",
+   "title": "Aer Lingus",
+   "tier": "uncommon",
+   "accept": [
+    "aer lingus"
+   ]
+  },
+  {
+   "id": "w:SAS Scandinavian Airlines",
+   "name": "SAS Scandinavian Airlines",
+   "title": "SAS Scandinavian Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "sas",
+    "sas scandinavian airlines",
+    "scandinavian airlines"
+   ]
+  },
+  {
+   "id": "w:Norwegian Air Shuttle",
+   "name": "Norwegian Air Shuttle",
+   "title": "Norwegian Air Shuttle",
+   "tier": "uncommon",
+   "accept": [
+    "norwegian air shuttle"
+   ]
+  },
+  {
+   "id": "w:Austrian Airlines",
+   "name": "Austrian Airlines",
+   "title": "Austrian Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "austrian airlines"
+   ]
+  },
+  {
+   "id": "w:Brussels Airlines",
+   "name": "Brussels Airlines",
+   "title": "Brussels Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "brussels airlines"
+   ]
+  },
+  {
+   "id": "w:TAP Air Portugal",
+   "name": "TAP Air Portugal",
+   "title": "TAP Air Portugal",
+   "tier": "uncommon",
+   "accept": [
+    "tap",
+    "tap air portugal",
+    "tap portugal"
+   ]
+  },
+  {
+   "id": "w:LOT Polish Airlines",
+   "name": "LOT Polish Airlines",
+   "title": "LOT Polish Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "lot polish airlines"
+   ]
+  },
+  {
+   "id": "w:Aeroflot",
+   "name": "Aeroflot",
+   "title": "Aeroflot",
+   "tier": "uncommon",
+   "accept": [
+    "aeroflot"
+   ]
+  },
+  {
+   "id": "w:Air China",
+   "name": "Air China",
+   "title": "Air China",
+   "tier": "uncommon",
+   "accept": [
+    "air china"
+   ]
+  },
+  {
+   "id": "w:China Eastern Airlines",
+   "name": "China Eastern Airlines",
+   "title": "China Eastern Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "china eastern airlines"
+   ]
+  },
+  {
+   "id": "w:Hainan Airlines",
+   "name": "Hainan Airlines",
+   "title": "Hainan Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "hainan airlines"
+   ]
+  },
+  {
+   "id": "w:Asiana Airlines",
+   "name": "Asiana Airlines",
+   "title": "Asiana Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "asiana airlines"
+   ]
+  },
+  {
+   "id": "w:Philippine Airlines",
+   "name": "Philippine Airlines",
+   "title": "Philippine Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "philippine airlines"
+   ]
+  },
+  {
+   "id": "w:Garuda Indonesia",
+   "name": "Garuda Indonesia",
+   "title": "Garuda Indonesia",
+   "tier": "uncommon",
+   "accept": [
+    "garuda indonesia"
+   ]
+  },
+  {
+   "id": "w:Vietnam Airlines",
+   "name": "Vietnam Airlines",
+   "title": "Vietnam Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "vietnam airlines"
+   ]
+  },
+  {
+   "id": "w:Air New Zealand",
+   "name": "Air New Zealand",
+   "title": "Air New Zealand",
+   "tier": "uncommon",
+   "accept": [
+    "air new zealand"
+   ]
+  },
+  {
+   "id": "w:Virgin Australia",
+   "name": "Virgin Australia",
+   "title": "Virgin Australia",
+   "tier": "uncommon",
+   "accept": [
+    "virgin australia"
+   ]
+  },
+  {
+   "id": "w:Jetstar",
+   "name": "Jetstar",
+   "title": "Jetstar",
+   "tier": "uncommon",
+   "accept": [
+    "jetstar",
+    "jetstar airways"
+   ]
+  },
+  {
+   "id": "w:AirAsia",
+   "name": "AirAsia",
+   "title": "AirAsia",
+   "tier": "uncommon",
+   "accept": [
+    "air asia",
+    "airasia"
+   ]
+  },
+  {
+   "id": "w:Scoot",
+   "name": "Scoot",
+   "title": "Scoot",
+   "tier": "uncommon",
+   "accept": [
+    "scoot"
+   ]
+  },
+  {
+   "id": "w:South African Airways",
+   "name": "South African Airways",
+   "title": "South African Airways",
+   "tier": "uncommon",
+   "accept": [
+    "south african airways"
+   ]
+  },
+  {
+   "id": "w:Kenya Airways",
+   "name": "Kenya Airways",
+   "title": "Kenya Airways",
+   "tier": "uncommon",
+   "accept": [
+    "kenya airways"
+   ]
+  },
+  {
+   "id": "w:Royal Air Maroc",
+   "name": "Royal Air Maroc",
+   "title": "Royal Air Maroc",
+   "tier": "uncommon",
+   "accept": [
+    "royal air maroc"
+   ]
+  },
+  {
+   "id": "w:Air Algérie",
+   "name": "Air Algérie",
+   "title": "Air Algérie",
+   "tier": "uncommon",
+   "accept": [
+    "air algerie"
+   ]
+  },
+  {
+   "id": "w:Tunisair",
+   "name": "Tunisair",
+   "title": "Tunisair",
+   "tier": "uncommon",
+   "accept": [
+    "tunisair"
+   ]
+  },
+  {
+   "id": "w:Avianca",
+   "name": "Avianca",
+   "title": "Avianca",
+   "tier": "uncommon",
+   "accept": [
+    "avianca"
+   ]
+  },
+  {
+   "id": "w:Copa Airlines",
+   "name": "Copa Airlines",
+   "title": "Copa Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "copa airlines"
+   ]
+  },
+  {
+   "id": "w:Azul Brazilian Airlines",
+   "name": "Azul Brazilian Airlines",
+   "title": "Azul Brazilian Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "azul brazilian airlines"
+   ]
+  },
+  {
+   "id": "w:Gol Transportes Aéreos",
+   "name": "Gol Transportes Aéreos",
+   "title": "Gol Transportes Aéreos",
+   "tier": "uncommon",
+   "accept": [
+    "gol transportes aereos"
+   ]
+  },
+  {
+   "id": "w:Aerolíneas Argentinas",
+   "name": "Aerolíneas Argentinas",
+   "title": "Aerolíneas Argentinas",
+   "tier": "uncommon",
+   "accept": [
+    "aerolineas argentinas"
+   ]
+  },
+  {
+   "id": "w:Sky Airline",
+   "name": "Sky Airline",
+   "title": "Sky Airline",
+   "tier": "uncommon",
+   "accept": [
+    "sky airline"
+   ]
+  },
+  {
+   "id": "w:Hawaiian Airlines",
+   "name": "Hawaiian Airlines",
+   "title": "Hawaiian Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "hawaiian",
+    "hawaiian airlines"
+   ]
+  },
+  {
+   "id": "w:Frontier Airlines",
+   "name": "Frontier Airlines",
+   "title": "Frontier Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "frontier airlines"
+   ]
+  },
+  {
+   "id": "w:Allegiant Air",
+   "name": "Allegiant Air",
+   "title": "Allegiant Air",
+   "tier": "uncommon",
+   "accept": [
+    "allegiant air"
+   ]
+  },
+  {
+   "id": "w:Sun Country Airlines",
+   "name": "Sun Country Airlines",
+   "title": "Sun Country Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "sun country airlines"
+   ]
+  },
+  {
+   "id": "w:WestJet",
+   "name": "WestJet",
+   "title": "WestJet",
+   "tier": "uncommon",
+   "accept": [
+    "westjet"
+   ]
+  },
+  {
+   "id": "w:Porter Airlines",
+   "name": "Porter Airlines",
+   "title": "Porter Airlines",
+   "tier": "uncommon",
+   "accept": [
+    "porter airlines"
+   ]
+  },
+  {
+   "id": "w:AirBlue",
+   "name": "AirBlue",
+   "title": "AirBlue",
+   "tier": "uncommon",
+   "accept": [
+    "air blue",
+    "airblue"
+   ]
+  },
+  {
+   "id": "w:Serene Air",
+   "name": "Serene Air",
+   "title": "Serene Air",
+   "tier": "uncommon",
+   "accept": [
+    "serene",
+    "serene air"
+   ]
+  },
+  {
+   "id": "w:Fly Jinnah",
+   "name": "Fly Jinnah",
+   "title": "Fly Jinnah",
+   "tier": "uncommon",
+   "accept": [
+    "fly jinnah",
+    "jinnah"
+   ]
+  },
+  {
+   "id": "w:Pan Am",
+   "name": "Pan Am",
+   "title": "Pan Am",
+   "tier": "rare",
+   "accept": [
+    "pan am",
+    "pan american",
+    "pan american world airways"
+   ]
+  },
+  {
+   "id": "w:TWA",
+   "name": "TWA",
+   "title": "TWA",
+   "tier": "rare",
+   "accept": [
+    "trans world airlines",
+    "twa"
+   ]
+  },
+  {
+   "id": "w:Eastern Air Lines",
+   "name": "Eastern Air Lines",
+   "title": "Eastern Air Lines",
+   "tier": "rare",
+   "accept": [
+    "eastern air lines"
+   ]
+  },
+  {
+   "id": "w:Braniff International Airways",
+   "name": "Braniff International Airways",
+   "title": "Braniff International Airways",
+   "tier": "rare",
+   "accept": [
+    "braniff international airways"
+   ]
+  },
+  {
+   "id": "w:Continental Airlines",
+   "name": "Continental Airlines",
+   "title": "Continental Airlines",
+   "tier": "rare",
+   "accept": [
+    "continental airlines"
+   ]
+  },
+  {
+   "id": "w:Northwest Airlines",
+   "name": "Northwest Airlines",
+   "title": "Northwest Airlines",
+   "tier": "rare",
+   "accept": [
+    "northwest airlines"
+   ]
+  },
+  {
+   "id": "w:US Airways",
+   "name": "US Airways",
+   "title": "US Airways",
+   "tier": "rare",
+   "accept": [
+    "us airways"
+   ]
+  },
+  {
+   "id": "w:Air Berlin",
+   "name": "Air Berlin",
+   "title": "Air Berlin",
+   "tier": "rare",
+   "accept": [
+    "air berlin",
+    "airberlin"
+   ]
+  },
+  {
+   "id": "w:Swissair",
+   "name": "Swissair",
+   "title": "Swissair",
+   "tier": "rare",
+   "accept": [
+    "swissair"
+   ]
+  },
+  {
+   "id": "w:Sabena",
+   "name": "Sabena",
+   "title": "Sabena",
+   "tier": "rare",
+   "accept": [
+    "sabena"
+   ]
+  },
+  {
+   "id": "w:Olympic Airways",
+   "name": "Olympic Airways",
+   "title": "Olympic Airways",
+   "tier": "rare",
+   "accept": [
+    "olympic airways"
+   ]
+  },
+  {
+   "id": "w:Ansett Australia",
+   "name": "Ansett Australia",
+   "title": "Ansett Australia",
+   "tier": "rare",
+   "accept": [
+    "ansett australia"
+   ]
+  },
+  {
+   "id": "w:Malév",
+   "name": "Malév",
+   "title": "Malév",
+   "tier": "rare",
+   "accept": [
+    "malev"
+   ]
+  },
+  {
+   "id": "w:Czech Airlines",
+   "name": "Czech Airlines",
+   "title": "Czech Airlines",
+   "tier": "rare",
+   "accept": [
+    "czech airlines"
+   ]
+  },
+  {
+   "id": "w:Icelandair",
+   "name": "Icelandair",
+   "title": "Icelandair",
+   "tier": "rare",
+   "accept": [
+    "icelandair"
+   ]
+  },
+  {
+   "id": "w:Loganair",
+   "name": "Loganair",
+   "title": "Loganair",
+   "tier": "rare",
+   "accept": [
+    "loganair"
+   ]
+  },
+  {
+   "id": "w:Flybe",
+   "name": "Flybe",
+   "title": "Flybe",
+   "tier": "rare",
+   "accept": [
+    "flybe"
+   ]
+  },
+  {
+   "id": "w:Monarch Airlines",
+   "name": "Monarch Airlines",
+   "title": "Monarch Airlines",
+   "tier": "rare",
+   "accept": [
+    "monarch airlines"
+   ]
+  },
+  {
+   "id": "w:Thomas Cook Airlines",
+   "name": "Thomas Cook Airlines",
+   "title": "Thomas Cook Airlines",
+   "tier": "rare",
+   "accept": [
+    "thomas cook airlines"
+   ]
+  },
+  {
+   "id": "w:BOAC",
+   "name": "BOAC",
+   "title": "BOAC",
+   "tier": "rare",
+   "accept": [
+    "boac",
+    "british overseas airways corporation"
+   ]
+  },
+  {
+   "id": "w:British Midland International",
+   "name": "British Midland International",
+   "title": "British Midland International",
+   "tier": "rare",
+   "accept": [
+    "british midland international"
+   ]
+  },
+  {
+   "id": "w:Laker Airways",
+   "name": "Laker Airways",
+   "title": "Laker Airways",
+   "tier": "rare",
+   "accept": [
+    "laker airways"
+   ]
+  },
+  {
+   "id": "w:Dan-Air",
+   "name": "Dan-Air",
+   "title": "Dan-Air",
+   "tier": "rare",
+   "accept": [
+    "dan air"
+   ]
+  },
+  {
+   "id": "w:Kingfisher Airlines",
+   "name": "Kingfisher Airlines",
+   "title": "Kingfisher Airlines",
+   "tier": "rare",
+   "accept": [
+    "kingfisher airlines"
+   ]
+  },
+  {
+   "id": "w:Jet Airways",
+   "name": "Jet Airways",
+   "title": "Jet Airways",
+   "tier": "rare",
+   "accept": [
+    "jet airways"
+   ]
+  },
+  {
+   "id": "w:Air Deccan",
+   "name": "Air Deccan",
+   "title": "Air Deccan",
+   "tier": "rare",
+   "accept": [
+    "air deccan"
+   ]
+  },
+  {
+   "id": "w:Air Sahara",
+   "name": "Air Sahara",
+   "title": "Air Sahara",
+   "tier": "rare",
+   "accept": [
+    "air sahara"
+   ]
+  },
+  {
+   "id": "w:Biman Bangladesh Airlines",
+   "name": "Biman Bangladesh Airlines",
+   "title": "Biman Bangladesh Airlines",
+   "tier": "rare",
+   "accept": [
+    "biman bangladesh airlines"
+   ]
+  },
+  {
+   "id": "w:SriLankan Airlines",
+   "name": "SriLankan Airlines",
+   "title": "SriLankan Airlines",
+   "tier": "rare",
+   "accept": [
+    "srilankan airlines"
+   ]
+  },
+  {
+   "id": "w:Nepal Airlines",
+   "name": "Nepal Airlines",
+   "title": "Nepal Airlines",
+   "tier": "rare",
+   "accept": [
+    "nepal airlines"
+   ]
+  },
+  {
+   "id": "w:Druk Air",
+   "name": "Druk Air",
+   "title": "Druk Air",
+   "tier": "rare",
+   "accept": [
+    "druk air"
+   ]
+  },
+  {
+   "id": "w:Air Astana",
+   "name": "Air Astana",
+   "title": "Air Astana",
+   "tier": "rare",
+   "accept": [
+    "air astana"
+   ]
+  },
+  {
+   "id": "w:Uzbekistan Airways",
+   "name": "Uzbekistan Airways",
+   "title": "Uzbekistan Airways",
+   "tier": "rare",
+   "accept": [
+    "uzbekistan airways"
+   ]
+  },
+  {
+   "id": "w:Azerbaijan Airlines",
+   "name": "Azerbaijan Airlines",
+   "title": "Azerbaijan Airlines",
+   "tier": "rare",
+   "accept": [
+    "azerbaijan airlines"
+   ]
+  },
+  {
+   "id": "w:Georgian Airways",
+   "name": "Georgian Airways",
+   "title": "Georgian Airways",
+   "tier": "rare",
+   "accept": [
+    "georgian airways"
+   ]
+  },
+  {
+   "id": "w:Ariana Afghan Airlines",
+   "name": "Ariana Afghan Airlines",
+   "title": "Ariana Afghan Airlines",
+   "tier": "rare",
+   "accept": [
+    "ariana afghan airlines"
+   ]
+  },
+  {
+   "id": "w:Kam Air",
+   "name": "Kam Air",
+   "title": "Kam Air",
+   "tier": "rare",
+   "accept": [
+    "kam air"
+   ]
+  },
+  {
+   "id": "w:Iran Air",
+   "name": "Iran Air",
+   "title": "Iran Air",
+   "tier": "rare",
+   "accept": [
+    "iran air"
+   ]
+  },
+  {
+   "id": "w:Mahan Air",
+   "name": "Mahan Air",
+   "title": "Mahan Air",
+   "tier": "rare",
+   "accept": [
+    "mahan air"
+   ]
+  },
+  {
+   "id": "w:Iraqi Airways",
+   "name": "Iraqi Airways",
+   "title": "Iraqi Airways",
+   "tier": "rare",
+   "accept": [
+    "iraqi airways"
+   ]
+  },
+  {
+   "id": "w:Aloha Airlines",
+   "name": "Aloha Airlines",
+   "title": "Aloha Airlines",
+   "tier": "buried",
+   "accept": [
+    "aloha airlines"
+   ]
+  },
+  {
+   "id": "w:Pacific Southwest Airlines",
+   "name": "Pacific Southwest Airlines",
+   "title": "Pacific Southwest Airlines",
+   "tier": "buried",
+   "accept": [
+    "pacific southwest airlines"
+   ]
+  },
+  {
+   "id": "w:Piedmont Airlines",
+   "name": "Piedmont Airlines",
+   "title": "Piedmont Airlines",
+   "tier": "buried",
+   "accept": [
+    "piedmont airlines"
+   ]
+  },
+  {
+   "id": "w:Ozark Air Lines",
+   "name": "Ozark Air Lines",
+   "title": "Ozark Air Lines",
+   "tier": "buried",
+   "accept": [
+    "ozark air lines"
+   ]
+  },
+  {
+   "id": "w:Republic Airlines",
+   "name": "Republic Airlines",
+   "title": "Republic Airlines",
+   "tier": "buried",
+   "accept": [
+    "republic airlines"
+   ]
+  },
+  {
+   "id": "w:Western Airlines",
+   "name": "Western Airlines",
+   "title": "Western Airlines",
+   "tier": "buried",
+   "accept": [
+    "western airlines"
+   ]
+  },
+  {
+   "id": "w:Mohawk Airlines",
+   "name": "Mohawk Airlines",
+   "title": "Mohawk Airlines",
+   "tier": "buried",
+   "accept": [
+    "mohawk airlines"
+   ]
+  },
+  {
+   "id": "w:Allegheny Airlines",
+   "name": "Allegheny Airlines",
+   "title": "Allegheny Airlines",
+   "tier": "buried",
+   "accept": [
+    "allegheny airlines"
+   ]
+  },
+  {
+   "id": "w:National Airlines",
+   "name": "National Airlines",
+   "title": "National Airlines",
+   "tier": "buried",
+   "accept": [
+    "national airlines"
+   ]
+  },
+  {
+   "id": "w:Capital Airlines",
+   "name": "Capital Airlines",
+   "title": "Capital Airlines",
+   "tier": "buried",
+   "accept": [
+    "capital airlines"
+   ]
+  },
+  {
+   "id": "w:Flying Tiger Line",
+   "name": "Flying Tiger Line",
+   "title": "Flying Tiger Line",
+   "tier": "buried",
+   "accept": [
+    "flying tiger line"
+   ]
+  },
+  {
+   "id": "w:Icelandic Airlines",
+   "name": "Icelandic Airlines",
+   "title": "Icelandic Airlines",
+   "tier": "buried",
+   "accept": [
+    "icelandic airlines"
+   ]
+  },
+  {
+   "id": "w:Loftleiðir",
+   "name": "Loftleiðir",
+   "title": "Loftleiðir",
+   "tier": "buried",
+   "accept": [
+    "loftleidir"
+   ]
+  },
+  {
+   "id": "w:Transavia",
+   "name": "Transavia",
+   "title": "Transavia",
+   "tier": "buried",
+   "accept": [
+    "transavia"
+   ]
+  },
+  {
+   "id": "w:Martinair",
+   "name": "Martinair",
+   "title": "Martinair",
+   "tier": "buried",
+   "accept": [
+    "martinair"
+   ]
+  },
+  {
+   "id": "w:Cimber Air",
+   "name": "Cimber Air",
+   "title": "Cimber Air",
+   "tier": "buried",
+   "accept": [
+    "cimber air"
+   ]
+  },
+  {
+   "id": "w:Maersk Air",
+   "name": "Maersk Air",
+   "title": "Maersk Air",
+   "tier": "buried",
+   "accept": [
+    "maersk air"
+   ]
+  },
+  {
+   "id": "w:Sterling Airlines",
+   "name": "Sterling Airlines",
+   "title": "Sterling Airlines",
+   "tier": "buried",
+   "accept": [
+    "sterling airlines"
+   ]
+  },
+  {
+   "id": "w:Braathens",
+   "name": "Braathens",
+   "title": "Braathens",
+   "tier": "buried",
+   "accept": [
+    "braathens"
+   ]
+  },
+  {
+   "id": "w:Widerøe",
+   "name": "Widerøe",
+   "title": "Widerøe",
+   "tier": "buried",
+   "accept": [
+    "wideroe"
+   ]
+  },
+  {
+   "id": "w:Blue1",
+   "name": "Blue1",
+   "title": "Blue1",
+   "tier": "buried",
+   "accept": [
+    "blue1"
+   ]
+  },
+  {
+   "id": "w:Estonian Air",
+   "name": "Estonian Air",
+   "title": "Estonian Air",
+   "tier": "buried",
+   "accept": [
+    "estonian air"
+   ]
+  },
+  {
+   "id": "w:Air Baltic",
+   "name": "Air Baltic",
+   "title": "Air Baltic",
+   "tier": "buried",
+   "accept": [
+    "air baltic"
+   ]
+  },
+  {
+   "id": "w:Air Moldova",
+   "name": "Air Moldova",
+   "title": "Air Moldova",
+   "tier": "buried",
+   "accept": [
+    "air moldova"
+   ]
+  },
+  {
+   "id": "w:Tarom",
+   "name": "Tarom",
+   "title": "Tarom",
+   "tier": "buried",
+   "accept": [
+    "tarom"
+   ]
+  },
+  {
+   "id": "w:Bulgaria Air",
+   "name": "Bulgaria Air",
+   "title": "Bulgaria Air",
+   "tier": "buried",
+   "accept": [
+    "bulgaria air"
+   ]
+  },
+  {
+   "id": "w:JAT Airways",
+   "name": "JAT Airways",
+   "title": "JAT Airways",
+   "tier": "buried",
+   "accept": [
+    "jat airways"
+   ]
+  },
+  {
+   "id": "w:Adria Airways",
+   "name": "Adria Airways",
+   "title": "Adria Airways",
+   "tier": "buried",
+   "accept": [
+    "adria airways"
+   ]
+  },
+  {
+   "id": "w:Croatia Airlines",
+   "name": "Croatia Airlines",
+   "title": "Croatia Airlines",
+   "tier": "buried",
+   "accept": [
+    "croatia airlines"
+   ]
+  },
+  {
+   "id": "w:Air Malta",
+   "name": "Air Malta",
+   "title": "Air Malta",
+   "tier": "buried",
+   "accept": [
+    "air malta"
+   ]
+  },
+  {
+   "id": "w:Cyprus Airways",
+   "name": "Cyprus Airways",
+   "title": "Cyprus Airways",
+   "tier": "buried",
+   "accept": [
+    "cyprus airways"
+   ]
+  },
+  {
+   "id": "w:Middle East Airlines",
+   "name": "Middle East Airlines",
+   "title": "Middle East Airlines",
+   "tier": "buried",
+   "accept": [
+    "middle east airlines"
+   ]
+  },
+  {
+   "id": "w:Aerolíneas Dominicanas",
+   "name": "Aerolíneas Dominicanas",
+   "title": "Aerolíneas Dominicanas",
+   "tier": "gem",
+   "accept": [
+    "aerolineas dominicanas"
+   ]
+  },
+  {
+   "id": "w:Cubana",
+   "name": "Cubana",
+   "title": "Cubana",
+   "tier": "gem",
+   "accept": [
+    "cubana"
+   ]
+  },
+  {
+   "id": "w:Bahamasair",
+   "name": "Bahamasair",
+   "title": "Bahamasair",
+   "tier": "gem",
+   "accept": [
+    "bahamasair"
+   ]
+  },
+  {
+   "id": "w:Caribbean Airlines",
+   "name": "Caribbean Airlines",
+   "title": "Caribbean Airlines",
+   "tier": "gem",
+   "accept": [
+    "caribbean airlines"
+   ]
+  },
+  {
+   "id": "w:LIAT",
+   "name": "LIAT",
+   "title": "LIAT",
+   "tier": "gem",
+   "accept": [
+    "liat"
+   ]
+  },
+  {
+   "id": "w:Air Jamaica",
+   "name": "Air Jamaica",
+   "title": "Air Jamaica",
+   "tier": "gem",
+   "accept": [
+    "air jamaica"
+   ]
+  },
+  {
+   "id": "w:Insel Air",
+   "name": "Insel Air",
+   "title": "Insel Air",
+   "tier": "gem",
+   "accept": [
+    "insel air"
+   ]
+  },
+  {
+   "id": "w:Surinam Airways",
+   "name": "Surinam Airways",
+   "title": "Surinam Airways",
+   "tier": "gem",
+   "accept": [
+    "surinam airways"
+   ]
+  },
+  {
+   "id": "w:Guyana Airways",
+   "name": "Guyana Airways",
+   "title": "Guyana Airways",
+   "tier": "gem",
+   "accept": [
+    "guyana airways"
+   ]
+  },
+  {
+   "id": "w:Aerocondor",
+   "name": "Aerocondor",
+   "title": "Aerocondor",
+   "tier": "gem",
+   "accept": [
+    "aerocondor"
+   ]
+  },
+  {
+   "id": "w:Aerosur",
+   "name": "Aerosur",
+   "title": "Aerosur",
+   "tier": "gem",
+   "accept": [
+    "aerosur"
+   ]
+  },
+  {
+   "id": "w:Lloyd Aéreo Boliviano",
+   "name": "Lloyd Aéreo Boliviano",
+   "title": "Lloyd Aéreo Boliviano",
+   "tier": "gem",
+   "accept": [
+    "lloyd aereo boliviano"
+   ]
+  },
+  {
+   "id": "w:Varig",
+   "name": "Varig",
+   "title": "Varig",
+   "tier": "gem",
+   "accept": [
+    "varig"
+   ]
+  },
+  {
+   "id": "w:VASP",
+   "name": "VASP",
+   "title": "VASP",
+   "tier": "gem",
+   "accept": [
+    "vasp"
+   ]
+  },
+  {
+   "id": "w:TAM Airlines",
+   "name": "TAM Airlines",
+   "title": "TAM Airlines",
+   "tier": "gem",
+   "accept": [
+    "tam airlines"
+   ]
+  },
+  {
+   "id": "w:Transbrasil",
+   "name": "Transbrasil",
+   "title": "Transbrasil",
+   "tier": "gem",
+   "accept": [
+    "transbrasil"
+   ]
+  },
+  {
+   "id": "w:Lan Chile",
+   "name": "Lan Chile",
+   "title": "Lan Chile",
+   "tier": "gem",
+   "accept": [
+    "lan chile"
+   ]
+  },
+  {
+   "id": "w:Ladeco",
+   "name": "Ladeco",
+   "title": "Ladeco",
+   "tier": "gem",
+   "accept": [
+    "ladeco"
+   ]
+  },
+  {
+   "id": "w:Faucett",
+   "name": "Faucett",
+   "title": "Faucett",
+   "tier": "gem",
+   "accept": [
+    "faucett"
+   ]
+  },
+  {
+   "id": "w:Aeroperú",
+   "name": "Aeroperú",
+   "title": "Aeroperú",
+   "tier": "gem",
+   "accept": [
+    "aeroperu"
+   ]
+  },
+  {
+   "id": "w:SAETA",
+   "name": "SAETA",
+   "title": "SAETA",
+   "tier": "gem",
+   "accept": [
+    "saeta"
+   ]
+  },
+  {
+   "id": "w:TAME",
+   "name": "TAME",
+   "title": "TAME",
+   "tier": "gem",
+   "accept": [
+    "tame"
+   ]
+  },
+  {
+   "id": "w:Aerotal",
+   "name": "Aerotal",
+   "title": "Aerotal",
+   "tier": "gem",
+   "accept": [
+    "aerotal"
+   ]
+  }
+ ]
+}

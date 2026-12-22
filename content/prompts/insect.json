@@ -1,0 +1,1478 @@
+{
+ "id": "insect",
+ "prompt": "Name an insect",
+ "answers": [
+  {
+   "id": "w:Ant",
+   "name": "Ant",
+   "title": "Ant",
+   "tier": "common",
+   "accept": [
+    "ant"
+   ]
+  },
+  {
+   "id": "w:Bee",
+   "name": "Bee",
+   "title": "Bee",
+   "tier": "common",
+   "accept": [
+    "bee"
+   ]
+  },
+  {
+   "id": "w:Butterfly",
+   "name": "Butterfly",
+   "title": "Butterfly",
+   "tier": "common",
+   "accept": [
+    "butterfly"
+   ]
+  },
+  {
+   "id": "w:Fly",
+   "name": "Fly",
+   "title": "Fly",
+   "tier": "common",
+   "accept": [
+    "flies",
+    "fly"
+   ]
+  },
+  {
+   "id": "w:Mosquito",
+   "name": "Mosquito",
+   "title": "Mosquito",
+   "tier": "common",
+   "accept": [
+    "mosquito"
+   ]
+  },
+  {
+   "id": "w:Beetle",
+   "name": "Beetle",
+   "title": "Beetle",
+   "tier": "common",
+   "accept": [
+    "beetle"
+   ]
+  },
+  {
+   "id": "w:Wasp",
+   "name": "Wasp",
+   "title": "Wasp",
+   "tier": "common",
+   "accept": [
+    "wasp"
+   ]
+  },
+  {
+   "id": "w:Ladybird",
+   "name": "Ladybird",
+   "title": "Ladybird",
+   "tier": "known",
+   "accept": [
+    "lady bug",
+    "ladybird",
+    "ladybug"
+   ]
+  },
+  {
+   "id": "w:Grasshopper",
+   "name": "Grasshopper",
+   "title": "Grasshopper",
+   "tier": "known",
+   "accept": [
+    "grasshopper"
+   ]
+  },
+  {
+   "id": "w:Moth",
+   "name": "Moth",
+   "title": "Moth",
+   "tier": "known",
+   "accept": [
+    "moth"
+   ]
+  },
+  {
+   "id": "w:Dragonfly",
+   "name": "Dragonfly",
+   "title": "Dragonfly",
+   "tier": "known",
+   "accept": [
+    "dragonfly"
+   ]
+  },
+  {
+   "id": "w:Cockroach",
+   "name": "Cockroach",
+   "title": "Cockroach",
+   "tier": "known",
+   "accept": [
+    "cockroach"
+   ]
+  },
+  {
+   "id": "w:Cricket (insect)",
+   "name": "Cricket",
+   "title": "Cricket (insect)",
+   "tier": "known",
+   "accept": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "w:Flea",
+   "name": "Flea",
+   "title": "Flea",
+   "tier": "known",
+   "accept": [
+    "flea"
+   ]
+  },
+  {
+   "id": "w:Praying mantis",
+   "name": "Praying mantis",
+   "title": "Praying mantis",
+   "tier": "known",
+   "accept": [
+    "mantis",
+    "praying mantis"
+   ]
+  },
+  {
+   "id": "w:Termite",
+   "name": "Termite",
+   "title": "Termite",
+   "tier": "known",
+   "accept": [
+    "termite"
+   ]
+  },
+  {
+   "id": "w:Louse",
+   "name": "Louse",
+   "title": "Louse",
+   "tier": "known",
+   "accept": [
+    "lice",
+    "louse"
+   ]
+  },
+  {
+   "id": "w:Firefly",
+   "name": "Firefly",
+   "title": "Firefly",
+   "tier": "known",
+   "accept": [
+    "firefly"
+   ]
+  },
+  {
+   "id": "w:Locust",
+   "name": "Locust",
+   "title": "Locust",
+   "tier": "known",
+   "accept": [
+    "locust"
+   ]
+  },
+  {
+   "id": "w:Hornet",
+   "name": "Hornet",
+   "title": "Hornet",
+   "tier": "known",
+   "accept": [
+    "hornet",
+    "hornets"
+   ]
+  },
+  {
+   "id": "w:Honey bee",
+   "name": "Honey bee",
+   "title": "Honey bee",
+   "tier": "known",
+   "accept": [
+    "honey bee"
+   ]
+  },
+  {
+   "id": "w:Earwig",
+   "name": "Earwig",
+   "title": "Earwig",
+   "tier": "uncommon",
+   "accept": [
+    "earwig"
+   ]
+  },
+  {
+   "id": "w:Cicada",
+   "name": "Cicada",
+   "title": "Cicada",
+   "tier": "uncommon",
+   "accept": [
+    "cicada"
+   ]
+  },
+  {
+   "id": "w:Stick insect",
+   "name": "Stick insect",
+   "title": "Stick insect",
+   "tier": "uncommon",
+   "accept": [
+    "stick insect"
+   ]
+  },
+  {
+   "id": "w:Bumblebee",
+   "name": "Bumblebee",
+   "title": "Bumblebee",
+   "tier": "uncommon",
+   "accept": [
+    "bumblebee"
+   ]
+  },
+  {
+   "id": "w:Bed bug",
+   "name": "Bed bug",
+   "title": "Bed bug",
+   "tier": "uncommon",
+   "accept": [
+    "bed bug"
+   ]
+  },
+  {
+   "id": "w:Aphid",
+   "name": "Aphid",
+   "title": "Aphid",
+   "tier": "uncommon",
+   "accept": [
+    "aphid"
+   ]
+  },
+  {
+   "id": "w:Dung beetle",
+   "name": "Dung beetle",
+   "title": "Dung beetle",
+   "tier": "uncommon",
+   "accept": [
+    "dung beetle"
+   ]
+  },
+  {
+   "id": "w:Gnat",
+   "name": "Gnat",
+   "title": "Gnat",
+   "tier": "uncommon",
+   "accept": [
+    "gnat"
+   ]
+  },
+  {
+   "id": "w:Stag beetle",
+   "name": "Stag beetle",
+   "title": "Stag beetle",
+   "tier": "uncommon",
+   "accept": [
+    "stag beetle"
+   ]
+  },
+  {
+   "id": "w:Damselfly",
+   "name": "Damselfly",
+   "title": "Damselfly",
+   "tier": "uncommon",
+   "accept": [
+    "damselfly"
+   ]
+  },
+  {
+   "id": "w:Housefly",
+   "name": "Housefly",
+   "title": "Housefly",
+   "tier": "uncommon",
+   "accept": [
+    "housefly"
+   ]
+  },
+  {
+   "id": "w:Horse-fly",
+   "name": "Horse-fly",
+   "title": "Horse-fly",
+   "tier": "uncommon",
+   "accept": [
+    "horse fly"
+   ]
+  },
+  {
+   "id": "w:Midge",
+   "name": "Midge",
+   "title": "Midge",
+   "tier": "uncommon",
+   "accept": [
+    "midge"
+   ]
+  },
+  {
+   "id": "w:Weevil",
+   "name": "Weevil",
+   "title": "Weevil",
+   "tier": "uncommon",
+   "accept": [
+    "weevil"
+   ]
+  },
+  {
+   "id": "w:Katydid",
+   "name": "Katydid",
+   "title": "Katydid",
+   "tier": "uncommon",
+   "accept": [
+    "katydid"
+   ]
+  },
+  {
+   "id": "w:Yellowjacket",
+   "name": "Yellowjacket",
+   "title": "Yellowjacket",
+   "tier": "uncommon",
+   "accept": [
+    "yellowjacket"
+   ]
+  },
+  {
+   "id": "w:Fruit fly",
+   "name": "Fruit fly",
+   "title": "Fruit fly",
+   "tier": "uncommon",
+   "accept": [
+    "fruit fly"
+   ]
+  },
+  {
+   "id": "w:Head louse",
+   "name": "Head louse",
+   "title": "Head louse",
+   "tier": "uncommon",
+   "accept": [
+    "head louse"
+   ]
+  },
+  {
+   "id": "w:Monarch butterfly",
+   "name": "Monarch butterfly",
+   "title": "Monarch butterfly",
+   "tier": "uncommon",
+   "accept": [
+    "monarch butterfly"
+   ]
+  },
+  {
+   "id": "w:Scarab (beetle)",
+   "name": "Scarab",
+   "title": "Scarab (beetle)",
+   "tier": "uncommon",
+   "accept": [
+    "scarab"
+   ]
+  },
+  {
+   "id": "w:Fire ant",
+   "name": "Fire ant",
+   "title": "Fire ant",
+   "tier": "uncommon",
+   "accept": [
+    "fire ant"
+   ]
+  },
+  {
+   "id": "w:Crane fly",
+   "name": "Crane fly",
+   "title": "Crane fly",
+   "tier": "uncommon",
+   "accept": [
+    "crane fly",
+    "daddy long legs"
+   ]
+  },
+  {
+   "id": "w:Lacewing",
+   "name": "Lacewing",
+   "title": "Lacewing",
+   "tier": "rare",
+   "accept": [
+    "lacewing"
+   ]
+  },
+  {
+   "id": "w:Mayfly",
+   "name": "Mayfly",
+   "title": "Mayfly",
+   "tier": "rare",
+   "accept": [
+    "mayfly"
+   ]
+  },
+  {
+   "id": "w:Silverfish",
+   "name": "Silverfish",
+   "title": "Silverfish",
+   "tier": "rare",
+   "accept": [
+    "silverfish"
+   ]
+  },
+  {
+   "id": "w:Water strider",
+   "name": "Water strider",
+   "title": "Water strider",
+   "tier": "rare",
+   "accept": [
+    "pond skater",
+    "water strider"
+   ]
+  },
+  {
+   "id": "w:Leafhopper",
+   "name": "Leafhopper",
+   "title": "Leafhopper",
+   "tier": "rare",
+   "accept": [
+    "leafhopper"
+   ]
+  },
+  {
+   "id": "w:Thrips",
+   "name": "Thrips",
+   "title": "Thrips",
+   "tier": "rare",
+   "accept": [
+    "thrips"
+   ]
+  },
+  {
+   "id": "w:Stink bug",
+   "name": "Stink bug",
+   "title": "Stink bug",
+   "tier": "rare",
+   "accept": [
+    "stink bug",
+    "stinkbug"
+   ]
+  },
+  {
+   "id": "w:Bark beetle",
+   "name": "Bark beetle",
+   "title": "Bark beetle",
+   "tier": "rare",
+   "accept": [
+    "bark beetle"
+   ]
+  },
+  {
+   "id": "w:Bombardier beetle",
+   "name": "Bombardier beetle",
+   "title": "Bombardier beetle",
+   "tier": "rare",
+   "accept": [
+    "bombardier beetle"
+   ]
+  },
+  {
+   "id": "w:Leaf insect",
+   "name": "Leaf insect",
+   "title": "Leaf insect",
+   "tier": "rare",
+   "accept": [
+    "leaf insect"
+   ]
+  },
+  {
+   "id": "w:Hawk moth",
+   "name": "Hawk moth",
+   "title": "Hawk moth",
+   "tier": "rare",
+   "accept": [
+    "hawk moth",
+    "sphinx moth"
+   ]
+  },
+  {
+   "id": "w:Carpenter ant",
+   "name": "Carpenter ant",
+   "title": "Carpenter ant",
+   "tier": "rare",
+   "accept": [
+    "carpenter ant"
+   ]
+  },
+  {
+   "id": "w:Black fly",
+   "name": "Black fly",
+   "title": "Black fly",
+   "tier": "rare",
+   "accept": [
+    "black fly"
+   ]
+  },
+  {
+   "id": "w:Asian giant hornet",
+   "name": "Asian giant hornet",
+   "title": "Asian giant hornet",
+   "tier": "rare",
+   "accept": [
+    "asian giant hornet"
+   ]
+  },
+  {
+   "id": "w:Whitefly",
+   "name": "Whitefly",
+   "title": "Whitefly",
+   "tier": "rare",
+   "accept": [
+    "whitefly"
+   ]
+  },
+  {
+   "id": "w:Tsetse fly",
+   "name": "Tsetse fly",
+   "title": "Tsetse fly",
+   "tier": "rare",
+   "accept": [
+    "tsetse fly"
+   ]
+  },
+  {
+   "id": "w:Hercules beetle",
+   "name": "Hercules beetle",
+   "title": "Hercules beetle",
+   "tier": "rare",
+   "accept": [
+    "hercules beetle"
+   ]
+  },
+  {
+   "id": "w:Carpenter bee",
+   "name": "Carpenter bee",
+   "title": "Carpenter bee",
+   "tier": "rare",
+   "accept": [
+    "carpenter bee"
+   ]
+  },
+  {
+   "id": "w:Botfly",
+   "name": "Botfly",
+   "title": "Botfly",
+   "tier": "rare",
+   "accept": [
+    "bot fly",
+    "botfly"
+   ]
+  },
+  {
+   "id": "w:Rhinoceros beetle",
+   "name": "Rhinoceros beetle",
+   "title": "Rhinoceros beetle",
+   "tier": "rare",
+   "accept": [
+    "rhinoceros beetle"
+   ]
+  },
+  {
+   "id": "w:Assassin bug",
+   "name": "Assassin bug",
+   "title": "Assassin bug",
+   "tier": "rare",
+   "accept": [
+    "assassin bug"
+   ]
+  },
+  {
+   "id": "w:Army ant",
+   "name": "Army ant",
+   "title": "Army ant",
+   "tier": "rare",
+   "accept": [
+    "army ant"
+   ]
+  },
+  {
+   "id": "w:Leafcutter ant",
+   "name": "Leafcutter ant",
+   "title": "Leafcutter ant",
+   "tier": "rare",
+   "accept": [
+    "leafcutter ant"
+   ]
+  },
+  {
+   "id": "w:Cockchafer",
+   "name": "Cockchafer",
+   "title": "Cockchafer",
+   "tier": "rare",
+   "accept": [
+    "cockchafer"
+   ]
+  },
+  {
+   "id": "w:Hoverfly",
+   "name": "Hoverfly",
+   "title": "Hoverfly",
+   "tier": "rare",
+   "accept": [
+    "hoverfly"
+   ]
+  },
+  {
+   "id": "w:Japanese beetle",
+   "name": "Japanese beetle",
+   "title": "Japanese beetle",
+   "tier": "rare",
+   "accept": [
+    "japanese beetle"
+   ]
+  },
+  {
+   "id": "w:Colorado potato beetle",
+   "name": "Colorado potato beetle",
+   "title": "Colorado potato beetle",
+   "tier": "rare",
+   "accept": [
+    "colorado potato beetle"
+   ]
+  },
+  {
+   "id": "w:Emerald ash borer",
+   "name": "Emerald ash borer",
+   "title": "Emerald ash borer",
+   "tier": "rare",
+   "accept": [
+    "emerald ash borer"
+   ]
+  },
+  {
+   "id": "w:Boll weevil",
+   "name": "Boll weevil",
+   "title": "Boll weevil",
+   "tier": "rare",
+   "accept": [
+    "boll weevil"
+   ]
+  },
+  {
+   "id": "w:Sandfly",
+   "name": "Sandfly",
+   "title": "Sandfly",
+   "tier": "rare",
+   "accept": [
+    "sandfly"
+   ]
+  },
+  {
+   "id": "w:Deathwatch beetle",
+   "name": "Deathwatch beetle",
+   "title": "Deathwatch beetle",
+   "tier": "rare",
+   "accept": [
+    "deathwatch beetle"
+   ]
+  },
+  {
+   "id": "w:Bullet ant",
+   "name": "Bullet ant",
+   "title": "Bullet ant",
+   "tier": "rare",
+   "accept": [
+    "bullet ant"
+   ]
+  },
+  {
+   "id": "w:Drosophila melanogaster",
+   "name": "Drosophila melanogaster",
+   "title": "Drosophila melanogaster",
+   "tier": "rare",
+   "accept": [
+    "common fruit fly",
+    "drosophila melanogaster"
+   ]
+  },
+  {
+   "id": "w:Luna moth",
+   "name": "Luna moth",
+   "title": "Luna moth",
+   "tier": "rare",
+   "accept": [
+    "luna moth"
+   ]
+  },
+  {
+   "id": "w:Silkworm",
+   "name": "Silkworm",
+   "title": "Silkworm",
+   "tier": "rare",
+   "accept": [
+    "silkworm"
+   ]
+  },
+  {
+   "id": "w:Death's-head hawkmoth",
+   "name": "Death's-head hawkmoth",
+   "title": "Death's-head hawkmoth",
+   "tier": "rare",
+   "accept": [
+    "deaths head hawkmoth"
+   ]
+  },
+  {
+   "id": "w:Goliath beetle",
+   "name": "Goliath beetle",
+   "title": "Goliath beetle",
+   "tier": "rare",
+   "accept": [
+    "goliath beetle"
+   ]
+  },
+  {
+   "id": "w:June beetle",
+   "name": "June beetle",
+   "title": "June beetle",
+   "tier": "rare",
+   "accept": [
+    "june beetle"
+   ]
+  },
+  {
+   "id": "w:Robber fly",
+   "name": "Robber fly",
+   "title": "Robber fly",
+   "tier": "rare",
+   "accept": [
+    "robber fly"
+   ]
+  },
+  {
+   "id": "w:Tarantula hawk",
+   "name": "Tarantula hawk",
+   "title": "Tarantula hawk",
+   "tier": "rare",
+   "accept": [
+    "tarantula hawk"
+   ]
+  },
+  {
+   "id": "w:Red admiral",
+   "name": "Red admiral",
+   "title": "Red admiral",
+   "tier": "rare",
+   "accept": [
+    "red admiral"
+   ]
+  },
+  {
+   "id": "w:Swallowtail butterfly",
+   "name": "Swallowtail butterfly",
+   "title": "Swallowtail butterfly",
+   "tier": "rare",
+   "accept": [
+    "swallowtail",
+    "swallowtail butterfly"
+   ]
+  },
+  {
+   "id": "w:German cockroach",
+   "name": "German cockroach",
+   "title": "German cockroach",
+   "tier": "rare",
+   "accept": [
+    "german cockroach"
+   ]
+  },
+  {
+   "id": "w:Mealybug",
+   "name": "Mealybug",
+   "title": "Mealybug",
+   "tier": "rare",
+   "accept": [
+    "mealybug"
+   ]
+  },
+  {
+   "id": "w:Cabbage white",
+   "name": "Cabbage white",
+   "title": "Cabbage white",
+   "tier": "rare",
+   "accept": [
+    "cabbage white"
+   ]
+  },
+  {
+   "id": "w:Longhorn beetle",
+   "name": "Longhorn beetle",
+   "title": "Longhorn beetle",
+   "tier": "rare",
+   "accept": [
+    "longhorn beetle"
+   ]
+  },
+  {
+   "id": "w:Spotted lanternfly",
+   "name": "Spotted lanternfly",
+   "title": "Spotted lanternfly",
+   "tier": "rare",
+   "accept": [
+    "spotted lanternfly"
+   ]
+  },
+  {
+   "id": "w:Clothes moth",
+   "name": "Clothes moth",
+   "title": "Clothes moth",
+   "tier": "rare",
+   "accept": [
+    "clothes moth"
+   ]
+  },
+  {
+   "id": "w:Stonefly",
+   "name": "Stonefly",
+   "title": "Stonefly",
+   "tier": "buried",
+   "accept": [
+    "stonefly"
+   ]
+  },
+  {
+   "id": "w:Caddisfly",
+   "name": "Caddisfly",
+   "title": "Caddisfly",
+   "tier": "buried",
+   "accept": [
+    "caddisfly"
+   ]
+  },
+  {
+   "id": "w:Froghopper",
+   "name": "Froghopper",
+   "title": "Froghopper",
+   "tier": "buried",
+   "accept": [
+    "froghopper"
+   ]
+  },
+  {
+   "id": "w:Antlion",
+   "name": "Antlion",
+   "title": "Antlion",
+   "tier": "buried",
+   "accept": [
+    "antlion"
+   ]
+  },
+  {
+   "id": "w:Scale insect",
+   "name": "Scale insect",
+   "title": "Scale insect",
+   "tier": "buried",
+   "accept": [
+    "scale insect"
+   ]
+  },
+  {
+   "id": "w:Booklice",
+   "name": "Booklice",
+   "title": "Booklice",
+   "tier": "buried",
+   "accept": [
+    "booklice"
+   ]
+  },
+  {
+   "id": "w:Water boatman",
+   "name": "Water boatman",
+   "title": "Water boatman",
+   "tier": "buried",
+   "accept": [
+    "water boatman"
+   ]
+  },
+  {
+   "id": "w:Backswimmer",
+   "name": "Backswimmer",
+   "title": "Backswimmer",
+   "tier": "buried",
+   "accept": [
+    "backswimmer"
+   ]
+  },
+  {
+   "id": "w:Velvet ant",
+   "name": "Velvet ant",
+   "title": "Velvet ant",
+   "tier": "buried",
+   "accept": [
+    "velvet ant"
+   ]
+  },
+  {
+   "id": "w:Jewel beetle",
+   "name": "Jewel beetle",
+   "title": "Jewel beetle",
+   "tier": "buried",
+   "accept": [
+    "jewel beetle"
+   ]
+  },
+  {
+   "id": "w:Click beetle",
+   "name": "Click beetle",
+   "title": "Click beetle",
+   "tier": "buried",
+   "accept": [
+    "click beetle"
+   ]
+  },
+  {
+   "id": "w:Ground beetle",
+   "name": "Ground beetle",
+   "title": "Ground beetle",
+   "tier": "buried",
+   "accept": [
+    "ground beetle"
+   ]
+  },
+  {
+   "id": "w:Rove beetle",
+   "name": "Rove beetle",
+   "title": "Rove beetle",
+   "tier": "buried",
+   "accept": [
+    "rove beetle"
+   ]
+  },
+  {
+   "id": "w:Giant water bug",
+   "name": "Giant water bug",
+   "title": "Giant water bug",
+   "tier": "buried",
+   "accept": [
+    "giant water bug"
+   ]
+  },
+  {
+   "id": "w:Firebrat",
+   "name": "Firebrat",
+   "title": "Firebrat",
+   "tier": "buried",
+   "accept": [
+    "firebrat"
+   ]
+  },
+  {
+   "id": "w:Planthopper",
+   "name": "Planthopper",
+   "title": "Planthopper",
+   "tier": "buried",
+   "accept": [
+    "planthopper"
+   ]
+  },
+  {
+   "id": "w:Treehopper",
+   "name": "Treehopper",
+   "title": "Treehopper",
+   "tier": "buried",
+   "accept": [
+    "treehopper"
+   ]
+  },
+  {
+   "id": "w:Mole cricket",
+   "name": "Mole cricket",
+   "title": "Mole cricket",
+   "tier": "buried",
+   "accept": [
+    "mole cricket"
+   ]
+  },
+  {
+   "id": "w:Scorpionfly",
+   "name": "Scorpionfly",
+   "title": "Scorpionfly",
+   "tier": "buried",
+   "accept": [
+    "scorpionfly"
+   ]
+  },
+  {
+   "id": "w:Wētā",
+   "name": "Wētā",
+   "title": "Wētā",
+   "tier": "buried",
+   "accept": [
+    "weta"
+   ]
+  },
+  {
+   "id": "w:Webspinner",
+   "name": "Webspinner",
+   "title": "Webspinner",
+   "tier": "buried",
+   "accept": [
+    "webspinner"
+   ]
+  },
+  {
+   "id": "w:Dobsonfly",
+   "name": "Dobsonfly",
+   "title": "Dobsonfly",
+   "tier": "buried",
+   "accept": [
+    "dobsonfly"
+   ]
+  },
+  {
+   "id": "w:Alderfly",
+   "name": "Alderfly",
+   "title": "Alderfly",
+   "tier": "buried",
+   "accept": [
+    "alderfly"
+   ]
+  },
+  {
+   "id": "w:Ichneumonidae",
+   "name": "Ichneumonidae",
+   "title": "Ichneumonidae",
+   "tier": "buried",
+   "accept": [
+    "ichneumonidae"
+   ]
+  },
+  {
+   "id": "w:Sawfly",
+   "name": "Sawfly",
+   "title": "Sawfly",
+   "tier": "buried",
+   "accept": [
+    "sawfly"
+   ]
+  },
+  {
+   "id": "w:Horntail",
+   "name": "Horntail",
+   "title": "Horntail",
+   "tier": "buried",
+   "accept": [
+    "horntail"
+   ]
+  },
+  {
+   "id": "w:Blister beetle",
+   "name": "Blister beetle",
+   "title": "Blister beetle",
+   "tier": "buried",
+   "accept": [
+    "blister beetle"
+   ]
+  },
+  {
+   "id": "w:Carpet beetle",
+   "name": "Carpet beetle",
+   "title": "Carpet beetle",
+   "tier": "buried",
+   "accept": [
+    "carpet beetle"
+   ]
+  },
+  {
+   "id": "w:Burying beetle",
+   "name": "Burying beetle",
+   "title": "Burying beetle",
+   "tier": "buried",
+   "accept": [
+    "burying beetle"
+   ]
+  },
+  {
+   "id": "w:Atlas moth",
+   "name": "Atlas moth",
+   "title": "Atlas moth",
+   "tier": "buried",
+   "accept": [
+    "atlas moth"
+   ]
+  },
+  {
+   "id": "w:Painted lady",
+   "name": "Painted lady",
+   "title": "Painted lady",
+   "tier": "buried",
+   "accept": [
+    "painted lady"
+   ]
+  },
+  {
+   "id": "w:Peacock butterfly",
+   "name": "Peacock butterfly",
+   "title": "Peacock butterfly",
+   "tier": "buried",
+   "accept": [
+    "peacock butterfly"
+   ]
+  },
+  {
+   "id": "w:Orchid mantis",
+   "name": "Orchid mantis",
+   "title": "Orchid mantis",
+   "tier": "buried",
+   "accept": [
+    "orchid mantis"
+   ]
+  },
+  {
+   "id": "w:Cinnabar moth",
+   "name": "Cinnabar moth",
+   "title": "Cinnabar moth",
+   "tier": "buried",
+   "accept": [
+    "cinnabar moth"
+   ]
+  },
+  {
+   "id": "w:Ox beetle",
+   "name": "Ox beetle",
+   "title": "Ox beetle",
+   "tier": "buried",
+   "accept": [
+    "ox beetle"
+   ]
+  },
+  {
+   "id": "w:Tiger beetle",
+   "name": "Tiger beetle",
+   "title": "Tiger beetle",
+   "tier": "buried",
+   "accept": [
+    "tiger beetle"
+   ]
+  },
+  {
+   "id": "w:Whirligig beetle",
+   "name": "Whirligig beetle",
+   "title": "Whirligig beetle",
+   "tier": "buried",
+   "accept": [
+    "whirligig beetle"
+   ]
+  },
+  {
+   "id": "w:Dytiscidae",
+   "name": "Dytiscidae",
+   "title": "Dytiscidae",
+   "tier": "buried",
+   "accept": [
+    "dytiscidae"
+   ]
+  },
+  {
+   "id": "w:Blow fly",
+   "name": "Blow fly",
+   "title": "Blow fly",
+   "tier": "buried",
+   "accept": [
+    "blow fly"
+   ]
+  },
+  {
+   "id": "w:Warble fly",
+   "name": "Warble fly",
+   "title": "Warble fly",
+   "tier": "buried",
+   "accept": [
+    "warble fly"
+   ]
+  },
+  {
+   "id": "w:Shield bug",
+   "name": "Shield bug",
+   "title": "Shield bug",
+   "tier": "buried",
+   "accept": [
+    "shield bug"
+   ]
+  },
+  {
+   "id": "w:Cuckoo wasp",
+   "name": "Cuckoo wasp",
+   "title": "Cuckoo wasp",
+   "tier": "buried",
+   "accept": [
+    "cuckoo wasp"
+   ]
+  },
+  {
+   "id": "w:Mason bee",
+   "name": "Mason bee",
+   "title": "Mason bee",
+   "tier": "buried",
+   "accept": [
+    "mason bee"
+   ]
+  },
+  {
+   "id": "w:Gypsy moth",
+   "name": "Gypsy moth",
+   "title": "Gypsy moth",
+   "tier": "buried",
+   "accept": [
+    "gypsy moth"
+   ]
+  },
+  {
+   "id": "w:Emperor moth",
+   "name": "Emperor moth",
+   "title": "Emperor moth",
+   "tier": "buried",
+   "accept": [
+    "emperor moth"
+   ]
+  },
+  {
+   "id": "w:Mealworm",
+   "name": "Mealworm",
+   "title": "Mealworm",
+   "tier": "buried",
+   "accept": [
+    "mealworm"
+   ]
+  },
+  {
+   "id": "w:Cochineal",
+   "name": "Cochineal",
+   "title": "Cochineal",
+   "tier": "buried",
+   "accept": [
+    "cochineal"
+   ]
+  },
+  {
+   "id": "w:Titan beetle",
+   "name": "Titan beetle",
+   "title": "Titan beetle",
+   "tier": "buried",
+   "accept": [
+    "titan beetle"
+   ]
+  },
+  {
+   "id": "w:Psyllidae",
+   "name": "Psyllidae",
+   "title": "Psyllidae",
+   "tier": "buried",
+   "accept": [
+    "psyllidae"
+   ]
+  },
+  {
+   "id": "w:Gall wasp",
+   "name": "Gall wasp",
+   "title": "Gall wasp",
+   "tier": "buried",
+   "accept": [
+    "gall wasp"
+   ]
+  },
+  {
+   "id": "w:Camel cricket",
+   "name": "Camel cricket",
+   "title": "Camel cricket",
+   "tier": "buried",
+   "accept": [
+    "camel cricket"
+   ]
+  },
+  {
+   "id": "w:Bluebottle fly",
+   "name": "Bluebottle fly",
+   "title": "Bluebottle fly",
+   "tier": "buried",
+   "accept": [
+    "bluebottle fly"
+   ]
+  },
+  {
+   "id": "w:Western honey bee",
+   "name": "Western honey bee",
+   "title": "Western honey bee",
+   "tier": "buried",
+   "accept": [
+    "western honey bee"
+   ]
+  },
+  {
+   "id": "w:Lanternfly",
+   "name": "Lanternfly",
+   "title": "Lanternfly",
+   "tier": "buried",
+   "accept": [
+    "lanternfly"
+   ]
+  },
+  {
+   "id": "w:Soldier beetle",
+   "name": "Soldier beetle",
+   "title": "Soldier beetle",
+   "tier": "buried",
+   "accept": [
+    "soldier beetle"
+   ]
+  },
+  {
+   "id": "w:Cactus bug",
+   "name": "Cactus bug",
+   "title": "Cactus bug",
+   "tier": "buried",
+   "accept": [
+    "cactus bug"
+   ]
+  },
+  {
+   "id": "w:Sweat bee",
+   "name": "Sweat bee",
+   "title": "Sweat bee",
+   "tier": "buried",
+   "accept": [
+    "sweat bee"
+   ]
+  },
+  {
+   "id": "w:Peppered moth",
+   "name": "Peppered moth",
+   "title": "Peppered moth",
+   "tier": "buried",
+   "accept": [
+    "peppered moth"
+   ]
+  },
+  {
+   "id": "w:Snakefly",
+   "name": "Snakefly",
+   "title": "Snakefly",
+   "tier": "gem",
+   "accept": [
+    "snakefly"
+   ]
+  },
+  {
+   "id": "w:Zoraptera",
+   "name": "Zoraptera",
+   "title": "Zoraptera",
+   "tier": "gem",
+   "accept": [
+    "zoraptera"
+   ]
+  },
+  {
+   "id": "w:Grylloblattidae",
+   "name": "Grylloblattidae",
+   "title": "Grylloblattidae",
+   "tier": "gem",
+   "accept": [
+    "grylloblattidae",
+    "ice crawler"
+   ]
+  },
+  {
+   "id": "w:Strepsiptera",
+   "name": "Strepsiptera",
+   "title": "Strepsiptera",
+   "tier": "gem",
+   "accept": [
+    "strepsiptera"
+   ]
+  },
+  {
+   "id": "w:Jumping bristletail",
+   "name": "Jumping bristletail",
+   "title": "Jumping bristletail",
+   "tier": "gem",
+   "accept": [
+    "jumping bristletail"
+   ]
+  },
+  {
+   "id": "w:Phylloxera",
+   "name": "Phylloxera",
+   "title": "Phylloxera",
+   "tier": "gem",
+   "accept": [
+    "phylloxera"
+   ]
+  },
+  {
+   "id": "w:Mantidfly",
+   "name": "Mantidfly",
+   "title": "Mantidfly",
+   "tier": "gem",
+   "accept": [
+    "mantidfly"
+   ]
+  },
+  {
+   "id": "w:Owlfly",
+   "name": "Owlfly",
+   "title": "Owlfly",
+   "tier": "gem",
+   "accept": [
+    "owlfly"
+   ]
+  },
+  {
+   "id": "w:Megaloptera",
+   "name": "Megaloptera",
+   "title": "Megaloptera",
+   "tier": "gem",
+   "accept": [
+    "megaloptera"
+   ]
+  },
+  {
+   "id": "w:Mantophasmatidae",
+   "name": "Mantophasmatidae",
+   "title": "Mantophasmatidae",
+   "tier": "gem",
+   "accept": [
+    "mantophasmatidae"
+   ]
+  },
+  {
+   "id": "w:Pygmy mole cricket",
+   "name": "Pygmy mole cricket",
+   "title": "Pygmy mole cricket",
+   "tier": "gem",
+   "accept": [
+    "pygmy mole cricket"
+   ]
+  },
+  {
+   "id": "w:Saucer bug",
+   "name": "Saucer bug",
+   "title": "Saucer bug",
+   "tier": "gem",
+   "accept": [
+    "saucer bug"
+   ]
+  },
+  {
+   "id": "w:Bee fly",
+   "name": "Bee fly",
+   "title": "Bee fly",
+   "tier": "gem",
+   "accept": [
+    "bee fly"
+   ]
+  }
+ ]
+}

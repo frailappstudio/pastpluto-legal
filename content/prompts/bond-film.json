@@ -1,0 +1,249 @@
+{
+ "id": "bond-film",
+ "prompt": "Name a James Bond film",
+ "answers": [
+  {
+   "id": "w:Skyfall",
+   "name": "Skyfall",
+   "title": "Skyfall",
+   "tier": "common",
+   "accept": [
+    "skyfall"
+   ]
+  },
+  {
+   "id": "w:Casino Royale (2006 film)",
+   "name": "Casino Royale",
+   "title": "Casino Royale (2006 film)",
+   "tier": "common",
+   "accept": [
+    "casino royale"
+   ]
+  },
+  {
+   "id": "w:Goldfinger (film)",
+   "name": "Goldfinger",
+   "title": "Goldfinger (film)",
+   "tier": "common",
+   "accept": [
+    "goldfinger"
+   ]
+  },
+  {
+   "id": "w:Dr. No (film)",
+   "name": "Dr. No",
+   "title": "Dr. No (film)",
+   "tier": "common",
+   "accept": [
+    "dr no"
+   ]
+  },
+  {
+   "id": "w:No Time to Die",
+   "name": "No Time to Die",
+   "title": "No Time to Die",
+   "tier": "common",
+   "accept": [
+    "no time to die"
+   ]
+  },
+  {
+   "id": "w:GoldenEye",
+   "name": "GoldenEye",
+   "title": "GoldenEye",
+   "tier": "common",
+   "accept": [
+    "goldeneye"
+   ]
+  },
+  {
+   "id": "w:Spectre (2015 film)",
+   "name": "Spectre",
+   "title": "Spectre (2015 film)",
+   "tier": "known",
+   "accept": [
+    "spectre"
+   ]
+  },
+  {
+   "id": "w:Die Another Day",
+   "name": "Die Another Day",
+   "title": "Die Another Day",
+   "tier": "known",
+   "accept": [
+    "die another day"
+   ]
+  },
+  {
+   "id": "w:Quantum of Solace",
+   "name": "Quantum of Solace",
+   "title": "Quantum of Solace",
+   "tier": "known",
+   "accept": [
+    "quantum of solace"
+   ]
+  },
+  {
+   "id": "w:Live and Let Die (film)",
+   "name": "Live and Let Die",
+   "title": "Live and Let Die (film)",
+   "tier": "known",
+   "accept": [
+    "live and let die"
+   ]
+  },
+  {
+   "id": "w:The Spy Who Loved Me (film)",
+   "name": "The Spy Who Loved Me",
+   "title": "The Spy Who Loved Me (film)",
+   "tier": "known",
+   "accept": [
+    "spy who loved me"
+   ]
+  },
+  {
+   "id": "w:Moonraker (film)",
+   "name": "Moonraker",
+   "title": "Moonraker (film)",
+   "tier": "known",
+   "accept": [
+    "moonraker"
+   ]
+  },
+  {
+   "id": "w:From Russia with Love (film)",
+   "name": "From Russia with Love",
+   "title": "From Russia with Love (film)",
+   "tier": "known",
+   "accept": [
+    "from russia with love"
+   ]
+  },
+  {
+   "id": "w:Octopussy",
+   "name": "Octopussy",
+   "title": "Octopussy",
+   "tier": "uncommon",
+   "accept": [
+    "octopussy"
+   ]
+  },
+  {
+   "id": "w:You Only Live Twice (film)",
+   "name": "You Only Live Twice",
+   "title": "You Only Live Twice (film)",
+   "tier": "uncommon",
+   "accept": [
+    "you only live twice"
+   ]
+  },
+  {
+   "id": "w:Diamonds Are Forever (film)",
+   "name": "Diamonds Are Forever",
+   "title": "Diamonds Are Forever (film)",
+   "tier": "uncommon",
+   "accept": [
+    "diamonds are forever"
+   ]
+  },
+  {
+   "id": "w:Tomorrow Never Dies",
+   "name": "Tomorrow Never Dies",
+   "title": "Tomorrow Never Dies",
+   "tier": "uncommon",
+   "accept": [
+    "tomorrow never dies"
+   ]
+  },
+  {
+   "id": "w:The World Is Not Enough",
+   "name": "The World Is Not Enough",
+   "title": "The World Is Not Enough",
+   "tier": "uncommon",
+   "accept": [
+    "world is not enough"
+   ]
+  },
+  {
+   "id": "w:Thunderball (film)",
+   "name": "Thunderball",
+   "title": "Thunderball (film)",
+   "tier": "uncommon",
+   "accept": [
+    "thunderball"
+   ]
+  },
+  {
+   "id": "w:The Man with the Golden Gun (film)",
+   "name": "The Man with the Golden Gun",
+   "title": "The Man with the Golden Gun (film)",
+   "tier": "uncommon",
+   "accept": [
+    "man with the golden gun"
+   ]
+  },
+  {
+   "id": "w:A View to a Kill",
+   "name": "A View to a Kill",
+   "title": "A View to a Kill",
+   "tier": "rare",
+   "accept": [
+    "a view to a kill"
+   ]
+  },
+  {
+   "id": "w:For Your Eyes Only (film)",
+   "name": "For Your Eyes Only",
+   "title": "For Your Eyes Only (film)",
+   "tier": "rare",
+   "accept": [
+    "for your eyes only"
+   ]
+  },
+  {
+   "id": "w:Licence to Kill",
+   "name": "Licence to Kill",
+   "title": "Licence to Kill",
+   "tier": "rare",
+   "accept": [
+    "licence to kill"
+   ]
+  },
+  {
+   "id": "w:On Her Majesty's Secret Service (film)",
+   "name": "On Her Majesty's Secret Service",
+   "title": "On Her Majesty's Secret Service (film)",
+   "tier": "buried",
+   "accept": [
+    "on her majestys secret service"
+   ]
+  },
+  {
+   "id": "w:The Living Daylights",
+   "name": "The Living Daylights",
+   "title": "The Living Daylights",
+   "tier": "buried",
+   "accept": [
+    "living daylights"
+   ]
+  },
+  {
+   "id": "w:Never Say Never Again",
+   "name": "Never Say Never Again",
+   "title": "Never Say Never Again",
+   "tier": "buried",
+   "accept": [
+    "never say never again"
+   ]
+  },
+  {
+   "id": "w:Casino Royale (1967 film)",
+   "name": "Casino Royale (1967)",
+   "title": "Casino Royale (1967 film)",
+   "tier": "gem",
+   "accept": [
+    "casino royale 1967"
+   ]
+  }
+ ]
+}

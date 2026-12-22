@@ -1,0 +1,1108 @@
+{
+ "id": "shoe",
+ "prompt": "Name a type of shoe or boot",
+ "answers": [
+  {
+   "id": "w:Sneakers",
+   "name": "Sneakers",
+   "title": "Sneakers",
+   "tier": "common",
+   "accept": [
+    "sneaker",
+    "sneakers",
+    "tennis shoes",
+    "trainers"
+   ]
+  },
+  {
+   "id": "w:High-heeled shoe",
+   "name": "High-heeled shoe",
+   "title": "High-heeled shoe",
+   "tier": "common",
+   "accept": [
+    "heels",
+    "high heel",
+    "high heeled shoe",
+    "high heels"
+   ]
+  },
+  {
+   "id": "w:Sandal",
+   "name": "Sandal",
+   "title": "Sandal",
+   "tier": "common",
+   "accept": [
+    "sandal"
+   ]
+  },
+  {
+   "id": "w:Boot",
+   "name": "Boot",
+   "title": "Boot",
+   "tier": "common",
+   "accept": [
+    "boot"
+   ]
+  },
+  {
+   "id": "w:Slipper",
+   "name": "Slipper",
+   "title": "Slipper",
+   "tier": "common",
+   "accept": [
+    "slipper"
+   ]
+  },
+  {
+   "id": "w:Flip-flops",
+   "name": "Flip-flops",
+   "title": "Flip-flops",
+   "tier": "common",
+   "accept": [
+    "flip flop",
+    "flip flops",
+    "thongs"
+   ]
+  },
+  {
+   "id": "w:Crocs",
+   "name": "Crocs",
+   "title": "Crocs",
+   "tier": "known",
+   "accept": [
+    "crocs"
+   ]
+  },
+  {
+   "id": "w:Stiletto heel",
+   "name": "Stiletto heel",
+   "title": "Stiletto heel",
+   "tier": "known",
+   "accept": [
+    "stiletto",
+    "stiletto heel"
+   ]
+  },
+  {
+   "id": "w:Ballet flat",
+   "name": "Ballet flat",
+   "title": "Ballet flat",
+   "tier": "known",
+   "accept": [
+    "ballet flat",
+    "ballet pump",
+    "flats"
+   ]
+  },
+  {
+   "id": "w:Clog",
+   "name": "Clog",
+   "title": "Clog",
+   "tier": "known",
+   "accept": [
+    "clog"
+   ]
+  },
+  {
+   "id": "w:Wellington boot",
+   "name": "Wellington boot",
+   "title": "Wellington boot",
+   "tier": "known",
+   "accept": [
+    "gumboot",
+    "rain boot",
+    "wellies",
+    "wellington boot",
+    "wellingtons",
+    "welly"
+   ]
+  },
+  {
+   "id": "w:Football boot",
+   "name": "Football boot",
+   "title": "Football boot",
+   "tier": "known",
+   "accept": [
+    "football boot",
+    "football boots",
+    "soccer cleats"
+   ]
+  },
+  {
+   "id": "w:Cowboy boot",
+   "name": "Cowboy boot",
+   "title": "Cowboy boot",
+   "tier": "known",
+   "accept": [
+    "cowboy boot",
+    "western boot"
+   ]
+  },
+  {
+   "id": "w:Platform shoe",
+   "name": "Platform shoe",
+   "title": "Platform shoe",
+   "tier": "known",
+   "accept": [
+    "platform shoe",
+    "platforms"
+   ]
+  },
+  {
+   "id": "w:Dr. Martens",
+   "name": "Dr. Martens",
+   "title": "Dr. Martens",
+   "tier": "known",
+   "accept": [
+    "doc martens",
+    "dr martens"
+   ]
+  },
+  {
+   "id": "w:Ballet shoe",
+   "name": "Ballet shoe",
+   "title": "Ballet shoe",
+   "tier": "known",
+   "accept": [
+    "ballet shoe",
+    "ballet slipper"
+   ]
+  },
+  {
+   "id": "w:Brogue shoe",
+   "name": "Brogue shoe",
+   "title": "Brogue shoe",
+   "tier": "known",
+   "accept": [
+    "brogue",
+    "brogue shoe"
+   ]
+  },
+  {
+   "id": "w:Moccasin",
+   "name": "Moccasin",
+   "title": "Moccasin",
+   "tier": "known",
+   "accept": [
+    "moccasin"
+   ]
+  },
+  {
+   "id": "w:Ugg boots",
+   "name": "Ugg boots",
+   "title": "Ugg boots",
+   "tier": "known",
+   "accept": [
+    "ugg",
+    "ugg boots",
+    "uggs"
+   ]
+  },
+  {
+   "id": "w:Wedge (footwear)",
+   "name": "Wedge",
+   "title": "Wedge (footwear)",
+   "tier": "known",
+   "accept": [
+    "wedge"
+   ]
+  },
+  {
+   "id": "w:Snow boot",
+   "name": "Snow boot",
+   "title": "Snow boot",
+   "tier": "known",
+   "accept": [
+    "snow boot"
+   ]
+  },
+  {
+   "id": "w:Slip-on shoe",
+   "name": "Slip-on shoe",
+   "title": "Slip-on shoe",
+   "tier": "known",
+   "accept": [
+    "loafer",
+    "loafers",
+    "penny loafer",
+    "slip on",
+    "slip on shoe"
+   ]
+  },
+  {
+   "id": "w:Oxford shoe",
+   "name": "Oxford shoe",
+   "title": "Oxford shoe",
+   "tier": "uncommon",
+   "accept": [
+    "oxford",
+    "oxford shoe"
+   ]
+  },
+  {
+   "id": "w:Espadrille",
+   "name": "Espadrille",
+   "title": "Espadrille",
+   "tier": "uncommon",
+   "accept": [
+    "espadrille"
+   ]
+  },
+  {
+   "id": "w:Derby shoe",
+   "name": "Derby shoe",
+   "title": "Derby shoe",
+   "tier": "uncommon",
+   "accept": [
+    "derby",
+    "derby shoe"
+   ]
+  },
+  {
+   "id": "w:Chelsea boot",
+   "name": "Chelsea boot",
+   "title": "Chelsea boot",
+   "tier": "uncommon",
+   "accept": [
+    "chelsea boot"
+   ]
+  },
+  {
+   "id": "w:Pointe shoe",
+   "name": "Pointe shoe",
+   "title": "Pointe shoe",
+   "tier": "uncommon",
+   "accept": [
+    "pointe shoe"
+   ]
+  },
+  {
+   "id": "w:Court shoe",
+   "name": "Court shoe",
+   "title": "Court shoe",
+   "tier": "uncommon",
+   "accept": [
+    "court shoe",
+    "pump",
+    "pumps"
+   ]
+  },
+  {
+   "id": "w:Mary Jane (shoe)",
+   "name": "Mary Jane",
+   "title": "Mary Jane (shoe)",
+   "tier": "uncommon",
+   "accept": [
+    "mary jane",
+    "mary janes"
+   ]
+  },
+  {
+   "id": "w:Boat shoe",
+   "name": "Boat shoe",
+   "title": "Boat shoe",
+   "tier": "uncommon",
+   "accept": [
+    "boat shoe",
+    "deck shoe"
+   ]
+  },
+  {
+   "id": "w:Hiking boot",
+   "name": "Hiking boot",
+   "title": "Hiking boot",
+   "tier": "uncommon",
+   "accept": [
+    "hiking boot"
+   ]
+  },
+  {
+   "id": "w:Knee-high boot",
+   "name": "Knee-high boot",
+   "title": "Knee-high boot",
+   "tier": "uncommon",
+   "accept": [
+    "knee high boot"
+   ]
+  },
+  {
+   "id": "w:Ice skate",
+   "name": "Ice skate",
+   "title": "Ice skate",
+   "tier": "uncommon",
+   "accept": [
+    "ice skate"
+   ]
+  },
+  {
+   "id": "w:Cleat (shoe)",
+   "name": "Cleat",
+   "title": "Cleat (shoe)",
+   "tier": "uncommon",
+   "accept": [
+    "cleat",
+    "cleats"
+   ]
+  },
+  {
+   "id": "w:Plimsoll shoe",
+   "name": "Plimsoll shoe",
+   "title": "Plimsoll shoe",
+   "tier": "uncommon",
+   "accept": [
+    "plimsoll",
+    "plimsoll shoe"
+   ]
+  },
+  {
+   "id": "w:Roller skates",
+   "name": "Roller skates",
+   "title": "Roller skates",
+   "tier": "uncommon",
+   "accept": [
+    "roller skates"
+   ]
+  },
+  {
+   "id": "w:Thigh-high boots",
+   "name": "Thigh-high boots",
+   "title": "Thigh-high boots",
+   "tier": "uncommon",
+   "accept": [
+    "thigh high boots"
+   ]
+  },
+  {
+   "id": "w:Tap shoe",
+   "name": "Tap shoe",
+   "title": "Tap shoe",
+   "tier": "uncommon",
+   "accept": [
+    "tap shoe"
+   ]
+  },
+  {
+   "id": "w:Chuck Taylor All-Stars",
+   "name": "Chuck Taylor All-Stars",
+   "title": "Chuck Taylor All-Stars",
+   "tier": "uncommon",
+   "accept": [
+    "chuck taylor all stars",
+    "converse"
+   ]
+  },
+  {
+   "id": "w:Mule (shoe)",
+   "name": "Mule",
+   "title": "Mule (shoe)",
+   "tier": "uncommon",
+   "accept": [
+    "mule"
+   ]
+  },
+  {
+   "id": "w:Steel-toe boot",
+   "name": "Steel-toe boot",
+   "title": "Steel-toe boot",
+   "tier": "uncommon",
+   "accept": [
+    "steel toe boot"
+   ]
+  },
+  {
+   "id": "w:Kitten heel",
+   "name": "Kitten heel",
+   "title": "Kitten heel",
+   "tier": "uncommon",
+   "accept": [
+    "kitten heel"
+   ]
+  },
+  {
+   "id": "w:Desert boot",
+   "name": "Desert boot",
+   "title": "Desert boot",
+   "tier": "rare",
+   "accept": [
+    "desert boot"
+   ]
+  },
+  {
+   "id": "w:Combat boot",
+   "name": "Combat boot",
+   "title": "Combat boot",
+   "tier": "rare",
+   "accept": [
+    "combat boot"
+   ]
+  },
+  {
+   "id": "w:Slingback",
+   "name": "Slingback",
+   "title": "Slingback",
+   "tier": "rare",
+   "accept": [
+    "slingback"
+   ]
+  },
+  {
+   "id": "w:Monk shoe",
+   "name": "Monk shoe",
+   "title": "Monk shoe",
+   "tier": "rare",
+   "accept": [
+    "monk shoe"
+   ]
+  },
+  {
+   "id": "w:Brothel creeper",
+   "name": "Brothel creeper",
+   "title": "Brothel creeper",
+   "tier": "rare",
+   "accept": [
+    "brothel creeper",
+    "creepers"
+   ]
+  },
+  {
+   "id": "w:Ski boot",
+   "name": "Ski boot",
+   "title": "Ski boot",
+   "tier": "rare",
+   "accept": [
+    "ski boot"
+   ]
+  },
+  {
+   "id": "w:Riding boot",
+   "name": "Riding boot",
+   "title": "Riding boot",
+   "tier": "rare",
+   "accept": [
+    "riding boot"
+   ]
+  },
+  {
+   "id": "w:Jelly shoes",
+   "name": "Jelly shoes",
+   "title": "Jelly shoes",
+   "tier": "rare",
+   "accept": [
+    "jelly shoes"
+   ]
+  },
+  {
+   "id": "w:Winklepicker",
+   "name": "Winklepicker",
+   "title": "Winklepicker",
+   "tier": "rare",
+   "accept": [
+    "winklepicker"
+   ]
+  },
+  {
+   "id": "w:Motorcycle boot",
+   "name": "Motorcycle boot",
+   "title": "Motorcycle boot",
+   "tier": "rare",
+   "accept": [
+    "motorcycle boot"
+   ]
+  },
+  {
+   "id": "w:Peep-toe shoe",
+   "name": "Peep-toe shoe",
+   "title": "Peep-toe shoe",
+   "tier": "rare",
+   "accept": [
+    "peep toe shoe"
+   ]
+  },
+  {
+   "id": "w:Wingtip",
+   "name": "Wingtip",
+   "title": "Wingtip",
+   "tier": "rare",
+   "accept": [
+    "wingtip"
+   ]
+  },
+  {
+   "id": "w:Cross-training shoe",
+   "name": "Cross-training shoe",
+   "title": "Cross-training shoe",
+   "tier": "rare",
+   "accept": [
+    "cross training shoe"
+   ]
+  },
+  {
+   "id": "w:Climbing shoe",
+   "name": "Climbing shoe",
+   "title": "Climbing shoe",
+   "tier": "rare",
+   "accept": [
+    "climbing shoe"
+   ]
+  },
+  {
+   "id": "w:Huarache (shoe)",
+   "name": "Huarache",
+   "title": "Huarache (shoe)",
+   "tier": "rare",
+   "accept": [
+    "huarache"
+   ]
+  },
+  {
+   "id": "w:Geta (footwear)",
+   "name": "Geta",
+   "title": "Geta (footwear)",
+   "tier": "rare",
+   "accept": [
+    "geta"
+   ]
+  },
+  {
+   "id": "w:Go-go boot",
+   "name": "Go-go boot",
+   "title": "Go-go boot",
+   "tier": "rare",
+   "accept": [
+    "go go boot"
+   ]
+  },
+  {
+   "id": "w:Spats (footwear)",
+   "name": "Spats",
+   "title": "Spats (footwear)",
+   "tier": "rare",
+   "accept": [
+    "spats"
+   ]
+  },
+  {
+   "id": "w:Blucher shoe",
+   "name": "Blucher shoe",
+   "title": "Blucher shoe",
+   "tier": "rare",
+   "accept": [
+    "blucher shoe"
+   ]
+  },
+  {
+   "id": "w:Dress shoe",
+   "name": "Dress shoe",
+   "title": "Dress shoe",
+   "tier": "rare",
+   "accept": [
+    "dress shoe"
+   ]
+  },
+  {
+   "id": "w:Saddle shoe",
+   "name": "Saddle shoe",
+   "title": "Saddle shoe",
+   "tier": "rare",
+   "accept": [
+    "saddle shoe"
+   ]
+  },
+  {
+   "id": "w:Wrestling shoe",
+   "name": "Wrestling shoe",
+   "title": "Wrestling shoe",
+   "tier": "rare",
+   "accept": [
+    "wrestling shoe"
+   ]
+  },
+  {
+   "id": "w:Minimalist shoe",
+   "name": "Minimalist shoe",
+   "title": "Minimalist shoe",
+   "tier": "rare",
+   "accept": [
+    "minimalist shoe"
+   ]
+  },
+  {
+   "id": "w:Basketball shoe",
+   "name": "Basketball shoe",
+   "title": "Basketball shoe",
+   "tier": "rare",
+   "accept": [
+    "basketball shoe"
+   ]
+  },
+  {
+   "id": "w:Galoshes",
+   "name": "Galoshes",
+   "title": "Galoshes",
+   "tier": "rare",
+   "accept": [
+    "galoshes"
+   ]
+  },
+  {
+   "id": "w:Cycling shoe",
+   "name": "Cycling shoe",
+   "title": "Cycling shoe",
+   "tier": "rare",
+   "accept": [
+    "cycling shoe"
+   ]
+  },
+  {
+   "id": "w:Skate shoe",
+   "name": "Skate shoe",
+   "title": "Skate shoe",
+   "tier": "rare",
+   "accept": [
+    "skate shoe"
+   ]
+  },
+  {
+   "id": "w:Bowling shoes",
+   "name": "Bowling shoes",
+   "title": "Bowling shoes",
+   "tier": "rare",
+   "accept": [
+    "bowling shoes"
+   ]
+  },
+  {
+   "id": "w:Water shoe",
+   "name": "Water shoe",
+   "title": "Water shoe",
+   "tier": "rare",
+   "accept": [
+    "water shoe"
+   ]
+  },
+  {
+   "id": "w:D'Orsay (shoe)",
+   "name": "D'Orsay",
+   "title": "D'Orsay (shoe)",
+   "tier": "rare",
+   "accept": [
+    "dorsay"
+   ]
+  },
+  {
+   "id": "w:Mukluk",
+   "name": "Mukluk",
+   "title": "Mukluk",
+   "tier": "rare",
+   "accept": [
+    "mukluk"
+   ]
+  },
+  {
+   "id": "w:Diabetic shoe",
+   "name": "Diabetic shoe",
+   "title": "Diabetic shoe",
+   "tier": "rare",
+   "accept": [
+    "diabetic shoe"
+   ]
+  },
+  {
+   "id": "w:Snowshoe",
+   "name": "Snowshoe",
+   "title": "Snowshoe",
+   "tier": "rare",
+   "accept": [
+    "snowshoe"
+   ]
+  },
+  {
+   "id": "w:Orthopaedic footwear",
+   "name": "Orthopaedic footwear",
+   "title": "Orthopaedic footwear",
+   "tier": "rare",
+   "accept": [
+    "orthopaedic footwear"
+   ]
+  },
+  {
+   "id": "w:Chopine",
+   "name": "Chopine",
+   "title": "Chopine",
+   "tier": "rare",
+   "accept": [
+    "chopine"
+   ]
+  },
+  {
+   "id": "w:Mojari",
+   "name": "Mojari",
+   "title": "Mojari",
+   "tier": "buried",
+   "accept": [
+    "mojari"
+   ]
+  },
+  {
+   "id": "w:Chukka boot",
+   "name": "Chukka boot",
+   "title": "Chukka boot",
+   "tier": "buried",
+   "accept": [
+    "chukka boot"
+   ]
+  },
+  {
+   "id": "w:Jackboot",
+   "name": "Jackboot",
+   "title": "Jackboot",
+   "tier": "buried",
+   "accept": [
+    "jackboot"
+   ]
+  },
+  {
+   "id": "w:Jika-tabi",
+   "name": "Jika-tabi",
+   "title": "Jika-tabi",
+   "tier": "buried",
+   "accept": [
+    "jika tabi"
+   ]
+  },
+  {
+   "id": "w:Zōri",
+   "name": "Zōri",
+   "title": "Zōri",
+   "tier": "buried",
+   "accept": [
+    "zori"
+   ]
+  },
+  {
+   "id": "w:Hessian (boot)",
+   "name": "Hessian",
+   "title": "Hessian (boot)",
+   "tier": "buried",
+   "accept": [
+    "hessian"
+   ]
+  },
+  {
+   "id": "w:Valenki",
+   "name": "Valenki",
+   "title": "Valenki",
+   "tier": "buried",
+   "accept": [
+    "valenki"
+   ]
+  },
+  {
+   "id": "w:Poulaine",
+   "name": "Poulaine",
+   "title": "Poulaine",
+   "tier": "buried",
+   "accept": [
+    "crakow",
+    "poulaine"
+   ]
+  },
+  {
+   "id": "w:Pampootie",
+   "name": "Pampootie",
+   "title": "Pampootie",
+   "tier": "buried",
+   "accept": [
+    "pampootie"
+   ]
+  },
+  {
+   "id": "w:Caligae",
+   "name": "Caligae",
+   "title": "Caligae",
+   "tier": "buried",
+   "accept": [
+    "caligae"
+   ]
+  },
+  {
+   "id": "w:Sabot (shoe)",
+   "name": "Sabot",
+   "title": "Sabot (shoe)",
+   "tier": "buried",
+   "accept": [
+    "sabot"
+   ]
+  },
+  {
+   "id": "w:Kolhapuri chappal",
+   "name": "Kolhapuri chappal",
+   "title": "Kolhapuri chappal",
+   "tier": "buried",
+   "accept": [
+    "kolhapuri chappal"
+   ]
+  },
+  {
+   "id": "w:Opanak",
+   "name": "Opanak",
+   "title": "Opanak",
+   "tier": "buried",
+   "accept": [
+    "opanak"
+   ]
+  },
+  {
+   "id": "w:Waraji",
+   "name": "Waraji",
+   "title": "Waraji",
+   "tier": "buried",
+   "accept": [
+    "waraji"
+   ]
+  },
+  {
+   "id": "w:Babouche",
+   "name": "Babouche",
+   "title": "Babouche",
+   "tier": "buried",
+   "accept": [
+    "babouche"
+   ]
+  },
+  {
+   "id": "w:Turnshoe",
+   "name": "Turnshoe",
+   "title": "Turnshoe",
+   "tier": "buried",
+   "accept": [
+    "turnshoe"
+   ]
+  },
+  {
+   "id": "w:Abarka",
+   "name": "Abarka",
+   "title": "Abarka",
+   "tier": "buried",
+   "accept": [
+    "abarka"
+   ]
+  },
+  {
+   "id": "w:Veldskoen",
+   "name": "Veldskoen",
+   "title": "Veldskoen",
+   "tier": "buried",
+   "accept": [
+    "veldskoen"
+   ]
+  },
+  {
+   "id": "w:Peshawari chappal",
+   "name": "Peshawari chappal",
+   "title": "Peshawari chappal",
+   "tier": "buried",
+   "accept": [
+    "peshawari chappal"
+   ]
+  },
+  {
+   "id": "w:Buskin",
+   "name": "Buskin",
+   "title": "Buskin",
+   "tier": "buried",
+   "accept": [
+    "buskin"
+   ]
+  },
+  {
+   "id": "w:Bast shoe",
+   "name": "Bast shoe",
+   "title": "Bast shoe",
+   "tier": "buried",
+   "accept": [
+    "bast shoe"
+   ]
+  },
+  {
+   "id": "w:Ghillies (dance)",
+   "name": "Ghillies",
+   "title": "Ghillies (dance)",
+   "tier": "buried",
+   "accept": [
+    "ghillies"
+   ]
+  },
+  {
+   "id": "w:Driving moccasins",
+   "name": "Driving moccasins",
+   "title": "Driving moccasins",
+   "tier": "buried",
+   "accept": [
+    "driving moccasins"
+   ]
+  },
+  {
+   "id": "w:Duck boots",
+   "name": "Duck boots",
+   "title": "Duck boots",
+   "tier": "buried",
+   "accept": [
+    "duck boots"
+   ]
+  },
+  {
+   "id": "w:Lotus shoes",
+   "name": "Lotus shoes",
+   "title": "Lotus shoes",
+   "tier": "buried",
+   "accept": [
+    "lotus shoes"
+   ]
+  },
+  {
+   "id": "w:Rocker bottom shoe",
+   "name": "Rocker bottom shoe",
+   "title": "Rocker bottom shoe",
+   "tier": "buried",
+   "accept": [
+    "rocker bottom shoe"
+   ]
+  },
+  {
+   "id": "w:Earth shoe",
+   "name": "Earth shoe",
+   "title": "Earth shoe",
+   "tier": "buried",
+   "accept": [
+    "earth shoe"
+   ]
+  },
+  {
+   "id": "w:Jutti",
+   "name": "Jutti",
+   "title": "Jutti",
+   "tier": "buried",
+   "accept": [
+    "jutti"
+   ]
+  },
+  {
+   "id": "w:Bakya",
+   "name": "Bakya",
+   "title": "Bakya",
+   "tier": "buried",
+   "accept": [
+    "bakya"
+   ]
+  },
+  {
+   "id": "w:Wader (footwear)",
+   "name": "Wader",
+   "title": "Wader (footwear)",
+   "tier": "buried",
+   "accept": [
+    "wader"
+   ]
+  },
+  {
+   "id": "w:Calceus",
+   "name": "Calceus",
+   "title": "Calceus",
+   "tier": "buried",
+   "accept": [
+    "calceus"
+   ]
+  },
+  {
+   "id": "w:Pigache",
+   "name": "Pigache",
+   "title": "Pigache",
+   "tier": "buried",
+   "accept": [
+    "pigache"
+   ]
+  },
+  {
+   "id": "w:Pattens",
+   "name": "Pattens",
+   "title": "Pattens",
+   "tier": "gem",
+   "accept": [
+    "pattens"
+   ]
+  },
+  {
+   "id": "w:Duckbill shoe",
+   "name": "Duckbill shoe",
+   "title": "Duckbill shoe",
+   "tier": "gem",
+   "accept": [
+    "duckbill shoe"
+   ]
+  },
+  {
+   "id": "w:Cantabrian albarcas",
+   "name": "Cantabrian albarcas",
+   "title": "Cantabrian albarcas",
+   "tier": "gem",
+   "accept": [
+    "cantabrian albarcas"
+   ]
+  },
+  {
+   "id": "w:Tsarouchi",
+   "name": "Tsarouchi",
+   "title": "Tsarouchi",
+   "tier": "gem",
+   "accept": [
+    "tsarouchi"
+   ]
+  },
+  {
+   "id": "w:Okobo",
+   "name": "Okobo",
+   "title": "Okobo",
+   "tier": "gem",
+   "accept": [
+    "okobo"
+   ]
+  },
+  {
+   "id": "w:Episcopal sandals",
+   "name": "Episcopal sandals",
+   "title": "Episcopal sandals",
+   "tier": "gem",
+   "accept": [
+    "episcopal sandals"
+   ]
+  },
+  {
+   "id": "w:Carbatina",
+   "name": "Carbatina",
+   "title": "Carbatina",
+   "tier": "gem",
+   "accept": [
+    "carbatina"
+   ]
+  },
+  {
+   "id": "w:Areni-1 shoe",
+   "name": "Areni-1 shoe",
+   "title": "Areni-1 shoe",
+   "tier": "gem",
+   "accept": [
+    "areni 1 shoe"
+   ]
+  },
+  {
+   "id": "w:Tzangion",
+   "name": "Tzangion",
+   "title": "Tzangion",
+   "tier": "gem",
+   "accept": [
+    "tzangion"
+   ]
+  }
+ ]
+}

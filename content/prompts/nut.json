@@ -1,0 +1,442 @@
+{
+ "id": "nut",
+ "prompt": "Name a nut",
+ "answers": [
+  {
+   "id": "w:Peanut",
+   "name": "Peanut",
+   "title": "Peanut",
+   "tier": "common",
+   "accept": [
+    "groundnut",
+    "groundnuts",
+    "monkey nut",
+    "peanut",
+    "peanuts"
+   ]
+  },
+  {
+   "id": "w:Almond",
+   "name": "Almond",
+   "title": "Almond",
+   "tier": "common",
+   "accept": [
+    "almond",
+    "almonds"
+   ]
+  },
+  {
+   "id": "w:Walnut",
+   "name": "Walnut",
+   "title": "Walnut",
+   "tier": "common",
+   "accept": [
+    "walnut",
+    "walnuts"
+   ]
+  },
+  {
+   "id": "w:Cashew",
+   "name": "Cashew",
+   "title": "Cashew",
+   "tier": "common",
+   "accept": [
+    "cashew",
+    "cashew nut",
+    "cashews"
+   ]
+  },
+  {
+   "id": "w:Pistachio",
+   "name": "Pistachio",
+   "title": "Pistachio",
+   "tier": "common",
+   "accept": [
+    "pistachio",
+    "pistachios"
+   ]
+  },
+  {
+   "id": "w:Hazelnut",
+   "name": "Hazelnut",
+   "title": "Hazelnut",
+   "tier": "common",
+   "accept": [
+    "hazel nut",
+    "hazelnut",
+    "hazelnuts"
+   ]
+  },
+  {
+   "id": "w:Pecan",
+   "name": "Pecan",
+   "title": "Pecan",
+   "tier": "common",
+   "accept": [
+    "pecan",
+    "pecans"
+   ]
+  },
+  {
+   "id": "w:Coconut",
+   "name": "Coconut",
+   "title": "Coconut",
+   "tier": "common",
+   "accept": [
+    "coconut",
+    "coconuts"
+   ]
+  },
+  {
+   "id": "w:Chestnut",
+   "name": "Chestnut",
+   "title": "Chestnut",
+   "tier": "common",
+   "accept": [
+    "chestnut",
+    "chestnuts"
+   ]
+  },
+  {
+   "id": "w:Macadamia",
+   "name": "Macadamia",
+   "title": "Macadamia",
+   "tier": "common",
+   "accept": [
+    "macadamia",
+    "macadamia nut",
+    "macadamias"
+   ]
+  },
+  {
+   "id": "w:Brazil nut",
+   "name": "Brazil nut",
+   "title": "Brazil nut",
+   "tier": "common",
+   "accept": [
+    "brazil",
+    "brazil nut",
+    "brazil nuts"
+   ]
+  },
+  {
+   "id": "w:Pine nut",
+   "name": "Pine nut",
+   "title": "Pine nut",
+   "tier": "known",
+   "accept": [
+    "pine nut",
+    "pine nuts"
+   ]
+  },
+  {
+   "id": "w:Acorn",
+   "name": "Acorn",
+   "title": "Acorn",
+   "tier": "known",
+   "accept": [
+    "acorn",
+    "acorns"
+   ]
+  },
+  {
+   "id": "w:Betel nut",
+   "name": "Betel nut",
+   "title": "Betel nut",
+   "tier": "known",
+   "accept": [
+    "areca",
+    "betel",
+    "betel nut"
+   ]
+  },
+  {
+   "id": "w:Kola nut",
+   "name": "Kola nut",
+   "title": "Kola nut",
+   "tier": "known",
+   "accept": [
+    "kola",
+    "kola nut"
+   ]
+  },
+  {
+   "id": "w:Hickory nut",
+   "name": "Hickory nut",
+   "title": "Hickory nut",
+   "tier": "known",
+   "accept": [
+    "hickory",
+    "hickory nut"
+   ]
+  },
+  {
+   "id": "w:Tiger nut",
+   "name": "Tiger nut",
+   "title": "Tiger nut",
+   "tier": "known",
+   "accept": [
+    "tiger nut"
+   ]
+  },
+  {
+   "id": "w:Candlenut",
+   "name": "Candlenut",
+   "title": "Candlenut",
+   "tier": "known",
+   "accept": [
+    "candle nut",
+    "candlenut"
+   ]
+  },
+  {
+   "id": "w:Butternut",
+   "name": "Butternut",
+   "title": "Butternut",
+   "tier": "known",
+   "accept": [
+    "butternut"
+   ]
+  },
+  {
+   "id": "w:Beechnut",
+   "name": "Beechnut",
+   "title": "Beechnut",
+   "tier": "known",
+   "accept": [
+    "beechnut"
+   ]
+  },
+  {
+   "id": "w:Horse chestnut",
+   "name": "Horse chestnut",
+   "title": "Horse chestnut",
+   "tier": "known",
+   "accept": [
+    "conker",
+    "conkers",
+    "horse chestnut"
+   ]
+  },
+  {
+   "id": "w:Water chestnut",
+   "name": "Water chestnut",
+   "title": "Water chestnut",
+   "tier": "known",
+   "accept": [
+    "water chestnut",
+    "water chestnuts"
+   ]
+  },
+  {
+   "id": "w:Filbert",
+   "name": "Filbert",
+   "title": "Filbert",
+   "tier": "known",
+   "accept": [
+    "filbert",
+    "filberts"
+   ]
+  },
+  {
+   "id": "w:Cobnut",
+   "name": "Cobnut",
+   "title": "Cobnut",
+   "tier": "known",
+   "accept": [
+    "cob nut",
+    "cobnut"
+   ]
+  },
+  {
+   "id": "w:Black walnut",
+   "name": "Black walnut",
+   "title": "Black walnut",
+   "tier": "known",
+   "accept": [
+    "black walnut",
+    "black walnuts"
+   ]
+  },
+  {
+   "id": "w:Pili nut",
+   "name": "Pili nut",
+   "title": "Pili nut",
+   "tier": "uncommon",
+   "accept": [
+    "pili nut"
+   ]
+  },
+  {
+   "id": "w:Ginkgo nut",
+   "name": "Ginkgo nut",
+   "title": "Ginkgo nut",
+   "tier": "uncommon",
+   "accept": [
+    "ginkgo nut"
+   ]
+  },
+  {
+   "id": "w:Areca nut",
+   "name": "Areca nut",
+   "title": "Areca nut",
+   "tier": "uncommon",
+   "accept": [
+    "areca nut"
+   ]
+  },
+  {
+   "id": "w:Palm nut",
+   "name": "Palm nut",
+   "title": "Palm nut",
+   "tier": "uncommon",
+   "accept": [
+    "palm nut"
+   ]
+  },
+  {
+   "id": "w:Shea nut",
+   "name": "Shea nut",
+   "title": "Shea nut",
+   "tier": "uncommon",
+   "accept": [
+    "shea nut"
+   ]
+  },
+  {
+   "id": "w:Kukui nut",
+   "name": "Kukui nut",
+   "title": "Kukui nut",
+   "tier": "uncommon",
+   "accept": [
+    "kukui nut"
+   ]
+  },
+  {
+   "id": "w:Marcona almond",
+   "name": "Marcona almond",
+   "title": "Marcona almond",
+   "tier": "uncommon",
+   "accept": [
+    "marcona almond"
+   ]
+  },
+  {
+   "id": "w:Bunya nut",
+   "name": "Bunya nut",
+   "title": "Bunya nut",
+   "tier": "uncommon",
+   "accept": [
+    "bunya nut"
+   ]
+  },
+  {
+   "id": "w:Mongongo nut",
+   "name": "Mongongo nut",
+   "title": "Mongongo nut",
+   "tier": "rare",
+   "accept": [
+    "mongongo nut"
+   ]
+  },
+  {
+   "id": "w:Marula nut",
+   "name": "Marula nut",
+   "title": "Marula nut",
+   "tier": "rare",
+   "accept": [
+    "marula nut"
+   ]
+  },
+  {
+   "id": "w:Baru nut",
+   "name": "Baru nut",
+   "title": "Baru nut",
+   "tier": "rare",
+   "accept": [
+    "baru nut"
+   ]
+  },
+  {
+   "id": "w:Paradise nut",
+   "name": "Paradise nut",
+   "title": "Paradise nut",
+   "tier": "rare",
+   "accept": [
+    "paradise nut"
+   ]
+  },
+  {
+   "id": "w:Sapucaia nut",
+   "name": "Sapucaia nut",
+   "title": "Sapucaia nut",
+   "tier": "rare",
+   "accept": [
+    "sapucaia nut"
+   ]
+  },
+  {
+   "id": "w:Breadnut",
+   "name": "Breadnut",
+   "title": "Breadnut",
+   "tier": "rare",
+   "accept": [
+    "breadnut"
+   ]
+  },
+  {
+   "id": "w:Kenari nut",
+   "name": "Kenari nut",
+   "title": "Kenari nut",
+   "tier": "rare",
+   "accept": [
+    "kenari nut"
+   ]
+  },
+  {
+   "id": "w:Ngali nut",
+   "name": "Ngali nut",
+   "title": "Ngali nut",
+   "tier": "buried",
+   "accept": [
+    "ngali nut"
+   ]
+  },
+  {
+   "id": "w:Karuka",
+   "name": "Karuka",
+   "title": "Karuka",
+   "tier": "buried",
+   "accept": [
+    "karuka"
+   ]
+  },
+  {
+   "id": "w:Monkey puzzle nut",
+   "name": "Monkey puzzle nut",
+   "title": "Monkey puzzle nut",
+   "tier": "buried",
+   "accept": [
+    "monkey puzzle nut"
+   ]
+  },
+  {
+   "id": "w:Jack nut",
+   "name": "Jack nut",
+   "title": "Jack nut",
+   "tier": "gem",
+   "accept": [
+    "jack nut"
+   ]
+  },
+  {
+   "id": "w:Pequi nut",
+   "name": "Pequi nut",
+   "title": "Pequi nut",
+   "tier": "gem",
+   "accept": [
+    "pequi nut"
+   ]
+  }
+ ]
+}

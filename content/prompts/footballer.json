@@ -1,0 +1,1488 @@
+{
+ "id": "footballer",
+ "prompt": "Name a footballer (soccer player)",
+ "answers": [
+  {
+   "id": "w:Lionel Messi",
+   "name": "Lionel Messi",
+   "title": "Lionel Messi",
+   "tier": "common",
+   "accept": [
+    "leo messi",
+    "lionel messi",
+    "messi"
+   ]
+  },
+  {
+   "id": "w:Cristiano Ronaldo",
+   "name": "Cristiano Ronaldo",
+   "title": "Cristiano Ronaldo",
+   "tier": "common",
+   "accept": [
+    "cr7",
+    "cristiano ronaldo",
+    "ronaldo"
+   ]
+  },
+  {
+   "id": "w:Neymar",
+   "name": "Neymar",
+   "title": "Neymar",
+   "tier": "common",
+   "accept": [
+    "neymar",
+    "neymar jr",
+    "neymar junior"
+   ]
+  },
+  {
+   "id": "w:Kylian Mbappé",
+   "name": "Kylian Mbappé",
+   "title": "Kylian Mbappé",
+   "tier": "common",
+   "accept": [
+    "kylian mbappe",
+    "mbappe"
+   ]
+  },
+  {
+   "id": "w:Pelé",
+   "name": "Pelé",
+   "title": "Pelé",
+   "tier": "common",
+   "accept": [
+    "pele"
+   ]
+  },
+  {
+   "id": "w:Diego Maradona",
+   "name": "Diego Maradona",
+   "title": "Diego Maradona",
+   "tier": "common",
+   "accept": [
+    "diego maradona",
+    "maradona"
+   ]
+  },
+  {
+   "id": "w:David Beckham",
+   "name": "David Beckham",
+   "title": "David Beckham",
+   "tier": "common",
+   "accept": [
+    "beckham",
+    "david beckham"
+   ]
+  },
+  {
+   "id": "w:Zlatan Ibrahimović",
+   "name": "Zlatan Ibrahimović",
+   "title": "Zlatan Ibrahimović",
+   "tier": "common",
+   "accept": [
+    "ibrahimovic",
+    "zlatan",
+    "zlatan ibrahimovic"
+   ]
+  },
+  {
+   "id": "w:Mohamed Salah",
+   "name": "Mohamed Salah",
+   "title": "Mohamed Salah",
+   "tier": "common",
+   "accept": [
+    "mo salah",
+    "mohamed salah",
+    "salah"
+   ]
+  },
+  {
+   "id": "w:Erling Haaland",
+   "name": "Erling Haaland",
+   "title": "Erling Haaland",
+   "tier": "common",
+   "accept": [
+    "erling haaland",
+    "haaland"
+   ]
+  },
+  {
+   "id": "w:Wayne Rooney",
+   "name": "Wayne Rooney",
+   "title": "Wayne Rooney",
+   "tier": "known",
+   "accept": [
+    "rooney",
+    "wayne rooney"
+   ]
+  },
+  {
+   "id": "w:Harry Kane",
+   "name": "Harry Kane",
+   "title": "Harry Kane",
+   "tier": "known",
+   "accept": [
+    "harry kane",
+    "kane"
+   ]
+  },
+  {
+   "id": "w:Kevin De Bruyne",
+   "name": "Kevin De Bruyne",
+   "title": "Kevin De Bruyne",
+   "tier": "known",
+   "accept": [
+    "de bruyne",
+    "debruyne",
+    "kdb",
+    "kevin de bruyne"
+   ]
+  },
+  {
+   "id": "w:Luka Modrić",
+   "name": "Luka Modrić",
+   "title": "Luka Modrić",
+   "tier": "known",
+   "accept": [
+    "luka modric",
+    "modric"
+   ]
+  },
+  {
+   "id": "w:Zinedine Zidane",
+   "name": "Zinedine Zidane",
+   "title": "Zinedine Zidane",
+   "tier": "known",
+   "accept": [
+    "zidane",
+    "zinedine zidane"
+   ]
+  },
+  {
+   "id": "w:Ronaldinho",
+   "name": "Ronaldinho",
+   "title": "Ronaldinho",
+   "tier": "known",
+   "accept": [
+    "ronaldinho",
+    "ronaldinho gaucho"
+   ]
+  },
+  {
+   "id": "w:Thierry Henry",
+   "name": "Thierry Henry",
+   "title": "Thierry Henry",
+   "tier": "known",
+   "accept": [
+    "henry",
+    "thierry henry"
+   ]
+  },
+  {
+   "id": "w:Ronaldo Nazário",
+   "name": "Ronaldo Nazário",
+   "title": "Ronaldo Nazário",
+   "tier": "known",
+   "accept": [
+    "brazilian ronaldo",
+    "r9",
+    "ronaldo luis nazario de lima",
+    "ronaldo nazario"
+   ]
+  },
+  {
+   "id": "w:Johan Cruyff",
+   "name": "Johan Cruyff",
+   "title": "Johan Cruyff",
+   "tier": "known",
+   "accept": [
+    "cruijff",
+    "cruyff",
+    "johan cruyff"
+   ]
+  },
+  {
+   "id": "w:Franz Beckenbauer",
+   "name": "Franz Beckenbauer",
+   "title": "Franz Beckenbauer",
+   "tier": "known",
+   "accept": [
+    "beckenbauer",
+    "franz beckenbauer"
+   ]
+  },
+  {
+   "id": "w:Eric Cantona",
+   "name": "Eric Cantona",
+   "title": "Eric Cantona",
+   "tier": "known",
+   "accept": [
+    "cantona",
+    "eric cantona"
+   ]
+  },
+  {
+   "id": "w:Steven Gerrard",
+   "name": "Steven Gerrard",
+   "title": "Steven Gerrard",
+   "tier": "known",
+   "accept": [
+    "gerrard",
+    "steven gerrard"
+   ]
+  },
+  {
+   "id": "w:Frank Lampard",
+   "name": "Frank Lampard",
+   "title": "Frank Lampard",
+   "tier": "known",
+   "accept": [
+    "frank lampard",
+    "lampard"
+   ]
+  },
+  {
+   "id": "w:Paul Scholes",
+   "name": "Paul Scholes",
+   "title": "Paul Scholes",
+   "tier": "known",
+   "accept": [
+    "paul scholes",
+    "scholes"
+   ]
+  },
+  {
+   "id": "w:Ryan Giggs",
+   "name": "Ryan Giggs",
+   "title": "Ryan Giggs",
+   "tier": "known",
+   "accept": [
+    "giggs",
+    "ryan giggs"
+   ]
+  },
+  {
+   "id": "w:Sergio Agüero",
+   "name": "Sergio Agüero",
+   "title": "Sergio Agüero",
+   "tier": "known",
+   "accept": [
+    "aguero",
+    "kun aguero",
+    "sergio aguero"
+   ]
+  },
+  {
+   "id": "w:Robert Lewandowski",
+   "name": "Robert Lewandowski",
+   "title": "Robert Lewandowski",
+   "tier": "known",
+   "accept": [
+    "lewandowski",
+    "robert lewandowski"
+   ]
+  },
+  {
+   "id": "w:Karim Benzema",
+   "name": "Karim Benzema",
+   "title": "Karim Benzema",
+   "tier": "known",
+   "accept": [
+    "benzema",
+    "karim benzema"
+   ]
+  },
+  {
+   "id": "w:Vinícius Júnior",
+   "name": "Vinícius Júnior",
+   "title": "Vinícius Júnior",
+   "tier": "known",
+   "accept": [
+    "vini jr",
+    "vinicius",
+    "vinicius jr",
+    "vinicius junior"
+   ]
+  },
+  {
+   "id": "w:Jude Bellingham",
+   "name": "Jude Bellingham",
+   "title": "Jude Bellingham",
+   "tier": "known",
+   "accept": [
+    "bellingham",
+    "jude bellingham"
+   ]
+  },
+  {
+   "id": "w:Bukayo Saka",
+   "name": "Bukayo Saka",
+   "title": "Bukayo Saka",
+   "tier": "known",
+   "accept": [
+    "bukayo saka",
+    "saka"
+   ]
+  },
+  {
+   "id": "w:Son Heung-min",
+   "name": "Son Heung-min",
+   "title": "Son Heung-min",
+   "tier": "known",
+   "accept": [
+    "heung min son",
+    "son",
+    "son heung min"
+   ]
+  },
+  {
+   "id": "w:Sadio Mané",
+   "name": "Sadio Mané",
+   "title": "Sadio Mané",
+   "tier": "known",
+   "accept": [
+    "mane",
+    "sadio mane"
+   ]
+  },
+  {
+   "id": "w:Didier Drogba",
+   "name": "Didier Drogba",
+   "title": "Didier Drogba",
+   "tier": "known",
+   "accept": [
+    "didier drogba",
+    "drogba"
+   ]
+  },
+  {
+   "id": "w:Andrés Iniesta",
+   "name": "Andrés Iniesta",
+   "title": "Andrés Iniesta",
+   "tier": "known",
+   "accept": [
+    "andres iniesta",
+    "iniesta"
+   ]
+  },
+  {
+   "id": "w:Xavi",
+   "name": "Xavi",
+   "title": "Xavi",
+   "tier": "known",
+   "accept": [
+    "xavi",
+    "xavi hernandez"
+   ]
+  },
+  {
+   "id": "w:Iker Casillas",
+   "name": "Iker Casillas",
+   "title": "Iker Casillas",
+   "tier": "known",
+   "accept": [
+    "casillas",
+    "iker casillas"
+   ]
+  },
+  {
+   "id": "w:Gianluigi Buffon",
+   "name": "Gianluigi Buffon",
+   "title": "Gianluigi Buffon",
+   "tier": "known",
+   "accept": [
+    "buffon",
+    "gianluigi buffon"
+   ]
+  },
+  {
+   "id": "w:Manuel Neuer",
+   "name": "Manuel Neuer",
+   "title": "Manuel Neuer",
+   "tier": "known",
+   "accept": [
+    "manuel neuer",
+    "neuer"
+   ]
+  },
+  {
+   "id": "w:Antoine Griezmann",
+   "name": "Antoine Griezmann",
+   "title": "Antoine Griezmann",
+   "tier": "known",
+   "accept": [
+    "antoine griezmann",
+    "griezmann"
+   ]
+  },
+  {
+   "id": "w:Sergio Ramos",
+   "name": "Sergio Ramos",
+   "title": "Sergio Ramos",
+   "tier": "known",
+   "accept": [
+    "ramos",
+    "sergio ramos"
+   ]
+  },
+  {
+   "id": "w:Gareth Bale",
+   "name": "Gareth Bale",
+   "title": "Gareth Bale",
+   "tier": "known",
+   "accept": [
+    "bale",
+    "gareth bale"
+   ]
+  },
+  {
+   "id": "w:Alan Shearer",
+   "name": "Alan Shearer",
+   "title": "Alan Shearer",
+   "tier": "uncommon",
+   "accept": [
+    "alan shearer",
+    "shearer"
+   ]
+  },
+  {
+   "id": "w:Gary Lineker",
+   "name": "Gary Lineker",
+   "title": "Gary Lineker",
+   "tier": "uncommon",
+   "accept": [
+    "gary lineker",
+    "lineker"
+   ]
+  },
+  {
+   "id": "w:Michael Owen",
+   "name": "Michael Owen",
+   "title": "Michael Owen",
+   "tier": "uncommon",
+   "accept": [
+    "michael owen",
+    "owen"
+   ]
+  },
+  {
+   "id": "w:Bobby Charlton",
+   "name": "Bobby Charlton",
+   "title": "Bobby Charlton",
+   "tier": "uncommon",
+   "accept": [
+    "bobby charlton",
+    "charlton"
+   ]
+  },
+  {
+   "id": "w:Bobby Moore",
+   "name": "Bobby Moore",
+   "title": "Bobby Moore",
+   "tier": "uncommon",
+   "accept": [
+    "bobby moore",
+    "moore"
+   ]
+  },
+  {
+   "id": "w:Gordon Banks",
+   "name": "Gordon Banks",
+   "title": "Gordon Banks",
+   "tier": "uncommon",
+   "accept": [
+    "banks",
+    "gordon banks"
+   ]
+  },
+  {
+   "id": "w:George Best",
+   "name": "George Best",
+   "title": "George Best",
+   "tier": "uncommon",
+   "accept": [
+    "best",
+    "george best"
+   ]
+  },
+  {
+   "id": "w:Eusébio",
+   "name": "Eusébio",
+   "title": "Eusébio",
+   "tier": "uncommon",
+   "accept": [
+    "eusebio"
+   ]
+  },
+  {
+   "id": "w:Ferenc Puskás",
+   "name": "Ferenc Puskás",
+   "title": "Ferenc Puskás",
+   "tier": "uncommon",
+   "accept": [
+    "ferenc puskas",
+    "puskas"
+   ]
+  },
+  {
+   "id": "w:Alfredo Di Stéfano",
+   "name": "Alfredo Di Stéfano",
+   "title": "Alfredo Di Stéfano",
+   "tier": "uncommon",
+   "accept": [
+    "alfredo di stefano",
+    "di stefano"
+   ]
+  },
+  {
+   "id": "w:Michel Platini",
+   "name": "Michel Platini",
+   "title": "Michel Platini",
+   "tier": "uncommon",
+   "accept": [
+    "michel platini",
+    "platini"
+   ]
+  },
+  {
+   "id": "w:Marco van Basten",
+   "name": "Marco van Basten",
+   "title": "Marco van Basten",
+   "tier": "uncommon",
+   "accept": [
+    "marco van basten",
+    "van basten"
+   ]
+  },
+  {
+   "id": "w:Ruud Gullit",
+   "name": "Ruud Gullit",
+   "title": "Ruud Gullit",
+   "tier": "uncommon",
+   "accept": [
+    "gullit",
+    "ruud gullit"
+   ]
+  },
+  {
+   "id": "w:Dennis Bergkamp",
+   "name": "Dennis Bergkamp",
+   "title": "Dennis Bergkamp",
+   "tier": "uncommon",
+   "accept": [
+    "bergkamp",
+    "dennis bergkamp"
+   ]
+  },
+  {
+   "id": "w:Paolo Maldini",
+   "name": "Paolo Maldini",
+   "title": "Paolo Maldini",
+   "tier": "uncommon",
+   "accept": [
+    "maldini",
+    "paolo maldini"
+   ]
+  },
+  {
+   "id": "w:Roberto Baggio",
+   "name": "Roberto Baggio",
+   "title": "Roberto Baggio",
+   "tier": "uncommon",
+   "accept": [
+    "baggio",
+    "roberto baggio"
+   ]
+  },
+  {
+   "id": "w:Francesco Totti",
+   "name": "Francesco Totti",
+   "title": "Francesco Totti",
+   "tier": "uncommon",
+   "accept": [
+    "francesco totti",
+    "totti"
+   ]
+  },
+  {
+   "id": "w:Andrea Pirlo",
+   "name": "Andrea Pirlo",
+   "title": "Andrea Pirlo",
+   "tier": "uncommon",
+   "accept": [
+    "andrea pirlo",
+    "pirlo"
+   ]
+  },
+  {
+   "id": "w:Alessandro Del Piero",
+   "name": "Alessandro Del Piero",
+   "title": "Alessandro Del Piero",
+   "tier": "uncommon",
+   "accept": [
+    "alessandro del piero",
+    "del piero"
+   ]
+  },
+  {
+   "id": "w:Raúl",
+   "name": "Raúl",
+   "title": "Raúl",
+   "tier": "uncommon",
+   "accept": [
+    "raul"
+   ]
+  },
+  {
+   "id": "w:Fernando Torres",
+   "name": "Fernando Torres",
+   "title": "Fernando Torres",
+   "tier": "uncommon",
+   "accept": [
+    "fernando torres",
+    "torres"
+   ]
+  },
+  {
+   "id": "w:David Villa",
+   "name": "David Villa",
+   "title": "David Villa",
+   "tier": "uncommon",
+   "accept": [
+    "david villa",
+    "villa"
+   ]
+  },
+  {
+   "id": "w:Carles Puyol",
+   "name": "Carles Puyol",
+   "title": "Carles Puyol",
+   "tier": "uncommon",
+   "accept": [
+    "carles puyol",
+    "puyol"
+   ]
+  },
+  {
+   "id": "w:Gerard Piqué",
+   "name": "Gerard Piqué",
+   "title": "Gerard Piqué",
+   "tier": "uncommon",
+   "accept": [
+    "gerard pique",
+    "pique"
+   ]
+  },
+  {
+   "id": "w:Luis Suárez",
+   "name": "Luis Suárez",
+   "title": "Luis Suárez",
+   "tier": "uncommon",
+   "accept": [
+    "luis suarez",
+    "suarez"
+   ]
+  },
+  {
+   "id": "w:Edinson Cavani",
+   "name": "Edinson Cavani",
+   "title": "Edinson Cavani",
+   "tier": "uncommon",
+   "accept": [
+    "cavani",
+    "edinson cavani"
+   ]
+  },
+  {
+   "id": "w:Radamel Falcao",
+   "name": "Radamel Falcao",
+   "title": "Radamel Falcao",
+   "tier": "uncommon",
+   "accept": [
+    "falcao",
+    "radamel falcao"
+   ]
+  },
+  {
+   "id": "w:James Rodríguez",
+   "name": "James Rodríguez",
+   "title": "James Rodríguez",
+   "tier": "uncommon",
+   "accept": [
+    "james",
+    "james rodriguez"
+   ]
+  },
+  {
+   "id": "w:Carlos Tevez",
+   "name": "Carlos Tevez",
+   "title": "Carlos Tevez",
+   "tier": "uncommon",
+   "accept": [
+    "carlos tevez",
+    "tevez"
+   ]
+  },
+  {
+   "id": "w:Gabriel Batistuta",
+   "name": "Gabriel Batistuta",
+   "title": "Gabriel Batistuta",
+   "tier": "uncommon",
+   "accept": [
+    "batistuta",
+    "gabriel batistuta"
+   ]
+  },
+  {
+   "id": "w:Roberto Carlos",
+   "name": "Roberto Carlos",
+   "title": "Roberto Carlos",
+   "tier": "uncommon",
+   "accept": [
+    "roberto carlos"
+   ]
+  },
+  {
+   "id": "w:Cafu",
+   "name": "Cafu",
+   "title": "Cafu",
+   "tier": "uncommon",
+   "accept": [
+    "cafu"
+   ]
+  },
+  {
+   "id": "w:Kaká",
+   "name": "Kaká",
+   "title": "Kaká",
+   "tier": "uncommon",
+   "accept": [
+    "kaka"
+   ]
+  },
+  {
+   "id": "w:Rivaldo",
+   "name": "Rivaldo",
+   "title": "Rivaldo",
+   "tier": "uncommon",
+   "accept": [
+    "rivaldo"
+   ]
+  },
+  {
+   "id": "w:Romário",
+   "name": "Romário",
+   "title": "Romário",
+   "tier": "uncommon",
+   "accept": [
+    "romario"
+   ]
+  },
+  {
+   "id": "w:Garrincha",
+   "name": "Garrincha",
+   "title": "Garrincha",
+   "tier": "uncommon",
+   "accept": [
+    "garrincha"
+   ]
+  },
+  {
+   "id": "w:Zico",
+   "name": "Zico",
+   "title": "Zico",
+   "tier": "uncommon",
+   "accept": [
+    "zico"
+   ]
+  },
+  {
+   "id": "w:Socrates (footballer)",
+   "name": "Socrates",
+   "title": "Socrates (footballer)",
+   "tier": "uncommon",
+   "accept": [
+    "socrates"
+   ]
+  },
+  {
+   "id": "w:Jairzinho",
+   "name": "Jairzinho",
+   "title": "Jairzinho",
+   "tier": "uncommon",
+   "accept": [
+    "jairzinho"
+   ]
+  },
+  {
+   "id": "w:Shahid Afridi",
+   "name": "Shahid Afridi",
+   "title": "Shahid Afridi",
+   "tier": "rare",
+   "accept": [
+    "afridi",
+    "shahid afridi"
+   ]
+  },
+  {
+   "id": "w:Kaleemullah",
+   "name": "Kaleemullah",
+   "title": "Kaleemullah",
+   "tier": "rare",
+   "accept": [
+    "kaleemullah",
+    "kalimullah"
+   ]
+  },
+  {
+   "id": "w:Sunil Chhetri",
+   "name": "Sunil Chhetri",
+   "title": "Sunil Chhetri",
+   "tier": "rare",
+   "accept": [
+    "chhetri",
+    "sunil chhetri"
+   ]
+  },
+  {
+   "id": "w:Bhaichung Bhutia",
+   "name": "Bhaichung Bhutia",
+   "title": "Bhaichung Bhutia",
+   "tier": "rare",
+   "accept": [
+    "bhaichung bhutia",
+    "bhutia"
+   ]
+  },
+  {
+   "id": "w:Park Ji-sung",
+   "name": "Park Ji-sung",
+   "title": "Park Ji-sung",
+   "tier": "rare",
+   "accept": [
+    "park",
+    "park ji sung"
+   ]
+  },
+  {
+   "id": "w:Keisuke Honda",
+   "name": "Keisuke Honda",
+   "title": "Keisuke Honda",
+   "tier": "rare",
+   "accept": [
+    "honda",
+    "keisuke honda"
+   ]
+  },
+  {
+   "id": "w:Shinji Kagawa",
+   "name": "Shinji Kagawa",
+   "title": "Shinji Kagawa",
+   "tier": "rare",
+   "accept": [
+    "kagawa",
+    "shinji kagawa"
+   ]
+  },
+  {
+   "id": "w:Hidetoshi Nakata",
+   "name": "Hidetoshi Nakata",
+   "title": "Hidetoshi Nakata",
+   "tier": "rare",
+   "accept": [
+    "hidetoshi nakata",
+    "nakata"
+   ]
+  },
+  {
+   "id": "w:Ali Daei",
+   "name": "Ali Daei",
+   "title": "Ali Daei",
+   "tier": "rare",
+   "accept": [
+    "ali daei",
+    "daei"
+   ]
+  },
+  {
+   "id": "w:Mehdi Taremi",
+   "name": "Mehdi Taremi",
+   "title": "Mehdi Taremi",
+   "tier": "rare",
+   "accept": [
+    "mehdi taremi",
+    "taremi"
+   ]
+  },
+  {
+   "id": "w:Samuel Eto'o",
+   "name": "Samuel Eto'o",
+   "title": "Samuel Eto'o",
+   "tier": "rare",
+   "accept": [
+    "etoo",
+    "samuel etoo"
+   ]
+  },
+  {
+   "id": "w:George Weah",
+   "name": "George Weah",
+   "title": "George Weah",
+   "tier": "rare",
+   "accept": [
+    "george weah",
+    "weah"
+   ]
+  },
+  {
+   "id": "w:Roger Milla",
+   "name": "Roger Milla",
+   "title": "Roger Milla",
+   "tier": "rare",
+   "accept": [
+    "milla",
+    "roger milla"
+   ]
+  },
+  {
+   "id": "w:Abedi Pele",
+   "name": "Abedi Pele",
+   "title": "Abedi Pele",
+   "tier": "rare",
+   "accept": [
+    "abedi pele"
+   ]
+  },
+  {
+   "id": "w:Yaya Touré",
+   "name": "Yaya Touré",
+   "title": "Yaya Touré",
+   "tier": "rare",
+   "accept": [
+    "yaya",
+    "yaya toure"
+   ]
+  },
+  {
+   "id": "w:Michael Essien",
+   "name": "Michael Essien",
+   "title": "Michael Essien",
+   "tier": "rare",
+   "accept": [
+    "essien",
+    "michael essien"
+   ]
+  },
+  {
+   "id": "w:Riyad Mahrez",
+   "name": "Riyad Mahrez",
+   "title": "Riyad Mahrez",
+   "tier": "rare",
+   "accept": [
+    "mahrez",
+    "riyad mahrez"
+   ]
+  },
+  {
+   "id": "w:Achraf Hakimi",
+   "name": "Achraf Hakimi",
+   "title": "Achraf Hakimi",
+   "tier": "rare",
+   "accept": [
+    "achraf hakimi",
+    "hakimi"
+   ]
+  },
+  {
+   "id": "w:Hakim Ziyech",
+   "name": "Hakim Ziyech",
+   "title": "Hakim Ziyech",
+   "tier": "rare",
+   "accept": [
+    "hakim ziyech",
+    "ziyech"
+   ]
+  },
+  {
+   "id": "w:Pierre-Emerick Aubameyang",
+   "name": "Pierre-Emerick Aubameyang",
+   "title": "Pierre-Emerick Aubameyang",
+   "tier": "rare",
+   "accept": [
+    "auba",
+    "aubameyang",
+    "pierre emerick aubameyang"
+   ]
+  },
+  {
+   "id": "w:Victor Osimhen",
+   "name": "Victor Osimhen",
+   "title": "Victor Osimhen",
+   "tier": "rare",
+   "accept": [
+    "osimhen",
+    "victor osimhen"
+   ]
+  },
+  {
+   "id": "w:Kalidou Koulibaly",
+   "name": "Kalidou Koulibaly",
+   "title": "Kalidou Koulibaly",
+   "tier": "rare",
+   "accept": [
+    "kalidou koulibaly",
+    "koulibaly"
+   ]
+  },
+  {
+   "id": "w:Edwin van der Sar",
+   "name": "Edwin van der Sar",
+   "title": "Edwin van der Sar",
+   "tier": "rare",
+   "accept": [
+    "edwin van der sar",
+    "van der sar"
+   ]
+  },
+  {
+   "id": "w:Peter Schmeichel",
+   "name": "Peter Schmeichel",
+   "title": "Peter Schmeichel",
+   "tier": "rare",
+   "accept": [
+    "peter schmeichel",
+    "schmeichel"
+   ]
+  },
+  {
+   "id": "w:Lev Yashin",
+   "name": "Lev Yashin",
+   "title": "Lev Yashin",
+   "tier": "rare",
+   "accept": [
+    "lev yashin",
+    "yashin"
+   ]
+  },
+  {
+   "id": "w:Oliver Kahn",
+   "name": "Oliver Kahn",
+   "title": "Oliver Kahn",
+   "tier": "rare",
+   "accept": [
+    "kahn",
+    "oliver kahn"
+   ]
+  },
+  {
+   "id": "w:Petr Čech",
+   "name": "Petr Čech",
+   "title": "Petr Čech",
+   "tier": "rare",
+   "accept": [
+    "cech",
+    "petr cech"
+   ]
+  },
+  {
+   "id": "w:Lothar Matthäus",
+   "name": "Lothar Matthäus",
+   "title": "Lothar Matthäus",
+   "tier": "buried",
+   "accept": [
+    "lothar matthaus",
+    "matthaus"
+   ]
+  },
+  {
+   "id": "w:Gerd Müller",
+   "name": "Gerd Müller",
+   "title": "Gerd Müller",
+   "tier": "buried",
+   "accept": [
+    "gerd muller",
+    "muller"
+   ]
+  },
+  {
+   "id": "w:Karl-Heinz Rummenigge",
+   "name": "Karl-Heinz Rummenigge",
+   "title": "Karl-Heinz Rummenigge",
+   "tier": "buried",
+   "accept": [
+    "karl heinz rummenigge",
+    "rummenigge"
+   ]
+  },
+  {
+   "id": "w:Jürgen Klinsmann",
+   "name": "Jürgen Klinsmann",
+   "title": "Jürgen Klinsmann",
+   "tier": "buried",
+   "accept": [
+    "jurgen klinsmann",
+    "klinsmann"
+   ]
+  },
+  {
+   "id": "w:Miroslav Klose",
+   "name": "Miroslav Klose",
+   "title": "Miroslav Klose",
+   "tier": "buried",
+   "accept": [
+    "klose",
+    "miroslav klose"
+   ]
+  },
+  {
+   "id": "w:Philipp Lahm",
+   "name": "Philipp Lahm",
+   "title": "Philipp Lahm",
+   "tier": "buried",
+   "accept": [
+    "lahm",
+    "philipp lahm"
+   ]
+  },
+  {
+   "id": "w:Bastian Schweinsteiger",
+   "name": "Bastian Schweinsteiger",
+   "title": "Bastian Schweinsteiger",
+   "tier": "buried",
+   "accept": [
+    "bastian schweinsteiger",
+    "schweinsteiger"
+   ]
+  },
+  {
+   "id": "w:Thomas Müller",
+   "name": "Thomas Müller",
+   "title": "Thomas Müller",
+   "tier": "buried",
+   "accept": [
+    "thomas muller"
+   ]
+  },
+  {
+   "id": "w:Mesut Özil",
+   "name": "Mesut Özil",
+   "title": "Mesut Özil",
+   "tier": "buried",
+   "accept": [
+    "mesut ozil",
+    "ozil"
+   ]
+  },
+  {
+   "id": "w:Toni Kroos",
+   "name": "Toni Kroos",
+   "title": "Toni Kroos",
+   "tier": "buried",
+   "accept": [
+    "kroos",
+    "toni kroos"
+   ]
+  },
+  {
+   "id": "w:Marco Reus",
+   "name": "Marco Reus",
+   "title": "Marco Reus",
+   "tier": "buried",
+   "accept": [
+    "marco reus",
+    "reus"
+   ]
+  },
+  {
+   "id": "w:Rudi Völler",
+   "name": "Rudi Völler",
+   "title": "Rudi Völler",
+   "tier": "buried",
+   "accept": [
+    "rudi voller",
+    "voller"
+   ]
+  },
+  {
+   "id": "w:Hristo Stoichkov",
+   "name": "Hristo Stoichkov",
+   "title": "Hristo Stoichkov",
+   "tier": "buried",
+   "accept": [
+    "hristo stoichkov",
+    "stoichkov"
+   ]
+  },
+  {
+   "id": "w:Gheorghe Hagi",
+   "name": "Gheorghe Hagi",
+   "title": "Gheorghe Hagi",
+   "tier": "buried",
+   "accept": [
+    "gheorghe hagi",
+    "hagi"
+   ]
+  },
+  {
+   "id": "w:Davor Šuker",
+   "name": "Davor Šuker",
+   "title": "Davor Šuker",
+   "tier": "buried",
+   "accept": [
+    "davor suker",
+    "suker"
+   ]
+  },
+  {
+   "id": "w:Zvonimir Boban",
+   "name": "Zvonimir Boban",
+   "title": "Zvonimir Boban",
+   "tier": "buried",
+   "accept": [
+    "boban",
+    "zvonimir boban"
+   ]
+  },
+  {
+   "id": "w:Dejan Savićević",
+   "name": "Dejan Savićević",
+   "title": "Dejan Savićević",
+   "tier": "buried",
+   "accept": [
+    "dejan savicevic",
+    "savicevic"
+   ]
+  },
+  {
+   "id": "w:Andriy Shevchenko",
+   "name": "Andriy Shevchenko",
+   "title": "Andriy Shevchenko",
+   "tier": "buried",
+   "accept": [
+    "andriy shevchenko",
+    "sheva",
+    "shevchenko"
+   ]
+  },
+  {
+   "id": "w:Pavel Nedvěd",
+   "name": "Pavel Nedvěd",
+   "title": "Pavel Nedvěd",
+   "tier": "buried",
+   "accept": [
+    "nedved",
+    "pavel nedved"
+   ]
+  },
+  {
+   "id": "w:Jan Koller",
+   "name": "Jan Koller",
+   "title": "Jan Koller",
+   "tier": "buried",
+   "accept": [
+    "jan koller",
+    "koller"
+   ]
+  },
+  {
+   "id": "w:Henrik Larsson",
+   "name": "Henrik Larsson",
+   "title": "Henrik Larsson",
+   "tier": "buried",
+   "accept": [
+    "henrik larsson",
+    "larsson"
+   ]
+  },
+  {
+   "id": "w:Jari Litmanen",
+   "name": "Jari Litmanen",
+   "title": "Jari Litmanen",
+   "tier": "buried",
+   "accept": [
+    "jari litmanen",
+    "litmanen"
+   ]
+  },
+  {
+   "id": "w:Ole Gunnar Solskjær",
+   "name": "Ole Gunnar Solskjær",
+   "title": "Ole Gunnar Solskjær",
+   "tier": "buried",
+   "accept": [
+    "ole gunnar solskjaer",
+    "solskjaer"
+   ]
+  },
+  {
+   "id": "w:Brian Laudrup",
+   "name": "Brian Laudrup",
+   "title": "Brian Laudrup",
+   "tier": "buried",
+   "accept": [
+    "brian laudrup",
+    "laudrup"
+   ]
+  },
+  {
+   "id": "w:Nat Lofthouse",
+   "name": "Nat Lofthouse",
+   "title": "Nat Lofthouse",
+   "tier": "gem",
+   "accept": [
+    "lofthouse",
+    "nat lofthouse"
+   ]
+  },
+  {
+   "id": "w:Dixie Dean",
+   "name": "Dixie Dean",
+   "title": "Dixie Dean",
+   "tier": "gem",
+   "accept": [
+    "dean",
+    "dixie dean"
+   ]
+  },
+  {
+   "id": "w:Stanley Matthews",
+   "name": "Stanley Matthews",
+   "title": "Stanley Matthews",
+   "tier": "gem",
+   "accept": [
+    "matthews",
+    "stanley matthews"
+   ]
+  },
+  {
+   "id": "w:Tom Finney",
+   "name": "Tom Finney",
+   "title": "Tom Finney",
+   "tier": "gem",
+   "accept": [
+    "finney",
+    "tom finney"
+   ]
+  },
+  {
+   "id": "w:Jimmy Greaves",
+   "name": "Jimmy Greaves",
+   "title": "Jimmy Greaves",
+   "tier": "gem",
+   "accept": [
+    "greaves",
+    "jimmy greaves"
+   ]
+  },
+  {
+   "id": "w:Geoff Hurst",
+   "name": "Geoff Hurst",
+   "title": "Geoff Hurst",
+   "tier": "gem",
+   "accept": [
+    "geoff hurst",
+    "hurst"
+   ]
+  },
+  {
+   "id": "w:Denis Law",
+   "name": "Denis Law",
+   "title": "Denis Law",
+   "tier": "gem",
+   "accept": [
+    "denis law",
+    "law"
+   ]
+  },
+  {
+   "id": "w:Kenny Dalglish",
+   "name": "Kenny Dalglish",
+   "title": "Kenny Dalglish",
+   "tier": "gem",
+   "accept": [
+    "dalglish",
+    "kenny dalglish"
+   ]
+  },
+  {
+   "id": "w:Ian Rush",
+   "name": "Ian Rush",
+   "title": "Ian Rush",
+   "tier": "gem",
+   "accept": [
+    "ian rush",
+    "rush"
+   ]
+  },
+  {
+   "id": "w:Gary Neville",
+   "name": "Gary Neville",
+   "title": "Gary Neville",
+   "tier": "gem",
+   "accept": [
+    "gary neville",
+    "neville"
+   ]
+  },
+  {
+   "id": "w:Roy Keane",
+   "name": "Roy Keane",
+   "title": "Roy Keane",
+   "tier": "gem",
+   "accept": [
+    "keane",
+    "roy keane"
+   ]
+  },
+  {
+   "id": "w:Peter Crouch",
+   "name": "Peter Crouch",
+   "title": "Peter Crouch",
+   "tier": "gem",
+   "accept": [
+    "crouch",
+    "peter crouch"
+   ]
+  },
+  {
+   "id": "w:Jamie Vardy",
+   "name": "Jamie Vardy",
+   "title": "Jamie Vardy",
+   "tier": "gem",
+   "accept": [
+    "jamie vardy",
+    "vardy"
+   ]
+  },
+  {
+   "id": "w:Teddy Sheringham",
+   "name": "Teddy Sheringham",
+   "title": "Teddy Sheringham",
+   "tier": "gem",
+   "accept": [
+    "sheringham",
+    "teddy sheringham"
+   ]
+  },
+  {
+   "id": "w:Ian Wright",
+   "name": "Ian Wright",
+   "title": "Ian Wright",
+   "tier": "gem",
+   "accept": [
+    "ian wright",
+    "wright"
+   ]
+  },
+  {
+   "id": "w:Matt Le Tissier",
+   "name": "Matt Le Tissier",
+   "title": "Matt Le Tissier",
+   "tier": "gem",
+   "accept": [
+    "le tissier",
+    "matt le tissier"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1705 @@
+{
+ "id": "cuisine",
+ "prompt": "Name a cuisine",
+ "answers": [
+  {
+   "id": "w:Italian cuisine",
+   "name": "Italian cuisine",
+   "title": "Italian cuisine",
+   "tier": "common",
+   "accept": [
+    "italian",
+    "italian cuisine",
+    "italian food"
+   ]
+  },
+  {
+   "id": "w:Chinese cuisine",
+   "name": "Chinese cuisine",
+   "title": "Chinese cuisine",
+   "tier": "common",
+   "accept": [
+    "chinese",
+    "chinese cuisine",
+    "chinese food"
+   ]
+  },
+  {
+   "id": "w:Indian cuisine",
+   "name": "Indian cuisine",
+   "title": "Indian cuisine",
+   "tier": "common",
+   "accept": [
+    "indian",
+    "indian cuisine",
+    "indian food"
+   ]
+  },
+  {
+   "id": "w:Mexican cuisine",
+   "name": "Mexican cuisine",
+   "title": "Mexican cuisine",
+   "tier": "common",
+   "accept": [
+    "mexican",
+    "mexican cuisine",
+    "mexican food"
+   ]
+  },
+  {
+   "id": "w:Japanese cuisine",
+   "name": "Japanese cuisine",
+   "title": "Japanese cuisine",
+   "tier": "common",
+   "accept": [
+    "japanese",
+    "japanese cuisine",
+    "japanese food"
+   ]
+  },
+  {
+   "id": "w:French cuisine",
+   "name": "French cuisine",
+   "title": "French cuisine",
+   "tier": "common",
+   "accept": [
+    "french",
+    "french cuisine",
+    "french food"
+   ]
+  },
+  {
+   "id": "w:Thai cuisine",
+   "name": "Thai cuisine",
+   "title": "Thai cuisine",
+   "tier": "common",
+   "accept": [
+    "thai",
+    "thai cuisine",
+    "thai food"
+   ]
+  },
+  {
+   "id": "w:American cuisine",
+   "name": "American cuisine",
+   "title": "American cuisine",
+   "tier": "common",
+   "accept": [
+    "american",
+    "american cuisine",
+    "american food"
+   ]
+  },
+  {
+   "id": "w:Pakistani cuisine",
+   "name": "Pakistani cuisine",
+   "title": "Pakistani cuisine",
+   "tier": "common",
+   "accept": [
+    "desi",
+    "desi food",
+    "pakistani",
+    "pakistani cuisine",
+    "pakistani food"
+   ]
+  },
+  {
+   "id": "w:Turkish cuisine",
+   "name": "Turkish cuisine",
+   "title": "Turkish cuisine",
+   "tier": "common",
+   "accept": [
+    "turkish",
+    "turkish cuisine",
+    "turkish food"
+   ]
+  },
+  {
+   "id": "w:Greek cuisine",
+   "name": "Greek cuisine",
+   "title": "Greek cuisine",
+   "tier": "known",
+   "accept": [
+    "greek",
+    "greek cuisine",
+    "greek food"
+   ]
+  },
+  {
+   "id": "w:Spanish cuisine",
+   "name": "Spanish cuisine",
+   "title": "Spanish cuisine",
+   "tier": "known",
+   "accept": [
+    "spanish",
+    "spanish cuisine",
+    "spanish food"
+   ]
+  },
+  {
+   "id": "w:Korean cuisine",
+   "name": "Korean cuisine",
+   "title": "Korean cuisine",
+   "tier": "known",
+   "accept": [
+    "korean",
+    "korean cuisine",
+    "korean food"
+   ]
+  },
+  {
+   "id": "w:Vietnamese cuisine",
+   "name": "Vietnamese cuisine",
+   "title": "Vietnamese cuisine",
+   "tier": "known",
+   "accept": [
+    "vietnamese",
+    "vietnamese cuisine",
+    "vietnamese food"
+   ]
+  },
+  {
+   "id": "w:Lebanese cuisine",
+   "name": "Lebanese cuisine",
+   "title": "Lebanese cuisine",
+   "tier": "known",
+   "accept": [
+    "lebanese",
+    "lebanese cuisine",
+    "lebanese food"
+   ]
+  },
+  {
+   "id": "w:Mediterranean cuisine",
+   "name": "Mediterranean cuisine",
+   "title": "Mediterranean cuisine",
+   "tier": "known",
+   "accept": [
+    "mediterranean",
+    "mediterranean cuisine",
+    "mediterranean food"
+   ]
+  },
+  {
+   "id": "w:British cuisine",
+   "name": "British cuisine",
+   "title": "British cuisine",
+   "tier": "known",
+   "accept": [
+    "british",
+    "british cuisine",
+    "british food",
+    "english",
+    "english cuisine",
+    "english food"
+   ]
+  },
+  {
+   "id": "w:German cuisine",
+   "name": "German cuisine",
+   "title": "German cuisine",
+   "tier": "known",
+   "accept": [
+    "german",
+    "german cuisine",
+    "german food"
+   ]
+  },
+  {
+   "id": "w:Moroccan cuisine",
+   "name": "Moroccan cuisine",
+   "title": "Moroccan cuisine",
+   "tier": "known",
+   "accept": [
+    "moroccan",
+    "moroccan cuisine",
+    "moroccan food"
+   ]
+  },
+  {
+   "id": "w:Middle Eastern cuisine",
+   "name": "Middle Eastern cuisine",
+   "title": "Middle Eastern cuisine",
+   "tier": "known",
+   "accept": [
+    "middle eastern",
+    "middle eastern cuisine",
+    "middle eastern food"
+   ]
+  },
+  {
+   "id": "w:Indonesian cuisine",
+   "name": "Indonesian cuisine",
+   "title": "Indonesian cuisine",
+   "tier": "known",
+   "accept": [
+    "indonesian",
+    "indonesian cuisine",
+    "indonesian food"
+   ]
+  },
+  {
+   "id": "w:Persian cuisine",
+   "name": "Persian cuisine",
+   "title": "Persian cuisine",
+   "tier": "known",
+   "accept": [
+    "iranian",
+    "iranian cuisine",
+    "persian",
+    "persian cuisine",
+    "persian food"
+   ]
+  },
+  {
+   "id": "w:Brazilian cuisine",
+   "name": "Brazilian cuisine",
+   "title": "Brazilian cuisine",
+   "tier": "known",
+   "accept": [
+    "brazilian",
+    "brazilian cuisine",
+    "brazilian food"
+   ]
+  },
+  {
+   "id": "w:Caribbean cuisine",
+   "name": "Caribbean cuisine",
+   "title": "Caribbean cuisine",
+   "tier": "known",
+   "accept": [
+    "caribbean",
+    "caribbean cuisine",
+    "caribbean food"
+   ]
+  },
+  {
+   "id": "w:Cuban cuisine",
+   "name": "Cuban cuisine",
+   "title": "Cuban cuisine",
+   "tier": "known",
+   "accept": [
+    "cuban",
+    "cuban cuisine",
+    "cuban food"
+   ]
+  },
+  {
+   "id": "w:Ethiopian cuisine",
+   "name": "Ethiopian cuisine",
+   "title": "Ethiopian cuisine",
+   "tier": "known",
+   "accept": [
+    "ethiopian",
+    "ethiopian cuisine",
+    "ethiopian food"
+   ]
+  },
+  {
+   "id": "w:Russian cuisine",
+   "name": "Russian cuisine",
+   "title": "Russian cuisine",
+   "tier": "known",
+   "accept": [
+    "russian",
+    "russian cuisine",
+    "russian food"
+   ]
+  },
+  {
+   "id": "w:Egyptian cuisine",
+   "name": "Egyptian cuisine",
+   "title": "Egyptian cuisine",
+   "tier": "known",
+   "accept": [
+    "egyptian",
+    "egyptian cuisine",
+    "egyptian food"
+   ]
+  },
+  {
+   "id": "w:Malaysian cuisine",
+   "name": "Malaysian cuisine",
+   "title": "Malaysian cuisine",
+   "tier": "known",
+   "accept": [
+    "malaysian",
+    "malaysian cuisine",
+    "malaysian food"
+   ]
+  },
+  {
+   "id": "w:Filipino cuisine",
+   "name": "Filipino cuisine",
+   "title": "Filipino cuisine",
+   "tier": "known",
+   "accept": [
+    "filipino",
+    "filipino cuisine",
+    "filipino food",
+    "philippine cuisine"
+   ]
+  },
+  {
+   "id": "w:Cajun cuisine",
+   "name": "Cajun cuisine",
+   "title": "Cajun cuisine",
+   "tier": "known",
+   "accept": [
+    "cajun",
+    "cajun cuisine",
+    "cajun food"
+   ]
+  },
+  {
+   "id": "w:Southern United States cuisine",
+   "name": "Southern United States cuisine",
+   "title": "Southern United States cuisine",
+   "tier": "known",
+   "accept": [
+    "southern",
+    "southern cuisine",
+    "southern food",
+    "southern united states cuisine"
+   ]
+  },
+  {
+   "id": "w:Hawaiian cuisine",
+   "name": "Hawaiian cuisine",
+   "title": "Hawaiian cuisine",
+   "tier": "known",
+   "accept": [
+    "hawaiian",
+    "hawaiian cuisine",
+    "hawaiian food"
+   ]
+  },
+  {
+   "id": "w:Portuguese cuisine",
+   "name": "Portuguese cuisine",
+   "title": "Portuguese cuisine",
+   "tier": "known",
+   "accept": [
+    "portuguese",
+    "portuguese cuisine",
+    "portuguese food"
+   ]
+  },
+  {
+   "id": "w:Bangladeshi cuisine",
+   "name": "Bangladeshi cuisine",
+   "title": "Bangladeshi cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "bangladeshi",
+    "bangladeshi cuisine"
+   ]
+  },
+  {
+   "id": "w:Sri Lankan cuisine",
+   "name": "Sri Lankan cuisine",
+   "title": "Sri Lankan cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "sri lankan",
+    "sri lankan cuisine"
+   ]
+  },
+  {
+   "id": "w:Nepalese cuisine",
+   "name": "Nepalese cuisine",
+   "title": "Nepalese cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "nepalese",
+    "nepalese cuisine",
+    "nepali"
+   ]
+  },
+  {
+   "id": "w:Afghan cuisine",
+   "name": "Afghan cuisine",
+   "title": "Afghan cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "afghan",
+    "afghan cuisine",
+    "afghani",
+    "afghani food"
+   ]
+  },
+  {
+   "id": "w:Arab cuisine",
+   "name": "Arab cuisine",
+   "title": "Arab cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "arab",
+    "arab cuisine",
+    "arabian",
+    "arabic",
+    "arabic food"
+   ]
+  },
+  {
+   "id": "w:Syrian cuisine",
+   "name": "Syrian cuisine",
+   "title": "Syrian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "syrian cuisine"
+   ]
+  },
+  {
+   "id": "w:Israeli cuisine",
+   "name": "Israeli cuisine",
+   "title": "Israeli cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "israeli",
+    "israeli cuisine"
+   ]
+  },
+  {
+   "id": "w:Jewish cuisine",
+   "name": "Jewish cuisine",
+   "title": "Jewish cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "jewish",
+    "jewish cuisine"
+   ]
+  },
+  {
+   "id": "w:Iraqi cuisine",
+   "name": "Iraqi cuisine",
+   "title": "Iraqi cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "iraqi cuisine"
+   ]
+  },
+  {
+   "id": "w:Yemeni cuisine",
+   "name": "Yemeni cuisine",
+   "title": "Yemeni cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "yemeni cuisine"
+   ]
+  },
+  {
+   "id": "w:Emirati cuisine",
+   "name": "Emirati cuisine",
+   "title": "Emirati cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "emirati cuisine"
+   ]
+  },
+  {
+   "id": "w:Saudi cuisine",
+   "name": "Saudi cuisine",
+   "title": "Saudi cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "saudi cuisine"
+   ]
+  },
+  {
+   "id": "w:Tunisian cuisine",
+   "name": "Tunisian cuisine",
+   "title": "Tunisian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "tunisian cuisine"
+   ]
+  },
+  {
+   "id": "w:Algerian cuisine",
+   "name": "Algerian cuisine",
+   "title": "Algerian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "algerian cuisine"
+   ]
+  },
+  {
+   "id": "w:Nigerian cuisine",
+   "name": "Nigerian cuisine",
+   "title": "Nigerian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "nigerian",
+    "nigerian cuisine"
+   ]
+  },
+  {
+   "id": "w:Ghanaian cuisine",
+   "name": "Ghanaian cuisine",
+   "title": "Ghanaian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "ghanaian cuisine"
+   ]
+  },
+  {
+   "id": "w:Kenyan cuisine",
+   "name": "Kenyan cuisine",
+   "title": "Kenyan cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "kenyan cuisine"
+   ]
+  },
+  {
+   "id": "w:South African cuisine",
+   "name": "South African cuisine",
+   "title": "South African cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "south african cuisine"
+   ]
+  },
+  {
+   "id": "w:Peruvian cuisine",
+   "name": "Peruvian cuisine",
+   "title": "Peruvian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "peruvian",
+    "peruvian cuisine"
+   ]
+  },
+  {
+   "id": "w:Argentine cuisine",
+   "name": "Argentine cuisine",
+   "title": "Argentine cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "argentine",
+    "argentine cuisine",
+    "argentinian"
+   ]
+  },
+  {
+   "id": "w:Colombian cuisine",
+   "name": "Colombian cuisine",
+   "title": "Colombian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "colombian cuisine"
+   ]
+  },
+  {
+   "id": "w:Chilean cuisine",
+   "name": "Chilean cuisine",
+   "title": "Chilean cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "chilean cuisine"
+   ]
+  },
+  {
+   "id": "w:Venezuelan cuisine",
+   "name": "Venezuelan cuisine",
+   "title": "Venezuelan cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "venezuelan cuisine"
+   ]
+  },
+  {
+   "id": "w:Dutch cuisine",
+   "name": "Dutch cuisine",
+   "title": "Dutch cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "dutch",
+    "dutch cuisine"
+   ]
+  },
+  {
+   "id": "w:Belgian cuisine",
+   "name": "Belgian cuisine",
+   "title": "Belgian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "belgian cuisine"
+   ]
+  },
+  {
+   "id": "w:Swiss cuisine",
+   "name": "Swiss cuisine",
+   "title": "Swiss cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "swiss",
+    "swiss cuisine"
+   ]
+  },
+  {
+   "id": "w:Austrian cuisine",
+   "name": "Austrian cuisine",
+   "title": "Austrian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "austrian cuisine"
+   ]
+  },
+  {
+   "id": "w:Polish cuisine",
+   "name": "Polish cuisine",
+   "title": "Polish cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "polish",
+    "polish cuisine"
+   ]
+  },
+  {
+   "id": "w:Hungarian cuisine",
+   "name": "Hungarian cuisine",
+   "title": "Hungarian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "hungarian",
+    "hungarian cuisine"
+   ]
+  },
+  {
+   "id": "w:Czech cuisine",
+   "name": "Czech cuisine",
+   "title": "Czech cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "czech cuisine"
+   ]
+  },
+  {
+   "id": "w:Swedish cuisine",
+   "name": "Swedish cuisine",
+   "title": "Swedish cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "swedish",
+    "swedish cuisine"
+   ]
+  },
+  {
+   "id": "w:Norwegian cuisine",
+   "name": "Norwegian cuisine",
+   "title": "Norwegian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "norwegian",
+    "norwegian cuisine"
+   ]
+  },
+  {
+   "id": "w:Danish cuisine",
+   "name": "Danish cuisine",
+   "title": "Danish cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "danish",
+    "danish cuisine"
+   ]
+  },
+  {
+   "id": "w:Finnish cuisine",
+   "name": "Finnish cuisine",
+   "title": "Finnish cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "finnish",
+    "finnish cuisine"
+   ]
+  },
+  {
+   "id": "w:Irish cuisine",
+   "name": "Irish cuisine",
+   "title": "Irish cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "irish",
+    "irish cuisine"
+   ]
+  },
+  {
+   "id": "w:Scottish cuisine",
+   "name": "Scottish cuisine",
+   "title": "Scottish cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "scottish",
+    "scottish cuisine"
+   ]
+  },
+  {
+   "id": "w:Welsh cuisine",
+   "name": "Welsh cuisine",
+   "title": "Welsh cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "welsh cuisine"
+   ]
+  },
+  {
+   "id": "w:Canadian cuisine",
+   "name": "Canadian cuisine",
+   "title": "Canadian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "canadian",
+    "canadian cuisine"
+   ]
+  },
+  {
+   "id": "w:Australian cuisine",
+   "name": "Australian cuisine",
+   "title": "Australian cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "aussie",
+    "australian",
+    "australian cuisine"
+   ]
+  },
+  {
+   "id": "w:Singaporean cuisine",
+   "name": "Singaporean cuisine",
+   "title": "Singaporean cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "singapore",
+    "singaporean",
+    "singaporean cuisine"
+   ]
+  },
+  {
+   "id": "w:Cantonese cuisine",
+   "name": "Cantonese cuisine",
+   "title": "Cantonese cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "cantonese",
+    "cantonese cuisine"
+   ]
+  },
+  {
+   "id": "w:Sichuan cuisine",
+   "name": "Sichuan cuisine",
+   "title": "Sichuan cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "sichuan",
+    "sichuan cuisine",
+    "szechuan",
+    "szechwan"
+   ]
+  },
+  {
+   "id": "w:Punjabi cuisine",
+   "name": "Punjabi cuisine",
+   "title": "Punjabi cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "punjabi",
+    "punjabi cuisine",
+    "punjabi food"
+   ]
+  },
+  {
+   "id": "w:Sindhi cuisine",
+   "name": "Sindhi cuisine",
+   "title": "Sindhi cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "sindhi",
+    "sindhi cuisine"
+   ]
+  },
+  {
+   "id": "w:Kashmiri cuisine",
+   "name": "Kashmiri cuisine",
+   "title": "Kashmiri cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "kashmiri",
+    "kashmiri cuisine"
+   ]
+  },
+  {
+   "id": "w:Hyderabadi cuisine",
+   "name": "Hyderabadi cuisine",
+   "title": "Hyderabadi cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "hyderabadi",
+    "hyderabadi cuisine"
+   ]
+  },
+  {
+   "id": "w:Bengali cuisine",
+   "name": "Bengali cuisine",
+   "title": "Bengali cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "bengali",
+    "bengali cuisine"
+   ]
+  },
+  {
+   "id": "w:Gujarati cuisine",
+   "name": "Gujarati cuisine",
+   "title": "Gujarati cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "gujarati",
+    "gujarati cuisine"
+   ]
+  },
+  {
+   "id": "w:Mughlai cuisine",
+   "name": "Mughlai cuisine",
+   "title": "Mughlai cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "mughlai",
+    "mughlai cuisine"
+   ]
+  },
+  {
+   "id": "w:Goan cuisine",
+   "name": "Goan cuisine",
+   "title": "Goan cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "goan",
+    "goan cuisine"
+   ]
+  },
+  {
+   "id": "w:Kerala cuisine",
+   "name": "Kerala cuisine",
+   "title": "Kerala cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "kerala cuisine"
+   ]
+  },
+  {
+   "id": "w:Tamil cuisine",
+   "name": "Tamil cuisine",
+   "title": "Tamil cuisine",
+   "tier": "uncommon",
+   "accept": [
+    "tamil",
+    "tamil cuisine"
+   ]
+  },
+  {
+   "id": "w:Georgian cuisine",
+   "name": "Georgian cuisine",
+   "title": "Georgian cuisine",
+   "tier": "rare",
+   "accept": [
+    "georgian",
+    "georgian cuisine"
+   ]
+  },
+  {
+   "id": "w:Armenian cuisine",
+   "name": "Armenian cuisine",
+   "title": "Armenian cuisine",
+   "tier": "rare",
+   "accept": [
+    "armenian cuisine"
+   ]
+  },
+  {
+   "id": "w:Azerbaijani cuisine",
+   "name": "Azerbaijani cuisine",
+   "title": "Azerbaijani cuisine",
+   "tier": "rare",
+   "accept": [
+    "azerbaijani cuisine"
+   ]
+  },
+  {
+   "id": "w:Uzbek cuisine",
+   "name": "Uzbek cuisine",
+   "title": "Uzbek cuisine",
+   "tier": "rare",
+   "accept": [
+    "uzbek",
+    "uzbek cuisine"
+   ]
+  },
+  {
+   "id": "w:Kazakh cuisine",
+   "name": "Kazakh cuisine",
+   "title": "Kazakh cuisine",
+   "tier": "rare",
+   "accept": [
+    "kazakh cuisine"
+   ]
+  },
+  {
+   "id": "w:Mongolian cuisine",
+   "name": "Mongolian cuisine",
+   "title": "Mongolian cuisine",
+   "tier": "rare",
+   "accept": [
+    "mongolian cuisine"
+   ]
+  },
+  {
+   "id": "w:Tibetan cuisine",
+   "name": "Tibetan cuisine",
+   "title": "Tibetan cuisine",
+   "tier": "rare",
+   "accept": [
+    "tibetan cuisine"
+   ]
+  },
+  {
+   "id": "w:Burmese cuisine",
+   "name": "Burmese cuisine",
+   "title": "Burmese cuisine",
+   "tier": "rare",
+   "accept": [
+    "burmese cuisine"
+   ]
+  },
+  {
+   "id": "w:Cambodian cuisine",
+   "name": "Cambodian cuisine",
+   "title": "Cambodian cuisine",
+   "tier": "rare",
+   "accept": [
+    "cambodian cuisine"
+   ]
+  },
+  {
+   "id": "w:Lao cuisine",
+   "name": "Lao cuisine",
+   "title": "Lao cuisine",
+   "tier": "rare",
+   "accept": [
+    "lao cuisine"
+   ]
+  },
+  {
+   "id": "w:Taiwanese cuisine",
+   "name": "Taiwanese cuisine",
+   "title": "Taiwanese cuisine",
+   "tier": "rare",
+   "accept": [
+    "taiwanese",
+    "taiwanese cuisine"
+   ]
+  },
+  {
+   "id": "w:Hong Kong cuisine",
+   "name": "Hong Kong cuisine",
+   "title": "Hong Kong cuisine",
+   "tier": "rare",
+   "accept": [
+    "hk food",
+    "hong kong",
+    "hong kong cuisine",
+    "hong kong food"
+   ]
+  },
+  {
+   "id": "w:Macanese cuisine",
+   "name": "Macanese cuisine",
+   "title": "Macanese cuisine",
+   "tier": "rare",
+   "accept": [
+    "macanese cuisine"
+   ]
+  },
+  {
+   "id": "w:Fijian cuisine",
+   "name": "Fijian cuisine",
+   "title": "Fijian cuisine",
+   "tier": "rare",
+   "accept": [
+    "fijian cuisine"
+   ]
+  },
+  {
+   "id": "w:Maori cuisine",
+   "name": "Maori cuisine",
+   "title": "Maori cuisine",
+   "tier": "rare",
+   "accept": [
+    "maori cuisine"
+   ]
+  },
+  {
+   "id": "w:Samoan cuisine",
+   "name": "Samoan cuisine",
+   "title": "Samoan cuisine",
+   "tier": "rare",
+   "accept": [
+    "samoan cuisine"
+   ]
+  },
+  {
+   "id": "w:Tongan cuisine",
+   "name": "Tongan cuisine",
+   "title": "Tongan cuisine",
+   "tier": "rare",
+   "accept": [
+    "tongan cuisine"
+   ]
+  },
+  {
+   "id": "w:Icelandic cuisine",
+   "name": "Icelandic cuisine",
+   "title": "Icelandic cuisine",
+   "tier": "rare",
+   "accept": [
+    "icelandic cuisine"
+   ]
+  },
+  {
+   "id": "w:Estonian cuisine",
+   "name": "Estonian cuisine",
+   "title": "Estonian cuisine",
+   "tier": "rare",
+   "accept": [
+    "estonian cuisine"
+   ]
+  },
+  {
+   "id": "w:Latvian cuisine",
+   "name": "Latvian cuisine",
+   "title": "Latvian cuisine",
+   "tier": "rare",
+   "accept": [
+    "latvian cuisine"
+   ]
+  },
+  {
+   "id": "w:Lithuanian cuisine",
+   "name": "Lithuanian cuisine",
+   "title": "Lithuanian cuisine",
+   "tier": "rare",
+   "accept": [
+    "lithuanian cuisine"
+   ]
+  },
+  {
+   "id": "w:Ukrainian cuisine",
+   "name": "Ukrainian cuisine",
+   "title": "Ukrainian cuisine",
+   "tier": "rare",
+   "accept": [
+    "ukrainian",
+    "ukrainian cuisine"
+   ]
+  },
+  {
+   "id": "w:Romanian cuisine",
+   "name": "Romanian cuisine",
+   "title": "Romanian cuisine",
+   "tier": "rare",
+   "accept": [
+    "romanian cuisine"
+   ]
+  },
+  {
+   "id": "w:Bulgarian cuisine",
+   "name": "Bulgarian cuisine",
+   "title": "Bulgarian cuisine",
+   "tier": "rare",
+   "accept": [
+    "bulgarian cuisine"
+   ]
+  },
+  {
+   "id": "w:Serbian cuisine",
+   "name": "Serbian cuisine",
+   "title": "Serbian cuisine",
+   "tier": "rare",
+   "accept": [
+    "serbian cuisine"
+   ]
+  },
+  {
+   "id": "w:Croatian cuisine",
+   "name": "Croatian cuisine",
+   "title": "Croatian cuisine",
+   "tier": "rare",
+   "accept": [
+    "croatian cuisine"
+   ]
+  },
+  {
+   "id": "w:Bosnian cuisine",
+   "name": "Bosnian cuisine",
+   "title": "Bosnian cuisine",
+   "tier": "rare",
+   "accept": [
+    "bosnian cuisine"
+   ]
+  },
+  {
+   "id": "w:Albanian cuisine",
+   "name": "Albanian cuisine",
+   "title": "Albanian cuisine",
+   "tier": "rare",
+   "accept": [
+    "albanian cuisine"
+   ]
+  },
+  {
+   "id": "w:Slovenian cuisine",
+   "name": "Slovenian cuisine",
+   "title": "Slovenian cuisine",
+   "tier": "rare",
+   "accept": [
+    "slovenian cuisine"
+   ]
+  },
+  {
+   "id": "w:Maltese cuisine",
+   "name": "Maltese cuisine",
+   "title": "Maltese cuisine",
+   "tier": "rare",
+   "accept": [
+    "maltese cuisine"
+   ]
+  },
+  {
+   "id": "w:Cypriot cuisine",
+   "name": "Cypriot cuisine",
+   "title": "Cypriot cuisine",
+   "tier": "rare",
+   "accept": [
+    "cypriot cuisine"
+   ]
+  },
+  {
+   "id": "w:Sicilian cuisine",
+   "name": "Sicilian cuisine",
+   "title": "Sicilian cuisine",
+   "tier": "rare",
+   "accept": [
+    "sicilian",
+    "sicilian cuisine"
+   ]
+  },
+  {
+   "id": "w:Sardinian cuisine",
+   "name": "Sardinian cuisine",
+   "title": "Sardinian cuisine",
+   "tier": "rare",
+   "accept": [
+    "sardinian cuisine"
+   ]
+  },
+  {
+   "id": "w:Tuscan cuisine",
+   "name": "Tuscan cuisine",
+   "title": "Tuscan cuisine",
+   "tier": "rare",
+   "accept": [
+    "tuscan cuisine"
+   ]
+  },
+  {
+   "id": "w:Neapolitan cuisine",
+   "name": "Neapolitan cuisine",
+   "title": "Neapolitan cuisine",
+   "tier": "rare",
+   "accept": [
+    "neapolitan cuisine"
+   ]
+  },
+  {
+   "id": "w:Basque cuisine",
+   "name": "Basque cuisine",
+   "title": "Basque cuisine",
+   "tier": "rare",
+   "accept": [
+    "basque",
+    "basque cuisine"
+   ]
+  },
+  {
+   "id": "w:Catalan cuisine",
+   "name": "Catalan cuisine",
+   "title": "Catalan cuisine",
+   "tier": "rare",
+   "accept": [
+    "catalan cuisine"
+   ]
+  },
+  {
+   "id": "w:Galician cuisine",
+   "name": "Galician cuisine",
+   "title": "Galician cuisine",
+   "tier": "rare",
+   "accept": [
+    "galician cuisine"
+   ]
+  },
+  {
+   "id": "w:Provençal cuisine",
+   "name": "Provençal cuisine",
+   "title": "Provençal cuisine",
+   "tier": "rare",
+   "accept": [
+    "provencal cuisine"
+   ]
+  },
+  {
+   "id": "w:Alsatian cuisine",
+   "name": "Alsatian cuisine",
+   "title": "Alsatian cuisine",
+   "tier": "rare",
+   "accept": [
+    "alsatian cuisine"
+   ]
+  },
+  {
+   "id": "w:Breton cuisine",
+   "name": "Breton cuisine",
+   "title": "Breton cuisine",
+   "tier": "rare",
+   "accept": [
+    "breton cuisine"
+   ]
+  },
+  {
+   "id": "w:Louisiana Creole cuisine",
+   "name": "Louisiana Creole cuisine",
+   "title": "Louisiana Creole cuisine",
+   "tier": "rare",
+   "accept": [
+    "louisiana creole cuisine"
+   ]
+  },
+  {
+   "id": "w:Puerto Rican cuisine",
+   "name": "Puerto Rican cuisine",
+   "title": "Puerto Rican cuisine",
+   "tier": "rare",
+   "accept": [
+    "puerto rican cuisine"
+   ]
+  },
+  {
+   "id": "w:Jamaican cuisine",
+   "name": "Jamaican cuisine",
+   "title": "Jamaican cuisine",
+   "tier": "rare",
+   "accept": [
+    "jamaican",
+    "jamaican cuisine"
+   ]
+  },
+  {
+   "id": "w:Haitian cuisine",
+   "name": "Haitian cuisine",
+   "title": "Haitian cuisine",
+   "tier": "rare",
+   "accept": [
+    "haitian cuisine"
+   ]
+  },
+  {
+   "id": "w:Dominican cuisine",
+   "name": "Dominican cuisine",
+   "title": "Dominican cuisine",
+   "tier": "rare",
+   "accept": [
+    "dominican cuisine"
+   ]
+  },
+  {
+   "id": "w:Trinidadian cuisine",
+   "name": "Trinidadian cuisine",
+   "title": "Trinidadian cuisine",
+   "tier": "rare",
+   "accept": [
+    "trinidadian cuisine"
+   ]
+  },
+  {
+   "id": "w:Bahamian cuisine",
+   "name": "Bahamian cuisine",
+   "title": "Bahamian cuisine",
+   "tier": "rare",
+   "accept": [
+    "bahamian cuisine"
+   ]
+  },
+  {
+   "id": "w:Barbadian cuisine",
+   "name": "Barbadian cuisine",
+   "title": "Barbadian cuisine",
+   "tier": "rare",
+   "accept": [
+    "barbadian cuisine"
+   ]
+  },
+  {
+   "id": "w:Guyanese cuisine",
+   "name": "Guyanese cuisine",
+   "title": "Guyanese cuisine",
+   "tier": "rare",
+   "accept": [
+    "guyanese cuisine"
+   ]
+  },
+  {
+   "id": "w:Somali cuisine",
+   "name": "Somali cuisine",
+   "title": "Somali cuisine",
+   "tier": "buried",
+   "accept": [
+    "somali cuisine"
+   ]
+  },
+  {
+   "id": "w:Eritrean cuisine",
+   "name": "Eritrean cuisine",
+   "title": "Eritrean cuisine",
+   "tier": "buried",
+   "accept": [
+    "eritrean cuisine"
+   ]
+  },
+  {
+   "id": "w:Sudanese cuisine",
+   "name": "Sudanese cuisine",
+   "title": "Sudanese cuisine",
+   "tier": "buried",
+   "accept": [
+    "sudanese cuisine"
+   ]
+  },
+  {
+   "id": "w:Senegalese cuisine",
+   "name": "Senegalese cuisine",
+   "title": "Senegalese cuisine",
+   "tier": "buried",
+   "accept": [
+    "senegalese cuisine"
+   ]
+  },
+  {
+   "id": "w:Malian cuisine",
+   "name": "Malian cuisine",
+   "title": "Malian cuisine",
+   "tier": "buried",
+   "accept": [
+    "malian cuisine"
+   ]
+  },
+  {
+   "id": "w:Ivorian cuisine",
+   "name": "Ivorian cuisine",
+   "title": "Ivorian cuisine",
+   "tier": "buried",
+   "accept": [
+    "ivorian cuisine"
+   ]
+  },
+  {
+   "id": "w:Cameroonian cuisine",
+   "name": "Cameroonian cuisine",
+   "title": "Cameroonian cuisine",
+   "tier": "buried",
+   "accept": [
+    "cameroonian cuisine"
+   ]
+  },
+  {
+   "id": "w:Congolese cuisine",
+   "name": "Congolese cuisine",
+   "title": "Congolese cuisine",
+   "tier": "buried",
+   "accept": [
+    "congolese cuisine"
+   ]
+  },
+  {
+   "id": "w:Angolan cuisine",
+   "name": "Angolan cuisine",
+   "title": "Angolan cuisine",
+   "tier": "buried",
+   "accept": [
+    "angolan cuisine"
+   ]
+  },
+  {
+   "id": "w:Mozambican cuisine",
+   "name": "Mozambican cuisine",
+   "title": "Mozambican cuisine",
+   "tier": "buried",
+   "accept": [
+    "mozambican cuisine"
+   ]
+  },
+  {
+   "id": "w:Tanzanian cuisine",
+   "name": "Tanzanian cuisine",
+   "title": "Tanzanian cuisine",
+   "tier": "buried",
+   "accept": [
+    "tanzanian cuisine"
+   ]
+  },
+  {
+   "id": "w:Ugandan cuisine",
+   "name": "Ugandan cuisine",
+   "title": "Ugandan cuisine",
+   "tier": "buried",
+   "accept": [
+    "ugandan cuisine"
+   ]
+  },
+  {
+   "id": "w:Rwandan cuisine",
+   "name": "Rwandan cuisine",
+   "title": "Rwandan cuisine",
+   "tier": "buried",
+   "accept": [
+    "rwandan cuisine"
+   ]
+  },
+  {
+   "id": "w:Zimbabwean cuisine",
+   "name": "Zimbabwean cuisine",
+   "title": "Zimbabwean cuisine",
+   "tier": "buried",
+   "accept": [
+    "zimbabwean cuisine"
+   ]
+  },
+  {
+   "id": "w:Zambian cuisine",
+   "name": "Zambian cuisine",
+   "title": "Zambian cuisine",
+   "tier": "buried",
+   "accept": [
+    "zambian cuisine"
+   ]
+  },
+  {
+   "id": "w:Malagasy cuisine",
+   "name": "Malagasy cuisine",
+   "title": "Malagasy cuisine",
+   "tier": "buried",
+   "accept": [
+    "malagasy cuisine"
+   ]
+  },
+  {
+   "id": "w:Mauritian cuisine",
+   "name": "Mauritian cuisine",
+   "title": "Mauritian cuisine",
+   "tier": "buried",
+   "accept": [
+    "mauritian cuisine"
+   ]
+  },
+  {
+   "id": "w:Seychellois cuisine",
+   "name": "Seychellois cuisine",
+   "title": "Seychellois cuisine",
+   "tier": "buried",
+   "accept": [
+    "seychellois cuisine"
+   ]
+  },
+  {
+   "id": "w:Réunion cuisine",
+   "name": "Réunion cuisine",
+   "title": "Réunion cuisine",
+   "tier": "buried",
+   "accept": [
+    "reunion cuisine"
+   ]
+  },
+  {
+   "id": "w:Comorian cuisine",
+   "name": "Comorian cuisine",
+   "title": "Comorian cuisine",
+   "tier": "buried",
+   "accept": [
+    "comorian cuisine"
+   ]
+  },
+  {
+   "id": "w:Botswana cuisine",
+   "name": "Botswana cuisine",
+   "title": "Botswana cuisine",
+   "tier": "buried",
+   "accept": [
+    "botswana cuisine"
+   ]
+  },
+  {
+   "id": "w:Namibian cuisine",
+   "name": "Namibian cuisine",
+   "title": "Namibian cuisine",
+   "tier": "buried",
+   "accept": [
+    "namibian cuisine"
+   ]
+  },
+  {
+   "id": "w:Malawian cuisine",
+   "name": "Malawian cuisine",
+   "title": "Malawian cuisine",
+   "tier": "buried",
+   "accept": [
+    "malawian cuisine"
+   ]
+  },
+  {
+   "id": "w:Liberian cuisine",
+   "name": "Liberian cuisine",
+   "title": "Liberian cuisine",
+   "tier": "buried",
+   "accept": [
+    "liberian cuisine"
+   ]
+  },
+  {
+   "id": "w:Sierra Leonean cuisine",
+   "name": "Sierra Leonean cuisine",
+   "title": "Sierra Leonean cuisine",
+   "tier": "buried",
+   "accept": [
+    "sierra leonean cuisine"
+   ]
+  },
+  {
+   "id": "w:Gambian cuisine",
+   "name": "Gambian cuisine",
+   "title": "Gambian cuisine",
+   "tier": "buried",
+   "accept": [
+    "gambian cuisine"
+   ]
+  },
+  {
+   "id": "w:Guinean cuisine",
+   "name": "Guinean cuisine",
+   "title": "Guinean cuisine",
+   "tier": "buried",
+   "accept": [
+    "guinean cuisine"
+   ]
+  },
+  {
+   "id": "w:Burkinabé cuisine",
+   "name": "Burkinabé cuisine",
+   "title": "Burkinabé cuisine",
+   "tier": "buried",
+   "accept": [
+    "burkinabe cuisine"
+   ]
+  },
+  {
+   "id": "w:Togolese cuisine",
+   "name": "Togolese cuisine",
+   "title": "Togolese cuisine",
+   "tier": "buried",
+   "accept": [
+    "togolese cuisine"
+   ]
+  },
+  {
+   "id": "w:Beninese cuisine",
+   "name": "Beninese cuisine",
+   "title": "Beninese cuisine",
+   "tier": "buried",
+   "accept": [
+    "beninese cuisine"
+   ]
+  },
+  {
+   "id": "w:Ancient Roman cuisine",
+   "name": "Ancient Roman cuisine",
+   "title": "Ancient Roman cuisine",
+   "tier": "gem",
+   "accept": [
+    "ancient roman cuisine"
+   ]
+  },
+  {
+   "id": "w:Medieval cuisine",
+   "name": "Medieval cuisine",
+   "title": "Medieval cuisine",
+   "tier": "gem",
+   "accept": [
+    "medieval cuisine"
+   ]
+  },
+  {
+   "id": "w:Aztec cuisine",
+   "name": "Aztec cuisine",
+   "title": "Aztec cuisine",
+   "tier": "gem",
+   "accept": [
+    "aztec cuisine"
+   ]
+  },
+  {
+   "id": "w:Inca cuisine",
+   "name": "Inca cuisine",
+   "title": "Inca cuisine",
+   "tier": "gem",
+   "accept": [
+    "inca cuisine"
+   ]
+  },
+  {
+   "id": "w:Mayan cuisine",
+   "name": "Mayan cuisine",
+   "title": "Mayan cuisine",
+   "tier": "gem",
+   "accept": [
+    "mayan cuisine"
+   ]
+  },
+  {
+   "id": "w:Ancient Egyptian cuisine",
+   "name": "Ancient Egyptian cuisine",
+   "title": "Ancient Egyptian cuisine",
+   "tier": "gem",
+   "accept": [
+    "ancient egyptian cuisine"
+   ]
+  },
+  {
+   "id": "w:Ancient Greek cuisine",
+   "name": "Ancient Greek cuisine",
+   "title": "Ancient Greek cuisine",
+   "tier": "gem",
+   "accept": [
+    "ancient greek cuisine"
+   ]
+  },
+  {
+   "id": "w:Victorian cuisine",
+   "name": "Victorian cuisine",
+   "title": "Victorian cuisine",
+   "tier": "gem",
+   "accept": [
+    "victorian cuisine"
+   ]
+  }
+ ]
+}

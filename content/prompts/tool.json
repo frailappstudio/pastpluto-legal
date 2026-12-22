@@ -1,0 +1,1528 @@
+{
+ "id": "tool",
+ "prompt": "Name a tool",
+ "answers": [
+  {
+   "id": "w:Hammer",
+   "name": "Hammer",
+   "title": "Hammer",
+   "tier": "common",
+   "accept": [
+    "hammer",
+    "hammers"
+   ]
+  },
+  {
+   "id": "w:Screwdriver",
+   "name": "Screwdriver",
+   "title": "Screwdriver",
+   "tier": "common",
+   "accept": [
+    "screw driver",
+    "screwdriver",
+    "screwdrivers"
+   ]
+  },
+  {
+   "id": "w:Wrench",
+   "name": "Wrench",
+   "title": "Wrench",
+   "tier": "common",
+   "accept": [
+    "spanner",
+    "wrench",
+    "wrenches"
+   ]
+  },
+  {
+   "id": "w:Saw",
+   "name": "Saw",
+   "title": "Saw",
+   "tier": "common",
+   "accept": [
+    "hand saw",
+    "handsaw",
+    "saw",
+    "saws"
+   ]
+  },
+  {
+   "id": "w:Drill",
+   "name": "Drill",
+   "title": "Drill",
+   "tier": "common",
+   "accept": [
+    "drill",
+    "electric drill",
+    "power drill"
+   ]
+  },
+  {
+   "id": "w:Pliers",
+   "name": "Pliers",
+   "title": "Pliers",
+   "tier": "common",
+   "accept": [
+    "plier",
+    "pliers"
+   ]
+  },
+  {
+   "id": "w:Axe",
+   "name": "Axe",
+   "title": "Axe",
+   "tier": "common",
+   "accept": [
+    "ax",
+    "axe",
+    "axes",
+    "hatchet"
+   ]
+  },
+  {
+   "id": "w:Shovel",
+   "name": "Shovel",
+   "title": "Shovel",
+   "tier": "common",
+   "accept": [
+    "shovel",
+    "shovels"
+   ]
+  },
+  {
+   "id": "w:Spade",
+   "name": "Spade",
+   "title": "Spade",
+   "tier": "common",
+   "accept": [
+    "spade",
+    "spades"
+   ]
+  },
+  {
+   "id": "w:Ladder",
+   "name": "Ladder",
+   "title": "Ladder",
+   "tier": "common",
+   "accept": [
+    "ladder",
+    "ladders",
+    "step ladder",
+    "stepladder"
+   ]
+  },
+  {
+   "id": "w:Scissors",
+   "name": "Scissors",
+   "title": "Scissors",
+   "tier": "common",
+   "accept": [
+    "scissor",
+    "scissors"
+   ]
+  },
+  {
+   "id": "w:Knife",
+   "name": "Knife",
+   "title": "Knife",
+   "tier": "common",
+   "accept": [
+    "knife",
+    "knives"
+   ]
+  },
+  {
+   "id": "w:Tape measure",
+   "name": "Tape measure",
+   "title": "Tape measure",
+   "tier": "common",
+   "accept": [
+    "tape",
+    "tape measure"
+   ]
+  },
+  {
+   "id": "w:Chisel",
+   "name": "Chisel",
+   "title": "Chisel",
+   "tier": "known",
+   "accept": [
+    "chisel",
+    "chisels"
+   ]
+  },
+  {
+   "id": "w:File",
+   "name": "File",
+   "title": "File",
+   "tier": "known",
+   "accept": [
+    "file",
+    "files"
+   ]
+  },
+  {
+   "id": "w:Plane",
+   "name": "Plane",
+   "title": "Plane",
+   "tier": "known",
+   "accept": [
+    "hand plane",
+    "plane"
+   ]
+  },
+  {
+   "id": "w:Mallet",
+   "name": "Mallet",
+   "title": "Mallet",
+   "tier": "known",
+   "accept": [
+    "mallet",
+    "mallets",
+    "rubber mallet"
+   ]
+  },
+  {
+   "id": "w:Sledgehammer",
+   "name": "Sledgehammer",
+   "title": "Sledgehammer",
+   "tier": "known",
+   "accept": [
+    "sledge",
+    "sledge hammer",
+    "sledgehammer"
+   ]
+  },
+  {
+   "id": "w:Crowbar",
+   "name": "Crowbar",
+   "title": "Crowbar",
+   "tier": "known",
+   "accept": [
+    "crow bar",
+    "crowbar"
+   ]
+  },
+  {
+   "id": "w:Pickaxe",
+   "name": "Pickaxe",
+   "title": "Pickaxe",
+   "tier": "known",
+   "accept": [
+    "pick",
+    "pick axe",
+    "pickaxe"
+   ]
+  },
+  {
+   "id": "w:Rake",
+   "name": "Rake",
+   "title": "Rake",
+   "tier": "known",
+   "accept": [
+    "rake",
+    "rakes"
+   ]
+  },
+  {
+   "id": "w:Hoe",
+   "name": "Hoe",
+   "title": "Hoe",
+   "tier": "known",
+   "accept": [
+    "hoe",
+    "hoes"
+   ]
+  },
+  {
+   "id": "w:Wheelbarrow",
+   "name": "Wheelbarrow",
+   "title": "Wheelbarrow",
+   "tier": "known",
+   "accept": [
+    "wheel barrow",
+    "wheelbarrow"
+   ]
+  },
+  {
+   "id": "w:Spirit level",
+   "name": "Spirit level",
+   "title": "Spirit level",
+   "tier": "known",
+   "accept": [
+    "bubble level",
+    "level",
+    "spirit level"
+   ]
+  },
+  {
+   "id": "w:Hacksaw",
+   "name": "Hacksaw",
+   "title": "Hacksaw",
+   "tier": "known",
+   "accept": [
+    "hack saw",
+    "hacksaw"
+   ]
+  },
+  {
+   "id": "w:Jigsaw",
+   "name": "Jigsaw",
+   "title": "Jigsaw",
+   "tier": "known",
+   "accept": [
+    "jig saw",
+    "jigsaw"
+   ]
+  },
+  {
+   "id": "w:Chainsaw",
+   "name": "Chainsaw",
+   "title": "Chainsaw",
+   "tier": "known",
+   "accept": [
+    "chain saw",
+    "chainsaw"
+   ]
+  },
+  {
+   "id": "w:Circular saw",
+   "name": "Circular saw",
+   "title": "Circular saw",
+   "tier": "known",
+   "accept": [
+    "circular saw",
+    "skill saw"
+   ]
+  },
+  {
+   "id": "w:Sander",
+   "name": "Sander",
+   "title": "Sander",
+   "tier": "known",
+   "accept": [
+    "sander",
+    "sanders"
+   ]
+  },
+  {
+   "id": "w:Nail gun",
+   "name": "Nail gun",
+   "title": "Nail gun",
+   "tier": "known",
+   "accept": [
+    "nail gun",
+    "nailer"
+   ]
+  },
+  {
+   "id": "w:Allen key",
+   "name": "Allen key",
+   "title": "Allen key",
+   "tier": "known",
+   "accept": [
+    "allen key"
+   ]
+  },
+  {
+   "id": "w:Socket wrench",
+   "name": "Socket wrench",
+   "title": "Socket wrench",
+   "tier": "known",
+   "accept": [
+    "socket wrench"
+   ]
+  },
+  {
+   "id": "w:Vise",
+   "name": "Vise",
+   "title": "Vise",
+   "tier": "known",
+   "accept": [
+    "vice",
+    "vise"
+   ]
+  },
+  {
+   "id": "w:Clamp",
+   "name": "Clamp",
+   "title": "Clamp",
+   "tier": "known",
+   "accept": [
+    "clamp",
+    "clamps",
+    "g clamp"
+   ]
+  },
+  {
+   "id": "w:Stanley knife",
+   "name": "Stanley knife",
+   "title": "Stanley knife",
+   "tier": "known",
+   "accept": [
+    "box cutter",
+    "box cutters",
+    "craft knife",
+    "stanley knife",
+    "utility knife"
+   ]
+  },
+  {
+   "id": "w:Wire cutters",
+   "name": "Wire cutters",
+   "title": "Wire cutters",
+   "tier": "known",
+   "accept": [
+    "side cutters",
+    "wire cutter",
+    "wire cutters"
+   ]
+  },
+  {
+   "id": "w:Pruning shears",
+   "name": "Pruning shears",
+   "title": "Pruning shears",
+   "tier": "known",
+   "accept": [
+    "pruning shears",
+    "secateurs"
+   ]
+  },
+  {
+   "id": "w:Lawn mower",
+   "name": "Lawn mower",
+   "title": "Lawn mower",
+   "tier": "known",
+   "accept": [
+    "lawn mower",
+    "lawnmower",
+    "mower"
+   ]
+  },
+  {
+   "id": "w:Hedge trimmer",
+   "name": "Hedge trimmer",
+   "title": "Hedge trimmer",
+   "tier": "known",
+   "accept": [
+    "hedge cutter",
+    "hedge trimmer"
+   ]
+  },
+  {
+   "id": "w:Soldering iron",
+   "name": "Soldering iron",
+   "title": "Soldering iron",
+   "tier": "known",
+   "accept": [
+    "soldering",
+    "soldering iron"
+   ]
+  },
+  {
+   "id": "w:Multimeter",
+   "name": "Multimeter",
+   "title": "Multimeter",
+   "tier": "known",
+   "accept": [
+    "multi meter",
+    "multimeter"
+   ]
+  },
+  {
+   "id": "w:Staple gun",
+   "name": "Staple gun",
+   "title": "Staple gun",
+   "tier": "known",
+   "accept": [
+    "staple gun",
+    "stapler"
+   ]
+  },
+  {
+   "id": "w:Hand drill",
+   "name": "Hand drill",
+   "title": "Hand drill",
+   "tier": "known",
+   "accept": [
+    "hand drill"
+   ]
+  },
+  {
+   "id": "w:Glue gun",
+   "name": "Glue gun",
+   "title": "Glue gun",
+   "tier": "known",
+   "accept": [
+    "glue gun",
+    "hot glue gun"
+   ]
+  },
+  {
+   "id": "w:Paint brush",
+   "name": "Paint brush",
+   "title": "Paint brush",
+   "tier": "known",
+   "accept": [
+    "paint brush",
+    "paintbrush"
+   ]
+  },
+  {
+   "id": "w:Roller",
+   "name": "Roller",
+   "title": "Roller",
+   "tier": "known",
+   "accept": [
+    "paint roller",
+    "roller"
+   ]
+  },
+  {
+   "id": "w:Trowel",
+   "name": "Trowel",
+   "title": "Trowel",
+   "tier": "known",
+   "accept": [
+    "trowel",
+    "trowels"
+   ]
+  },
+  {
+   "id": "w:Awl",
+   "name": "Awl",
+   "title": "Awl",
+   "tier": "uncommon",
+   "accept": [
+    "awl",
+    "awls"
+   ]
+  },
+  {
+   "id": "w:Adze",
+   "name": "Adze",
+   "title": "Adze",
+   "tier": "uncommon",
+   "accept": [
+    "adz",
+    "adze"
+   ]
+  },
+  {
+   "id": "w:Bradawl",
+   "name": "Bradawl",
+   "title": "Bradawl",
+   "tier": "uncommon",
+   "accept": [
+    "brad awl",
+    "bradawl"
+   ]
+  },
+  {
+   "id": "w:Brace and bit",
+   "name": "Brace and bit",
+   "title": "Brace and bit",
+   "tier": "uncommon",
+   "accept": [
+    "brace",
+    "brace and bit"
+   ]
+  },
+  {
+   "id": "w:Spokeshave",
+   "name": "Spokeshave",
+   "title": "Spokeshave",
+   "tier": "uncommon",
+   "accept": [
+    "spoke shave",
+    "spokeshave"
+   ]
+  },
+  {
+   "id": "w:Drawknife",
+   "name": "Drawknife",
+   "title": "Drawknife",
+   "tier": "uncommon",
+   "accept": [
+    "draw knife",
+    "drawknife",
+    "drawshave"
+   ]
+  },
+  {
+   "id": "w:Router",
+   "name": "Router",
+   "title": "Router",
+   "tier": "uncommon",
+   "accept": [
+    "router",
+    "wood router"
+   ]
+  },
+  {
+   "id": "w:Lathe",
+   "name": "Lathe",
+   "title": "Lathe",
+   "tier": "uncommon",
+   "accept": [
+    "lathe",
+    "lathes"
+   ]
+  },
+  {
+   "id": "w:Bandsaw",
+   "name": "Bandsaw",
+   "title": "Bandsaw",
+   "tier": "uncommon",
+   "accept": [
+    "band saw",
+    "bandsaw"
+   ]
+  },
+  {
+   "id": "w:Table saw",
+   "name": "Table saw",
+   "title": "Table saw",
+   "tier": "uncommon",
+   "accept": [
+    "table saw",
+    "tablesaw"
+   ]
+  },
+  {
+   "id": "w:Mitre saw",
+   "name": "Mitre saw",
+   "title": "Mitre saw",
+   "tier": "uncommon",
+   "accept": [
+    "miter saw",
+    "mitre saw"
+   ]
+  },
+  {
+   "id": "w:Coping saw",
+   "name": "Coping saw",
+   "title": "Coping saw",
+   "tier": "uncommon",
+   "accept": [
+    "coping saw"
+   ]
+  },
+  {
+   "id": "w:Tenon saw",
+   "name": "Tenon saw",
+   "title": "Tenon saw",
+   "tier": "uncommon",
+   "accept": [
+    "tenon saw"
+   ]
+  },
+  {
+   "id": "w:Rasp",
+   "name": "Rasp",
+   "title": "Rasp",
+   "tier": "uncommon",
+   "accept": [
+    "rasp",
+    "rasps"
+   ]
+  },
+  {
+   "id": "w:Scraper",
+   "name": "Scraper",
+   "title": "Scraper",
+   "tier": "uncommon",
+   "accept": [
+    "scraper",
+    "scrapers"
+   ]
+  },
+  {
+   "id": "w:Putty knife",
+   "name": "Putty knife",
+   "title": "Putty knife",
+   "tier": "uncommon",
+   "accept": [
+    "putty knife"
+   ]
+  },
+  {
+   "id": "w:Caulking gun",
+   "name": "Caulking gun",
+   "title": "Caulking gun",
+   "tier": "uncommon",
+   "accept": [
+    "caulk gun",
+    "caulking gun"
+   ]
+  },
+  {
+   "id": "w:Pipe wrench",
+   "name": "Pipe wrench",
+   "title": "Pipe wrench",
+   "tier": "uncommon",
+   "accept": [
+    "pipe wrench"
+   ]
+  },
+  {
+   "id": "w:Stillson wrench",
+   "name": "Stillson wrench",
+   "title": "Stillson wrench",
+   "tier": "uncommon",
+   "accept": [
+    "stillson wrench",
+    "stilson wrench"
+   ]
+  },
+  {
+   "id": "w:Torque wrench",
+   "name": "Torque wrench",
+   "title": "Torque wrench",
+   "tier": "uncommon",
+   "accept": [
+    "torque wrench"
+   ]
+  },
+  {
+   "id": "w:Impact wrench",
+   "name": "Impact wrench",
+   "title": "Impact wrench",
+   "tier": "uncommon",
+   "accept": [
+    "impact driver",
+    "impact wrench"
+   ]
+  },
+  {
+   "id": "w:Ratchet",
+   "name": "Ratchet",
+   "title": "Ratchet",
+   "tier": "uncommon",
+   "accept": [
+    "ratchet",
+    "ratchet wrench"
+   ]
+  },
+  {
+   "id": "w:Hex key",
+   "name": "Hex key",
+   "title": "Hex key",
+   "tier": "uncommon",
+   "accept": [
+    "allen wrench",
+    "hex key"
+   ]
+  },
+  {
+   "id": "w:Torx driver",
+   "name": "Torx driver",
+   "title": "Torx driver",
+   "tier": "uncommon",
+   "accept": [
+    "torx",
+    "torx driver"
+   ]
+  },
+  {
+   "id": "w:Wire stripper",
+   "name": "Wire stripper",
+   "title": "Wire stripper",
+   "tier": "uncommon",
+   "accept": [
+    "wire stripper",
+    "wire strippers"
+   ]
+  },
+  {
+   "id": "w:Crimping tool",
+   "name": "Crimping tool",
+   "title": "Crimping tool",
+   "tier": "uncommon",
+   "accept": [
+    "crimper",
+    "crimping tool"
+   ]
+  },
+  {
+   "id": "w:Bolt cutters",
+   "name": "Bolt cutters",
+   "title": "Bolt cutters",
+   "tier": "uncommon",
+   "accept": [
+    "bolt cutter",
+    "bolt cutters"
+   ]
+  },
+  {
+   "id": "w:Tin snips",
+   "name": "Tin snips",
+   "title": "Tin snips",
+   "tier": "uncommon",
+   "accept": [
+    "aviation snips",
+    "tin snips"
+   ]
+  },
+  {
+   "id": "w:Rivet gun",
+   "name": "Rivet gun",
+   "title": "Rivet gun",
+   "tier": "uncommon",
+   "accept": [
+    "rivet gun",
+    "riveter"
+   ]
+  },
+  {
+   "id": "w:Heat gun",
+   "name": "Heat gun",
+   "title": "Heat gun",
+   "tier": "uncommon",
+   "accept": [
+    "heat gun"
+   ]
+  },
+  {
+   "id": "w:Angle grinder",
+   "name": "Angle grinder",
+   "title": "Angle grinder",
+   "tier": "uncommon",
+   "accept": [
+    "angle grinder",
+    "grinder"
+   ]
+  },
+  {
+   "id": "w:Bench grinder",
+   "name": "Bench grinder",
+   "title": "Bench grinder",
+   "tier": "uncommon",
+   "accept": [
+    "bench grinder"
+   ]
+  },
+  {
+   "id": "w:Welding torch",
+   "name": "Welding torch",
+   "title": "Welding torch",
+   "tier": "uncommon",
+   "accept": [
+    "welder",
+    "welding torch"
+   ]
+  },
+  {
+   "id": "w:Plumb bob",
+   "name": "Plumb bob",
+   "title": "Plumb bob",
+   "tier": "uncommon",
+   "accept": [
+    "plumb bob",
+    "plumb line",
+    "plummet"
+   ]
+  },
+  {
+   "id": "w:Chalk line",
+   "name": "Chalk line",
+   "title": "Chalk line",
+   "tier": "uncommon",
+   "accept": [
+    "chalk line"
+   ]
+  },
+  {
+   "id": "w:Square",
+   "name": "Square",
+   "title": "Square",
+   "tier": "uncommon",
+   "accept": [
+    "set square",
+    "square",
+    "try square"
+   ]
+  },
+  {
+   "id": "w:Protractor",
+   "name": "Protractor",
+   "title": "Protractor",
+   "tier": "uncommon",
+   "accept": [
+    "protractor",
+    "protractors"
+   ]
+  },
+  {
+   "id": "w:Callipers",
+   "name": "Callipers",
+   "title": "Callipers",
+   "tier": "uncommon",
+   "accept": [
+    "calipers",
+    "callipers",
+    "vernier caliper"
+   ]
+  },
+  {
+   "id": "w:Micrometer",
+   "name": "Micrometer",
+   "title": "Micrometer",
+   "tier": "uncommon",
+   "accept": [
+    "micrometer",
+    "micrometre"
+   ]
+  },
+  {
+   "id": "w:Stud finder",
+   "name": "Stud finder",
+   "title": "Stud finder",
+   "tier": "uncommon",
+   "accept": [
+    "stud finder"
+   ]
+  },
+  {
+   "id": "w:Pry bar",
+   "name": "Pry bar",
+   "title": "Pry bar",
+   "tier": "uncommon",
+   "accept": [
+    "pry bar",
+    "prybar",
+    "wonder bar"
+   ]
+  },
+  {
+   "id": "w:Come-along",
+   "name": "Come-along",
+   "title": "Come-along",
+   "tier": "uncommon",
+   "accept": [
+    "come along",
+    "comealong"
+   ]
+  },
+  {
+   "id": "w:Jack",
+   "name": "Jack",
+   "title": "Jack",
+   "tier": "uncommon",
+   "accept": [
+    "car jack",
+    "jack"
+   ]
+  },
+  {
+   "id": "w:Winch",
+   "name": "Winch",
+   "title": "Winch",
+   "tier": "uncommon",
+   "accept": [
+    "winch",
+    "winches"
+   ]
+  },
+  {
+   "id": "w:Block and tackle",
+   "name": "Block and tackle",
+   "title": "Block and tackle",
+   "tier": "uncommon",
+   "accept": [
+    "block and tackle"
+   ]
+  },
+  {
+   "id": "w:Froe",
+   "name": "Froe",
+   "title": "Froe",
+   "tier": "rare",
+   "accept": [
+    "froe",
+    "frow"
+   ]
+  },
+  {
+   "id": "w:Maul",
+   "name": "Maul",
+   "title": "Maul",
+   "tier": "rare",
+   "accept": [
+    "maul",
+    "mauls"
+   ]
+  },
+  {
+   "id": "w:Billhook",
+   "name": "Billhook",
+   "title": "Billhook",
+   "tier": "rare",
+   "accept": [
+    "bill hook",
+    "billhook"
+   ]
+  },
+  {
+   "id": "w:Scythe",
+   "name": "Scythe",
+   "title": "Scythe",
+   "tier": "rare",
+   "accept": [
+    "scythe",
+    "scythes"
+   ]
+  },
+  {
+   "id": "w:Sickle",
+   "name": "Sickle",
+   "title": "Sickle",
+   "tier": "rare",
+   "accept": [
+    "reaping hook",
+    "sickle"
+   ]
+  },
+  {
+   "id": "w:Pitchfork",
+   "name": "Pitchfork",
+   "title": "Pitchfork",
+   "tier": "rare",
+   "accept": [
+    "hay fork",
+    "pitch fork",
+    "pitchfork"
+   ]
+  },
+  {
+   "id": "w:Mattock",
+   "name": "Mattock",
+   "title": "Mattock",
+   "tier": "rare",
+   "accept": [
+    "mattock",
+    "pick mattock"
+   ]
+  },
+  {
+   "id": "w:Dibber",
+   "name": "Dibber",
+   "title": "Dibber",
+   "tier": "rare",
+   "accept": [
+    "dibber",
+    "dibble",
+    "dibbler"
+   ]
+  },
+  {
+   "id": "w:Loppers",
+   "name": "Loppers",
+   "title": "Loppers",
+   "tier": "rare",
+   "accept": [
+    "loppers",
+    "lopping shears"
+   ]
+  },
+  {
+   "id": "w:Bow saw",
+   "name": "Bow saw",
+   "title": "Bow saw",
+   "tier": "rare",
+   "accept": [
+    "bow saw"
+   ]
+  },
+  {
+   "id": "w:Pole saw",
+   "name": "Pole saw",
+   "title": "Pole saw",
+   "tier": "rare",
+   "accept": [
+    "pole pruner",
+    "pole saw"
+   ]
+  },
+  {
+   "id": "w:Whetstone",
+   "name": "Whetstone",
+   "title": "Whetstone",
+   "tier": "rare",
+   "accept": [
+    "sharpening stone",
+    "wet stone",
+    "whetstone"
+   ]
+  },
+  {
+   "id": "w:Hone",
+   "name": "Hone",
+   "title": "Hone",
+   "tier": "rare",
+   "accept": [
+    "hone",
+    "hones"
+   ]
+  },
+  {
+   "id": "w:Anvil",
+   "name": "Anvil",
+   "title": "Anvil",
+   "tier": "rare",
+   "accept": [
+    "anvil",
+    "anvils"
+   ]
+  },
+  {
+   "id": "w:Tongs",
+   "name": "Tongs",
+   "title": "Tongs",
+   "tier": "rare",
+   "accept": [
+    "tong",
+    "tongs"
+   ]
+  },
+  {
+   "id": "w:Bellows",
+   "name": "Bellows",
+   "title": "Bellows",
+   "tier": "rare",
+   "accept": [
+    "bellow",
+    "bellows"
+   ]
+  },
+  {
+   "id": "w:Swage",
+   "name": "Swage",
+   "title": "Swage",
+   "tier": "rare",
+   "accept": [
+    "swage",
+    "swages"
+   ]
+  },
+  {
+   "id": "w:Fuller",
+   "name": "Fuller",
+   "title": "Fuller",
+   "tier": "rare",
+   "accept": [
+    "fuller",
+    "fullers"
+   ]
+  },
+  {
+   "id": "w:Hardy tool",
+   "name": "Hardy tool",
+   "title": "Hardy tool",
+   "tier": "rare",
+   "accept": [
+    "hardy",
+    "hardy tool"
+   ]
+  },
+  {
+   "id": "w:Peen hammer",
+   "name": "Peen hammer",
+   "title": "Peen hammer",
+   "tier": "rare",
+   "accept": [
+    "peen hammer",
+    "pein hammer"
+   ]
+  },
+  {
+   "id": "w:Ball-peen hammer",
+   "name": "Ball-peen hammer",
+   "title": "Ball-peen hammer",
+   "tier": "rare",
+   "accept": [
+    "ball peen hammer",
+    "ball pein hammer"
+   ]
+  },
+  {
+   "id": "w:Claw hammer",
+   "name": "Claw hammer",
+   "title": "Claw hammer",
+   "tier": "rare",
+   "accept": [
+    "claw hammer"
+   ]
+  },
+  {
+   "id": "w:Club hammer",
+   "name": "Club hammer",
+   "title": "Club hammer",
+   "tier": "rare",
+   "accept": [
+    "club hammer",
+    "lump hammer"
+   ]
+  },
+  {
+   "id": "w:Dead blow hammer",
+   "name": "Dead blow hammer",
+   "title": "Dead blow hammer",
+   "tier": "rare",
+   "accept": [
+    "dead blow",
+    "dead blow hammer"
+   ]
+  },
+  {
+   "id": "w:Tack hammer",
+   "name": "Tack hammer",
+   "title": "Tack hammer",
+   "tier": "rare",
+   "accept": [
+    "tack hammer"
+   ]
+  },
+  {
+   "id": "w:Bevel gauge",
+   "name": "Bevel gauge",
+   "title": "Bevel gauge",
+   "tier": "rare",
+   "accept": [
+    "bevel",
+    "bevel gauge",
+    "sliding bevel"
+   ]
+  },
+  {
+   "id": "w:Marking gauge",
+   "name": "Marking gauge",
+   "title": "Marking gauge",
+   "tier": "rare",
+   "accept": [
+    "marking gauge"
+   ]
+  },
+  {
+   "id": "w:Mortise gauge",
+   "name": "Mortise gauge",
+   "title": "Mortise gauge",
+   "tier": "rare",
+   "accept": [
+    "mortise gauge"
+   ]
+  },
+  {
+   "id": "w:Dovetail saw",
+   "name": "Dovetail saw",
+   "title": "Dovetail saw",
+   "tier": "rare",
+   "accept": [
+    "dovetail saw"
+   ]
+  },
+  {
+   "id": "w:Fret saw",
+   "name": "Fret saw",
+   "title": "Fret saw",
+   "tier": "rare",
+   "accept": [
+    "fret saw",
+    "fretsaw"
+   ]
+  },
+  {
+   "id": "w:Veneer saw",
+   "name": "Veneer saw",
+   "title": "Veneer saw",
+   "tier": "rare",
+   "accept": [
+    "veneer saw"
+   ]
+  },
+  {
+   "id": "w:Japanese saw",
+   "name": "Japanese saw",
+   "title": "Japanese saw",
+   "tier": "rare",
+   "accept": [
+    "japanese pull saw",
+    "japanese saw"
+   ]
+  },
+  {
+   "id": "w:Pull saw",
+   "name": "Pull saw",
+   "title": "Pull saw",
+   "tier": "rare",
+   "accept": [
+    "pull saw"
+   ]
+  },
+  {
+   "id": "w:Ryoba",
+   "name": "Ryoba",
+   "title": "Ryoba",
+   "tier": "rare",
+   "accept": [
+    "ryoba",
+    "ryoba saw"
+   ]
+  },
+  {
+   "id": "w:Dozuki",
+   "name": "Dozuki",
+   "title": "Dozuki",
+   "tier": "rare",
+   "accept": [
+    "dozuki",
+    "dozuki saw"
+   ]
+  },
+  {
+   "id": "w:Kataba",
+   "name": "Kataba",
+   "title": "Kataba",
+   "tier": "rare",
+   "accept": [
+    "kataba",
+    "kataba saw"
+   ]
+  },
+  {
+   "id": "w:Gimlet",
+   "name": "Gimlet",
+   "title": "Gimlet",
+   "tier": "buried",
+   "accept": [
+    "gimlet",
+    "gimlets"
+   ]
+  },
+  {
+   "id": "w:Auger",
+   "name": "Auger",
+   "title": "Auger",
+   "tier": "buried",
+   "accept": [
+    "auger",
+    "augers"
+   ]
+  },
+  {
+   "id": "w:Reamer",
+   "name": "Reamer",
+   "title": "Reamer",
+   "tier": "buried",
+   "accept": [
+    "reamer",
+    "reamers"
+   ]
+  },
+  {
+   "id": "w:Countersink",
+   "name": "Countersink",
+   "title": "Countersink",
+   "tier": "buried",
+   "accept": [
+    "countersink",
+    "countersinks"
+   ]
+  },
+  {
+   "id": "w:Tap and die",
+   "name": "Tap and die",
+   "title": "Tap and die",
+   "tier": "buried",
+   "accept": [
+    "tap and die"
+   ]
+  },
+  {
+   "id": "w:Thread gauge",
+   "name": "Thread gauge",
+   "title": "Thread gauge",
+   "tier": "buried",
+   "accept": [
+    "thread gauge",
+    "thread pitch gauge"
+   ]
+  },
+  {
+   "id": "w:Feeler gauge",
+   "name": "Feeler gauge",
+   "title": "Feeler gauge",
+   "tier": "buried",
+   "accept": [
+    "feeler gage",
+    "feeler gauge",
+    "thickness gauge"
+   ]
+  },
+  {
+   "id": "w:Depth gauge",
+   "name": "Depth gauge",
+   "title": "Depth gauge",
+   "tier": "buried",
+   "accept": [
+    "depth gage",
+    "depth gauge"
+   ]
+  },
+  {
+   "id": "w:Dial indicator",
+   "name": "Dial indicator",
+   "title": "Dial indicator",
+   "tier": "buried",
+   "accept": [
+    "dial gauge",
+    "dial indicator"
+   ]
+  },
+  {
+   "id": "w:Surface plate",
+   "name": "Surface plate",
+   "title": "Surface plate",
+   "tier": "buried",
+   "accept": [
+    "surface plate",
+    "surface table"
+   ]
+  },
+  {
+   "id": "w:Scriber",
+   "name": "Scriber",
+   "title": "Scriber",
+   "tier": "buried",
+   "accept": [
+    "scribe",
+    "scriber"
+   ]
+  },
+  {
+   "id": "w:Centre punch",
+   "name": "Centre punch",
+   "title": "Centre punch",
+   "tier": "buried",
+   "accept": [
+    "center punch",
+    "centre punch"
+   ]
+  },
+  {
+   "id": "w:Cold chisel",
+   "name": "Cold chisel",
+   "title": "Cold chisel",
+   "tier": "buried",
+   "accept": [
+    "cold chisel"
+   ]
+  },
+  {
+   "id": "w:Broach",
+   "name": "Broach",
+   "title": "Broach",
+   "tier": "buried",
+   "accept": [
+    "broach",
+    "broaches"
+   ]
+  },
+  {
+   "id": "w:Mandrel",
+   "name": "Mandrel",
+   "title": "Mandrel",
+   "tier": "buried",
+   "accept": [
+    "mandrel",
+    "mandril"
+   ]
+  },
+  {
+   "id": "w:Arbor press",
+   "name": "Arbor press",
+   "title": "Arbor press",
+   "tier": "buried",
+   "accept": [
+    "arbor press"
+   ]
+  },
+  {
+   "id": "w:Collet",
+   "name": "Collet",
+   "title": "Collet",
+   "tier": "buried",
+   "accept": [
+    "collet",
+    "collets"
+   ]
+  },
+  {
+   "id": "w:Chuck",
+   "name": "Chuck",
+   "title": "Chuck",
+   "tier": "buried",
+   "accept": [
+    "chuck",
+    "chucks"
+   ]
+  },
+  {
+   "id": "w:Tailstock",
+   "name": "Tailstock",
+   "title": "Tailstock",
+   "tier": "buried",
+   "accept": [
+    "tail stock",
+    "tailstock"
+   ]
+  },
+  {
+   "id": "w:Cant hook",
+   "name": "Cant hook",
+   "title": "Cant hook",
+   "tier": "gem",
+   "accept": [
+    "cant dog",
+    "cant hook"
+   ]
+  },
+  {
+   "id": "w:Peavey",
+   "name": "Peavey",
+   "title": "Peavey",
+   "tier": "gem",
+   "accept": [
+    "peavey",
+    "peavy"
+   ]
+  },
+  {
+   "id": "w:Timber jack",
+   "name": "Timber jack",
+   "title": "Timber jack",
+   "tier": "gem",
+   "accept": [
+    "timber jack"
+   ]
+  },
+  {
+   "id": "w:Bark spud",
+   "name": "Bark spud",
+   "title": "Bark spud",
+   "tier": "gem",
+   "accept": [
+    "bark spud"
+   ]
+  },
+  {
+   "id": "w:Pole lathe",
+   "name": "Pole lathe",
+   "title": "Pole lathe",
+   "tier": "gem",
+   "accept": [
+    "pole lathe"
+   ]
+  }
+ ]
+}

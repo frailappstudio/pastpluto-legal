@@ -1,0 +1,460 @@
+{
+ "id": "us-president",
+ "prompt": "Name a US president",
+ "answers": [
+  {
+   "id": "w:Donald Trump",
+   "name": "Donald Trump",
+   "title": "Donald Trump",
+   "tier": "common",
+   "accept": [
+    "donald trump",
+    "trump"
+   ]
+  },
+  {
+   "id": "w:Barack Obama",
+   "name": "Barack Obama",
+   "title": "Barack Obama",
+   "tier": "common",
+   "accept": [
+    "barack obama",
+    "obama"
+   ]
+  },
+  {
+   "id": "w:Joe Biden",
+   "name": "Joe Biden",
+   "title": "Joe Biden",
+   "tier": "common",
+   "accept": [
+    "biden",
+    "joe biden"
+   ]
+  },
+  {
+   "id": "w:George Washington",
+   "name": "George Washington",
+   "title": "George Washington",
+   "tier": "common",
+   "accept": [
+    "george washington",
+    "washington"
+   ]
+  },
+  {
+   "id": "w:Abraham Lincoln",
+   "name": "Abraham Lincoln",
+   "title": "Abraham Lincoln",
+   "tier": "common",
+   "accept": [
+    "abraham lincoln",
+    "lincoln"
+   ]
+  },
+  {
+   "id": "w:John F. Kennedy",
+   "name": "John F. Kennedy",
+   "title": "John F. Kennedy",
+   "tier": "common",
+   "accept": [
+    "jfk",
+    "john f kennedy",
+    "kennedy"
+   ]
+  },
+  {
+   "id": "w:Bill Clinton",
+   "name": "Bill Clinton",
+   "title": "Bill Clinton",
+   "tier": "common",
+   "accept": [
+    "bill clinton",
+    "clinton"
+   ]
+  },
+  {
+   "id": "w:George W. Bush",
+   "name": "George W. Bush",
+   "title": "George W. Bush",
+   "tier": "known",
+   "accept": [
+    "bush",
+    "george bush",
+    "george w bush"
+   ]
+  },
+  {
+   "id": "w:Ronald Reagan",
+   "name": "Ronald Reagan",
+   "title": "Ronald Reagan",
+   "tier": "known",
+   "accept": [
+    "reagan",
+    "ronald reagan"
+   ]
+  },
+  {
+   "id": "w:Richard Nixon",
+   "name": "Richard Nixon",
+   "title": "Richard Nixon",
+   "tier": "known",
+   "accept": [
+    "nixon",
+    "richard nixon"
+   ]
+  },
+  {
+   "id": "w:Franklin D. Roosevelt",
+   "name": "Franklin D. Roosevelt",
+   "title": "Franklin D. Roosevelt",
+   "tier": "known",
+   "accept": [
+    "fdr",
+    "franklin d roosevelt",
+    "franklin roosevelt"
+   ]
+  },
+  {
+   "id": "w:Thomas Jefferson",
+   "name": "Thomas Jefferson",
+   "title": "Thomas Jefferson",
+   "tier": "known",
+   "accept": [
+    "jefferson",
+    "thomas jefferson"
+   ]
+  },
+  {
+   "id": "w:Theodore Roosevelt",
+   "name": "Theodore Roosevelt",
+   "title": "Theodore Roosevelt",
+   "tier": "known",
+   "accept": [
+    "roosevelt",
+    "teddy roosevelt",
+    "theodore roosevelt"
+   ]
+  },
+  {
+   "id": "w:Jimmy Carter",
+   "name": "Jimmy Carter",
+   "title": "Jimmy Carter",
+   "tier": "known",
+   "accept": [
+    "carter",
+    "jimmy carter"
+   ]
+  },
+  {
+   "id": "w:George H. W. Bush",
+   "name": "George H. W. Bush",
+   "title": "George H. W. Bush",
+   "tier": "known",
+   "accept": [
+    "bush senior",
+    "george bush senior",
+    "george h w bush"
+   ]
+  },
+  {
+   "id": "w:John Adams",
+   "name": "John Adams",
+   "title": "John Adams",
+   "tier": "uncommon",
+   "accept": [
+    "adams",
+    "john adams"
+   ]
+  },
+  {
+   "id": "w:Gerald Ford",
+   "name": "Gerald Ford",
+   "title": "Gerald Ford",
+   "tier": "uncommon",
+   "accept": [
+    "ford",
+    "gerald ford"
+   ]
+  },
+  {
+   "id": "w:Dwight D. Eisenhower",
+   "name": "Dwight D. Eisenhower",
+   "title": "Dwight D. Eisenhower",
+   "tier": "uncommon",
+   "accept": [
+    "dwight d eisenhower",
+    "eisenhower"
+   ]
+  },
+  {
+   "id": "w:Harry S. Truman",
+   "name": "Harry S. Truman",
+   "title": "Harry S. Truman",
+   "tier": "uncommon",
+   "accept": [
+    "harry s truman",
+    "truman"
+   ]
+  },
+  {
+   "id": "w:Lyndon B. Johnson",
+   "name": "Lyndon B. Johnson",
+   "title": "Lyndon B. Johnson",
+   "tier": "uncommon",
+   "accept": [
+    "johnson",
+    "lbj",
+    "lyndon b johnson",
+    "lyndon johnson"
+   ]
+  },
+  {
+   "id": "w:Woodrow Wilson",
+   "name": "Woodrow Wilson",
+   "title": "Woodrow Wilson",
+   "tier": "uncommon",
+   "accept": [
+    "wilson",
+    "woodrow wilson"
+   ]
+  },
+  {
+   "id": "w:Andrew Jackson",
+   "name": "Andrew Jackson",
+   "title": "Andrew Jackson",
+   "tier": "uncommon",
+   "accept": [
+    "andrew jackson",
+    "jackson"
+   ]
+  },
+  {
+   "id": "w:Ulysses S. Grant",
+   "name": "Ulysses S. Grant",
+   "title": "Ulysses S. Grant",
+   "tier": "uncommon",
+   "accept": [
+    "grant",
+    "ulysses s grant"
+   ]
+  },
+  {
+   "id": "w:James Madison",
+   "name": "James Madison",
+   "title": "James Madison",
+   "tier": "uncommon",
+   "accept": [
+    "james madison",
+    "madison"
+   ]
+  },
+  {
+   "id": "w:Herbert Hoover",
+   "name": "Herbert Hoover",
+   "title": "Herbert Hoover",
+   "tier": "uncommon",
+   "accept": [
+    "herbert hoover",
+    "hoover"
+   ]
+  },
+  {
+   "id": "w:James Monroe",
+   "name": "James Monroe",
+   "title": "James Monroe",
+   "tier": "rare",
+   "accept": [
+    "james monroe",
+    "monroe"
+   ]
+  },
+  {
+   "id": "w:John Quincy Adams",
+   "name": "John Quincy Adams",
+   "title": "John Quincy Adams",
+   "tier": "rare",
+   "accept": [
+    "john quincy adams"
+   ]
+  },
+  {
+   "id": "w:Andrew Johnson",
+   "name": "Andrew Johnson",
+   "title": "Andrew Johnson",
+   "tier": "rare",
+   "accept": [
+    "andrew johnson"
+   ]
+  },
+  {
+   "id": "w:William Howard Taft",
+   "name": "William Howard Taft",
+   "title": "William Howard Taft",
+   "tier": "rare",
+   "accept": [
+    "taft",
+    "william howard taft"
+   ]
+  },
+  {
+   "id": "w:William McKinley",
+   "name": "William McKinley",
+   "title": "William McKinley",
+   "tier": "rare",
+   "accept": [
+    "mckinley",
+    "william mckinley"
+   ]
+  },
+  {
+   "id": "w:Calvin Coolidge",
+   "name": "Calvin Coolidge",
+   "title": "Calvin Coolidge",
+   "tier": "rare",
+   "accept": [
+    "calvin coolidge",
+    "coolidge"
+   ]
+  },
+  {
+   "id": "w:James A. Garfield",
+   "name": "James A. Garfield",
+   "title": "James A. Garfield",
+   "tier": "rare",
+   "accept": [
+    "garfield",
+    "james a garfield"
+   ]
+  },
+  {
+   "id": "w:Grover Cleveland",
+   "name": "Grover Cleveland",
+   "title": "Grover Cleveland",
+   "tier": "rare",
+   "accept": [
+    "cleveland",
+    "grover cleveland"
+   ]
+  },
+  {
+   "id": "w:Martin Van Buren",
+   "name": "Martin Van Buren",
+   "title": "Martin Van Buren",
+   "tier": "rare",
+   "accept": [
+    "buren",
+    "martin van buren"
+   ]
+  },
+  {
+   "id": "w:Warren G. Harding",
+   "name": "Warren G. Harding",
+   "title": "Warren G. Harding",
+   "tier": "buried",
+   "accept": [
+    "harding",
+    "warren g harding"
+   ]
+  },
+  {
+   "id": "w:James K. Polk",
+   "name": "James K. Polk",
+   "title": "James K. Polk",
+   "tier": "buried",
+   "accept": [
+    "james k polk",
+    "polk"
+   ]
+  },
+  {
+   "id": "w:William Henry Harrison",
+   "name": "William Henry Harrison",
+   "title": "William Henry Harrison",
+   "tier": "buried",
+   "accept": [
+    "harrison",
+    "william henry harrison"
+   ]
+  },
+  {
+   "id": "w:Zachary Taylor",
+   "name": "Zachary Taylor",
+   "title": "Zachary Taylor",
+   "tier": "buried",
+   "accept": [
+    "taylor",
+    "zachary taylor"
+   ]
+  },
+  {
+   "id": "w:James Buchanan",
+   "name": "James Buchanan",
+   "title": "James Buchanan",
+   "tier": "buried",
+   "accept": [
+    "buchanan",
+    "james buchanan"
+   ]
+  },
+  {
+   "id": "w:Benjamin Harrison",
+   "name": "Benjamin Harrison",
+   "title": "Benjamin Harrison",
+   "tier": "buried",
+   "accept": [
+    "benjamin harrison"
+   ]
+  },
+  {
+   "id": "w:John Tyler",
+   "name": "John Tyler",
+   "title": "John Tyler",
+   "tier": "buried",
+   "accept": [
+    "john tyler",
+    "tyler"
+   ]
+  },
+  {
+   "id": "w:Rutherford B. Hayes",
+   "name": "Rutherford B. Hayes",
+   "title": "Rutherford B. Hayes",
+   "tier": "buried",
+   "accept": [
+    "hayes",
+    "rutherford b hayes"
+   ]
+  },
+  {
+   "id": "w:Franklin Pierce",
+   "name": "Franklin Pierce",
+   "title": "Franklin Pierce",
+   "tier": "gem",
+   "accept": [
+    "franklin pierce",
+    "pierce"
+   ]
+  },
+  {
+   "id": "w:Millard Fillmore",
+   "name": "Millard Fillmore",
+   "title": "Millard Fillmore",
+   "tier": "gem",
+   "accept": [
+    "fillmore",
+    "millard fillmore"
+   ]
+  },
+  {
+   "id": "w:Chester A. Arthur",
+   "name": "Chester A. Arthur",
+   "title": "Chester A. Arthur",
+   "tier": "gem",
+   "accept": [
+    "arthur",
+    "chester a arthur"
+   ]
+  }
+ ]
+}

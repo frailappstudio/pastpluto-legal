@@ -1,0 +1,1503 @@
+{
+ "id": "tree",
+ "prompt": "Name a type of tree",
+ "answers": [
+  {
+   "id": "Q12004",
+   "name": "Oak",
+   "title": "Oak",
+   "tier": "common",
+   "accept": [
+    "acorn tree",
+    "american oak",
+    "oak",
+    "oak genus",
+    "oak tree",
+    "oak trees",
+    "oakk",
+    "oaks",
+    "quercetum",
+    "querci",
+    "quercus"
+   ]
+  },
+  {
+   "id": "Q12024",
+   "name": "Pine",
+   "title": "Pine",
+   "tier": "common",
+   "accept": [
+    "pine",
+    "pine genus",
+    "pine straw",
+    "pine tree",
+    "pine trees",
+    "pines",
+    "pinus",
+    "reproduction of pine trees"
+   ]
+  },
+  {
+   "id": "Q42292",
+   "name": "Maple",
+   "title": "Maple",
+   "tier": "common",
+   "accept": [
+    "acer",
+    "acer hilaense",
+    "acer kwangnanense",
+    "acer pubipetiolatum",
+    "erable",
+    "maple",
+    "maple tree",
+    "maple trees",
+    "maples"
+   ]
+  },
+  {
+   "id": "Q231003",
+   "name": "Palm",
+   "title": "Palm",
+   "tier": "common",
+   "accept": [
+    "palm",
+    "palm tree",
+    "palms"
+   ]
+  },
+  {
+   "id": "Q25243",
+   "name": "Birch",
+   "title": "Birch",
+   "tier": "common",
+   "accept": [
+    "apterocaryon",
+    "betula",
+    "betula species",
+    "betulaster",
+    "birch",
+    "birch genus",
+    "birch tree",
+    "birch trees",
+    "birches",
+    "birchs",
+    "birkwoods",
+    "chamaebetula"
+   ]
+  },
+  {
+   "id": "Q36050",
+   "name": "Willow",
+   "title": "Willow",
+   "tier": "common",
+   "accept": [
+    "osier",
+    "river willow",
+    "salix",
+    "sallow",
+    "willow",
+    "willow bark",
+    "willow tree",
+    "willow trees",
+    "willows",
+    "willowy"
+   ]
+  },
+  {
+   "id": "Q89",
+   "name": "Apple tree",
+   "title": "Apple",
+   "tier": "known",
+   "accept": [
+    "aplle",
+    "apple",
+    "apple fruit",
+    "apple peel",
+    "apple tree",
+    "apple trees",
+    "apples",
+    "culture of apple",
+    "dried apple",
+    "malus communis",
+    "malus domestica",
+    "malus domesticus",
+    "malus pumila",
+    "pyrus malus"
+   ]
+  },
+  {
+   "id": "Q871991",
+   "name": "Cherry blossom",
+   "title": "Cherry blossom",
+   "tier": "known",
+   "accept": [
+    "cherry blossom",
+    "cherry blossom tree",
+    "cherry blossom trees",
+    "cherry blossoms",
+    "cherry flower",
+    "flowering cherry",
+    "ornamental cherry",
+    "sakura",
+    "sakura blossom",
+    "yaezakura",
+    "zakura"
+   ]
+  },
+  {
+   "id": "Q149335",
+   "name": "Redwood",
+   "title": "Sequoioideae",
+   "tier": "known",
+   "accept": [
+    "coast redwood",
+    "old growth redwood",
+    "redwood",
+    "redwood tree",
+    "redwoods",
+    "sequoioideae"
+   ]
+  },
+  {
+   "id": "Q9213445",
+   "name": "Cedar",
+   "title": "Cedar",
+   "tier": "known",
+   "accept": [
+    "cedar"
+   ]
+  },
+  {
+   "id": "Q131113",
+   "name": "Elm",
+   "title": "Elm",
+   "tier": "known",
+   "accept": [
+    "elm",
+    "elm tree",
+    "elm trees",
+    "elms",
+    "ulmus",
+    "ulmus species"
+   ]
+  },
+  {
+   "id": "Q152079",
+   "name": "Ash",
+   "title": "Ash",
+   "tier": "known",
+   "accept": [
+    "ash",
+    "ashes"
+   ]
+  },
+  {
+   "id": "Q25403",
+   "name": "Beech",
+   "title": "Beech",
+   "tier": "known",
+   "accept": [
+    "beech",
+    "beech forest",
+    "beech genus",
+    "beech tree",
+    "beech trees",
+    "beech woods",
+    "beeches",
+    "beechmast",
+    "fagoideae",
+    "fagus"
+   ]
+  },
+  {
+   "id": "Q26782",
+   "name": "Spruce",
+   "title": "Spruce",
+   "tier": "known",
+   "accept": [
+    "common spruce",
+    "nakhtar tree",
+    "picea",
+    "piceoideae",
+    "spruce",
+    "spruce fir",
+    "spruce green",
+    "spruce tree",
+    "spruces"
+   ]
+  },
+  {
+   "id": "Q25350",
+   "name": "Fir",
+   "title": "Fir",
+   "tier": "known",
+   "accept": [
+    "abies",
+    "abies species",
+    "fir",
+    "fir tree",
+    "firs"
+   ]
+  },
+  {
+   "id": "Q14169641",
+   "name": "Cypress",
+   "title": "Cypress",
+   "tier": "known",
+   "accept": [
+    "cypress",
+    "cypress tree",
+    "cypresses",
+    "cyprus tree"
+   ]
+  },
+  {
+   "id": "Q157991",
+   "name": "Baobab",
+   "title": "Adansonia",
+   "tier": "known",
+   "accept": [
+    "adansonia",
+    "adansonias",
+    "baobab",
+    "baobab tree",
+    "baobabs",
+    "baobob",
+    "bayobob",
+    "boabab",
+    "cream of tartar tree",
+    "gourd gourd tree",
+    "sour gourd",
+    "upside down tree"
+   ]
+  },
+  {
+   "id": "Q5678886",
+   "name": "Banyan",
+   "title": "Banyan",
+   "tier": "known",
+   "accept": [
+    "banian",
+    "banyan",
+    "banyan fig",
+    "banyan tree",
+    "banyan trees",
+    "banyans",
+    "ficus subg urostigma",
+    "urostigma"
+   ]
+  },
+  {
+   "id": "Q45669",
+   "name": "Eucalyptus",
+   "title": "Eucalyptus",
+   "tier": "known",
+   "accept": [
+    "eucalypti",
+    "eucalyptus",
+    "eucalyptus hybrid",
+    "eucalyptus spp",
+    "eucalyptus tree",
+    "gum tree"
+   ]
+  },
+  {
+   "id": "Q1621080",
+   "name": "Olive",
+   "title": "Olive",
+   "tier": "uncommon",
+   "accept": [
+    "acebuche",
+    "colossal olive",
+    "european olive",
+    "olea europaea subsp europaea",
+    "olea oleaster",
+    "olive",
+    "olive grove",
+    "olive groves",
+    "olive tree",
+    "olive trees",
+    "olives",
+    "olivetree",
+    "olivetrees",
+    "olivey",
+    "table olive",
+    "table olives",
+    "yellow olive"
+   ]
+  },
+  {
+   "id": "Q500",
+   "name": "Lemon",
+   "title": "Lemon",
+   "tier": "uncommon",
+   "accept": [
+    "citrus adami",
+    "citrus aurata",
+    "citrus bergamota",
+    "citrus dimorphocarpa",
+    "citrus limodulcis",
+    "citrus limon",
+    "citrus limonelloides",
+    "citrus mellarosa",
+    "citrus sarbati",
+    "citrus volcameriana",
+    "citrus x limon",
+    "lemon",
+    "lemon tree",
+    "lemon trees",
+    "lemons",
+    "nimbu"
+   ]
+  },
+  {
+   "id": "Q2028096",
+   "name": "Orange",
+   "title": "Orange",
+   "tier": "uncommon",
+   "accept": [
+    "orange",
+    "orange tree",
+    "ornage"
+   ]
+  },
+  {
+   "id": "Q208021",
+   "name": "Walnut",
+   "title": "Walnut",
+   "tier": "uncommon",
+   "accept": [
+    "akhrot",
+    "franquette",
+    "juglans regia",
+    "mellanaise",
+    "wallnut",
+    "walnut",
+    "walnut tree",
+    "walnuts"
+   ]
+  },
+  {
+   "id": "Q169",
+   "name": "Mango",
+   "title": "Mango",
+   "tier": "uncommon",
+   "accept": [
+    "mangifera indica",
+    "mango",
+    "mango peel",
+    "mango tree",
+    "mangoe",
+    "mangoes",
+    "mangos"
+   ]
+  },
+  {
+   "id": "Q3342808",
+   "name": "Coconut",
+   "title": "Coconut",
+   "tier": "uncommon",
+   "accept": [
+    "c nucifera",
+    "coco nut",
+    "coco nuts",
+    "cocoa nut",
+    "cocoanut",
+    "coconut",
+    "coconut farming",
+    "coconut fruit",
+    "coconut palm",
+    "coconut palm tree",
+    "coconut palms",
+    "coconut shell",
+    "coconut tree",
+    "coconut trees",
+    "coconuts",
+    "cocos",
+    "cocos nucifera",
+    "cocus nucifera",
+    "cokernut",
+    "tender coconut"
+   ]
+  },
+  {
+   "id": "Q670887",
+   "name": "Bamboo",
+   "title": "Bamboo",
+   "tier": "uncommon",
+   "accept": [
+    "bamboideae",
+    "bamboo",
+    "bamboo beans",
+    "bamboo food",
+    "bamboo taxonomy",
+    "bamboo wood",
+    "bamboos",
+    "bambsoideae",
+    "bambuk",
+    "bambusicolous",
+    "bambusodae",
+    "bambusoideae",
+    "bambusoideae bambuseae",
+    "bambusoideae species",
+    "bambusoideae types",
+    "sympodial rhizome bamboo"
+   ]
+  },
+  {
+   "id": "Q25356",
+   "name": "Poplar",
+   "title": "Populus",
+   "tier": "rare",
+   "accept": [
+    "poplar",
+    "poplar and aspen genus",
+    "poplar tree",
+    "poplar trees",
+    "poplars",
+    "popular tree",
+    "populus"
+   ]
+  },
+  {
+   "id": "Q1087592",
+   "name": "Aspen",
+   "title": "Aspen",
+   "tier": "rare",
+   "accept": [
+    "aspen",
+    "aspen tree",
+    "aspens"
+   ]
+  },
+  {
+   "id": "Q3506777",
+   "name": "Sycamore",
+   "title": "Sycamore",
+   "tier": "rare",
+   "accept": [
+    "sycamore",
+    "sycamore tree",
+    "sycamore trees"
+   ]
+  },
+  {
+   "id": "Q145889",
+   "name": "Hazel",
+   "title": "Hazel",
+   "tier": "rare",
+   "accept": [
+    "coryloid",
+    "corylus",
+    "hazel",
+    "hazel tree",
+    "hazelbush",
+    "lopima"
+   ]
+  },
+  {
+   "id": "Q129324",
+   "name": "Chestnut",
+   "title": "Chestnut",
+   "tier": "rare",
+   "accept": [
+    "castanea",
+    "castanea species",
+    "chesnut wood",
+    "chestnut",
+    "chestnut tree",
+    "chestnut wood",
+    "chestnuts",
+    "culture of chestnut"
+   ]
+  },
+  {
+   "id": "Q157017",
+   "name": "Magnolia",
+   "title": "Magnolia",
+   "tier": "rare",
+   "accept": [
+    "dugandiodendron",
+    "elmerilla",
+    "elmerillia",
+    "elmerrilla",
+    "elmerrillia",
+    "kepelan",
+    "kmeria",
+    "lirianthe",
+    "magnolia",
+    "magnolia tree",
+    "magnolias",
+    "manglietiastrum",
+    "metamagnolia",
+    "pachylarnax",
+    "parakmeria",
+    "paramagnolia",
+    "tulipastrum",
+    "yulania"
+   ]
+  },
+  {
+   "id": "Q239788",
+   "name": "Mahogany",
+   "title": "Mahogany",
+   "tier": "rare",
+   "accept": [
+    "mahagany",
+    "mahoganies",
+    "mahogany",
+    "mahogany wood",
+    "mahogony",
+    "mogany",
+    "okoume mahogany"
+   ]
+  },
+  {
+   "id": "Q156938",
+   "name": "Teak",
+   "title": "Teak",
+   "tier": "rare",
+   "accept": [
+    "burmese teak",
+    "common teak",
+    "first european quality",
+    "jati",
+    "jatus grandis",
+    "sagwan",
+    "teak",
+    "teak tree",
+    "teaks",
+    "teaktree",
+    "tectona grandis",
+    "tectona theca",
+    "teek",
+    "theka grandis"
+   ]
+  },
+  {
+   "id": "Q81666",
+   "name": "Acacia",
+   "title": "Acacia",
+   "tier": "rare",
+   "accept": [
+    "acacia",
+    "acacia bark",
+    "acacia tree",
+    "acacia trees",
+    "acacias",
+    "acaecia",
+    "acaesia",
+    "acasia",
+    "acecia",
+    "acesia",
+    "adianthum",
+    "akecia",
+    "akesia",
+    "bullthorn acacia",
+    "esclerona",
+    "juliflorae",
+    "racosperma",
+    "wattle bark",
+    "wattle tree",
+    "yellow fever acacia"
+   ]
+  },
+  {
+   "id": "Q402453",
+   "name": "Hawthorn",
+   "title": "Hawthorn",
+   "tier": "rare",
+   "accept": [
+    "hawthorn",
+    "hawthorn tree",
+    "hawthorns"
+   ]
+  },
+  {
+   "id": "Q142788",
+   "name": "Hickory",
+   "title": "Hickory",
+   "tier": "rare",
+   "accept": [
+    "carya",
+    "carya species",
+    "hickory",
+    "hickory botany",
+    "hickory nut",
+    "hickory nuts",
+    "hickory tree",
+    "hicoria"
+   ]
+  },
+  {
+   "id": "Q17038225",
+   "name": "Yew",
+   "title": "Yew",
+   "tier": "rare",
+   "accept": [
+    "yew",
+    "yew tree",
+    "yew trees",
+    "yews",
+    "yewtrees"
+   ]
+  },
+  {
+   "id": "Q25662",
+   "name": "Juniper",
+   "title": "Juniper",
+   "tier": "rare",
+   "accept": [
+    "juniper",
+    "juniper extract",
+    "juniper genus",
+    "juniper heath",
+    "juniper species",
+    "juniper twig",
+    "junipers",
+    "juniperus",
+    "juniperus classification"
+   ]
+  },
+  {
+   "id": "Q25618",
+   "name": "Larch",
+   "title": "Larch",
+   "tier": "rare",
+   "accept": [
+    "larch",
+    "larch tree",
+    "larches",
+    "larix"
+   ]
+  },
+  {
+   "id": "Q196",
+   "name": "Cherry",
+   "title": "Cherry",
+   "tier": "rare",
+   "accept": [
+    "cherise",
+    "cherries",
+    "cherry",
+    "cherry pit",
+    "cherry tree",
+    "cherry trees",
+    "cherrytree",
+    "culture of cherry"
+   ]
+  },
+  {
+   "id": "Q434",
+   "name": "Pear",
+   "title": "Pear",
+   "tier": "rare",
+   "accept": [
+    "culture of pear",
+    "pear",
+    "pear genus",
+    "pear tree",
+    "pear trees",
+    "pears",
+    "pearwood",
+    "pyrus"
+   ]
+  },
+  {
+   "id": "Q13189",
+   "name": "Peach",
+   "title": "Peach",
+   "tier": "rare",
+   "accept": [
+    "amygdalus nucipersica",
+    "amygdalus persica",
+    "amygdalus potanini",
+    "freestone peach",
+    "peach",
+    "peach tree",
+    "peach trees",
+    "peaches",
+    "peachtree",
+    "peachwood",
+    "persica nucipersica",
+    "persica platycarpa",
+    "persica potaninii",
+    "persica vulgaris",
+    "prunus daemonifuga",
+    "prunus nucipersica",
+    "prunus persica",
+    "white flesh peach",
+    "white fleshed peach",
+    "white peach"
+   ]
+  },
+  {
+   "id": "Q12372598",
+   "name": "Plum",
+   "title": "Plum",
+   "tier": "rare",
+   "accept": [
+    "alubukhara",
+    "plum",
+    "plum tree",
+    "plums",
+    "plumtree",
+    "prunello"
+   ]
+  },
+  {
+   "id": "Q36146",
+   "name": "Fig",
+   "title": "Fig",
+   "tier": "rare",
+   "accept": [
+    "anjeer",
+    "caducous fig",
+    "caprificus insectifera",
+    "caprificus leucocarpa",
+    "caprificus oblongata",
+    "caprificus pedunculata",
+    "caprificus rugosa",
+    "caprificus sphaerocarpa",
+    "common fig",
+    "dumur",
+    "edible fig",
+    "ficus albescens",
+    "ficus burdigalensis",
+    "ficus caprificus",
+    "ficus carica",
+    "ficus carica sylvestris",
+    "ficus colchica",
+    "ficus colombra",
+    "ficus communis",
+    "ficus deliciosa",
+    "ficus dottata",
+    "ficus hypoleuca",
+    "ficus hyrcana",
+    "ficus kopetdagensis",
+    "ficus latifolia",
+    "ficus leucocarpa",
+    "ficus macrocarpa",
+    "ficus neapolitana",
+    "ficus pachycarpa",
+    "ficus pedunculata",
+    "ficus polymorpha",
+    "ficus praecox",
+    "ficus regina",
+    "ficus rugosa",
+    "ficus rupestris",
+    "ficus silvestris",
+    "fig",
+    "fig fruit",
+    "fig plant",
+    "figs",
+    "san pedro fig",
+    "smyrna fig"
+   ]
+  },
+  {
+   "id": "Q15545507",
+   "name": "Almond",
+   "title": "Almond",
+   "tier": "rare",
+   "accept": [
+    "almendrado",
+    "almond",
+    "almond bitter oil",
+    "almond extract",
+    "almond tree",
+    "almond trees",
+    "almonds",
+    "amygdalus amara",
+    "amygdalus communis",
+    "amygdalus dulcis",
+    "amygdalus fragilis",
+    "amygdalus sativa",
+    "baadaam",
+    "bitter almond",
+    "druparia amygdalus",
+    "mandel",
+    "marcona almond",
+    "marcona almonds",
+    "oil of bitter almonds",
+    "prunus amygdalus",
+    "prunus amygdalus dulcis",
+    "prunus dulce",
+    "prunus dulcis",
+    "prunus ramonensis",
+    "prunus stocksiana",
+    "prunus sultana",
+    "sweet almond",
+    "toasted almond"
+   ]
+  },
+  {
+   "id": "Q159545",
+   "name": "Dogwood",
+   "title": "Cornus",
+   "tier": "buried",
+   "accept": [
+    "blood twig",
+    "bloodtwig",
+    "chamaepericlimenum",
+    "cornel tree",
+    "cornus",
+    "cornus species",
+    "dog berries",
+    "dogberries",
+    "dogwood",
+    "dogwood tree",
+    "dogwoods",
+    "houndberry tree",
+    "hounds tree",
+    "swida"
+   ]
+  },
+  {
+   "id": "Q243681",
+   "name": "Linden",
+   "title": "Linden",
+   "tier": "buried",
+   "accept": [
+    "linden"
+   ]
+  },
+  {
+   "id": "Q25239",
+   "name": "Alder",
+   "title": "Alder",
+   "tier": "buried",
+   "accept": [
+    "alder",
+    "alder genus",
+    "alder tree",
+    "alnaster",
+    "alnobetula",
+    "alnus",
+    "alnus spp",
+    "betula alnus",
+    "clethropsis",
+    "cremastogyne",
+    "duschekia",
+    "semidopsis"
+   ]
+  },
+  {
+   "id": "Q117085",
+   "name": "Holly",
+   "title": "Holly",
+   "tier": "buried",
+   "accept": [
+    "aquifoliaceae",
+    "hollies",
+    "holly",
+    "holly berry",
+    "holly family",
+    "holly genus",
+    "ilex",
+    "ilex species",
+    "ilexes"
+   ]
+  },
+  {
+   "id": "Q12646464",
+   "name": "Rowan",
+   "title": "Rowan",
+   "tier": "buried",
+   "accept": [
+    "asian rowan",
+    "aucuparia",
+    "mountain ash",
+    "quicken tree",
+    "rowan",
+    "rowan subgenus",
+    "rowan tree",
+    "rowans",
+    "sorbotoraria",
+    "sorbus subg sorbus"
+   ]
+  },
+  {
+   "id": "Q415514",
+   "name": "Hemlock",
+   "title": "Hemlock",
+   "tier": "buried",
+   "accept": [
+    "hemlock",
+    "hemlock west virginia",
+    "hemlocks",
+    "hemlok"
+   ]
+  },
+  {
+   "id": "Q233276",
+   "name": "Sequoia",
+   "title": "Sequoia",
+   "tier": "gem",
+   "accept": [
+    "sequioa",
+    "sequoia",
+    "sequoia tree",
+    "sequoias",
+    "sequoya",
+    "sequoyah"
+   ]
+  },
+  {
+   "id": "Q311105",
+   "name": "Jacaranda",
+   "title": "Jacaranda",
+   "tier": "gem",
+   "accept": [
+    "jacaranda",
+    "jacarandeae"
+   ]
+  },
+  {
+   "id": "Q149461",
+   "name": "Ginkgo",
+   "title": "Ginkgo",
+   "tier": "gem",
+   "accept": [
+    "ginkgo",
+    "ginkgoes",
+    "ginkgos",
+    "ginkoes",
+    "salisburia"
+   ]
+  },
+  {
+   "id": "Q11122366",
+   "name": "Sandalwood",
+   "title": "Sandalwood",
+   "tier": "gem",
+   "accept": [
+    "cendana",
+    "chandan banka bihar",
+    "chandana paste",
+    "kannadawood",
+    "sandal oil",
+    "sandal wood",
+    "sandal woods",
+    "sandalwood",
+    "sandalwoods",
+    "sandlewood"
+   ]
+  },
+  {
+   "id": "Q156538",
+   "name": "Rubber tree",
+   "title": "Hevea brasiliensis",
+   "tier": "gem",
+   "accept": [
+    "havea brasilienses",
+    "hevea brasiliensis",
+    "hevea tree",
+    "para rubber",
+    "para rubber tree",
+    "rubber estate",
+    "rubber plantations",
+    "rubber tree",
+    "rubber tree plant",
+    "rubber tree plantation",
+    "rubber trees",
+    "seringa",
+    "seringueira",
+    "sharinga",
+    "sharinga tree"
+   ]
+  },
+  {
+   "id": "Q3988369",
+   "name": "Monkey puzzle",
+   "title": "Monkey puzzle",
+   "tier": "gem",
+   "accept": [
+    "monkey puzzle"
+   ]
+  },
+  {
+   "id": "Q1378081",
+   "name": "Joshua tree",
+   "title": "Yucca brevifolia",
+   "tier": "gem",
+   "accept": [
+    "cleistoyucca arborescens",
+    "clistoyucca arborescens",
+    "clistoyucca brevifolia",
+    "joshua tree",
+    "joshua tree highway",
+    "joshua trees",
+    "palm tree yucca",
+    "sarcoyucca brevifolia",
+    "tree yucca",
+    "yucca arborescens",
+    "yucca brevifolia",
+    "yucca jaegeriana",
+    "yucca palm"
+   ]
+  },
+  {
+   "id": "Q156307",
+   "name": "Weeping willow",
+   "title": "Salix babylonica",
+   "tier": "gem",
+   "accept": [
+    "babylon willow",
+    "chinese weeping willow",
+    "ficus salix",
+    "salix babylonica",
+    "salix cantoniensis",
+    "salix capitata",
+    "salix chinensis",
+    "salix dependens",
+    "salix jeholensis",
+    "salix jishiensis",
+    "salix lasiogyne",
+    "salix lenta",
+    "salix napoleonis",
+    "salix neolasiogyne",
+    "salix ohsidare",
+    "salix pingliensis",
+    "salix pseudogilgiana",
+    "salix pseudolasiogyne",
+    "salix pseudomatsudana",
+    "salix subfragilis",
+    "salix yuhkii",
+    "weeping willow"
+   ]
+  },
+  {
+   "id": "Q1738790",
+   "name": "Cottonwood",
+   "title": "Cottonwood",
+   "tier": "gem",
+   "accept": [
+    "cotton wood",
+    "cottonwood",
+    "cottonwood coal county oklahoma",
+    "cottonwood tree",
+    "cottonwoods"
+   ]
+  },
+  {
+   "id": "Q7233501",
+   "name": "Elder",
+   "title": "Elder",
+   "tier": "gem",
+   "accept": [
+    "elder",
+    "elders"
+   ]
+  },
+  {
+   "id": "Q158513",
+   "name": "Hornbeam",
+   "title": "Hornbeam",
+   "tier": "gem",
+   "accept": [
+    "carpinus",
+    "distegocarpus",
+    "hornbeam",
+    "hornbeam genus",
+    "hornbeams"
+   ]
+  },
+  {
+   "id": "Q333877",
+   "name": "Pecan",
+   "title": "Pecan",
+   "tier": "gem",
+   "accept": [
+    "bitter pecan",
+    "carya illinoensis",
+    "carya illinoiensis",
+    "carya illinoinensis",
+    "carya olivaeformis",
+    "carya oliviformis",
+    "carya pecan",
+    "illinois nut hickory",
+    "juglans illinoensis",
+    "pecan",
+    "pecan nut",
+    "pecan tree",
+    "pecan trees",
+    "pecano",
+    "pecans",
+    "sweet pecan"
+   ]
+  },
+  {
+   "id": "Q183543",
+   "name": "Sweetgum",
+   "title": "Liquidambar",
+   "tier": "gem",
+   "accept": [
+    "altingia",
+    "liquid ambar",
+    "liquid amber",
+    "liquidamabar",
+    "liquidambar",
+    "liquidamber",
+    "semiliquidambar",
+    "sweet gum",
+    "sweet gum ball",
+    "sweet gum balls",
+    "sweetgum",
+    "sweetgum ball",
+    "sweetgum balls"
+   ]
+  },
+  {
+   "id": "Q157236",
+   "name": "Tulip tree",
+   "title": "Liriodendron",
+   "tier": "gem",
+   "accept": [
+    "canoewood",
+    "liriodendroidae",
+    "liriodendron",
+    "tulip tree",
+    "tulip trees",
+    "tulipifera",
+    "tuliptree",
+    "tuliptrees"
+   ]
+  },
+  {
+   "id": "Q25292",
+   "name": "Date palm",
+   "title": "Date palm",
+   "tier": "gem",
+   "accept": [
+    "cultivated date",
+    "dactylifera",
+    "date farming",
+    "date palm",
+    "date palm tree",
+    "date palms",
+    "date plant",
+    "date plantation",
+    "date tree",
+    "datefruit",
+    "datepalm",
+    "dried date",
+    "halawi",
+    "halawy",
+    "khajur",
+    "palm date",
+    "palm dates",
+    "palma dactylifera",
+    "phoenix chevalieri",
+    "phoenix dactylifera",
+    "phoenix iberica"
+   ]
+  },
+  {
+   "id": "Q170461",
+   "name": "Neem",
+   "title": "Azadirachta indica",
+   "tier": "gem",
+   "accept": [
+    "antelaea azadirachta",
+    "antelaea canescens",
+    "antelaea javanica",
+    "azadirachta indica",
+    "azadirachta indica a zuss",
+    "indian lilac",
+    "kadao",
+    "margosa",
+    "melia azadirachta",
+    "melia fraxinifolia",
+    "melia hasskarlii",
+    "melia indica",
+    "melia parviflora",
+    "melia pinnata",
+    "neem",
+    "neem tree",
+    "neems",
+    "nimtree",
+    "sau dau"
+   ]
+  },
+  {
+   "id": "Q80235",
+   "name": "Tamarind",
+   "title": "Tamarind",
+   "tier": "gem",
+   "accept": [
+    "ambli",
+    "amlika",
+    "asam jawa",
+    "cavaraea",
+    "cavaraea elegans",
+    "chinch",
+    "ma kham",
+    "sampalok",
+    "swee boey",
+    "tamarind",
+    "tamarind seed oil",
+    "tamarind tree",
+    "tamarinda indica",
+    "tamarinds",
+    "tamarindus",
+    "tamarindus indica",
+    "tamarindus indicus",
+    "tambran",
+    "tarmarind",
+    "tintrini"
+   ]
+  },
+  {
+   "id": "Q44789",
+   "name": "Mulberry",
+   "title": "Morus (plant)",
+   "tier": "gem",
+   "accept": [
+    "moriculture",
+    "morus",
+    "mulberries",
+    "mulberry",
+    "mulberry genus",
+    "mulberry tea",
+    "mulberry tree",
+    "mulberry trees",
+    "mulbery",
+    "mullberry"
+   ]
+  },
+  {
+   "id": "Q26006",
+   "name": "Bay laurel",
+   "title": "Laurus nobilis",
+   "tier": "gem",
+   "accept": [
+    "bay laurel",
+    "bay leaf laurel",
+    "grecian laurel",
+    "laurel",
+    "laurels",
+    "laurus nobilis"
+   ]
+  },
+  {
+   "id": "Q12302824",
+   "name": "Balsa",
+   "title": "Ochroma",
+   "tier": "gem",
+   "accept": [
+    "balsa",
+    "balsa tree",
+    "balsa wood",
+    "balsawood",
+    "ochroma",
+    "ochroma lagopus",
+    "ochroma pyramidale",
+    "west indian balsa"
+   ]
+  },
+  {
+   "id": "Q156005",
+   "name": "Ebony",
+   "title": "Ebony",
+   "tier": "gem",
+   "accept": [
+    "ebony",
+    "ebony forest",
+    "hebenus",
+    "madagascar ebony"
+   ]
+  },
+  {
+   "id": "Q122421",
+   "name": "Rosewood",
+   "title": "Rosewood",
+   "tier": "gem",
+   "accept": [
+    "palisander",
+    "palisandre",
+    "palissandre",
+    "palissandro",
+    "pallisander",
+    "rose wood",
+    "rosewood"
+   ]
+  },
+  {
+   "id": "Q156137",
+   "name": "Cork oak",
+   "title": "Quercus suber",
+   "tier": "gem",
+   "accept": [
+    "cork oak",
+    "cork oaks",
+    "phellema",
+    "q suber",
+    "quercus cintrana",
+    "quercus corticosa",
+    "quercus mitis",
+    "quercus occidentalis",
+    "quercus sardoa",
+    "quercus suber",
+    "quercus subera",
+    "quercus suberosa"
+   ]
+  },
+  {
+   "id": "Q165173",
+   "name": "Paulownia",
+   "title": "Paulownia",
+   "tier": "gem",
+   "accept": [
+    "chinese paulownia",
+    "empress tree",
+    "kiri",
+    "kiri wood",
+    "oxytree",
+    "paulonia",
+    "paulownia",
+    "pawlonia",
+    "pawlownia",
+    "princess tree"
+   ]
+  },
+  {
+   "id": "Q7974968",
+   "name": "Wattle",
+   "title": "Wattle",
+   "tier": "gem",
+   "accept": [
+    "wattle",
+    "wattles"
+   ]
+  },
+  {
+   "id": "Q3315767",
+   "name": "Mesquite",
+   "title": "Mesquite",
+   "tier": "gem",
+   "accept": [
+    "mesquite",
+    "mesquite bean",
+    "mesquite bush",
+    "mesquite gum",
+    "mesquite tree",
+    "mezquite",
+    "muskeet"
+   ]
+  },
+  {
+   "id": "Q131258",
+   "name": "Banksia",
+   "title": "Banksia",
+   "tier": "gem",
+   "accept": [
+    "banksia",
+    "banksia tree",
+    "banksias",
+    "banksiinae",
+    "sirmuellera"
+   ]
+  },
+  {
+   "id": "Q2011854",
+   "name": "Kapok",
+   "title": "Kapok",
+   "tier": "gem",
+   "accept": [
+    "kapok",
+    "kapok tree",
+    "kapoktree"
+   ]
+  },
+  {
+   "id": "Q163025",
+   "name": "Plane tree",
+   "title": "Platanus",
+   "tier": "gem",
+   "accept": [
+    "plane",
+    "plane tree",
+    "plane tree genus",
+    "plane trees",
+    "planes",
+    "planetree",
+    "planewood",
+    "platanus"
+   ]
+  },
+  {
+   "id": "Q158752",
+   "name": "Horse chestnut",
+   "title": "Aesculus",
+   "tier": "gem",
+   "accept": [
+    "aesculus",
+    "aesculus dupontii",
+    "aesculus species",
+    "aesculus tree",
+    "buckeye",
+    "buckeye tree",
+    "buckeye wood",
+    "buckeyes",
+    "calothyrsus",
+    "damask horsechestnut",
+    "hippocastanum",
+    "horse chestnut",
+    "horse chestnut tree",
+    "horse chestnuts",
+    "horsechestnut",
+    "macrothyrsus",
+    "nebropsis",
+    "oesculus",
+    "ozotis",
+    "pavia",
+    "paviana",
+    "pawia",
+    "red chestnut",
+    "white chestnut"
+   ]
+  },
+  {
+   "id": "Q852572",
+   "name": "Black walnut",
+   "title": "Juglans nigra",
+   "tier": "gem",
+   "accept": [
+    "american black walnut",
+    "black walnut",
+    "black walnut tree",
+    "eastern american black walnut",
+    "eastern black walnut",
+    "j nigra"
+   ]
+  },
+  {
+   "id": "Q68763",
+   "name": "Carob",
+   "title": "Carob",
+   "tier": "gem",
+   "accept": [
+    "bokser",
+    "c siliqua",
+    "carob",
+    "carob bean",
+    "carob chip",
+    "carob flour",
+    "carob molasses",
+    "carob pod",
+    "carob powder",
+    "carob seed",
+    "carob tree",
+    "carobs",
+    "ceratonia coriacea",
+    "ceratonia inermis",
+    "ceratonia siliqua",
+    "locust bean",
+    "locust tree",
+    "saint johns bread",
+    "st johns bread"
+   ]
+  }
+ ]
+}

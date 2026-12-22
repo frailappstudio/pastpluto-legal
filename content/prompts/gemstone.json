@@ -1,0 +1,1033 @@
+{
+ "id": "gemstone",
+ "prompt": "Name a gemstone",
+ "answers": [
+  {
+   "id": "w:Diamond",
+   "name": "Diamond",
+   "title": "Diamond",
+   "tier": "common",
+   "accept": [
+    "diamond"
+   ]
+  },
+  {
+   "id": "w:Ruby",
+   "name": "Ruby",
+   "title": "Ruby",
+   "tier": "common",
+   "accept": [
+    "ruby"
+   ]
+  },
+  {
+   "id": "w:Emerald",
+   "name": "Emerald",
+   "title": "Emerald",
+   "tier": "common",
+   "accept": [
+    "emerald"
+   ]
+  },
+  {
+   "id": "w:Sapphire",
+   "name": "Sapphire",
+   "title": "Sapphire",
+   "tier": "common",
+   "accept": [
+    "sapphire"
+   ]
+  },
+  {
+   "id": "w:Amethyst",
+   "name": "Amethyst",
+   "title": "Amethyst",
+   "tier": "common",
+   "accept": [
+    "amethyst"
+   ]
+  },
+  {
+   "id": "w:Pearl",
+   "name": "Pearl",
+   "title": "Pearl",
+   "tier": "common",
+   "accept": [
+    "pearl"
+   ]
+  },
+  {
+   "id": "w:Opal",
+   "name": "Opal",
+   "title": "Opal",
+   "tier": "known",
+   "accept": [
+    "opal"
+   ]
+  },
+  {
+   "id": "w:Topaz",
+   "name": "Topaz",
+   "title": "Topaz",
+   "tier": "known",
+   "accept": [
+    "topaz"
+   ]
+  },
+  {
+   "id": "w:Garnet",
+   "name": "Garnet",
+   "title": "Garnet",
+   "tier": "known",
+   "accept": [
+    "garnet"
+   ]
+  },
+  {
+   "id": "w:Jade",
+   "name": "Jade",
+   "title": "Jade",
+   "tier": "known",
+   "accept": [
+    "jade"
+   ]
+  },
+  {
+   "id": "w:Turquoise",
+   "name": "Turquoise",
+   "title": "Turquoise",
+   "tier": "known",
+   "accept": [
+    "turquoise"
+   ]
+  },
+  {
+   "id": "w:Aquamarine (gem)",
+   "name": "Aquamarine",
+   "title": "Aquamarine (gem)",
+   "tier": "known",
+   "accept": [
+    "aquamarine"
+   ]
+  },
+  {
+   "id": "w:Quartz",
+   "name": "Quartz",
+   "title": "Quartz",
+   "tier": "known",
+   "accept": [
+    "quartz"
+   ]
+  },
+  {
+   "id": "w:Amber",
+   "name": "Amber",
+   "title": "Amber",
+   "tier": "known",
+   "accept": [
+    "amber"
+   ]
+  },
+  {
+   "id": "w:Onyx",
+   "name": "Onyx",
+   "title": "Onyx",
+   "tier": "known",
+   "accept": [
+    "onyx"
+   ]
+  },
+  {
+   "id": "w:Rose quartz",
+   "name": "Rose quartz",
+   "title": "Rose quartz",
+   "tier": "uncommon",
+   "accept": [
+    "rose quartz"
+   ]
+  },
+  {
+   "id": "w:Moonstone (gemstone)",
+   "name": "Moonstone",
+   "title": "Moonstone (gemstone)",
+   "tier": "uncommon",
+   "accept": [
+    "moonstone"
+   ]
+  },
+  {
+   "id": "w:Citrine",
+   "name": "Citrine",
+   "title": "Citrine",
+   "tier": "uncommon",
+   "accept": [
+    "citrine"
+   ]
+  },
+  {
+   "id": "w:Peridot",
+   "name": "Peridot",
+   "title": "Peridot",
+   "tier": "uncommon",
+   "accept": [
+    "peridot"
+   ]
+  },
+  {
+   "id": "w:Lapis lazuli",
+   "name": "Lapis lazuli",
+   "title": "Lapis lazuli",
+   "tier": "uncommon",
+   "accept": [
+    "lapis lazuli"
+   ]
+  },
+  {
+   "id": "w:Tourmaline",
+   "name": "Tourmaline",
+   "title": "Tourmaline",
+   "tier": "uncommon",
+   "accept": [
+    "tourmaline"
+   ]
+  },
+  {
+   "id": "w:Zircon",
+   "name": "Zircon",
+   "title": "Zircon",
+   "tier": "uncommon",
+   "accept": [
+    "zircon"
+   ]
+  },
+  {
+   "id": "w:Tanzanite",
+   "name": "Tanzanite",
+   "title": "Tanzanite",
+   "tier": "uncommon",
+   "accept": [
+    "tanzanite"
+   ]
+  },
+  {
+   "id": "w:Agate",
+   "name": "Agate",
+   "title": "Agate",
+   "tier": "uncommon",
+   "accept": [
+    "agate"
+   ]
+  },
+  {
+   "id": "w:Jasper",
+   "name": "Jasper",
+   "title": "Jasper",
+   "tier": "uncommon",
+   "accept": [
+    "jasper"
+   ]
+  },
+  {
+   "id": "w:Obsidian",
+   "name": "Obsidian",
+   "title": "Obsidian",
+   "tier": "uncommon",
+   "accept": [
+    "obsidian"
+   ]
+  },
+  {
+   "id": "w:Malachite",
+   "name": "Malachite",
+   "title": "Malachite",
+   "tier": "uncommon",
+   "accept": [
+    "malachite"
+   ]
+  },
+  {
+   "id": "w:Cubic zirconia",
+   "name": "Cubic zirconia",
+   "title": "Cubic zirconia",
+   "tier": "uncommon",
+   "accept": [
+    "cubic zirconia"
+   ]
+  },
+  {
+   "id": "w:Coral",
+   "name": "Coral",
+   "title": "Coral",
+   "tier": "uncommon",
+   "accept": [
+    "coral"
+   ]
+  },
+  {
+   "id": "w:Tiger's eye",
+   "name": "Tiger's eye",
+   "title": "Tiger's eye",
+   "tier": "uncommon",
+   "accept": [
+    "tigers eye"
+   ]
+  },
+  {
+   "id": "w:Alexandrite",
+   "name": "Alexandrite",
+   "title": "Alexandrite",
+   "tier": "uncommon",
+   "accept": [
+    "alexandrite"
+   ]
+  },
+  {
+   "id": "w:Pyrite",
+   "name": "Pyrite",
+   "title": "Pyrite",
+   "tier": "uncommon",
+   "accept": [
+    "pyrite"
+   ]
+  },
+  {
+   "id": "w:Jet (gemstone)",
+   "name": "Jet",
+   "title": "Jet (gemstone)",
+   "tier": "uncommon",
+   "accept": [
+    "jet"
+   ]
+  },
+  {
+   "id": "w:Labradorite",
+   "name": "Labradorite",
+   "title": "Labradorite",
+   "tier": "rare",
+   "accept": [
+    "labradorite"
+   ]
+  },
+  {
+   "id": "w:Bloodstone",
+   "name": "Bloodstone",
+   "title": "Bloodstone",
+   "tier": "rare",
+   "accept": [
+    "bloodstone"
+   ]
+  },
+  {
+   "id": "w:Spinel",
+   "name": "Spinel",
+   "title": "Spinel",
+   "tier": "rare",
+   "accept": [
+    "spinel"
+   ]
+  },
+  {
+   "id": "w:Carnelian",
+   "name": "Carnelian",
+   "title": "Carnelian",
+   "tier": "rare",
+   "accept": [
+    "carnelian"
+   ]
+  },
+  {
+   "id": "w:Black opal",
+   "name": "Black opal",
+   "title": "Black opal",
+   "tier": "rare",
+   "accept": [
+    "black opal"
+   ]
+  },
+  {
+   "id": "w:Beryl",
+   "name": "Beryl",
+   "title": "Beryl",
+   "tier": "rare",
+   "accept": [
+    "beryl"
+   ]
+  },
+  {
+   "id": "w:Morganite",
+   "name": "Morganite",
+   "title": "Morganite",
+   "tier": "rare",
+   "accept": [
+    "morganite"
+   ]
+  },
+  {
+   "id": "w:Smoky quartz",
+   "name": "Smoky quartz",
+   "title": "Smoky quartz",
+   "tier": "rare",
+   "accept": [
+    "smoky quartz"
+   ]
+  },
+  {
+   "id": "w:Hematite",
+   "name": "Hematite",
+   "title": "Hematite",
+   "tier": "rare",
+   "accept": [
+    "hematite"
+   ]
+  },
+  {
+   "id": "w:Chalcedony",
+   "name": "Chalcedony",
+   "title": "Chalcedony",
+   "tier": "rare",
+   "accept": [
+    "chalcedony"
+   ]
+  },
+  {
+   "id": "w:Sunstone",
+   "name": "Sunstone",
+   "title": "Sunstone",
+   "tier": "rare",
+   "accept": [
+    "sunstone"
+   ]
+  },
+  {
+   "id": "w:Fluorite",
+   "name": "Fluorite",
+   "title": "Fluorite",
+   "tier": "rare",
+   "accept": [
+    "fluorite"
+   ]
+  },
+  {
+   "id": "w:Azurite",
+   "name": "Azurite",
+   "title": "Azurite",
+   "tier": "rare",
+   "accept": [
+    "azurite"
+   ]
+  },
+  {
+   "id": "w:Amazonite",
+   "name": "Amazonite",
+   "title": "Amazonite",
+   "tier": "rare",
+   "accept": [
+    "amazonite"
+   ]
+  },
+  {
+   "id": "w:Aventurine",
+   "name": "Aventurine",
+   "title": "Aventurine",
+   "tier": "rare",
+   "accept": [
+    "aventurine"
+   ]
+  },
+  {
+   "id": "w:Selenite (mineral)",
+   "name": "Selenite",
+   "title": "Selenite (mineral)",
+   "tier": "rare",
+   "accept": [
+    "selenite"
+   ]
+  },
+  {
+   "id": "w:Iolite",
+   "name": "Iolite",
+   "title": "Iolite",
+   "tier": "rare",
+   "accept": [
+    "iolite"
+   ]
+  },
+  {
+   "id": "w:Chrysoprase",
+   "name": "Chrysoprase",
+   "title": "Chrysoprase",
+   "tier": "rare",
+   "accept": [
+    "chrysoprase"
+   ]
+  },
+  {
+   "id": "w:Rhodonite",
+   "name": "Rhodonite",
+   "title": "Rhodonite",
+   "tier": "rare",
+   "accept": [
+    "rhodonite"
+   ]
+  },
+  {
+   "id": "w:Nephrite",
+   "name": "Nephrite",
+   "title": "Nephrite",
+   "tier": "rare",
+   "accept": [
+    "nephrite"
+   ]
+  },
+  {
+   "id": "w:Jadeite",
+   "name": "Jadeite",
+   "title": "Jadeite",
+   "tier": "rare",
+   "accept": [
+    "jadeite"
+   ]
+  },
+  {
+   "id": "w:Rhodochrosite",
+   "name": "Rhodochrosite",
+   "title": "Rhodochrosite",
+   "tier": "rare",
+   "accept": [
+    "rhodochrosite"
+   ]
+  },
+  {
+   "id": "w:Larimar",
+   "name": "Larimar",
+   "title": "Larimar",
+   "tier": "rare",
+   "accept": [
+    "larimar"
+   ]
+  },
+  {
+   "id": "w:Fire opal",
+   "name": "Fire opal",
+   "title": "Fire opal",
+   "tier": "rare",
+   "accept": [
+    "fire opal"
+   ]
+  },
+  {
+   "id": "w:Sardonyx",
+   "name": "Sardonyx",
+   "title": "Sardonyx",
+   "tier": "rare",
+   "accept": [
+    "sardonyx"
+   ]
+  },
+  {
+   "id": "w:Ammolite",
+   "name": "Ammolite",
+   "title": "Ammolite",
+   "tier": "rare",
+   "accept": [
+    "ammolite"
+   ]
+  },
+  {
+   "id": "w:Kunzite",
+   "name": "Kunzite",
+   "title": "Kunzite",
+   "tier": "buried",
+   "accept": [
+    "kunzite"
+   ]
+  },
+  {
+   "id": "w:Apatite",
+   "name": "Apatite",
+   "title": "Apatite",
+   "tier": "buried",
+   "accept": [
+    "apatite"
+   ]
+  },
+  {
+   "id": "w:Sodalite",
+   "name": "Sodalite",
+   "title": "Sodalite",
+   "tier": "buried",
+   "accept": [
+    "sodalite"
+   ]
+  },
+  {
+   "id": "w:Kyanite",
+   "name": "Kyanite",
+   "title": "Kyanite",
+   "tier": "buried",
+   "accept": [
+    "kyanite"
+   ]
+  },
+  {
+   "id": "w:Red beryl",
+   "name": "Red beryl",
+   "title": "Red beryl",
+   "tier": "buried",
+   "accept": [
+    "red beryl"
+   ]
+  },
+  {
+   "id": "w:Charoite",
+   "name": "Charoite",
+   "title": "Charoite",
+   "tier": "buried",
+   "accept": [
+    "charoite"
+   ]
+  },
+  {
+   "id": "w:Howlite",
+   "name": "Howlite",
+   "title": "Howlite",
+   "tier": "buried",
+   "accept": [
+    "howlite"
+   ]
+  },
+  {
+   "id": "w:Goshenite (gem)",
+   "name": "Goshenite",
+   "title": "Goshenite (gem)",
+   "tier": "buried",
+   "accept": [
+    "goshenite"
+   ]
+  },
+  {
+   "id": "w:Heliodor",
+   "name": "Heliodor",
+   "title": "Heliodor",
+   "tier": "buried",
+   "accept": [
+    "heliodor"
+   ]
+  },
+  {
+   "id": "w:Andalusite",
+   "name": "Andalusite",
+   "title": "Andalusite",
+   "tier": "buried",
+   "accept": [
+    "andalusite"
+   ]
+  },
+  {
+   "id": "w:Tsavorite",
+   "name": "Tsavorite",
+   "title": "Tsavorite",
+   "tier": "buried",
+   "accept": [
+    "tsavorite"
+   ]
+  },
+  {
+   "id": "w:Chrysoberyl",
+   "name": "Chrysoberyl",
+   "title": "Chrysoberyl",
+   "tier": "buried",
+   "accept": [
+    "chrysoberyl"
+   ]
+  },
+  {
+   "id": "w:Serpentine subgroup",
+   "name": "Serpentine subgroup",
+   "title": "Serpentine subgroup",
+   "tier": "buried",
+   "accept": [
+    "serpentine",
+    "serpentine subgroup"
+   ]
+  },
+  {
+   "id": "w:Unakite",
+   "name": "Unakite",
+   "title": "Unakite",
+   "tier": "buried",
+   "accept": [
+    "unakite"
+   ]
+  },
+  {
+   "id": "w:Sugilite",
+   "name": "Sugilite",
+   "title": "Sugilite",
+   "tier": "buried",
+   "accept": [
+    "sugilite"
+   ]
+  },
+  {
+   "id": "w:Andesine",
+   "name": "Andesine",
+   "title": "Andesine",
+   "tier": "buried",
+   "accept": [
+    "andesine"
+   ]
+  },
+  {
+   "id": "w:Chrysocolla",
+   "name": "Chrysocolla",
+   "title": "Chrysocolla",
+   "tier": "buried",
+   "accept": [
+    "chrysocolla"
+   ]
+  },
+  {
+   "id": "w:Moldavite",
+   "name": "Moldavite",
+   "title": "Moldavite",
+   "tier": "buried",
+   "accept": [
+    "moldavite"
+   ]
+  },
+  {
+   "id": "w:Moissanite",
+   "name": "Moissanite",
+   "title": "Moissanite",
+   "tier": "buried",
+   "accept": [
+    "moissanite"
+   ]
+  },
+  {
+   "id": "w:Epidote",
+   "name": "Epidote",
+   "title": "Epidote",
+   "tier": "buried",
+   "accept": [
+    "epidote"
+   ]
+  },
+  {
+   "id": "w:Diopside",
+   "name": "Diopside",
+   "title": "Diopside",
+   "tier": "buried",
+   "accept": [
+    "diopside"
+   ]
+  },
+  {
+   "id": "w:Almandine",
+   "name": "Almandine",
+   "title": "Almandine",
+   "tier": "buried",
+   "accept": [
+    "almandine"
+   ]
+  },
+  {
+   "id": "w:Pyrope",
+   "name": "Pyrope",
+   "title": "Pyrope",
+   "tier": "buried",
+   "accept": [
+    "pyrope"
+   ]
+  },
+  {
+   "id": "w:Spessartine",
+   "name": "Spessartine",
+   "title": "Spessartine",
+   "tier": "buried",
+   "accept": [
+    "spessartine"
+   ]
+  },
+  {
+   "id": "w:Demantoid",
+   "name": "Demantoid",
+   "title": "Demantoid",
+   "tier": "buried",
+   "accept": [
+    "demantoid"
+   ]
+  },
+  {
+   "id": "w:Variscite",
+   "name": "Variscite",
+   "title": "Variscite",
+   "tier": "buried",
+   "accept": [
+    "variscite"
+   ]
+  },
+  {
+   "id": "w:Prehnite",
+   "name": "Prehnite",
+   "title": "Prehnite",
+   "tier": "buried",
+   "accept": [
+    "prehnite"
+   ]
+  },
+  {
+   "id": "w:Shungite",
+   "name": "Shungite",
+   "title": "Shungite",
+   "tier": "buried",
+   "accept": [
+    "shungite"
+   ]
+  },
+  {
+   "id": "w:Ametrine",
+   "name": "Ametrine",
+   "title": "Ametrine",
+   "tier": "buried",
+   "accept": [
+    "ametrine"
+   ]
+  },
+  {
+   "id": "w:Orthoclase",
+   "name": "Orthoclase",
+   "title": "Orthoclase",
+   "tier": "buried",
+   "accept": [
+    "orthoclase"
+   ]
+  },
+  {
+   "id": "w:Feldspar",
+   "name": "Feldspar",
+   "title": "Feldspar",
+   "tier": "buried",
+   "accept": [
+    "feldspar"
+   ]
+  },
+  {
+   "id": "w:Calcite",
+   "name": "Calcite",
+   "title": "Calcite",
+   "tier": "buried",
+   "accept": [
+    "calcite"
+   ]
+  },
+  {
+   "id": "w:Seraphinite",
+   "name": "Seraphinite",
+   "title": "Seraphinite",
+   "tier": "buried",
+   "accept": [
+    "seraphinite"
+   ]
+  },
+  {
+   "id": "w:Celestine (mineral)",
+   "name": "Celestine",
+   "title": "Celestine (mineral)",
+   "tier": "buried",
+   "accept": [
+    "celestine"
+   ]
+  },
+  {
+   "id": "w:Vesuvianite",
+   "name": "Vesuvianite",
+   "title": "Vesuvianite",
+   "tier": "buried",
+   "accept": [
+    "vesuvianite"
+   ]
+  },
+  {
+   "id": "w:Benitoite",
+   "name": "Benitoite",
+   "title": "Benitoite",
+   "tier": "buried",
+   "accept": [
+    "benitoite"
+   ]
+  },
+  {
+   "id": "w:Grossular",
+   "name": "Grossular",
+   "title": "Grossular",
+   "tier": "buried",
+   "accept": [
+    "grossular"
+   ]
+  },
+  {
+   "id": "w:Danburite",
+   "name": "Danburite",
+   "title": "Danburite",
+   "tier": "buried",
+   "accept": [
+    "danburite"
+   ]
+  },
+  {
+   "id": "w:Sphalerite",
+   "name": "Sphalerite",
+   "title": "Sphalerite",
+   "tier": "buried",
+   "accept": [
+    "sphalerite"
+   ]
+  },
+  {
+   "id": "w:Zoisite",
+   "name": "Zoisite",
+   "title": "Zoisite",
+   "tier": "buried",
+   "accept": [
+    "zoisite"
+   ]
+  },
+  {
+   "id": "w:Taaffeite",
+   "name": "Taaffeite",
+   "title": "Taaffeite",
+   "tier": "gem",
+   "accept": [
+    "taaffeite"
+   ]
+  },
+  {
+   "id": "w:Grandidierite",
+   "name": "Grandidierite",
+   "title": "Grandidierite",
+   "tier": "gem",
+   "accept": [
+    "grandidierite"
+   ]
+  },
+  {
+   "id": "w:Painite",
+   "name": "Painite",
+   "title": "Painite",
+   "tier": "gem",
+   "accept": [
+    "painite"
+   ]
+  },
+  {
+   "id": "w:Jeremejevite",
+   "name": "Jeremejevite",
+   "title": "Jeremejevite",
+   "tier": "gem",
+   "accept": [
+    "jeremejevite"
+   ]
+  },
+  {
+   "id": "w:Musgravite",
+   "name": "Musgravite",
+   "title": "Musgravite",
+   "tier": "gem",
+   "accept": [
+    "musgravite"
+   ]
+  },
+  {
+   "id": "w:Poudretteite",
+   "name": "Poudretteite",
+   "title": "Poudretteite",
+   "tier": "gem",
+   "accept": [
+    "poudretteite"
+   ]
+  },
+  {
+   "id": "w:Axinite",
+   "name": "Axinite",
+   "title": "Axinite",
+   "tier": "gem",
+   "accept": [
+    "axinite"
+   ]
+  },
+  {
+   "id": "w:Kornerupine",
+   "name": "Kornerupine",
+   "title": "Kornerupine",
+   "tier": "gem",
+   "accept": [
+    "kornerupine"
+   ]
+  },
+  {
+   "id": "w:Sillimanite",
+   "name": "Sillimanite",
+   "title": "Sillimanite",
+   "tier": "gem",
+   "accept": [
+    "sillimanite"
+   ]
+  },
+  {
+   "id": "w:Scapolite",
+   "name": "Scapolite",
+   "title": "Scapolite",
+   "tier": "gem",
+   "accept": [
+    "scapolite"
+   ]
+  },
+  {
+   "id": "w:Phenakite",
+   "name": "Phenakite",
+   "title": "Phenakite",
+   "tier": "gem",
+   "accept": [
+    "phenakite"
+   ]
+  },
+  {
+   "id": "w:Hauyne",
+   "name": "Hauyne",
+   "title": "Hauyne",
+   "tier": "gem",
+   "accept": [
+    "hauyne"
+   ]
+  },
+  {
+   "id": "w:Pezzottaite",
+   "name": "Pezzottaite",
+   "title": "Pezzottaite",
+   "tier": "gem",
+   "accept": [
+    "pezzottaite"
+   ]
+  },
+  {
+   "id": "w:Sinhalite",
+   "name": "Sinhalite",
+   "title": "Sinhalite",
+   "tier": "gem",
+   "accept": [
+    "sinhalite"
+   ]
+  },
+  {
+   "id": "w:Euclase",
+   "name": "Euclase",
+   "title": "Euclase",
+   "tier": "gem",
+   "accept": [
+    "euclase"
+   ]
+  }
+ ]
+}

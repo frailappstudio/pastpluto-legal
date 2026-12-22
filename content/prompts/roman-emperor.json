@@ -1,0 +1,831 @@
+{
+ "id": "roman-emperor",
+ "prompt": "Name a Roman emperor",
+ "answers": [
+  {
+   "id": "w:Augustus",
+   "name": "Augustus",
+   "title": "Augustus",
+   "tier": "common",
+   "accept": [
+    "augustus",
+    "augustus caesar",
+    "octavian"
+   ]
+  },
+  {
+   "id": "w:Nero",
+   "name": "Nero",
+   "title": "Nero",
+   "tier": "common",
+   "accept": [
+    "nero"
+   ]
+  },
+  {
+   "id": "w:Caligula",
+   "name": "Caligula",
+   "title": "Caligula",
+   "tier": "common",
+   "accept": [
+    "caligula"
+   ]
+  },
+  {
+   "id": "w:Constantine the Great",
+   "name": "Constantine the Great",
+   "title": "Constantine the Great",
+   "tier": "known",
+   "accept": [
+    "constantine",
+    "constantine the great"
+   ]
+  },
+  {
+   "id": "w:Hadrian",
+   "name": "Hadrian",
+   "title": "Hadrian",
+   "tier": "known",
+   "accept": [
+    "hadrian"
+   ]
+  },
+  {
+   "id": "w:Marcus Aurelius",
+   "name": "Marcus Aurelius",
+   "title": "Marcus Aurelius",
+   "tier": "known",
+   "accept": [
+    "marcus aurelius"
+   ]
+  },
+  {
+   "id": "w:Claudius",
+   "name": "Claudius",
+   "title": "Claudius",
+   "tier": "known",
+   "accept": [
+    "claudius"
+   ]
+  },
+  {
+   "id": "w:Trajan",
+   "name": "Trajan",
+   "title": "Trajan",
+   "tier": "known",
+   "accept": [
+    "trajan"
+   ]
+  },
+  {
+   "id": "w:Tiberius",
+   "name": "Tiberius",
+   "title": "Tiberius",
+   "tier": "known",
+   "accept": [
+    "tiberius"
+   ]
+  },
+  {
+   "id": "w:Commodus",
+   "name": "Commodus",
+   "title": "Commodus",
+   "tier": "known",
+   "accept": [
+    "commodus"
+   ]
+  },
+  {
+   "id": "w:Vespasian",
+   "name": "Vespasian",
+   "title": "Vespasian",
+   "tier": "uncommon",
+   "accept": [
+    "vespasian"
+   ]
+  },
+  {
+   "id": "w:Titus",
+   "name": "Titus",
+   "title": "Titus",
+   "tier": "uncommon",
+   "accept": [
+    "titus"
+   ]
+  },
+  {
+   "id": "w:Diocletian",
+   "name": "Diocletian",
+   "title": "Diocletian",
+   "tier": "uncommon",
+   "accept": [
+    "diocletian"
+   ]
+  },
+  {
+   "id": "w:Caracalla",
+   "name": "Caracalla",
+   "title": "Caracalla",
+   "tier": "uncommon",
+   "accept": [
+    "caracalla"
+   ]
+  },
+  {
+   "id": "w:Septimius Severus",
+   "name": "Septimius Severus",
+   "title": "Septimius Severus",
+   "tier": "uncommon",
+   "accept": [
+    "septimius severus"
+   ]
+  },
+  {
+   "id": "w:Justinian I",
+   "name": "Justinian I",
+   "title": "Justinian I",
+   "tier": "uncommon",
+   "accept": [
+    "justinian",
+    "justinian i"
+   ]
+  },
+  {
+   "id": "w:Romulus Augustulus",
+   "name": "Romulus Augustulus",
+   "title": "Romulus Augustulus",
+   "tier": "uncommon",
+   "accept": [
+    "romulus augustulus"
+   ]
+  },
+  {
+   "id": "w:Elagabalus",
+   "name": "Elagabalus",
+   "title": "Elagabalus",
+   "tier": "uncommon",
+   "accept": [
+    "elagabalus"
+   ]
+  },
+  {
+   "id": "w:Galba",
+   "name": "Galba",
+   "title": "Galba",
+   "tier": "uncommon",
+   "accept": [
+    "galba"
+   ]
+  },
+  {
+   "id": "w:Antoninus Pius",
+   "name": "Antoninus Pius",
+   "title": "Antoninus Pius",
+   "tier": "uncommon",
+   "accept": [
+    "antoninus pius"
+   ]
+  },
+  {
+   "id": "w:Domitian",
+   "name": "Domitian",
+   "title": "Domitian",
+   "tier": "uncommon",
+   "accept": [
+    "domitian"
+   ]
+  },
+  {
+   "id": "w:Nerva",
+   "name": "Nerva",
+   "title": "Nerva",
+   "tier": "uncommon",
+   "accept": [
+    "nerva"
+   ]
+  },
+  {
+   "id": "w:Julian (emperor)",
+   "name": "Julian",
+   "title": "Julian (emperor)",
+   "tier": "uncommon",
+   "accept": [
+    "julian",
+    "julian the apostate"
+   ]
+  },
+  {
+   "id": "w:Otho",
+   "name": "Otho",
+   "title": "Otho",
+   "tier": "rare",
+   "accept": [
+    "otho"
+   ]
+  },
+  {
+   "id": "w:Vitellius",
+   "name": "Vitellius",
+   "title": "Vitellius",
+   "tier": "rare",
+   "accept": [
+    "vitellius"
+   ]
+  },
+  {
+   "id": "w:Aurelian",
+   "name": "Aurelian",
+   "title": "Aurelian",
+   "tier": "rare",
+   "accept": [
+    "aurelian"
+   ]
+  },
+  {
+   "id": "w:Theodosius I",
+   "name": "Theodosius I",
+   "title": "Theodosius I",
+   "tier": "rare",
+   "accept": [
+    "theodosius",
+    "theodosius i"
+   ]
+  },
+  {
+   "id": "w:Valerian (emperor)",
+   "name": "Valerian",
+   "title": "Valerian (emperor)",
+   "tier": "rare",
+   "accept": [
+    "valerian"
+   ]
+  },
+  {
+   "id": "w:Pertinax",
+   "name": "Pertinax",
+   "title": "Pertinax",
+   "tier": "rare",
+   "accept": [
+    "pertinax"
+   ]
+  },
+  {
+   "id": "w:Severus Alexander",
+   "name": "Severus Alexander",
+   "title": "Severus Alexander",
+   "tier": "rare",
+   "accept": [
+    "severus alexander"
+   ]
+  },
+  {
+   "id": "w:Maximian",
+   "name": "Maximian",
+   "title": "Maximian",
+   "tier": "rare",
+   "accept": [
+    "maximian"
+   ]
+  },
+  {
+   "id": "w:Constantius Chlorus",
+   "name": "Constantius Chlorus",
+   "title": "Constantius Chlorus",
+   "tier": "rare",
+   "accept": [
+    "constantius chlorus"
+   ]
+  },
+  {
+   "id": "w:Valens",
+   "name": "Valens",
+   "title": "Valens",
+   "tier": "rare",
+   "accept": [
+    "valens"
+   ]
+  },
+  {
+   "id": "w:Honorius (emperor)",
+   "name": "Honorius",
+   "title": "Honorius (emperor)",
+   "tier": "rare",
+   "accept": [
+    "honorius"
+   ]
+  },
+  {
+   "id": "w:Lucius Verus",
+   "name": "Lucius Verus",
+   "title": "Lucius Verus",
+   "tier": "rare",
+   "accept": [
+    "lucius verus"
+   ]
+  },
+  {
+   "id": "w:Geta (emperor)",
+   "name": "Geta",
+   "title": "Geta (emperor)",
+   "tier": "rare",
+   "accept": [
+    "geta"
+   ]
+  },
+  {
+   "id": "w:Gallienus",
+   "name": "Gallienus",
+   "title": "Gallienus",
+   "tier": "rare",
+   "accept": [
+    "gallienus"
+   ]
+  },
+  {
+   "id": "w:Claudius Gothicus",
+   "name": "Claudius Gothicus",
+   "title": "Claudius Gothicus",
+   "tier": "rare",
+   "accept": [
+    "claudius gothicus"
+   ]
+  },
+  {
+   "id": "w:Maximinus Thrax",
+   "name": "Maximinus Thrax",
+   "title": "Maximinus Thrax",
+   "tier": "rare",
+   "accept": [
+    "maximinus thrax"
+   ]
+  },
+  {
+   "id": "w:Philip the Arab",
+   "name": "Philip the Arab",
+   "title": "Philip the Arab",
+   "tier": "rare",
+   "accept": [
+    "philip the arab"
+   ]
+  },
+  {
+   "id": "w:Licinius",
+   "name": "Licinius",
+   "title": "Licinius",
+   "tier": "rare",
+   "accept": [
+    "licinius"
+   ]
+  },
+  {
+   "id": "w:Maxentius",
+   "name": "Maxentius",
+   "title": "Maxentius",
+   "tier": "rare",
+   "accept": [
+    "maxentius"
+   ]
+  },
+  {
+   "id": "w:Galerius",
+   "name": "Galerius",
+   "title": "Galerius",
+   "tier": "rare",
+   "accept": [
+    "galerius"
+   ]
+  },
+  {
+   "id": "w:Constantius II",
+   "name": "Constantius II",
+   "title": "Constantius II",
+   "tier": "rare",
+   "accept": [
+    "constantius ii"
+   ]
+  },
+  {
+   "id": "w:Didius Julianus",
+   "name": "Didius Julianus",
+   "title": "Didius Julianus",
+   "tier": "buried",
+   "accept": [
+    "didius julianus"
+   ]
+  },
+  {
+   "id": "w:Macrinus",
+   "name": "Macrinus",
+   "title": "Macrinus",
+   "tier": "buried",
+   "accept": [
+    "macrinus"
+   ]
+  },
+  {
+   "id": "w:Gordian I",
+   "name": "Gordian I",
+   "title": "Gordian I",
+   "tier": "buried",
+   "accept": [
+    "gordian i"
+   ]
+  },
+  {
+   "id": "w:Gordian II",
+   "name": "Gordian II",
+   "title": "Gordian II",
+   "tier": "buried",
+   "accept": [
+    "gordian ii"
+   ]
+  },
+  {
+   "id": "w:Gordian III",
+   "name": "Gordian III",
+   "title": "Gordian III",
+   "tier": "buried",
+   "accept": [
+    "gordian iii"
+   ]
+  },
+  {
+   "id": "w:Decius",
+   "name": "Decius",
+   "title": "Decius",
+   "tier": "buried",
+   "accept": [
+    "decius"
+   ]
+  },
+  {
+   "id": "w:Probus (emperor)",
+   "name": "Probus",
+   "title": "Probus (emperor)",
+   "tier": "buried",
+   "accept": [
+    "probus"
+   ]
+  },
+  {
+   "id": "w:Carus",
+   "name": "Carus",
+   "title": "Carus",
+   "tier": "buried",
+   "accept": [
+    "carus"
+   ]
+  },
+  {
+   "id": "w:Carinus",
+   "name": "Carinus",
+   "title": "Carinus",
+   "tier": "buried",
+   "accept": [
+    "carinus"
+   ]
+  },
+  {
+   "id": "w:Numerian",
+   "name": "Numerian",
+   "title": "Numerian",
+   "tier": "buried",
+   "accept": [
+    "numerian"
+   ]
+  },
+  {
+   "id": "w:Valentinian I",
+   "name": "Valentinian I",
+   "title": "Valentinian I",
+   "tier": "buried",
+   "accept": [
+    "valentinian i"
+   ]
+  },
+  {
+   "id": "w:Valentinian II",
+   "name": "Valentinian II",
+   "title": "Valentinian II",
+   "tier": "buried",
+   "accept": [
+    "valentinian ii"
+   ]
+  },
+  {
+   "id": "w:Valentinian III",
+   "name": "Valentinian III",
+   "title": "Valentinian III",
+   "tier": "buried",
+   "accept": [
+    "valentinian iii"
+   ]
+  },
+  {
+   "id": "w:Gratian",
+   "name": "Gratian",
+   "title": "Gratian",
+   "tier": "buried",
+   "accept": [
+    "gratian"
+   ]
+  },
+  {
+   "id": "w:Constans",
+   "name": "Constans",
+   "title": "Constans",
+   "tier": "buried",
+   "accept": [
+    "constans"
+   ]
+  },
+  {
+   "id": "w:Constantine II (emperor)",
+   "name": "Constantine II",
+   "title": "Constantine II (emperor)",
+   "tier": "buried",
+   "accept": [
+    "constantine ii"
+   ]
+  },
+  {
+   "id": "w:Theodosius II",
+   "name": "Theodosius II",
+   "title": "Theodosius II",
+   "tier": "buried",
+   "accept": [
+    "theodosius ii"
+   ]
+  },
+  {
+   "id": "w:Arcadius",
+   "name": "Arcadius",
+   "title": "Arcadius",
+   "tier": "buried",
+   "accept": [
+    "arcadius"
+   ]
+  },
+  {
+   "id": "w:Jovian (emperor)",
+   "name": "Jovian",
+   "title": "Jovian (emperor)",
+   "tier": "buried",
+   "accept": [
+    "jovian"
+   ]
+  },
+  {
+   "id": "w:Majorian",
+   "name": "Majorian",
+   "title": "Majorian",
+   "tier": "buried",
+   "accept": [
+    "majorian"
+   ]
+  },
+  {
+   "id": "w:Marcian",
+   "name": "Marcian",
+   "title": "Marcian",
+   "tier": "buried",
+   "accept": [
+    "marcian"
+   ]
+  },
+  {
+   "id": "w:Pupienus",
+   "name": "Pupienus",
+   "title": "Pupienus",
+   "tier": "buried",
+   "accept": [
+    "pupienus"
+   ]
+  },
+  {
+   "id": "w:Balbinus",
+   "name": "Balbinus",
+   "title": "Balbinus",
+   "tier": "buried",
+   "accept": [
+    "balbinus"
+   ]
+  },
+  {
+   "id": "w:Trebonianus Gallus",
+   "name": "Trebonianus Gallus",
+   "title": "Trebonianus Gallus",
+   "tier": "buried",
+   "accept": [
+    "trebonianus gallus"
+   ]
+  },
+  {
+   "id": "w:Tacitus (emperor)",
+   "name": "Tacitus",
+   "title": "Tacitus (emperor)",
+   "tier": "buried",
+   "accept": [
+    "tacitus"
+   ]
+  },
+  {
+   "id": "w:Severus II",
+   "name": "Severus II",
+   "title": "Severus II",
+   "tier": "buried",
+   "accept": [
+    "severus ii"
+   ]
+  },
+  {
+   "id": "w:Petronius Maximus",
+   "name": "Petronius Maximus",
+   "title": "Petronius Maximus",
+   "tier": "buried",
+   "accept": [
+    "petronius maximus"
+   ]
+  },
+  {
+   "id": "w:Avitus",
+   "name": "Avitus",
+   "title": "Avitus",
+   "tier": "buried",
+   "accept": [
+    "avitus"
+   ]
+  },
+  {
+   "id": "w:Anthemius",
+   "name": "Anthemius",
+   "title": "Anthemius",
+   "tier": "buried",
+   "accept": [
+    "anthemius"
+   ]
+  },
+  {
+   "id": "w:Zeno (emperor)",
+   "name": "Zeno",
+   "title": "Zeno (emperor)",
+   "tier": "buried",
+   "accept": [
+    "zeno"
+   ]
+  },
+  {
+   "id": "w:Hostilian",
+   "name": "Hostilian",
+   "title": "Hostilian",
+   "tier": "gem",
+   "accept": [
+    "hostilian"
+   ]
+  },
+  {
+   "id": "w:Aemilianus",
+   "name": "Aemilianus",
+   "title": "Aemilianus",
+   "tier": "gem",
+   "accept": [
+    "aemilianus"
+   ]
+  },
+  {
+   "id": "w:Florianus",
+   "name": "Florianus",
+   "title": "Florianus",
+   "tier": "gem",
+   "accept": [
+    "florianus"
+   ]
+  },
+  {
+   "id": "w:Quintillus",
+   "name": "Quintillus",
+   "title": "Quintillus",
+   "tier": "gem",
+   "accept": [
+    "quintillus"
+   ]
+  },
+  {
+   "id": "w:Maximinus Daza",
+   "name": "Maximinus Daza",
+   "title": "Maximinus Daza",
+   "tier": "gem",
+   "accept": [
+    "maximinus daza"
+   ]
+  },
+  {
+   "id": "w:Libius Severus",
+   "name": "Libius Severus",
+   "title": "Libius Severus",
+   "tier": "gem",
+   "accept": [
+    "libius severus"
+   ]
+  },
+  {
+   "id": "w:Olybrius",
+   "name": "Olybrius",
+   "title": "Olybrius",
+   "tier": "gem",
+   "accept": [
+    "olybrius"
+   ]
+  },
+  {
+   "id": "w:Glycerius",
+   "name": "Glycerius",
+   "title": "Glycerius",
+   "tier": "gem",
+   "accept": [
+    "glycerius"
+   ]
+  },
+  {
+   "id": "w:Julius Nepos",
+   "name": "Julius Nepos",
+   "title": "Julius Nepos",
+   "tier": "gem",
+   "accept": [
+    "julius nepos"
+   ]
+  },
+  {
+   "id": "w:Constantius III",
+   "name": "Constantius III",
+   "title": "Constantius III",
+   "tier": "gem",
+   "accept": [
+    "constantius iii"
+   ]
+  },
+  {
+   "id": "w:Magnus Maximus",
+   "name": "Magnus Maximus",
+   "title": "Magnus Maximus",
+   "tier": "gem",
+   "accept": [
+    "magnus maximus"
+   ]
+  },
+  {
+   "id": "w:Diadumenian",
+   "name": "Diadumenian",
+   "title": "Diadumenian",
+   "tier": "gem",
+   "accept": [
+    "diadumenian"
+   ]
+  },
+  {
+   "id": "w:Volusianus",
+   "name": "Volusianus",
+   "title": "Volusianus",
+   "tier": "gem",
+   "accept": [
+    "volusianus"
+   ]
+  },
+  {
+   "id": "w:Leo I (emperor)",
+   "name": "Leo I",
+   "title": "Leo I (emperor)",
+   "tier": "gem",
+   "accept": [
+    "leo i"
+   ]
+  },
+  {
+   "id": "w:Philip II (Roman emperor)",
+   "name": "Philip II",
+   "title": "Philip II (Roman emperor)",
+   "tier": "gem",
+   "accept": [
+    "philip ii"
+   ]
+  },
+  {
+   "id": "w:Anastasius I Dicorus",
+   "name": "Anastasius I Dicorus",
+   "title": "Anastasius I Dicorus",
+   "tier": "gem",
+   "accept": [
+    "anastasius i dicorus"
+   ]
+  },
+  {
+   "id": "w:Justin I",
+   "name": "Justin I",
+   "title": "Justin I",
+   "tier": "gem",
+   "accept": [
+    "justin i"
+   ]
+  }
+ ]
+}

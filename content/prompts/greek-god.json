@@ -1,0 +1,1260 @@
+{
+ "id": "greek-god",
+ "prompt": "Name a Greek god or goddess",
+ "answers": [
+  {
+   "id": "Q34201",
+   "name": "Zeus",
+   "title": "Zeus",
+   "tier": "common",
+   "accept": [
+    "aegiochos",
+    "aeneius",
+    "aenesius",
+    "ceneus",
+    "dias",
+    "dzeos",
+    "god zeus",
+    "jove",
+    "jupiter",
+    "kronion",
+    "zefs",
+    "zeius",
+    "zeus",
+    "zeus ceneus",
+    "zeus cronion",
+    "zeus god of war",
+    "zeus kronion",
+    "zeus panhellenios",
+    "zeus pater",
+    "zeus the greek god",
+    "zevus",
+    "zues"
+   ]
+  },
+  {
+   "id": "Q41127",
+   "name": "Poseidon",
+   "title": "Poseidon",
+   "tier": "common",
+   "accept": [
+    "earth shaker",
+    "enosichthon",
+    "god of the seas",
+    "greek god of earthquakes",
+    "poiseidon",
+    "posedian",
+    "poseidon",
+    "poseidon enosichthon",
+    "poseidon the sea king",
+    "poseidone",
+    "posiden",
+    "posidon",
+    "posiedon",
+    "posseidon"
+   ]
+  },
+  {
+   "id": "Q41410",
+   "name": "Hades",
+   "title": "Hades",
+   "tier": "common",
+   "accept": [
+    "aidoneus",
+    "hades",
+    "haides",
+    "jupiter stygius",
+    "plouton",
+    "pluto",
+    "pluto and proserpina",
+    "pluton",
+    "polydegmon",
+    "religion pluto"
+   ]
+  },
+  {
+   "id": "Q37122",
+   "name": "Athena",
+   "title": "Athena",
+   "tier": "common",
+   "accept": [
+    "atena",
+    "athena",
+    "athena and minerva",
+    "athena asia",
+    "athena ergane",
+    "athena nike",
+    "athena nikephoros",
+    "athena of the city",
+    "athena pallas",
+    "athena polias",
+    "athena the virgin",
+    "athene",
+    "athina",
+    "cydonia",
+    "pallas athena",
+    "pallas athene",
+    "polias"
+   ]
+  },
+  {
+   "id": "Q37340",
+   "name": "Apollo",
+   "title": "Apollo",
+   "tier": "common",
+   "accept": [
+    "apeilon",
+    "apellon",
+    "aploun",
+    "apolllo",
+    "apollo",
+    "apollo delphinios",
+    "apollo ismenius",
+    "apollo phoebos",
+    "apollo phoebus",
+    "apollo roman god",
+    "apollon",
+    "apollon delphinios",
+    "apotropaeus",
+    "appolyn",
+    "cult of apollo",
+    "delphinios",
+    "loxian apollo",
+    "loxias",
+    "musagetes",
+    "phevos",
+    "phivos",
+    "phoebos apollo",
+    "phoebus",
+    "phoibos apollo",
+    "phoibus",
+    "pythian apollo"
+   ]
+  },
+  {
+   "id": "Q35500",
+   "name": "Aphrodite",
+   "title": "Aphrodite",
+   "tier": "common",
+   "accept": [
+    "afrodite",
+    "afroditi",
+    "aphordite",
+    "aphrodisias",
+    "aphrodite",
+    "aphrodite acidalia",
+    "aphroditean",
+    "aphroditic",
+    "cypris",
+    "cytherea",
+    "erycina",
+    "greek goddess of love",
+    "kythereia",
+    "lady of cyprus",
+    "paphian goddess"
+   ]
+  },
+  {
+   "id": "Q40901",
+   "name": "Ares",
+   "title": "Ares",
+   "tier": "known",
+   "accept": [
+    "ares",
+    "greek god of war"
+   ]
+  },
+  {
+   "id": "Q41484",
+   "name": "Hermes",
+   "title": "Hermes",
+   "tier": "known",
+   "accept": [
+    "argeiphontes",
+    "cult of hermes",
+    "cylleneius",
+    "cyllenius",
+    "enagonios",
+    "hermes",
+    "hermes and apollo",
+    "hermes criophorus",
+    "hermes cylleneius",
+    "hermese",
+    "hermoea",
+    "kyllenios"
+   ]
+  },
+  {
+   "id": "Q38012",
+   "name": "Hera",
+   "title": "Hera",
+   "tier": "known",
+   "accept": [
+    "aegophagus",
+    "hera"
+   ]
+  },
+  {
+   "id": "Q39503",
+   "name": "Artemis",
+   "title": "Artemis",
+   "tier": "known",
+   "accept": [
+    "aeginaea",
+    "aelurus",
+    "agrotara",
+    "agrotora",
+    "amarynthia",
+    "artemis",
+    "artemis enodia",
+    "artemis leucophryene",
+    "artemis locheia",
+    "artemis lysaea",
+    "artemis persica",
+    "hunt of artemis",
+    "locheia",
+    "taurian artemis"
+   ]
+  },
+  {
+   "id": "Q41680",
+   "name": "Dionysus",
+   "title": "Dionysus",
+   "tier": "known",
+   "accept": [
+    "acratophorus",
+    "aegobolus",
+    "bacchic",
+    "bacchino",
+    "bacchus",
+    "bakkhus",
+    "bakkus",
+    "di wo ni so jo",
+    "dionisus",
+    "dionyseus",
+    "dionysiac cult",
+    "dionysis",
+    "dionysos",
+    "dionysos dendrites",
+    "dionysus",
+    "dionysus dendrites",
+    "dyonisos",
+    "dyonysus",
+    "father bacchus",
+    "greek god of wine",
+    "layios",
+    "liknites",
+    "lyaeus",
+    "lyoeus"
+   ]
+  },
+  {
+   "id": "Q40730",
+   "name": "Demeter",
+   "title": "Demeter",
+   "tier": "known",
+   "accept": [
+    "chloe",
+    "damater",
+    "demeter",
+    "demeter chloe",
+    "demeter chthonia",
+    "demeter erinys",
+    "demeter iasion",
+    "demetra",
+    "deo",
+    "thesmophoros"
+   ]
+  },
+  {
+   "id": "Q44384",
+   "name": "Hephaestus",
+   "title": "Hephaestus",
+   "tier": "known",
+   "accept": [
+    "haephestus",
+    "haphaestos",
+    "hephaestos",
+    "hephaestus",
+    "hephaistos",
+    "hephaistus",
+    "hephastus",
+    "hephestus"
+   ]
+  },
+  {
+   "id": "Q45967",
+   "name": "Persephone",
+   "title": "Persephone",
+   "tier": "known",
+   "accept": [
+    "goddess persephone",
+    "godess persephone",
+    "kore",
+    "law of abode",
+    "persephassa",
+    "persephatta",
+    "persephone",
+    "persephoneia",
+    "persephoney",
+    "persephonie",
+    "persephony",
+    "phersephassa",
+    "phersipnei"
+   ]
+  },
+  {
+   "id": "Q121973",
+   "name": "Eros",
+   "title": "Eros",
+   "tier": "known",
+   "accept": [
+    "cupid",
+    "eros",
+    "greek god of love"
+   ]
+  },
+  {
+   "id": "Q44204",
+   "name": "Cronus",
+   "title": "Cronus",
+   "tier": "uncommon",
+   "accept": [
+    "cronos",
+    "cronus",
+    "kronos",
+    "kronus"
+   ]
+  },
+  {
+   "id": "Q132582",
+   "name": "Pan",
+   "title": "Pan (god)",
+   "tier": "uncommon",
+   "accept": [
+    "aegocerus",
+    "god pan",
+    "pan",
+    "pane",
+    "paniskoi",
+    "panmegas"
+   ]
+  },
+  {
+   "id": "Q165023",
+   "name": "Nike",
+   "title": "Nike (mythology)",
+   "tier": "uncommon",
+   "accept": [
+    "goddess nike",
+    "greek goddess of victory",
+    "nike",
+    "warsaw nike"
+   ]
+  },
+  {
+   "id": "Q93172",
+   "name": "Gaia",
+   "title": "Gaia",
+   "tier": "uncommon",
+   "accept": [
+    "gaea",
+    "gaia",
+    "gaia god",
+    "gaia goddess",
+    "gaia myth",
+    "gaia mythology",
+    "gaia spirit",
+    "gaia spirit of the earth",
+    "greek goddess of the earth"
+   ]
+  },
+  {
+   "id": "Q41419",
+   "name": "Hestia",
+   "title": "Hestia",
+   "tier": "uncommon",
+   "accept": [
+    "hestia",
+    "histia vesta"
+   ]
+  },
+  {
+   "id": "Q134270",
+   "name": "Helios",
+   "title": "Helios",
+   "tier": "uncommon",
+   "accept": [
+    "helios",
+    "helios megistos",
+    "helios panoptes",
+    "helios the sun",
+    "helius",
+    "phasimbrotos"
+   ]
+  },
+  {
+   "id": "Q79999",
+   "name": "Uranus",
+   "title": "Uranus (mythology)",
+   "tier": "uncommon",
+   "accept": [
+    "mythology uranus",
+    "oranos",
+    "ouranos",
+    "ouranus",
+    "uranos",
+    "uranus",
+    "uranus creation myth",
+    "uranus god"
+   ]
+  },
+  {
+   "id": "Q130818",
+   "name": "Atlas",
+   "title": "Atlas (mythology)",
+   "tier": "uncommon",
+   "accept": [
+    "atlas",
+    "atlas the titan",
+    "king atlas",
+    "statue of atlas"
+   ]
+  },
+  {
+   "id": "Q83160",
+   "name": "Prometheus",
+   "title": "Prometheus",
+   "tier": "uncommon",
+   "accept": [
+    "caucasian eagle",
+    "prometeus",
+    "prometheas",
+    "prometheo",
+    "prometheos",
+    "prometheus",
+    "promethius"
+   ]
+  },
+  {
+   "id": "Q131575",
+   "name": "Hecate",
+   "title": "Hecate",
+   "tier": "uncommon",
+   "accept": [
+    "hecat",
+    "hecate",
+    "hecate soteira",
+    "hecatine",
+    "hectate",
+    "hekate",
+    "hekatee",
+    "queen of ghosts",
+    "temple of hecate at lagina"
+   ]
+  },
+  {
+   "id": "Q185747",
+   "name": "Nemesis",
+   "title": "Nemesis",
+   "tier": "uncommon",
+   "accept": [
+    "nemeses",
+    "nemesis",
+    "pax nemesis",
+    "rhamnousia",
+    "rhamnusia",
+    "temple of nemesis smyrna"
+   ]
+  },
+  {
+   "id": "Q108419",
+   "name": "Rhea",
+   "title": "Rhea (mythology)",
+   "tier": "rare",
+   "accept": [
+    "mythology rhea",
+    "rhea",
+    "rheia"
+   ]
+  },
+  {
+   "id": "Q140001",
+   "name": "Eris",
+   "title": "Eris (mythology)",
+   "tier": "rare",
+   "accept": [
+    "dischordia",
+    "discord",
+    "erida",
+    "eris",
+    "eris discordia",
+    "goddess of discord",
+    "strife"
+   ]
+  },
+  {
+   "id": "Q131585",
+   "name": "Selene",
+   "title": "Selene",
+   "tier": "rare",
+   "accept": [
+    "selene"
+   ]
+  },
+  {
+   "id": "Q178417",
+   "name": "Eos",
+   "title": "Eos",
+   "tier": "rare",
+   "accept": [
+    "eos",
+    "erigeneia",
+    "greek goddess of the dawn",
+    "rhododactylos",
+    "rosy fingered dawn"
+   ]
+  },
+  {
+   "id": "Q131203",
+   "name": "Nyx",
+   "title": "Nyx",
+   "tier": "rare",
+   "accept": [
+    "greek goddess of night",
+    "greek goddess of the night",
+    "night",
+    "nox",
+    "nyx"
+   ]
+  },
+  {
+   "id": "Q189347",
+   "name": "Hypnos",
+   "title": "Hypnos",
+   "tier": "rare",
+   "accept": [
+    "hupnos",
+    "hypnos",
+    "hypnus"
+   ]
+  },
+  {
+   "id": "Q199647",
+   "name": "Thanatos",
+   "title": "Thanatos",
+   "tier": "rare",
+   "accept": [
+    "tanathos",
+    "tanatos",
+    "thanatos",
+    "thanotos"
+   ]
+  },
+  {
+   "id": "Q184570",
+   "name": "Iris",
+   "title": "Iris (mythology)",
+   "tier": "rare",
+   "accept": [
+    "aellopus",
+    "arc of iris",
+    "goddess iris",
+    "greek goddess of the rainbow",
+    "iris",
+    "iris god",
+    "iris goddess"
+   ]
+  },
+  {
+   "id": "Q194012",
+   "name": "Morpheus",
+   "title": "Morpheus",
+   "tier": "rare",
+   "accept": [
+    "morpheas",
+    "morpheos",
+    "morpheous",
+    "morpheus"
+   ]
+  },
+  {
+   "id": "Q161419",
+   "name": "Oceanus",
+   "title": "Oceanus",
+   "tier": "rare",
+   "accept": [
+    "ocean",
+    "oceanus",
+    "ogen",
+    "ogenos",
+    "ogenus",
+    "okeanos",
+    "okeanus"
+   ]
+  },
+  {
+   "id": "Q272918",
+   "name": "Chronos",
+   "title": "Chronos",
+   "tier": "rare",
+   "accept": [
+    "chronos",
+    "chronus",
+    "khronos"
+   ]
+  },
+  {
+   "id": "Q83223",
+   "name": "Asclepius",
+   "title": "Asclepius",
+   "tier": "rare",
+   "accept": [
+    "aesclepius",
+    "aesculap",
+    "aesculapio",
+    "aesculapius",
+    "aesculaplus",
+    "asclepios",
+    "asclepius",
+    "asklepios",
+    "asklepius",
+    "aulonius",
+    "esculapius"
+   ]
+  },
+  {
+   "id": "Q213440",
+   "name": "Tyche",
+   "title": "Tyche",
+   "tier": "rare",
+   "accept": [
+    "agathe tyche",
+    "automatia",
+    "tychae",
+    "tychai",
+    "tyche"
+   ]
+  },
+  {
+   "id": "Q159168",
+   "name": "Themis",
+   "title": "Themis",
+   "tier": "rare",
+   "accept": [
+    "themis",
+    "thmaist"
+   ]
+  },
+  {
+   "id": "Q179209",
+   "name": "Hyperion",
+   "title": "Hyperion (Titan)",
+   "tier": "rare",
+   "accept": [
+    "helios hyperion",
+    "hyperion"
+   ]
+  },
+  {
+   "id": "Q66016",
+   "name": "Muses",
+   "title": "Muses",
+   "tier": "rare",
+   "accept": [
+    "aganippides",
+    "aganippids",
+    "apollo and the muses",
+    "boeotian muses",
+    "corycides",
+    "greek muses",
+    "mousai",
+    "muse",
+    "muses",
+    "nine muses",
+    "pegasid muses",
+    "sacred nine",
+    "temple of the mousai and hippukrene"
+   ]
+  },
+  {
+   "id": "Q180287",
+   "name": "Moirai",
+   "title": "Moirai",
+   "tier": "rare",
+   "accept": [
+    "aisa",
+    "fates",
+    "fates greek gods",
+    "greek fates",
+    "moerae",
+    "moira",
+    "moirae",
+    "moirai",
+    "sisters three",
+    "temple of the moirai",
+    "three fates"
+   ]
+  },
+  {
+   "id": "Q17508277",
+   "name": "Chaos",
+   "title": "Chaos (cosmogony)",
+   "tier": "rare",
+   "accept": [
+    "chaos",
+    "chaos monster",
+    "khaos",
+    "primal chaos",
+    "primeval chaos",
+    "primordial chaos"
+   ]
+  },
+  {
+   "id": "Q131122",
+   "name": "Erebus",
+   "title": "Erebus",
+   "tier": "rare",
+   "accept": [
+    "deep blackness",
+    "deep darkness",
+    "erberus",
+    "erebos",
+    "erebus",
+    "erebus in popular culture",
+    "scotus"
+   ]
+  },
+  {
+   "id": "Q42318741",
+   "name": "Aeolus",
+   "title": "Aeolus",
+   "tier": "rare",
+   "accept": [
+    "aelous",
+    "aeolios",
+    "aeolius",
+    "aeolos",
+    "aeolus",
+    "aiolos",
+    "aiolus",
+    "aoelus",
+    "aolus",
+    "eolios",
+    "eolius",
+    "eolus",
+    "hippotades"
+   ]
+  },
+  {
+   "id": "Q131125",
+   "name": "Hebe",
+   "title": "Hebe (mythology)",
+   "tier": "buried",
+   "accept": [
+    "ganymeda",
+    "hebe",
+    "hebe vestina",
+    "sanctuary of hebe"
+   ]
+  },
+  {
+   "id": "Q148030",
+   "name": "Triton",
+   "title": "Triton (mythology)",
+   "tier": "buried",
+   "accept": [
+    "triton"
+   ]
+  },
+  {
+   "id": "Q103107",
+   "name": "Leto",
+   "title": "Leto",
+   "tier": "buried",
+   "accept": [
+    "birth of artemis and apollo",
+    "latona",
+    "latone",
+    "leto",
+    "letoides"
+   ]
+  },
+  {
+   "id": "Q101322",
+   "name": "Tartarus",
+   "title": "Tartarus",
+   "tier": "buried",
+   "accept": [
+    "tartarean",
+    "tartaros",
+    "tartarus",
+    "tartatrus",
+    "tarturus"
+   ]
+  },
+  {
+   "id": "Q102884",
+   "name": "Mnemosyne",
+   "title": "Mnemosyne",
+   "tier": "buried",
+   "accept": [
+    "memnosyne",
+    "mnemnosyne",
+    "mnemosyne"
+   ]
+  },
+  {
+   "id": "Q190565",
+   "name": "Metis",
+   "title": "Metis (mythology)",
+   "tier": "buried",
+   "accept": [
+    "goddess of prudence",
+    "metis"
+   ]
+  },
+  {
+   "id": "Q180222",
+   "name": "Amphitrite",
+   "title": "Amphitrite",
+   "tier": "buried",
+   "accept": [
+    "amphitrite"
+   ]
+  },
+  {
+   "id": "Q189527",
+   "name": "Nereus",
+   "title": "Nereus",
+   "tier": "buried",
+   "accept": [
+    "nereus"
+   ]
+  },
+  {
+   "id": "Q191481",
+   "name": "Proteus",
+   "title": "Proteus",
+   "tier": "buried",
+   "accept": [
+    "nympheus",
+    "protean",
+    "proteos",
+    "proteus",
+    "thaicrucia"
+   ]
+  },
+  {
+   "id": "Q109220",
+   "name": "Boreas",
+   "title": "Boreas",
+   "tier": "buried",
+   "accept": [
+    "boreas"
+   ]
+  },
+  {
+   "id": "Q202257",
+   "name": "Hygieia",
+   "title": "Hygieia",
+   "tier": "buried",
+   "accept": [
+    "hygea",
+    "hygeia",
+    "hygiea",
+    "hygieia",
+    "salus publica populi romani"
+   ]
+  },
+  {
+   "id": "Q105019",
+   "name": "Phobos",
+   "title": "Phobos (mythology)",
+   "tier": "buried",
+   "accept": [
+    "phobos",
+    "timor",
+    "timorus"
+   ]
+  },
+  {
+   "id": "Q106240",
+   "name": "Deimos",
+   "title": "Deimos (deity)",
+   "tier": "buried",
+   "accept": [
+    "deimos",
+    "deimus"
+   ]
+  },
+  {
+   "id": "Q978079",
+   "name": "Harmonia",
+   "title": "Harmonia",
+   "tier": "buried",
+   "accept": [
+    "harmonia",
+    "harmony"
+   ]
+  },
+  {
+   "id": "Q189175",
+   "name": "Aether",
+   "title": "Aether (mythology)",
+   "tier": "buried",
+   "accept": [
+    "aether",
+    "aither"
+   ]
+  },
+  {
+   "id": "Q199923",
+   "name": "Dione",
+   "title": "Dione (Titaness)",
+   "tier": "buried",
+   "accept": [
+    "dione"
+   ]
+  },
+  {
+   "id": "Q206878",
+   "name": "Priapus",
+   "title": "Priapus",
+   "tier": "buried",
+   "accept": [
+    "mutinus mutunus",
+    "priap",
+    "priapic",
+    "priapos",
+    "priapus"
+   ]
+  },
+  {
+   "id": "Q6612",
+   "name": "Charon",
+   "title": "Charon",
+   "tier": "buried",
+   "accept": [
+    "charon",
+    "charon mythology",
+    "charos",
+    "kharon"
+   ]
+  },
+  {
+   "id": "Q184437",
+   "name": "Thetis",
+   "title": "Thetis",
+   "tier": "buried",
+   "accept": [
+    "hetis",
+    "thetis",
+    "thetys"
+   ]
+  },
+  {
+   "id": "Q103975",
+   "name": "Calliope",
+   "title": "Calliope",
+   "tier": "buried",
+   "accept": [
+    "caliope",
+    "calliope",
+    "k la pi",
+    "kaliope",
+    "kalliope",
+    "kela epi"
+   ]
+  },
+  {
+   "id": "Q131588",
+   "name": "Ganymede",
+   "title": "Ganymede (mythology)",
+   "tier": "buried",
+   "accept": [
+    "catamitus",
+    "ganymede",
+    "ganymedes",
+    "mythology ganymede"
+   ]
+  },
+  {
+   "id": "Q183281",
+   "name": "Phoebe",
+   "title": "Phoebe (Titaness)",
+   "tier": "buried",
+   "accept": [
+    "phoebe"
+   ]
+  },
+  {
+   "id": "Q179543",
+   "name": "Iapetus",
+   "title": "Iapetus",
+   "tier": "buried",
+   "accept": [
+    "iaepetus",
+    "iapetos",
+    "iapetus",
+    "japetus"
+   ]
+  },
+  {
+   "id": "Q41054",
+   "name": "Epimetheus",
+   "title": "Epimetheus",
+   "tier": "buried",
+   "accept": [
+    "epimethean",
+    "epimetheos",
+    "epimetheus",
+    "epimethus"
+   ]
+  },
+  {
+   "id": "Q190563",
+   "name": "Pontus",
+   "title": "Pontus (mythology)",
+   "tier": "buried",
+   "accept": [
+    "pontos",
+    "pontus"
+   ]
+  },
+  {
+   "id": "Q747657",
+   "name": "Enyo",
+   "title": "Enyo",
+   "tier": "gem",
+   "accept": [
+    "enyo"
+   ]
+  },
+  {
+   "id": "Q1120723",
+   "name": "Pheme",
+   "title": "Pheme",
+   "tier": "gem",
+   "accept": [
+    "fama",
+    "fame",
+    "ossa",
+    "phema",
+    "pheme",
+    "phemes",
+    "rumor",
+    "rumour"
+   ]
+  },
+  {
+   "id": "Q465518",
+   "name": "Momus",
+   "title": "Momus",
+   "tier": "gem",
+   "accept": [
+    "momos",
+    "momus",
+    "secular masque"
+   ]
+  },
+  {
+   "id": "Q94066",
+   "name": "Eileithyia",
+   "title": "Eileithyia",
+   "tier": "gem",
+   "accept": [
+    "eileithuia",
+    "eileithyia",
+    "eileithyiai",
+    "eilithia",
+    "eilithya",
+    "eilithyia",
+    "eilythia",
+    "eleithyia",
+    "eleuthia",
+    "ilithia",
+    "ilithyia",
+    "ilithyria",
+    "ilitia",
+    "illithyia",
+    "ilythia"
+   ]
+  },
+  {
+   "id": "Q192107",
+   "name": "Hemera",
+   "title": "Hemera",
+   "tier": "gem",
+   "accept": [
+    "hemera",
+    "hemere"
+   ]
+  },
+  {
+   "id": "Q184216",
+   "name": "Tethys",
+   "title": "Tethys (mythology)",
+   "tier": "gem",
+   "accept": [
+    "parthenope",
+    "tethys"
+   ]
+  },
+  {
+   "id": "Q184232",
+   "name": "Theia",
+   "title": "Theia",
+   "tier": "gem",
+   "accept": [
+    "basileia",
+    "euryphaessa",
+    "theia"
+   ]
+  },
+  {
+   "id": "Q192136",
+   "name": "Crius",
+   "title": "Crius",
+   "tier": "gem",
+   "accept": [
+    "crius",
+    "kreios",
+    "krios"
+   ]
+  },
+  {
+   "id": "Q182837",
+   "name": "Coeus",
+   "title": "Coeus",
+   "tier": "gem",
+   "accept": [
+    "coeus",
+    "koios",
+    "polos",
+    "polus"
+   ]
+  },
+  {
+   "id": "Q660924",
+   "name": "Perses",
+   "title": "Perses (son of Crius)",
+   "tier": "gem",
+   "accept": [
+    "persaeus",
+    "persaios",
+    "perses"
+   ]
+  },
+  {
+   "id": "Q250588",
+   "name": "Astraeus",
+   "title": "Astraeus",
+   "tier": "gem",
+   "accept": [
+    "astraeos",
+    "astraeus",
+    "astraios"
+   ]
+  },
+  {
+   "id": "Q392435",
+   "name": "Aristaeus",
+   "title": "Aristaeus",
+   "tier": "gem",
+   "accept": [
+    "aristaeus",
+    "aristaios"
+   ]
+  },
+  {
+   "id": "Q467515",
+   "name": "Zephyrus",
+   "title": "Zephyrus",
+   "tier": "gem",
+   "accept": [
+    "zefiros",
+    "zephirus",
+    "zephuros",
+    "zephyr",
+    "zephyros",
+    "zephyrs",
+    "zephyrus"
+   ]
+  },
+  {
+   "id": "Q903273",
+   "name": "Notus",
+   "title": "Notus",
+   "tier": "gem",
+   "accept": [
+    "notos",
+    "notus"
+   ]
+  },
+  {
+   "id": "Q419620",
+   "name": "Palaemon",
+   "title": "Palaemon",
+   "tier": "gem",
+   "accept": [
+    "palaemon"
+   ]
+  },
+  {
+   "id": "Q385397",
+   "name": "Glaucus",
+   "title": "Glaucus",
+   "tier": "gem",
+   "accept": [
+    "glaucos",
+    "glaucus",
+    "glaukos",
+    "marine glaucus"
+   ]
+  },
+  {
+   "id": "Q2713107",
+   "name": "Hedone",
+   "title": "Hedone",
+   "tier": "gem",
+   "accept": [
+    "hedone"
+   ]
+  },
+  {
+   "id": "Q506770",
+   "name": "Hymen",
+   "title": "Hymen (god)",
+   "tier": "gem",
+   "accept": [
+    "hymen",
+    "hymenaios",
+    "hymenaues"
+   ]
+  },
+  {
+   "id": "Q205251",
+   "name": "Plutus",
+   "title": "Plutus",
+   "tier": "gem",
+   "accept": [
+    "ploutos",
+    "ploutus",
+    "plutus"
+   ]
+  },
+  {
+   "id": "Q210871",
+   "name": "Até",
+   "title": "Ate (mythology)",
+   "tier": "gem",
+   "accept": [
+    "ate",
+    "disaster",
+    "folly",
+    "ruin"
+   ]
+  }
+ ]
+}

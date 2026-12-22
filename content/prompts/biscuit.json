@@ -1,0 +1,1245 @@
+{
+ "id": "biscuit",
+ "prompt": "Name a biscuit or cookie",
+ "answers": [
+  {
+   "id": "w:Oreo",
+   "name": "Oreo",
+   "title": "Oreo",
+   "tier": "common",
+   "accept": [
+    "oreo",
+    "oreo cookie",
+    "oreos"
+   ]
+  },
+  {
+   "id": "w:Chocolate chip cookie",
+   "name": "Chocolate chip cookie",
+   "title": "Chocolate chip cookie",
+   "tier": "common",
+   "accept": [
+    "choc chip cookie",
+    "choc chip cookies",
+    "chocolate chip",
+    "chocolate chip cookie"
+   ]
+  },
+  {
+   "id": "w:Digestive biscuit",
+   "name": "Digestive biscuit",
+   "title": "Digestive biscuit",
+   "tier": "common",
+   "accept": [
+    "digestive",
+    "digestive biscuit",
+    "digestives"
+   ]
+  },
+  {
+   "id": "w:Shortbread",
+   "name": "Shortbread",
+   "title": "Shortbread",
+   "tier": "common",
+   "accept": [
+    "shortbread",
+    "shortbread biscuit",
+    "shortbread cookie"
+   ]
+  },
+  {
+   "id": "w:Ginger snap",
+   "name": "Ginger snap",
+   "title": "Ginger snap",
+   "tier": "common",
+   "accept": [
+    "ginger nut",
+    "ginger nuts",
+    "ginger snap",
+    "ginger snaps",
+    "gingersnap",
+    "gingersnaps"
+   ]
+  },
+  {
+   "id": "w:Custard cream",
+   "name": "Custard cream",
+   "title": "Custard cream",
+   "tier": "common",
+   "accept": [
+    "custard cream",
+    "custard creams"
+   ]
+  },
+  {
+   "id": "w:Bourbon biscuit",
+   "name": "Bourbon biscuit",
+   "title": "Bourbon biscuit",
+   "tier": "common",
+   "accept": [
+    "bourbon",
+    "bourbon biscuit",
+    "bourbons"
+   ]
+  },
+  {
+   "id": "w:Rich tea",
+   "name": "Rich tea",
+   "title": "Rich tea",
+   "tier": "common",
+   "accept": [
+    "rich tea",
+    "rich tea biscuit",
+    "rich teas"
+   ]
+  },
+  {
+   "id": "w:Hobnob",
+   "name": "Hobnob",
+   "title": "Hobnob",
+   "tier": "common",
+   "accept": [
+    "hobnob",
+    "hobnobs"
+   ]
+  },
+  {
+   "id": "w:Jammie Dodger",
+   "name": "Jammie Dodger",
+   "title": "Jammie Dodger",
+   "tier": "common",
+   "accept": [
+    "jammie dodger",
+    "jammie dodgers",
+    "jammy dodger",
+    "jammy dodgers"
+   ]
+  },
+  {
+   "id": "w:Gingerbread",
+   "name": "Gingerbread",
+   "title": "Gingerbread",
+   "tier": "common",
+   "accept": [
+    "gingerbread",
+    "gingerbread cookie",
+    "gingerbread man"
+   ]
+  },
+  {
+   "id": "w:Wafer",
+   "name": "Wafer",
+   "title": "Wafer",
+   "tier": "common",
+   "accept": [
+    "wafer",
+    "wafer biscuit",
+    "wafers"
+   ]
+  },
+  {
+   "id": "w:Oatmeal raisin cookie",
+   "name": "Oatmeal raisin cookie",
+   "title": "Oatmeal raisin cookie",
+   "tier": "known",
+   "accept": [
+    "oatmeal cookie",
+    "oatmeal raisin",
+    "oatmeal raisin cookie"
+   ]
+  },
+  {
+   "id": "w:Peanut butter cookie",
+   "name": "Peanut butter cookie",
+   "title": "Peanut butter cookie",
+   "tier": "known",
+   "accept": [
+    "peanut butter cookie",
+    "peanut butter cookies"
+   ]
+  },
+  {
+   "id": "w:Sugar cookie",
+   "name": "Sugar cookie",
+   "title": "Sugar cookie",
+   "tier": "known",
+   "accept": [
+    "sugar cookie",
+    "sugar cookies"
+   ]
+  },
+  {
+   "id": "w:Snickerdoodle",
+   "name": "Snickerdoodle",
+   "title": "Snickerdoodle",
+   "tier": "known",
+   "accept": [
+    "snickerdoodle",
+    "snickerdoodles"
+   ]
+  },
+  {
+   "id": "w:Biscotti",
+   "name": "Biscotti",
+   "title": "Biscotti",
+   "tier": "known",
+   "accept": [
+    "biscotti",
+    "biscotto"
+   ]
+  },
+  {
+   "id": "w:Fortune cookie",
+   "name": "Fortune cookie",
+   "title": "Fortune cookie",
+   "tier": "known",
+   "accept": [
+    "fortune cookie",
+    "fortune cookies"
+   ]
+  },
+  {
+   "id": "w:Graham cracker",
+   "name": "Graham cracker",
+   "title": "Graham cracker",
+   "tier": "known",
+   "accept": [
+    "graham",
+    "graham cracker",
+    "graham crackers"
+   ]
+  },
+  {
+   "id": "w:Fig roll",
+   "name": "Fig roll",
+   "title": "Fig roll",
+   "tier": "known",
+   "accept": [
+    "fig newton",
+    "fig roll",
+    "fig rolls"
+   ]
+  },
+  {
+   "id": "w:Garibaldi biscuit",
+   "name": "Garibaldi biscuit",
+   "title": "Garibaldi biscuit",
+   "tier": "known",
+   "accept": [
+    "garibaldi",
+    "garibaldi biscuit",
+    "garibaldis"
+   ]
+  },
+  {
+   "id": "w:Malted milk biscuit",
+   "name": "Malted milk biscuit",
+   "title": "Malted milk biscuit",
+   "tier": "known",
+   "accept": [
+    "malted milk",
+    "malted milk biscuit",
+    "malted milks"
+   ]
+  },
+  {
+   "id": "w:Tim Tam",
+   "name": "Tim Tam",
+   "title": "Tim Tam",
+   "tier": "known",
+   "accept": [
+    "tim tam",
+    "tim tams"
+   ]
+  },
+  {
+   "id": "w:Anzac biscuit",
+   "name": "Anzac biscuit",
+   "title": "Anzac biscuit",
+   "tier": "known",
+   "accept": [
+    "anzac",
+    "anzac biscuit",
+    "anzac biscuits",
+    "anzac cookie"
+   ]
+  },
+  {
+   "id": "w:Biscoff",
+   "name": "Biscoff",
+   "title": "Biscoff",
+   "tier": "known",
+   "accept": [
+    "biscoff",
+    "lotus",
+    "lotus biscoff"
+   ]
+  },
+  {
+   "id": "w:Stroopwafel",
+   "name": "Stroopwafel",
+   "title": "Stroopwafel",
+   "tier": "known",
+   "accept": [
+    "stroopwafel",
+    "stroopwafels"
+   ]
+  },
+  {
+   "id": "w:Madeleine (cake)",
+   "name": "Madeleine",
+   "title": "Madeleine (cake)",
+   "tier": "known",
+   "accept": [
+    "madeleine",
+    "madeleines"
+   ]
+  },
+  {
+   "id": "w:Lady finger",
+   "name": "Lady finger",
+   "title": "Lady finger",
+   "tier": "known",
+   "accept": [
+    "lady finger",
+    "lady fingers",
+    "ladyfinger",
+    "ladyfingers",
+    "sponge finger"
+   ]
+  },
+  {
+   "id": "w:Amaretti",
+   "name": "Amaretti",
+   "title": "Amaretti",
+   "tier": "known",
+   "accept": [
+    "amaretti",
+    "amaretti biscuits"
+   ]
+  },
+  {
+   "id": "w:Rusk",
+   "name": "Rusk",
+   "title": "Rusk",
+   "tier": "known",
+   "accept": [
+    "rusk",
+    "rusks"
+   ]
+  },
+  {
+   "id": "w:Parle-G",
+   "name": "Parle-G",
+   "title": "Parle-G",
+   "tier": "known",
+   "accept": [
+    "parle g",
+    "parleg"
+   ]
+  },
+  {
+   "id": "w:Marie biscuit",
+   "name": "Marie biscuit",
+   "title": "Marie biscuit",
+   "tier": "known",
+   "accept": [
+    "maria biscuit",
+    "marie",
+    "marie biscuit",
+    "marie gold"
+   ]
+  },
+  {
+   "id": "w:Good Day (biscuit)",
+   "name": "Good Day",
+   "title": "Good Day (biscuit)",
+   "tier": "known",
+   "accept": [
+    "britannia good day",
+    "good day"
+   ]
+  },
+  {
+   "id": "w:Cream cracker",
+   "name": "Cream cracker",
+   "title": "Cream cracker",
+   "tier": "known",
+   "accept": [
+    "cream cracker",
+    "cream crackers"
+   ]
+  },
+  {
+   "id": "w:Nankhatai",
+   "name": "Nankhatai",
+   "title": "Nankhatai",
+   "tier": "known",
+   "accept": [
+    "naan khatai",
+    "nan khatai",
+    "nankatai",
+    "nankhatai"
+   ]
+  },
+  {
+   "id": "w:Cheddars",
+   "name": "Cheddars",
+   "title": "Cheddars",
+   "tier": "uncommon",
+   "accept": [
+    "cheddar biscuits",
+    "cheddars"
+   ]
+  },
+  {
+   "id": "w:Ritz Crackers",
+   "name": "Ritz Crackers",
+   "title": "Ritz Crackers",
+   "tier": "uncommon",
+   "accept": [
+    "ritz",
+    "ritz cracker",
+    "ritz crackers"
+   ]
+  },
+  {
+   "id": "w:Triscuit",
+   "name": "Triscuit",
+   "title": "Triscuit",
+   "tier": "uncommon",
+   "accept": [
+    "triscuit"
+   ]
+  },
+  {
+   "id": "w:Wheat Thins",
+   "name": "Wheat Thins",
+   "title": "Wheat Thins",
+   "tier": "uncommon",
+   "accept": [
+    "wheat thins"
+   ]
+  },
+  {
+   "id": "w:Saltine",
+   "name": "Saltine",
+   "title": "Saltine",
+   "tier": "uncommon",
+   "accept": [
+    "saltine",
+    "saltine cracker",
+    "saltines",
+    "soda cracker"
+   ]
+  },
+  {
+   "id": "w:Oyster cracker",
+   "name": "Oyster cracker",
+   "title": "Oyster cracker",
+   "tier": "uncommon",
+   "accept": [
+    "oyster cracker",
+    "oyster crackers"
+   ]
+  },
+  {
+   "id": "w:Water biscuit",
+   "name": "Water biscuit",
+   "title": "Water biscuit",
+   "tier": "uncommon",
+   "accept": [
+    "water biscuit",
+    "water biscuits",
+    "water cracker"
+   ]
+  },
+  {
+   "id": "w:Oatcake",
+   "name": "Oatcake",
+   "title": "Oatcake",
+   "tier": "uncommon",
+   "accept": [
+    "oat cake",
+    "oatcake",
+    "oatcakes"
+   ]
+  },
+  {
+   "id": "w:Crispbread",
+   "name": "Crispbread",
+   "title": "Crispbread",
+   "tier": "uncommon",
+   "accept": [
+    "crisp bread",
+    "crispbread",
+    "knackebrod",
+    "ryvita"
+   ]
+  },
+  {
+   "id": "w:Hardtack",
+   "name": "Hardtack",
+   "title": "Hardtack",
+   "tier": "uncommon",
+   "accept": [
+    "hard tack",
+    "hardtack",
+    "ships biscuit"
+   ]
+  },
+  {
+   "id": "w:Matzo",
+   "name": "Matzo",
+   "title": "Matzo",
+   "tier": "uncommon",
+   "accept": [
+    "matza",
+    "matzah",
+    "matzo",
+    "matzoh"
+   ]
+  },
+  {
+   "id": "w:Lebkuchen",
+   "name": "Lebkuchen",
+   "title": "Lebkuchen",
+   "tier": "uncommon",
+   "accept": [
+    "lebkuchen"
+   ]
+  },
+  {
+   "id": "w:Speculoos",
+   "name": "Speculoos",
+   "title": "Speculoos",
+   "tier": "uncommon",
+   "accept": [
+    "speculaas",
+    "speculoos",
+    "spekulatius"
+   ]
+  },
+  {
+   "id": "w:Pfeffernüsse",
+   "name": "Pfeffernüsse",
+   "title": "Pfeffernüsse",
+   "tier": "uncommon",
+   "accept": [
+    "peppernuts",
+    "pfeffernusse"
+   ]
+  },
+  {
+   "id": "w:Spritz cookie",
+   "name": "Spritz cookie",
+   "title": "Spritz cookie",
+   "tier": "uncommon",
+   "accept": [
+    "spritz",
+    "spritz cookie",
+    "spritzgeback"
+   ]
+  },
+  {
+   "id": "w:Pizzelle",
+   "name": "Pizzelle",
+   "title": "Pizzelle",
+   "tier": "uncommon",
+   "accept": [
+    "pizzelle",
+    "pizzelles",
+    "pizzelli"
+   ]
+  },
+  {
+   "id": "w:Cantucci",
+   "name": "Cantucci",
+   "title": "Cantucci",
+   "tier": "uncommon",
+   "accept": [
+    "biscotti di prato",
+    "cantucci"
+   ]
+  },
+  {
+   "id": "w:Alfajor",
+   "name": "Alfajor",
+   "title": "Alfajor",
+   "tier": "uncommon",
+   "accept": [
+    "alfajor",
+    "alfajores"
+   ]
+  },
+  {
+   "id": "w:Polvorón",
+   "name": "Polvorón",
+   "title": "Polvorón",
+   "tier": "uncommon",
+   "accept": [
+    "mantecado",
+    "polvoron",
+    "polvorones"
+   ]
+  },
+  {
+   "id": "w:Tuile",
+   "name": "Tuile",
+   "title": "Tuile",
+   "tier": "uncommon",
+   "accept": [
+    "tuile",
+    "tuiles"
+   ]
+  },
+  {
+   "id": "w:Palmier",
+   "name": "Palmier",
+   "title": "Palmier",
+   "tier": "uncommon",
+   "accept": [
+    "elephant ears",
+    "palm leaf",
+    "palmier",
+    "palmiers"
+   ]
+  },
+  {
+   "id": "w:Sablé",
+   "name": "Sablé",
+   "title": "Sablé",
+   "tier": "uncommon",
+   "accept": [
+    "sable",
+    "sables"
+   ]
+  },
+  {
+   "id": "w:Langue de chat",
+   "name": "Langue de chat",
+   "title": "Langue de chat",
+   "tier": "uncommon",
+   "accept": [
+    "cats tongue",
+    "langue de chat",
+    "langues de chat"
+   ]
+  },
+  {
+   "id": "w:Financier",
+   "name": "Financier",
+   "title": "Financier",
+   "tier": "uncommon",
+   "accept": [
+    "financier",
+    "financiers",
+    "friand"
+   ]
+  },
+  {
+   "id": "w:Canelé",
+   "name": "Canelé",
+   "title": "Canelé",
+   "tier": "uncommon",
+   "accept": [
+    "canele",
+    "cannele"
+   ]
+  },
+  {
+   "id": "w:Nice biscuit",
+   "name": "Nice biscuit",
+   "title": "Nice biscuit",
+   "tier": "uncommon",
+   "accept": [
+    "nice biscuit"
+   ]
+  },
+  {
+   "id": "w:Party Rings",
+   "name": "Party Rings",
+   "title": "Party Rings",
+   "tier": "uncommon",
+   "accept": [
+    "party ring",
+    "party rings"
+   ]
+  },
+  {
+   "id": "w:Wagon Wheel",
+   "name": "Wagon Wheel",
+   "title": "Wagon Wheel",
+   "tier": "uncommon",
+   "accept": [
+    "wagon wheel",
+    "wagon wheels"
+   ]
+  },
+  {
+   "id": "w:Iced gem",
+   "name": "Iced gem",
+   "title": "Iced gem",
+   "tier": "uncommon",
+   "accept": [
+    "iced gem",
+    "iced gems"
+   ]
+  },
+  {
+   "id": "w:Viscount",
+   "name": "Viscount",
+   "title": "Viscount",
+   "tier": "uncommon",
+   "accept": [
+    "viscount"
+   ]
+  },
+  {
+   "id": "w:Blue Riband",
+   "name": "Blue Riband",
+   "title": "Blue Riband",
+   "tier": "uncommon",
+   "accept": [
+    "blue riband"
+   ]
+  },
+  {
+   "id": "w:Fig Newtons",
+   "name": "Fig Newtons",
+   "title": "Fig Newtons",
+   "tier": "uncommon",
+   "accept": [
+    "fig newtons"
+   ]
+  },
+  {
+   "id": "w:Nutter Butter",
+   "name": "Nutter Butter",
+   "title": "Nutter Butter",
+   "tier": "uncommon",
+   "accept": [
+    "nutter butter",
+    "nutter butters"
+   ]
+  },
+  {
+   "id": "w:Nilla Wafers",
+   "name": "Nilla Wafers",
+   "title": "Nilla Wafers",
+   "tier": "uncommon",
+   "accept": [
+    "nilla wafer",
+    "nilla wafers",
+    "vanilla wafers"
+   ]
+  },
+  {
+   "id": "w:Thin Mints",
+   "name": "Thin Mints",
+   "title": "Thin Mints",
+   "tier": "uncommon",
+   "accept": [
+    "thin mint",
+    "thin mints"
+   ]
+  },
+  {
+   "id": "w:Samoas",
+   "name": "Samoas",
+   "title": "Samoas",
+   "tier": "uncommon",
+   "accept": [
+    "caramel delites",
+    "samoa",
+    "samoas"
+   ]
+  },
+  {
+   "id": "w:Famous Amos",
+   "name": "Famous Amos",
+   "title": "Famous Amos",
+   "tier": "uncommon",
+   "accept": [
+    "famous amos",
+    "famous amos cookies"
+   ]
+  },
+  {
+   "id": "w:Kourabiedes",
+   "name": "Kourabiedes",
+   "title": "Kourabiedes",
+   "tier": "rare",
+   "accept": [
+    "kourabiedes",
+    "kourabies",
+    "kourabiethes"
+   ]
+  },
+  {
+   "id": "w:Melomakarona",
+   "name": "Melomakarona",
+   "title": "Melomakarona",
+   "tier": "rare",
+   "accept": [
+    "finikia",
+    "melomakarona"
+   ]
+  },
+  {
+   "id": "w:Koulourakia",
+   "name": "Koulourakia",
+   "title": "Koulourakia",
+   "tier": "rare",
+   "accept": [
+    "koulourakia",
+    "koulouria"
+   ]
+  },
+  {
+   "id": "w:Ghoriba",
+   "name": "Ghoriba",
+   "title": "Ghoriba",
+   "tier": "rare",
+   "accept": [
+    "ghoriba",
+    "ghriba",
+    "ghribia"
+   ]
+  },
+  {
+   "id": "w:Maamoul",
+   "name": "Maamoul",
+   "title": "Maamoul",
+   "tier": "rare",
+   "accept": [
+    "maamoul",
+    "mamoul"
+   ]
+  },
+  {
+   "id": "w:Ka'ak",
+   "name": "Ka'ak",
+   "title": "Ka'ak",
+   "tier": "rare",
+   "accept": [
+    "kaak"
+   ]
+  },
+  {
+   "id": "w:Barazek",
+   "name": "Barazek",
+   "title": "Barazek",
+   "tier": "rare",
+   "accept": [
+    "barazek"
+   ]
+  },
+  {
+   "id": "w:Ghraybeh",
+   "name": "Ghraybeh",
+   "title": "Ghraybeh",
+   "tier": "rare",
+   "accept": [
+    "ghraybeh"
+   ]
+  },
+  {
+   "id": "w:Nan-e berenji",
+   "name": "Nan-e berenji",
+   "title": "Nan-e berenji",
+   "tier": "rare",
+   "accept": [
+    "nan berenji",
+    "nan e berenji",
+    "persian rice cookies"
+   ]
+  },
+  {
+   "id": "w:Nan-e nokhodchi",
+   "name": "Nan-e nokhodchi",
+   "title": "Nan-e nokhodchi",
+   "tier": "rare",
+   "accept": [
+    "chickpea cookies",
+    "nan e nokhodchi",
+    "nan nokhodchi"
+   ]
+  },
+  {
+   "id": "w:Osmania biscuit",
+   "name": "Osmania biscuit",
+   "title": "Osmania biscuit",
+   "tier": "rare",
+   "accept": [
+    "osmania biscuit"
+   ]
+  },
+  {
+   "id": "w:Karachi biscuit",
+   "name": "Karachi biscuit",
+   "title": "Karachi biscuit",
+   "tier": "rare",
+   "accept": [
+    "karachi biscuit"
+   ]
+  },
+  {
+   "id": "w:Bakarkhani",
+   "name": "Bakarkhani",
+   "title": "Bakarkhani",
+   "tier": "rare",
+   "accept": [
+    "bakar khani",
+    "bakarkhani",
+    "bakarkhani bread"
+   ]
+  },
+  {
+   "id": "w:Khari",
+   "name": "Khari",
+   "title": "Khari",
+   "tier": "rare",
+   "accept": [
+    "khari",
+    "khari biscuit"
+   ]
+  },
+  {
+   "id": "w:Jeera biscuits",
+   "name": "Jeera biscuits",
+   "title": "Jeera biscuits",
+   "tier": "rare",
+   "accept": [
+    "jeera biscuits"
+   ]
+  },
+  {
+   "id": "w:Atta biscuits",
+   "name": "Atta biscuits",
+   "title": "Atta biscuits",
+   "tier": "rare",
+   "accept": [
+    "atta biscuits"
+   ]
+  },
+  {
+   "id": "w:Mexican wedding cookie",
+   "name": "Mexican wedding cookie",
+   "title": "Mexican wedding cookie",
+   "tier": "rare",
+   "accept": [
+    "mexican wedding cookie",
+    "mexican wedding cookies",
+    "russian tea cake",
+    "snowball cookie"
+   ]
+  },
+  {
+   "id": "w:Pecan sandies",
+   "name": "Pecan sandies",
+   "title": "Pecan sandies",
+   "tier": "rare",
+   "accept": [
+    "pecan sandies",
+    "pecan sandy"
+   ]
+  },
+  {
+   "id": "w:Cuccidati",
+   "name": "Cuccidati",
+   "title": "Cuccidati",
+   "tier": "rare",
+   "accept": [
+    "cuccidati",
+    "italian fig cookies"
+   ]
+  },
+  {
+   "id": "w:Ricciarelli",
+   "name": "Ricciarelli",
+   "title": "Ricciarelli",
+   "tier": "rare",
+   "accept": [
+    "ricciarelli"
+   ]
+  },
+  {
+   "id": "w:Springerle",
+   "name": "Springerle",
+   "title": "Springerle",
+   "tier": "rare",
+   "accept": [
+    "springerle"
+   ]
+  },
+  {
+   "id": "w:Savoiardi",
+   "name": "Savoiardi",
+   "title": "Savoiardi",
+   "tier": "rare",
+   "accept": [
+    "savoiardi"
+   ]
+  },
+  {
+   "id": "w:Kolaczki",
+   "name": "Kolaczki",
+   "title": "Kolaczki",
+   "tier": "rare",
+   "accept": [
+    "kolache",
+    "kolacky",
+    "kolaczki",
+    "kolaczki cookies"
+   ]
+  },
+  {
+   "id": "w:Pepparkakor",
+   "name": "Pepparkakor",
+   "title": "Pepparkakor",
+   "tier": "rare",
+   "accept": [
+    "pepparkakor",
+    "swedish gingersnaps"
+   ]
+  },
+  {
+   "id": "w:Vanillekipferl",
+   "name": "Vanillekipferl",
+   "title": "Vanillekipferl",
+   "tier": "rare",
+   "accept": [
+    "vanilla crescents",
+    "vanillekipferl"
+   ]
+  },
+  {
+   "id": "w:Bath Oliver",
+   "name": "Bath Oliver",
+   "title": "Bath Oliver",
+   "tier": "buried",
+   "accept": [
+    "bath oliver"
+   ]
+  },
+  {
+   "id": "w:Abernethy biscuit",
+   "name": "Abernethy biscuit",
+   "title": "Abernethy biscuit",
+   "tier": "buried",
+   "accept": [
+    "abernethy biscuit"
+   ]
+  },
+  {
+   "id": "w:Lincoln biscuit",
+   "name": "Lincoln biscuit",
+   "title": "Lincoln biscuit",
+   "tier": "buried",
+   "accept": [
+    "lincoln biscuit"
+   ]
+  },
+  {
+   "id": "w:Maryland Cookies",
+   "name": "Maryland Cookies",
+   "title": "Maryland Cookies",
+   "tier": "buried",
+   "accept": [
+    "maryland cookie",
+    "maryland cookies"
+   ]
+  },
+  {
+   "id": "w:Coconut ring",
+   "name": "Coconut ring",
+   "title": "Coconut ring",
+   "tier": "buried",
+   "accept": [
+    "coconut ring",
+    "coconut rings"
+   ]
+  },
+  {
+   "id": "w:Gold bar",
+   "name": "Gold bar",
+   "title": "Gold bar",
+   "tier": "buried",
+   "accept": [
+    "gold bar"
+   ]
+  },
+  {
+   "id": "w:Breakaway",
+   "name": "Breakaway",
+   "title": "Breakaway",
+   "tier": "buried",
+   "accept": [
+    "breakaway"
+   ]
+  },
+  {
+   "id": "w:Taxi (biscuit)",
+   "name": "Taxi",
+   "title": "Taxi (biscuit)",
+   "tier": "buried",
+   "accept": [
+    "taxi",
+    "taxi biscuit"
+   ]
+  },
+  {
+   "id": "w:Pink wafer",
+   "name": "Pink wafer",
+   "title": "Pink wafer",
+   "tier": "buried",
+   "accept": [
+    "pink wafer",
+    "pink wafers"
+   ]
+  },
+  {
+   "id": "w:Caramel wafer",
+   "name": "Caramel wafer",
+   "title": "Caramel wafer",
+   "tier": "buried",
+   "accept": [
+    "caramel wafer",
+    "tunnocks caramel wafer"
+   ]
+  },
+  {
+   "id": "w:Tunnock's teacake",
+   "name": "Tunnock's teacake",
+   "title": "Tunnock's teacake",
+   "tier": "buried",
+   "accept": [
+    "tea cake",
+    "teacake",
+    "tunnocks teacake"
+   ]
+  },
+  {
+   "id": "w:Vienna Fingers",
+   "name": "Vienna Fingers",
+   "title": "Vienna Fingers",
+   "tier": "buried",
+   "accept": [
+    "vienna finger",
+    "vienna fingers"
+   ]
+  },
+  {
+   "id": "w:Lorna Doone",
+   "name": "Lorna Doone",
+   "title": "Lorna Doone",
+   "tier": "buried",
+   "accept": [
+    "lorna doone",
+    "lorna doones"
+   ]
+  },
+  {
+   "id": "w:Archway Cookies",
+   "name": "Archway Cookies",
+   "title": "Archway Cookies",
+   "tier": "buried",
+   "accept": [
+    "archway cookies"
+   ]
+  },
+  {
+   "id": "w:Pepperidge Farm Milano",
+   "name": "Pepperidge Farm Milano",
+   "title": "Pepperidge Farm Milano",
+   "tier": "buried",
+   "accept": [
+    "milano",
+    "milano cookies",
+    "pepperidge farm milano"
+   ]
+  },
+  {
+   "id": "w:Chips Ahoy!",
+   "name": "Chips Ahoy!",
+   "title": "Chips Ahoy!",
+   "tier": "buried",
+   "accept": [
+    "chips ahoy"
+   ]
+  },
+  {
+   "id": "w:Tagalongs",
+   "name": "Tagalongs",
+   "title": "Tagalongs",
+   "tier": "buried",
+   "accept": [
+    "tagalong",
+    "tagalongs"
+   ]
+  },
+  {
+   "id": "w:Do-Si-Dos",
+   "name": "Do-Si-Dos",
+   "title": "Do-Si-Dos",
+   "tier": "buried",
+   "accept": [
+    "do si do",
+    "do si dos"
+   ]
+  },
+  {
+   "id": "w:Trefoils",
+   "name": "Trefoils",
+   "title": "Trefoils",
+   "tier": "buried",
+   "accept": [
+    "trefoil",
+    "trefoils"
+   ]
+  },
+  {
+   "id": "w:Brandy snap",
+   "name": "Brandy snap",
+   "title": "Brandy snap",
+   "tier": "gem",
+   "accept": [
+    "brandy snap",
+    "brandy snaps"
+   ]
+  },
+  {
+   "id": "w:Florentine (biscuit)",
+   "name": "Florentine",
+   "title": "Florentine (biscuit)",
+   "tier": "gem",
+   "accept": [
+    "florentine",
+    "florentines"
+   ]
+  },
+  {
+   "id": "w:Shrewsbury biscuit",
+   "name": "Shrewsbury biscuit",
+   "title": "Shrewsbury biscuit",
+   "tier": "gem",
+   "accept": [
+    "shrewsbury biscuit",
+    "shrewsbury biscuits",
+    "shrewsbury cake"
+   ]
+  },
+  {
+   "id": "w:Cornish fairing",
+   "name": "Cornish fairing",
+   "title": "Cornish fairing",
+   "tier": "gem",
+   "accept": [
+    "cornish fairing",
+    "cornish fairings",
+    "fairings"
+   ]
+  }
+ ]
+}

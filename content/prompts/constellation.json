@@ -1,0 +1,806 @@
+{
+ "id": "constellation",
+ "prompt": "Name a constellation",
+ "answers": [
+  {
+   "id": "w:Orion (constellation)",
+   "name": "Orion",
+   "title": "Orion (constellation)",
+   "tier": "common",
+   "accept": [
+    "orion"
+   ]
+  },
+  {
+   "id": "w:Ursa Major",
+   "name": "Ursa Major",
+   "title": "Ursa Major",
+   "tier": "common",
+   "accept": [
+    "big dipper",
+    "great bear",
+    "plough",
+    "ursa major"
+   ]
+  },
+  {
+   "id": "w:Leo (constellation)",
+   "name": "Leo",
+   "title": "Leo (constellation)",
+   "tier": "common",
+   "accept": [
+    "leo"
+   ]
+  },
+  {
+   "id": "w:Gemini (constellation)",
+   "name": "Gemini",
+   "title": "Gemini (constellation)",
+   "tier": "common",
+   "accept": [
+    "gemini"
+   ]
+  },
+  {
+   "id": "w:Scorpius",
+   "name": "Scorpius",
+   "title": "Scorpius",
+   "tier": "common",
+   "accept": [
+    "scorpio",
+    "scorpius"
+   ]
+  },
+  {
+   "id": "w:Ursa Minor",
+   "name": "Ursa Minor",
+   "title": "Ursa Minor",
+   "tier": "known",
+   "accept": [
+    "little bear",
+    "little dipper",
+    "ursa minor"
+   ]
+  },
+  {
+   "id": "w:Taurus (constellation)",
+   "name": "Taurus",
+   "title": "Taurus (constellation)",
+   "tier": "known",
+   "accept": [
+    "taurus"
+   ]
+  },
+  {
+   "id": "w:Aries (constellation)",
+   "name": "Aries",
+   "title": "Aries (constellation)",
+   "tier": "known",
+   "accept": [
+    "aries"
+   ]
+  },
+  {
+   "id": "w:Cancer (constellation)",
+   "name": "Cancer",
+   "title": "Cancer (constellation)",
+   "tier": "known",
+   "accept": [
+    "cancer"
+   ]
+  },
+  {
+   "id": "w:Virgo (constellation)",
+   "name": "Virgo",
+   "title": "Virgo (constellation)",
+   "tier": "known",
+   "accept": [
+    "virgo"
+   ]
+  },
+  {
+   "id": "w:Libra (constellation)",
+   "name": "Libra",
+   "title": "Libra (constellation)",
+   "tier": "known",
+   "accept": [
+    "libra"
+   ]
+  },
+  {
+   "id": "w:Sagittarius (constellation)",
+   "name": "Sagittarius",
+   "title": "Sagittarius (constellation)",
+   "tier": "known",
+   "accept": [
+    "sagittarius"
+   ]
+  },
+  {
+   "id": "w:Aquarius (constellation)",
+   "name": "Aquarius",
+   "title": "Aquarius (constellation)",
+   "tier": "known",
+   "accept": [
+    "aquarius"
+   ]
+  },
+  {
+   "id": "w:Pisces (constellation)",
+   "name": "Pisces",
+   "title": "Pisces (constellation)",
+   "tier": "known",
+   "accept": [
+    "pisces"
+   ]
+  },
+  {
+   "id": "w:Capricornus",
+   "name": "Capricornus",
+   "title": "Capricornus",
+   "tier": "known",
+   "accept": [
+    "capricorn",
+    "capricornus"
+   ]
+  },
+  {
+   "id": "w:Cassiopeia (constellation)",
+   "name": "Cassiopeia",
+   "title": "Cassiopeia (constellation)",
+   "tier": "known",
+   "accept": [
+    "cassiopeia"
+   ]
+  },
+  {
+   "id": "w:Andromeda (constellation)",
+   "name": "Andromeda",
+   "title": "Andromeda (constellation)",
+   "tier": "known",
+   "accept": [
+    "andromeda"
+   ]
+  },
+  {
+   "id": "w:Crux",
+   "name": "Crux",
+   "title": "Crux",
+   "tier": "known",
+   "accept": [
+    "crux",
+    "southern cross"
+   ]
+  },
+  {
+   "id": "w:Pegasus (constellation)",
+   "name": "Pegasus",
+   "title": "Pegasus (constellation)",
+   "tier": "known",
+   "accept": [
+    "pegasus"
+   ]
+  },
+  {
+   "id": "w:Perseus (constellation)",
+   "name": "Perseus",
+   "title": "Perseus (constellation)",
+   "tier": "uncommon",
+   "accept": [
+    "perseus"
+   ]
+  },
+  {
+   "id": "w:Hercules (constellation)",
+   "name": "Hercules",
+   "title": "Hercules (constellation)",
+   "tier": "uncommon",
+   "accept": [
+    "hercules"
+   ]
+  },
+  {
+   "id": "w:Draco (constellation)",
+   "name": "Draco",
+   "title": "Draco (constellation)",
+   "tier": "uncommon",
+   "accept": [
+    "draco"
+   ]
+  },
+  {
+   "id": "w:Canis Major",
+   "name": "Canis Major",
+   "title": "Canis Major",
+   "tier": "uncommon",
+   "accept": [
+    "canis major"
+   ]
+  },
+  {
+   "id": "w:Cygnus (constellation)",
+   "name": "Cygnus",
+   "title": "Cygnus (constellation)",
+   "tier": "uncommon",
+   "accept": [
+    "cygnus"
+   ]
+  },
+  {
+   "id": "w:Centaurus",
+   "name": "Centaurus",
+   "title": "Centaurus",
+   "tier": "uncommon",
+   "accept": [
+    "centaurus"
+   ]
+  },
+  {
+   "id": "w:Hydra (constellation)",
+   "name": "Hydra",
+   "title": "Hydra (constellation)",
+   "tier": "uncommon",
+   "accept": [
+    "hydra"
+   ]
+  },
+  {
+   "id": "w:Aquila (constellation)",
+   "name": "Aquila",
+   "title": "Aquila (constellation)",
+   "tier": "uncommon",
+   "accept": [
+    "aquila"
+   ]
+  },
+  {
+   "id": "w:Lyra",
+   "name": "Lyra",
+   "title": "Lyra",
+   "tier": "uncommon",
+   "accept": [
+    "lyra"
+   ]
+  },
+  {
+   "id": "w:Phoenix (constellation)",
+   "name": "Phoenix",
+   "title": "Phoenix (constellation)",
+   "tier": "uncommon",
+   "accept": [
+    "phoenix"
+   ]
+  },
+  {
+   "id": "w:Canis Minor",
+   "name": "Canis Minor",
+   "title": "Canis Minor",
+   "tier": "rare",
+   "accept": [
+    "canis minor"
+   ]
+  },
+  {
+   "id": "w:Cepheus (constellation)",
+   "name": "Cepheus",
+   "title": "Cepheus (constellation)",
+   "tier": "rare",
+   "accept": [
+    "cepheus"
+   ]
+  },
+  {
+   "id": "w:Corvus (constellation)",
+   "name": "Corvus",
+   "title": "Corvus (constellation)",
+   "tier": "rare",
+   "accept": [
+    "corvus"
+   ]
+  },
+  {
+   "id": "w:Boötes",
+   "name": "Boötes",
+   "title": "Boötes",
+   "tier": "rare",
+   "accept": [
+    "bootes"
+   ]
+  },
+  {
+   "id": "w:Ophiuchus",
+   "name": "Ophiuchus",
+   "title": "Ophiuchus",
+   "tier": "rare",
+   "accept": [
+    "ophiuchus"
+   ]
+  },
+  {
+   "id": "w:Auriga",
+   "name": "Auriga",
+   "title": "Auriga",
+   "tier": "rare",
+   "accept": [
+    "auriga"
+   ]
+  },
+  {
+   "id": "w:Delphinus",
+   "name": "Delphinus",
+   "title": "Delphinus",
+   "tier": "rare",
+   "accept": [
+    "delphinus"
+   ]
+  },
+  {
+   "id": "w:Cetus",
+   "name": "Cetus",
+   "title": "Cetus",
+   "tier": "rare",
+   "accept": [
+    "cetus"
+   ]
+  },
+  {
+   "id": "w:Corona Borealis",
+   "name": "Corona Borealis",
+   "title": "Corona Borealis",
+   "tier": "rare",
+   "accept": [
+    "corona borealis"
+   ]
+  },
+  {
+   "id": "w:Lupus (constellation)",
+   "name": "Lupus",
+   "title": "Lupus (constellation)",
+   "tier": "rare",
+   "accept": [
+    "lupus"
+   ]
+  },
+  {
+   "id": "w:Serpens",
+   "name": "Serpens",
+   "title": "Serpens",
+   "tier": "rare",
+   "accept": [
+    "serpens"
+   ]
+  },
+  {
+   "id": "w:Monoceros",
+   "name": "Monoceros",
+   "title": "Monoceros",
+   "tier": "rare",
+   "accept": [
+    "monoceros"
+   ]
+  },
+  {
+   "id": "w:Lynx (constellation)",
+   "name": "Lynx",
+   "title": "Lynx (constellation)",
+   "tier": "rare",
+   "accept": [
+    "lynx"
+   ]
+  },
+  {
+   "id": "w:Triangulum",
+   "name": "Triangulum",
+   "title": "Triangulum",
+   "tier": "rare",
+   "accept": [
+    "triangulum"
+   ]
+  },
+  {
+   "id": "w:Lepus (constellation)",
+   "name": "Lepus",
+   "title": "Lepus (constellation)",
+   "tier": "rare",
+   "accept": [
+    "lepus"
+   ]
+  },
+  {
+   "id": "w:Eridanus (constellation)",
+   "name": "Eridanus",
+   "title": "Eridanus (constellation)",
+   "tier": "rare",
+   "accept": [
+    "eridanus"
+   ]
+  },
+  {
+   "id": "w:Columba (constellation)",
+   "name": "Columba",
+   "title": "Columba (constellation)",
+   "tier": "buried",
+   "accept": [
+    "columba"
+   ]
+  },
+  {
+   "id": "w:Crater (constellation)",
+   "name": "Crater",
+   "title": "Crater (constellation)",
+   "tier": "buried",
+   "accept": [
+    "crater"
+   ]
+  },
+  {
+   "id": "w:Vulpecula",
+   "name": "Vulpecula",
+   "title": "Vulpecula",
+   "tier": "buried",
+   "accept": [
+    "vulpecula"
+   ]
+  },
+  {
+   "id": "w:Sagitta",
+   "name": "Sagitta",
+   "title": "Sagitta",
+   "tier": "buried",
+   "accept": [
+    "sagitta"
+   ]
+  },
+  {
+   "id": "w:Camelopardalis",
+   "name": "Camelopardalis",
+   "title": "Camelopardalis",
+   "tier": "buried",
+   "accept": [
+    "camelopardalis"
+   ]
+  },
+  {
+   "id": "w:Lacerta",
+   "name": "Lacerta",
+   "title": "Lacerta",
+   "tier": "buried",
+   "accept": [
+    "lacerta"
+   ]
+  },
+  {
+   "id": "w:Pavo (constellation)",
+   "name": "Pavo",
+   "title": "Pavo (constellation)",
+   "tier": "buried",
+   "accept": [
+    "pavo"
+   ]
+  },
+  {
+   "id": "w:Tucana",
+   "name": "Tucana",
+   "title": "Tucana",
+   "tier": "buried",
+   "accept": [
+    "tucana"
+   ]
+  },
+  {
+   "id": "w:Apus",
+   "name": "Apus",
+   "title": "Apus",
+   "tier": "buried",
+   "accept": [
+    "apus"
+   ]
+  },
+  {
+   "id": "w:Ara (constellation)",
+   "name": "Ara",
+   "title": "Ara (constellation)",
+   "tier": "buried",
+   "accept": [
+    "ara"
+   ]
+  },
+  {
+   "id": "w:Chamaeleon",
+   "name": "Chamaeleon",
+   "title": "Chamaeleon",
+   "tier": "buried",
+   "accept": [
+    "chamaeleon"
+   ]
+  },
+  {
+   "id": "w:Carina (constellation)",
+   "name": "Carina",
+   "title": "Carina (constellation)",
+   "tier": "buried",
+   "accept": [
+    "carina"
+   ]
+  },
+  {
+   "id": "w:Vela (constellation)",
+   "name": "Vela",
+   "title": "Vela (constellation)",
+   "tier": "buried",
+   "accept": [
+    "vela"
+   ]
+  },
+  {
+   "id": "w:Puppis",
+   "name": "Puppis",
+   "title": "Puppis",
+   "tier": "buried",
+   "accept": [
+    "puppis"
+   ]
+  },
+  {
+   "id": "w:Dorado",
+   "name": "Dorado",
+   "title": "Dorado",
+   "tier": "buried",
+   "accept": [
+    "dorado"
+   ]
+  },
+  {
+   "id": "w:Musca",
+   "name": "Musca",
+   "title": "Musca",
+   "tier": "buried",
+   "accept": [
+    "musca"
+   ]
+  },
+  {
+   "id": "w:Volans",
+   "name": "Volans",
+   "title": "Volans",
+   "tier": "buried",
+   "accept": [
+    "volans"
+   ]
+  },
+  {
+   "id": "w:Grus (constellation)",
+   "name": "Grus",
+   "title": "Grus (constellation)",
+   "tier": "buried",
+   "accept": [
+    "grus"
+   ]
+  },
+  {
+   "id": "w:Canes Venatici",
+   "name": "Canes Venatici",
+   "title": "Canes Venatici",
+   "tier": "buried",
+   "accept": [
+    "canes venatici"
+   ]
+  },
+  {
+   "id": "w:Coma Berenices",
+   "name": "Coma Berenices",
+   "title": "Coma Berenices",
+   "tier": "buried",
+   "accept": [
+    "coma berenices"
+   ]
+  },
+  {
+   "id": "w:Leo Minor",
+   "name": "Leo Minor",
+   "title": "Leo Minor",
+   "tier": "buried",
+   "accept": [
+    "leo minor"
+   ]
+  },
+  {
+   "id": "w:Equuleus",
+   "name": "Equuleus",
+   "title": "Equuleus",
+   "tier": "buried",
+   "accept": [
+    "equuleus"
+   ]
+  },
+  {
+   "id": "w:Sculptor (constellation)",
+   "name": "Sculptor",
+   "title": "Sculptor (constellation)",
+   "tier": "buried",
+   "accept": [
+    "sculptor"
+   ]
+  },
+  {
+   "id": "w:Fornax",
+   "name": "Fornax",
+   "title": "Fornax",
+   "tier": "buried",
+   "accept": [
+    "fornax"
+   ]
+  },
+  {
+   "id": "w:Hydrus",
+   "name": "Hydrus",
+   "title": "Hydrus",
+   "tier": "buried",
+   "accept": [
+    "hydrus"
+   ]
+  },
+  {
+   "id": "w:Indus (constellation)",
+   "name": "Indus",
+   "title": "Indus (constellation)",
+   "tier": "buried",
+   "accept": [
+    "indus"
+   ]
+  },
+  {
+   "id": "w:Corona Australis",
+   "name": "Corona Australis",
+   "title": "Corona Australis",
+   "tier": "buried",
+   "accept": [
+    "corona australis"
+   ]
+  },
+  {
+   "id": "w:Piscis Austrinus",
+   "name": "Piscis Austrinus",
+   "title": "Piscis Austrinus",
+   "tier": "buried",
+   "accept": [
+    "piscis austrinus"
+   ]
+  },
+  {
+   "id": "w:Octans",
+   "name": "Octans",
+   "title": "Octans",
+   "tier": "buried",
+   "accept": [
+    "octans"
+   ]
+  },
+  {
+   "id": "w:Antlia",
+   "name": "Antlia",
+   "title": "Antlia",
+   "tier": "gem",
+   "accept": [
+    "antlia"
+   ]
+  },
+  {
+   "id": "w:Caelum",
+   "name": "Caelum",
+   "title": "Caelum",
+   "tier": "gem",
+   "accept": [
+    "caelum"
+   ]
+  },
+  {
+   "id": "w:Circinus",
+   "name": "Circinus",
+   "title": "Circinus",
+   "tier": "gem",
+   "accept": [
+    "circinus"
+   ]
+  },
+  {
+   "id": "w:Horologium (constellation)",
+   "name": "Horologium",
+   "title": "Horologium (constellation)",
+   "tier": "gem",
+   "accept": [
+    "horologium"
+   ]
+  },
+  {
+   "id": "w:Mensa (constellation)",
+   "name": "Mensa",
+   "title": "Mensa (constellation)",
+   "tier": "gem",
+   "accept": [
+    "mensa"
+   ]
+  },
+  {
+   "id": "w:Microscopium",
+   "name": "Microscopium",
+   "title": "Microscopium",
+   "tier": "gem",
+   "accept": [
+    "microscopium"
+   ]
+  },
+  {
+   "id": "w:Norma (constellation)",
+   "name": "Norma",
+   "title": "Norma (constellation)",
+   "tier": "gem",
+   "accept": [
+    "norma"
+   ]
+  },
+  {
+   "id": "w:Pictor",
+   "name": "Pictor",
+   "title": "Pictor",
+   "tier": "gem",
+   "accept": [
+    "pictor"
+   ]
+  },
+  {
+   "id": "w:Pyxis",
+   "name": "Pyxis",
+   "title": "Pyxis",
+   "tier": "gem",
+   "accept": [
+    "pyxis"
+   ]
+  },
+  {
+   "id": "w:Reticulum",
+   "name": "Reticulum",
+   "title": "Reticulum",
+   "tier": "gem",
+   "accept": [
+    "reticulum"
+   ]
+  },
+  {
+   "id": "w:Scutum (constellation)",
+   "name": "Scutum",
+   "title": "Scutum (constellation)",
+   "tier": "gem",
+   "accept": [
+    "scutum"
+   ]
+  },
+  {
+   "id": "w:Sextans",
+   "name": "Sextans",
+   "title": "Sextans",
+   "tier": "gem",
+   "accept": [
+    "sextans"
+   ]
+  },
+  {
+   "id": "w:Telescopium",
+   "name": "Telescopium",
+   "title": "Telescopium",
+   "tier": "gem",
+   "accept": [
+    "telescopium"
+   ]
+  },
+  {
+   "id": "w:Triangulum Australe",
+   "name": "Triangulum Australe",
+   "title": "Triangulum Australe",
+   "tier": "gem",
+   "accept": [
+    "triangulum australe"
+   ]
+  }
+ ]
+}

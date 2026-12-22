@@ -1,0 +1,1074 @@
+{
+ "id": "board-game",
+ "prompt": "Name a board game",
+ "answers": [
+  {
+   "id": "w:Monopoly (game)",
+   "name": "Monopoly",
+   "title": "Monopoly (game)",
+   "tier": "common",
+   "accept": [
+    "monopoly"
+   ]
+  },
+  {
+   "id": "w:Chess",
+   "name": "Chess",
+   "title": "Chess",
+   "tier": "common",
+   "accept": [
+    "chess"
+   ]
+  },
+  {
+   "id": "w:Scrabble",
+   "name": "Scrabble",
+   "title": "Scrabble",
+   "tier": "common",
+   "accept": [
+    "scrabble"
+   ]
+  },
+  {
+   "id": "w:Cluedo",
+   "name": "Cluedo",
+   "title": "Cluedo",
+   "tier": "common",
+   "accept": [
+    "clue",
+    "cluedo"
+   ]
+  },
+  {
+   "id": "w:Checkers",
+   "name": "Checkers",
+   "title": "Checkers",
+   "tier": "common",
+   "accept": [
+    "checkers",
+    "draughts"
+   ]
+  },
+  {
+   "id": "w:Snakes and ladders",
+   "name": "Snakes and ladders",
+   "title": "Snakes and ladders",
+   "tier": "common",
+   "accept": [
+    "chutes and ladders",
+    "snakes and ladders"
+   ]
+  },
+  {
+   "id": "w:Risk (game)",
+   "name": "Risk",
+   "title": "Risk (game)",
+   "tier": "known",
+   "accept": [
+    "risk"
+   ]
+  },
+  {
+   "id": "w:The Game of Life",
+   "name": "The Game of Life",
+   "title": "The Game of Life",
+   "tier": "known",
+   "accept": [
+    "game of life",
+    "life"
+   ]
+  },
+  {
+   "id": "w:Trivial Pursuit",
+   "name": "Trivial Pursuit",
+   "title": "Trivial Pursuit",
+   "tier": "known",
+   "accept": [
+    "trivial pursuit"
+   ]
+  },
+  {
+   "id": "w:Battleship (game)",
+   "name": "Battleship",
+   "title": "Battleship (game)",
+   "tier": "known",
+   "accept": [
+    "battleship"
+   ]
+  },
+  {
+   "id": "w:Connect Four",
+   "name": "Connect Four",
+   "title": "Connect Four",
+   "tier": "known",
+   "accept": [
+    "connect four"
+   ]
+  },
+  {
+   "id": "w:Candy Land",
+   "name": "Candy Land",
+   "title": "Candy Land",
+   "tier": "known",
+   "accept": [
+    "candy land"
+   ]
+  },
+  {
+   "id": "w:Operation (game)",
+   "name": "Operation",
+   "title": "Operation (game)",
+   "tier": "known",
+   "accept": [
+    "operation"
+   ]
+  },
+  {
+   "id": "w:Catan",
+   "name": "Catan",
+   "title": "Catan",
+   "tier": "known",
+   "accept": [
+    "catan",
+    "settlers of catan"
+   ]
+  },
+  {
+   "id": "w:Mouse Trap (game)",
+   "name": "Mouse Trap",
+   "title": "Mouse Trap (game)",
+   "tier": "known",
+   "accept": [
+    "mouse trap"
+   ]
+  },
+  {
+   "id": "w:Backgammon",
+   "name": "Backgammon",
+   "title": "Backgammon",
+   "tier": "known",
+   "accept": [
+    "backgammon"
+   ]
+  },
+  {
+   "id": "w:Sorry! (game)",
+   "name": "Sorry!",
+   "title": "Sorry! (game)",
+   "tier": "known",
+   "accept": [
+    "sorry"
+   ]
+  },
+  {
+   "id": "w:Ludo",
+   "name": "Ludo",
+   "title": "Ludo",
+   "tier": "known",
+   "accept": [
+    "ludo"
+   ]
+  },
+  {
+   "id": "w:Pictionary",
+   "name": "Pictionary",
+   "title": "Pictionary",
+   "tier": "known",
+   "accept": [
+    "pictionary"
+   ]
+  },
+  {
+   "id": "w:Guess Who?",
+   "name": "Guess Who?",
+   "title": "Guess Who?",
+   "tier": "known",
+   "accept": [
+    "guess who"
+   ]
+  },
+  {
+   "id": "w:Ticket to Ride (board game)",
+   "name": "Ticket to Ride",
+   "title": "Ticket to Ride (board game)",
+   "tier": "uncommon",
+   "accept": [
+    "ticket to ride"
+   ]
+  },
+  {
+   "id": "w:Go (game)",
+   "name": "Go",
+   "title": "Go (game)",
+   "tier": "uncommon",
+   "accept": [
+    "go"
+   ]
+  },
+  {
+   "id": "w:Hungry Hungry Hippos",
+   "name": "Hungry Hungry Hippos",
+   "title": "Hungry Hungry Hippos",
+   "tier": "uncommon",
+   "accept": [
+    "hungry hungry hippos"
+   ]
+  },
+  {
+   "id": "w:Carcassonne (board game)",
+   "name": "Carcassonne",
+   "title": "Carcassonne (board game)",
+   "tier": "uncommon",
+   "accept": [
+    "carcassonne"
+   ]
+  },
+  {
+   "id": "w:Pandemic (board game)",
+   "name": "Pandemic",
+   "title": "Pandemic (board game)",
+   "tier": "uncommon",
+   "accept": [
+    "pandemic"
+   ]
+  },
+  {
+   "id": "w:Trouble (board game)",
+   "name": "Trouble",
+   "title": "Trouble (board game)",
+   "tier": "uncommon",
+   "accept": [
+    "trouble"
+   ]
+  },
+  {
+   "id": "w:Axis & Allies",
+   "name": "Axis & Allies",
+   "title": "Axis & Allies",
+   "tier": "uncommon",
+   "accept": [
+    "axis and allies"
+   ]
+  },
+  {
+   "id": "w:Othello",
+   "name": "Othello",
+   "title": "Othello",
+   "tier": "uncommon",
+   "accept": [
+    "othello"
+   ]
+  },
+  {
+   "id": "w:Stratego",
+   "name": "Stratego",
+   "title": "Stratego",
+   "tier": "uncommon",
+   "accept": [
+    "stratego"
+   ]
+  },
+  {
+   "id": "w:Dominoes",
+   "name": "Dominoes",
+   "title": "Dominoes",
+   "tier": "uncommon",
+   "accept": [
+    "dominoes"
+   ]
+  },
+  {
+   "id": "w:Chinese checkers",
+   "name": "Chinese checkers",
+   "title": "Chinese checkers",
+   "tier": "uncommon",
+   "accept": [
+    "chinese checkers"
+   ]
+  },
+  {
+   "id": "w:Taboo (game)",
+   "name": "Taboo",
+   "title": "Taboo (game)",
+   "tier": "uncommon",
+   "accept": [
+    "taboo"
+   ]
+  },
+  {
+   "id": "w:Jenga",
+   "name": "Jenga",
+   "title": "Jenga",
+   "tier": "uncommon",
+   "accept": [
+    "jenga"
+   ]
+  },
+  {
+   "id": "w:Tic-tac-toe",
+   "name": "Tic-tac-toe",
+   "title": "Tic-tac-toe",
+   "tier": "uncommon",
+   "accept": [
+    "noughts and crosses",
+    "tic tac toe"
+   ]
+  },
+  {
+   "id": "w:Cranium (board game)",
+   "name": "Cranium",
+   "title": "Cranium (board game)",
+   "tier": "uncommon",
+   "accept": [
+    "cranium"
+   ]
+  },
+  {
+   "id": "w:Boggle",
+   "name": "Boggle",
+   "title": "Boggle",
+   "tier": "uncommon",
+   "accept": [
+    "boggle"
+   ]
+  },
+  {
+   "id": "w:Codenames (board game)",
+   "name": "Codenames",
+   "title": "Codenames (board game)",
+   "tier": "uncommon",
+   "accept": [
+    "codenames"
+   ]
+  },
+  {
+   "id": "w:Scattergories",
+   "name": "Scattergories",
+   "title": "Scattergories",
+   "tier": "uncommon",
+   "accept": [
+    "scattergories"
+   ]
+  },
+  {
+   "id": "w:Mahjong",
+   "name": "Mahjong",
+   "title": "Mahjong",
+   "tier": "rare",
+   "accept": [
+    "mahjong"
+   ]
+  },
+  {
+   "id": "w:Dungeons & Dragons",
+   "name": "Dungeons & Dragons",
+   "title": "Dungeons & Dragons",
+   "tier": "rare",
+   "accept": [
+    "dungeons and dragons"
+   ]
+  },
+  {
+   "id": "w:Rummikub",
+   "name": "Rummikub",
+   "title": "Rummikub",
+   "tier": "rare",
+   "accept": [
+    "rummikub"
+   ]
+  },
+  {
+   "id": "w:Azul (board game)",
+   "name": "Azul",
+   "title": "Azul (board game)",
+   "tier": "rare",
+   "accept": [
+    "azul"
+   ]
+  },
+  {
+   "id": "w:Wingspan (board game)",
+   "name": "Wingspan",
+   "title": "Wingspan (board game)",
+   "tier": "rare",
+   "accept": [
+    "wingspan"
+   ]
+  },
+  {
+   "id": "w:Scotland Yard (board game)",
+   "name": "Scotland Yard",
+   "title": "Scotland Yard (board game)",
+   "tier": "rare",
+   "accept": [
+    "scotland yard"
+   ]
+  },
+  {
+   "id": "w:Parcheesi",
+   "name": "Parcheesi",
+   "title": "Parcheesi",
+   "tier": "rare",
+   "accept": [
+    "parcheesi"
+   ]
+  },
+  {
+   "id": "w:Diplomacy (game)",
+   "name": "Diplomacy",
+   "title": "Diplomacy (game)",
+   "tier": "rare",
+   "accept": [
+    "diplomacy"
+   ]
+  },
+  {
+   "id": "w:Balderdash",
+   "name": "Balderdash",
+   "title": "Balderdash",
+   "tier": "rare",
+   "accept": [
+    "balderdash"
+   ]
+  },
+  {
+   "id": "w:Blokus",
+   "name": "Blokus",
+   "title": "Blokus",
+   "tier": "rare",
+   "accept": [
+    "blokus"
+   ]
+  },
+  {
+   "id": "w:Nine men's morris",
+   "name": "Nine men's morris",
+   "title": "Nine men's morris",
+   "tier": "rare",
+   "accept": [
+    "nine mens morris"
+   ]
+  },
+  {
+   "id": "w:Gloomhaven",
+   "name": "Gloomhaven",
+   "title": "Gloomhaven",
+   "tier": "rare",
+   "accept": [
+    "gloomhaven"
+   ]
+  },
+  {
+   "id": "w:Dixit (board game)",
+   "name": "Dixit",
+   "title": "Dixit (board game)",
+   "tier": "rare",
+   "accept": [
+    "dixit"
+   ]
+  },
+  {
+   "id": "w:Betrayal at House on the Hill",
+   "name": "Betrayal at House on the Hill",
+   "title": "Betrayal at House on the Hill",
+   "tier": "rare",
+   "accept": [
+    "betrayal at house on the hill"
+   ]
+  },
+  {
+   "id": "w:Ouija",
+   "name": "Ouija",
+   "title": "Ouija",
+   "tier": "rare",
+   "accept": [
+    "ouija"
+   ]
+  },
+  {
+   "id": "w:HeroQuest",
+   "name": "HeroQuest",
+   "title": "HeroQuest",
+   "tier": "rare",
+   "accept": [
+    "heroquest"
+   ]
+  },
+  {
+   "id": "w:Twister (game)",
+   "name": "Twister",
+   "title": "Twister (game)",
+   "tier": "rare",
+   "accept": [
+    "twister"
+   ]
+  },
+  {
+   "id": "w:Mancala",
+   "name": "Mancala",
+   "title": "Mancala",
+   "tier": "rare",
+   "accept": [
+    "mancala"
+   ]
+  },
+  {
+   "id": "w:Shogi",
+   "name": "Shogi",
+   "title": "Shogi",
+   "tier": "rare",
+   "accept": [
+    "shogi"
+   ]
+  },
+  {
+   "id": "w:Splendor (game)",
+   "name": "Splendor",
+   "title": "Splendor (game)",
+   "tier": "rare",
+   "accept": [
+    "splendor"
+   ]
+  },
+  {
+   "id": "w:Terraforming Mars (board game)",
+   "name": "Terraforming Mars",
+   "title": "Terraforming Mars (board game)",
+   "tier": "rare",
+   "accept": [
+    "terraforming mars"
+   ]
+  },
+  {
+   "id": "w:Frustration (game)",
+   "name": "Frustration",
+   "title": "Frustration (game)",
+   "tier": "rare",
+   "accept": [
+    "frustration"
+   ]
+  },
+  {
+   "id": "w:Articulate!",
+   "name": "Articulate!",
+   "title": "Articulate!",
+   "tier": "rare",
+   "accept": [
+    "articulate"
+   ]
+  },
+  {
+   "id": "w:Xiangqi",
+   "name": "Xiangqi",
+   "title": "Xiangqi",
+   "tier": "rare",
+   "accept": [
+    "xiangqi"
+   ]
+  },
+  {
+   "id": "w:Pop-Up Pirate",
+   "name": "Pop-Up Pirate",
+   "title": "Pop-Up Pirate",
+   "tier": "rare",
+   "accept": [
+    "pop up pirate"
+   ]
+  },
+  {
+   "id": "w:Buckaroo! (game)",
+   "name": "Buckaroo!",
+   "title": "Buckaroo! (game)",
+   "tier": "rare",
+   "accept": [
+    "buckaroo"
+   ]
+  },
+  {
+   "id": "w:KerPlunk (game)",
+   "name": "KerPlunk",
+   "title": "KerPlunk (game)",
+   "tier": "rare",
+   "accept": [
+    "kerplunk"
+   ]
+  },
+  {
+   "id": "w:Mastermind (board game)",
+   "name": "Mastermind",
+   "title": "Mastermind (board game)",
+   "tier": "rare",
+   "accept": [
+    "mastermind"
+   ]
+  },
+  {
+   "id": "w:Agricola (board game)",
+   "name": "Agricola",
+   "title": "Agricola (board game)",
+   "tier": "buried",
+   "accept": [
+    "agricola"
+   ]
+  },
+  {
+   "id": "w:Dominion (card game)",
+   "name": "Dominion",
+   "title": "Dominion (card game)",
+   "tier": "buried",
+   "accept": [
+    "dominion"
+   ]
+  },
+  {
+   "id": "w:7 Wonders (board game)",
+   "name": "7 Wonders",
+   "title": "7 Wonders (board game)",
+   "tier": "buried",
+   "accept": [
+    "7 wonders"
+   ]
+  },
+  {
+   "id": "w:Arkham Horror",
+   "name": "Arkham Horror",
+   "title": "Arkham Horror",
+   "tier": "buried",
+   "accept": [
+    "arkham horror"
+   ]
+  },
+  {
+   "id": "w:Twilight Struggle",
+   "name": "Twilight Struggle",
+   "title": "Twilight Struggle",
+   "tier": "buried",
+   "accept": [
+    "twilight struggle"
+   ]
+  },
+  {
+   "id": "w:Scythe (board game)",
+   "name": "Scythe",
+   "title": "Scythe (board game)",
+   "tier": "buried",
+   "accept": [
+    "scythe"
+   ]
+  },
+  {
+   "id": "w:Puerto Rico (board game)",
+   "name": "Puerto Rico",
+   "title": "Puerto Rico (board game)",
+   "tier": "buried",
+   "accept": [
+    "puerto rico"
+   ]
+  },
+  {
+   "id": "w:Pachisi",
+   "name": "Pachisi",
+   "title": "Pachisi",
+   "tier": "buried",
+   "accept": [
+    "pachisi"
+   ]
+  },
+  {
+   "id": "w:Senet",
+   "name": "Senet",
+   "title": "Senet",
+   "tier": "buried",
+   "accept": [
+    "senet"
+   ]
+  },
+  {
+   "id": "w:Root (board game)",
+   "name": "Root",
+   "title": "Root (board game)",
+   "tier": "buried",
+   "accept": [
+    "root"
+   ]
+  },
+  {
+   "id": "w:Risk Legacy",
+   "name": "Risk Legacy",
+   "title": "Risk Legacy",
+   "tier": "buried",
+   "accept": [
+    "risk legacy"
+   ]
+  },
+  {
+   "id": "w:Brass: Birmingham",
+   "name": "Brass: Birmingham",
+   "title": "Brass: Birmingham",
+   "tier": "buried",
+   "accept": [
+    "brass birmingham"
+   ]
+  },
+  {
+   "id": "w:Hive (game)",
+   "name": "Hive",
+   "title": "Hive (game)",
+   "tier": "buried",
+   "accept": [
+    "hive"
+   ]
+  },
+  {
+   "id": "w:Abalone (board game)",
+   "name": "Abalone",
+   "title": "Abalone (board game)",
+   "tier": "buried",
+   "accept": [
+    "abalone"
+   ]
+  },
+  {
+   "id": "w:Patchwork (board game)",
+   "name": "Patchwork",
+   "title": "Patchwork (board game)",
+   "tier": "buried",
+   "accept": [
+    "patchwork"
+   ]
+  },
+  {
+   "id": "w:Everdell",
+   "name": "Everdell",
+   "title": "Everdell",
+   "tier": "buried",
+   "accept": [
+    "everdell"
+   ]
+  },
+  {
+   "id": "w:Small World (board game)",
+   "name": "Small World",
+   "title": "Small World (board game)",
+   "tier": "buried",
+   "accept": [
+    "small world"
+   ]
+  },
+  {
+   "id": "w:Talisman (board game)",
+   "name": "Talisman",
+   "title": "Talisman (board game)",
+   "tier": "buried",
+   "accept": [
+    "talisman"
+   ]
+  },
+  {
+   "id": "w:King of Tokyo",
+   "name": "King of Tokyo",
+   "title": "King of Tokyo",
+   "tier": "buried",
+   "accept": [
+    "king of tokyo"
+   ]
+  },
+  {
+   "id": "w:Mysterium (board game)",
+   "name": "Mysterium",
+   "title": "Mysterium (board game)",
+   "tier": "buried",
+   "accept": [
+    "mysterium"
+   ]
+  },
+  {
+   "id": "w:Forbidden Island (game)",
+   "name": "Forbidden Island",
+   "title": "Forbidden Island (game)",
+   "tier": "buried",
+   "accept": [
+    "forbidden island"
+   ]
+  },
+  {
+   "id": "w:Power Grid",
+   "name": "Power Grid",
+   "title": "Power Grid",
+   "tier": "buried",
+   "accept": [
+    "power grid"
+   ]
+  },
+  {
+   "id": "w:Acquire",
+   "name": "Acquire",
+   "title": "Acquire",
+   "tier": "buried",
+   "accept": [
+    "acquire"
+   ]
+  },
+  {
+   "id": "w:Twilight Imperium",
+   "name": "Twilight Imperium",
+   "title": "Twilight Imperium",
+   "tier": "buried",
+   "accept": [
+    "twilight imperium"
+   ]
+  },
+  {
+   "id": "w:Zombicide",
+   "name": "Zombicide",
+   "title": "Zombicide",
+   "tier": "buried",
+   "accept": [
+    "zombicide"
+   ]
+  },
+  {
+   "id": "w:Reversi",
+   "name": "Reversi",
+   "title": "Reversi",
+   "tier": "buried",
+   "accept": [
+    "reversi"
+   ]
+  },
+  {
+   "id": "w:Cascadia (board game)",
+   "name": "Cascadia",
+   "title": "Cascadia (board game)",
+   "tier": "buried",
+   "accept": [
+    "cascadia"
+   ]
+  },
+  {
+   "id": "w:Labyrinth (board game)",
+   "name": "Labyrinth",
+   "title": "Labyrinth (board game)",
+   "tier": "buried",
+   "accept": [
+    "labyrinth"
+   ]
+  },
+  {
+   "id": "w:Camel Up",
+   "name": "Camel Up",
+   "title": "Camel Up",
+   "tier": "buried",
+   "accept": [
+    "camel up"
+   ]
+  },
+  {
+   "id": "w:Santorini (game)",
+   "name": "Santorini",
+   "title": "Santorini (game)",
+   "tier": "buried",
+   "accept": [
+    "santorini"
+   ]
+  },
+  {
+   "id": "w:Quoridor",
+   "name": "Quoridor",
+   "title": "Quoridor",
+   "tier": "buried",
+   "accept": [
+    "quoridor"
+   ]
+  },
+  {
+   "id": "w:Payday (game)",
+   "name": "Payday",
+   "title": "Payday (game)",
+   "tier": "buried",
+   "accept": [
+    "payday"
+   ]
+  },
+  {
+   "id": "w:Game of Goose",
+   "name": "Game of Goose",
+   "title": "Game of Goose",
+   "tier": "buried",
+   "accept": [
+    "game of goose"
+   ]
+  },
+  {
+   "id": "w:Hex (board game)",
+   "name": "Hex",
+   "title": "Hex (board game)",
+   "tier": "buried",
+   "accept": [
+    "hex"
+   ]
+  },
+  {
+   "id": "w:Downfall (game)",
+   "name": "Downfall",
+   "title": "Downfall (game)",
+   "tier": "buried",
+   "accept": [
+    "downfall"
+   ]
+  },
+  {
+   "id": "w:Royal Game of Ur",
+   "name": "Royal Game of Ur",
+   "title": "Royal Game of Ur",
+   "tier": "gem",
+   "accept": [
+    "royal game of ur"
+   ]
+  },
+  {
+   "id": "w:Hnefatafl",
+   "name": "Hnefatafl",
+   "title": "Hnefatafl",
+   "tier": "gem",
+   "accept": [
+    "hnefatafl"
+   ]
+  },
+  {
+   "id": "w:El Grande",
+   "name": "El Grande",
+   "title": "El Grande",
+   "tier": "gem",
+   "accept": [
+    "el grande"
+   ]
+  },
+  {
+   "id": "w:Tigris and Euphrates",
+   "name": "Tigris and Euphrates",
+   "title": "Tigris and Euphrates",
+   "tier": "gem",
+   "accept": [
+    "tigris and euphrates"
+   ]
+  },
+  {
+   "id": "w:Great Western Trail",
+   "name": "Great Western Trail",
+   "title": "Great Western Trail",
+   "tier": "gem",
+   "accept": [
+    "great western trail"
+   ]
+  },
+  {
+   "id": "w:Castles of Burgundy",
+   "name": "Castles of Burgundy",
+   "title": "Castles of Burgundy",
+   "tier": "gem",
+   "accept": [
+    "castles of burgundy"
+   ]
+  },
+  {
+   "id": "w:Lost Cities",
+   "name": "Lost Cities",
+   "title": "Lost Cities",
+   "tier": "gem",
+   "accept": [
+    "lost cities"
+   ]
+  },
+  {
+   "id": "w:Tsuro",
+   "name": "Tsuro",
+   "title": "Tsuro",
+   "tier": "gem",
+   "accept": [
+    "tsuro"
+   ]
+  },
+  {
+   "id": "w:Tikal (board game)",
+   "name": "Tikal",
+   "title": "Tikal (board game)",
+   "tier": "gem",
+   "accept": [
+    "tikal"
+   ]
+  },
+  {
+   "id": "w:Fox games",
+   "name": "Fox games",
+   "title": "Fox games",
+   "tier": "gem",
+   "accept": [
+    "fox games"
+   ]
+  },
+  {
+   "id": "w:Ra (board game)",
+   "name": "Ra",
+   "title": "Ra (board game)",
+   "tier": "gem",
+   "accept": [
+    "ra"
+   ]
+  },
+  {
+   "id": "w:Samurai (board game)",
+   "name": "Samurai",
+   "title": "Samurai (board game)",
+   "tier": "gem",
+   "accept": [
+    "samurai"
+   ]
+  },
+  {
+   "id": "w:Spirit Island (board game)",
+   "name": "Spirit Island",
+   "title": "Spirit Island (board game)",
+   "tier": "gem",
+   "accept": [
+    "spirit island"
+   ]
+  },
+  {
+   "id": "w:Kingdomino",
+   "name": "Kingdomino",
+   "title": "Kingdomino",
+   "tier": "gem",
+   "accept": [
+    "kingdomino"
+   ]
+  },
+  {
+   "id": "w:Fanorona",
+   "name": "Fanorona",
+   "title": "Fanorona",
+   "tier": "gem",
+   "accept": [
+    "fanorona"
+   ]
+  },
+  {
+   "id": "w:Kalah",
+   "name": "Kalah",
+   "title": "Kalah",
+   "tier": "gem",
+   "accept": [
+    "kalah"
+   ]
+  },
+  {
+   "id": "w:Oware",
+   "name": "Oware",
+   "title": "Oware",
+   "tier": "gem",
+   "accept": [
+    "oware"
+   ]
+  }
+ ]
+}

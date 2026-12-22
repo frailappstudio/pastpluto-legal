@@ -1,0 +1,1188 @@
+{
+ "id": "dance",
+ "prompt": "Name a style of dance",
+ "answers": [
+  {
+   "id": "w:Ballet",
+   "name": "Ballet",
+   "title": "Ballet",
+   "tier": "common",
+   "accept": [
+    "ballet"
+   ]
+  },
+  {
+   "id": "w:Hip-hop dance",
+   "name": "Hip-hop dance",
+   "title": "Hip-hop dance",
+   "tier": "common",
+   "accept": [
+    "hip hop",
+    "hip hop dance"
+   ]
+  },
+  {
+   "id": "w:Salsa (dance)",
+   "name": "Salsa",
+   "title": "Salsa (dance)",
+   "tier": "common",
+   "accept": [
+    "salsa"
+   ]
+  },
+  {
+   "id": "w:Tango",
+   "name": "Tango",
+   "title": "Tango",
+   "tier": "common",
+   "accept": [
+    "tango"
+   ]
+  },
+  {
+   "id": "w:Waltz",
+   "name": "Waltz",
+   "title": "Waltz",
+   "tier": "common",
+   "accept": [
+    "waltz"
+   ]
+  },
+  {
+   "id": "w:Breakdancing",
+   "name": "Breakdancing",
+   "title": "Breakdancing",
+   "tier": "common",
+   "accept": [
+    "break dancing",
+    "breakdance",
+    "breakdancing",
+    "breaking"
+   ]
+  },
+  {
+   "id": "w:Tap dance",
+   "name": "Tap dance",
+   "title": "Tap dance",
+   "tier": "common",
+   "accept": [
+    "tap",
+    "tap dance"
+   ]
+  },
+  {
+   "id": "w:Jazz dance",
+   "name": "Jazz dance",
+   "title": "Jazz dance",
+   "tier": "known",
+   "accept": [
+    "jazz",
+    "jazz dance"
+   ]
+  },
+  {
+   "id": "w:Ballroom dance",
+   "name": "Ballroom dance",
+   "title": "Ballroom dance",
+   "tier": "known",
+   "accept": [
+    "ballroom",
+    "ballroom dance"
+   ]
+  },
+  {
+   "id": "w:Samba (Brazilian dance)",
+   "name": "Samba",
+   "title": "Samba (Brazilian dance)",
+   "tier": "known",
+   "accept": [
+    "samba"
+   ]
+  },
+  {
+   "id": "w:Foxtrot",
+   "name": "Foxtrot",
+   "title": "Foxtrot",
+   "tier": "known",
+   "accept": [
+    "foxtrot"
+   ]
+  },
+  {
+   "id": "w:Cha-cha-cha (dance)",
+   "name": "Cha-cha-cha",
+   "title": "Cha-cha-cha (dance)",
+   "tier": "known",
+   "accept": [
+    "cha cha",
+    "cha cha cha"
+   ]
+  },
+  {
+   "id": "w:Belly dance",
+   "name": "Belly dance",
+   "title": "Belly dance",
+   "tier": "known",
+   "accept": [
+    "belly dance",
+    "belly dancing"
+   ]
+  },
+  {
+   "id": "w:Line dance",
+   "name": "Line dance",
+   "title": "Line dance",
+   "tier": "known",
+   "accept": [
+    "line dance",
+    "line dancing"
+   ]
+  },
+  {
+   "id": "w:Flamenco",
+   "name": "Flamenco",
+   "title": "Flamenco",
+   "tier": "known",
+   "accept": [
+    "flamenco"
+   ]
+  },
+  {
+   "id": "w:Contemporary dance",
+   "name": "Contemporary dance",
+   "title": "Contemporary dance",
+   "tier": "known",
+   "accept": [
+    "contemporary",
+    "contemporary dance"
+   ]
+  },
+  {
+   "id": "w:Rumba",
+   "name": "Rumba",
+   "title": "Rumba",
+   "tier": "known",
+   "accept": [
+    "rumba"
+   ]
+  },
+  {
+   "id": "w:Jive (dance)",
+   "name": "Jive",
+   "title": "Jive (dance)",
+   "tier": "known",
+   "accept": [
+    "jive"
+   ]
+  },
+  {
+   "id": "w:Disco",
+   "name": "Disco",
+   "title": "Disco",
+   "tier": "known",
+   "accept": [
+    "disco"
+   ]
+  },
+  {
+   "id": "w:Twist (dance)",
+   "name": "Twist",
+   "title": "Twist (dance)",
+   "tier": "known",
+   "accept": [
+    "twist"
+   ]
+  },
+  {
+   "id": "w:Quickstep",
+   "name": "Quickstep",
+   "title": "Quickstep",
+   "tier": "uncommon",
+   "accept": [
+    "quickstep"
+   ]
+  },
+  {
+   "id": "w:Swing (dance)",
+   "name": "Swing",
+   "title": "Swing (dance)",
+   "tier": "uncommon",
+   "accept": [
+    "swing"
+   ]
+  },
+  {
+   "id": "w:Bachata (dance)",
+   "name": "Bachata",
+   "title": "Bachata (dance)",
+   "tier": "uncommon",
+   "accept": [
+    "bachata"
+   ]
+  },
+  {
+   "id": "w:Lindy Hop",
+   "name": "Lindy Hop",
+   "title": "Lindy Hop",
+   "tier": "uncommon",
+   "accept": [
+    "lindy hop"
+   ]
+  },
+  {
+   "id": "w:Polka",
+   "name": "Polka",
+   "title": "Polka",
+   "tier": "uncommon",
+   "accept": [
+    "polka"
+   ]
+  },
+  {
+   "id": "w:Irish dance",
+   "name": "Irish dance",
+   "title": "Irish dance",
+   "tier": "uncommon",
+   "accept": [
+    "irish dance",
+    "irish dancing",
+    "riverdance"
+   ]
+  },
+  {
+   "id": "w:Square dance",
+   "name": "Square dance",
+   "title": "Square dance",
+   "tier": "uncommon",
+   "accept": [
+    "square dance",
+    "square dancing"
+   ]
+  },
+  {
+   "id": "w:Pole dance",
+   "name": "Pole dance",
+   "title": "Pole dance",
+   "tier": "uncommon",
+   "accept": [
+    "pole dance",
+    "pole dancing"
+   ]
+  },
+  {
+   "id": "w:Paso doble",
+   "name": "Paso doble",
+   "title": "Paso doble",
+   "tier": "uncommon",
+   "accept": [
+    "paso doble"
+   ]
+  },
+  {
+   "id": "w:Modern dance",
+   "name": "Modern dance",
+   "title": "Modern dance",
+   "tier": "uncommon",
+   "accept": [
+    "modern dance"
+   ]
+  },
+  {
+   "id": "w:Street dance",
+   "name": "Street dance",
+   "title": "Street dance",
+   "tier": "uncommon",
+   "accept": [
+    "street dance"
+   ]
+  },
+  {
+   "id": "w:Charleston (dance)",
+   "name": "Charleston",
+   "title": "Charleston (dance)",
+   "tier": "uncommon",
+   "accept": [
+    "charleston"
+   ]
+  },
+  {
+   "id": "w:Limbo (dance)",
+   "name": "Limbo",
+   "title": "Limbo (dance)",
+   "tier": "uncommon",
+   "accept": [
+    "limbo"
+   ]
+  },
+  {
+   "id": "w:Moonwalk (dance)",
+   "name": "Moonwalk",
+   "title": "Moonwalk (dance)",
+   "tier": "uncommon",
+   "accept": [
+    "moonwalk"
+   ]
+  },
+  {
+   "id": "w:Folk dance",
+   "name": "Folk dance",
+   "title": "Folk dance",
+   "tier": "uncommon",
+   "accept": [
+    "folk dance",
+    "folk dancing"
+   ]
+  },
+  {
+   "id": "w:Robot (dance)",
+   "name": "Robot",
+   "title": "Robot (dance)",
+   "tier": "uncommon",
+   "accept": [
+    "robot"
+   ]
+  },
+  {
+   "id": "w:Merengue (dance)",
+   "name": "Merengue",
+   "title": "Merengue (dance)",
+   "tier": "uncommon",
+   "accept": [
+    "merengue"
+   ]
+  },
+  {
+   "id": "w:Twerking",
+   "name": "Twerking",
+   "title": "Twerking",
+   "tier": "uncommon",
+   "accept": [
+    "twerk",
+    "twerking"
+   ]
+  },
+  {
+   "id": "w:Mambo (dance)",
+   "name": "Mambo",
+   "title": "Mambo (dance)",
+   "tier": "uncommon",
+   "accept": [
+    "mambo"
+   ]
+  },
+  {
+   "id": "w:Bollywood dance",
+   "name": "Bollywood dance",
+   "title": "Bollywood dance",
+   "tier": "uncommon",
+   "accept": [
+    "bollywood",
+    "bollywood dance"
+   ]
+  },
+  {
+   "id": "w:Highland dance",
+   "name": "Highland dance",
+   "title": "Highland dance",
+   "tier": "uncommon",
+   "accept": [
+    "highland dance"
+   ]
+  },
+  {
+   "id": "w:Can-can",
+   "name": "Can-can",
+   "title": "Can-can",
+   "tier": "uncommon",
+   "accept": [
+    "can can"
+   ]
+  },
+  {
+   "id": "w:Ceilidh",
+   "name": "Ceilidh",
+   "title": "Ceilidh",
+   "tier": "uncommon",
+   "accept": [
+    "ceilidh"
+   ]
+  },
+  {
+   "id": "w:Conga line",
+   "name": "Conga line",
+   "title": "Conga line",
+   "tier": "uncommon",
+   "accept": [
+    "conga line"
+   ]
+  },
+  {
+   "id": "w:Morris dance",
+   "name": "Morris dance",
+   "title": "Morris dance",
+   "tier": "uncommon",
+   "accept": [
+    "morris dance",
+    "morris dancing"
+   ]
+  },
+  {
+   "id": "w:Bhangra (dance)",
+   "name": "Bhangra",
+   "title": "Bhangra (dance)",
+   "tier": "rare",
+   "accept": [
+    "bhangra"
+   ]
+  },
+  {
+   "id": "w:Hula",
+   "name": "Hula",
+   "title": "Hula",
+   "tier": "rare",
+   "accept": [
+    "hula"
+   ]
+  },
+  {
+   "id": "w:Capoeira",
+   "name": "Capoeira",
+   "title": "Capoeira",
+   "tier": "rare",
+   "accept": [
+    "capoeira"
+   ]
+  },
+  {
+   "id": "w:Krumping",
+   "name": "Krumping",
+   "title": "Krumping",
+   "tier": "rare",
+   "accept": [
+    "krump",
+    "krumping"
+   ]
+  },
+  {
+   "id": "w:Popping",
+   "name": "Popping",
+   "title": "Popping",
+   "tier": "rare",
+   "accept": [
+    "popping"
+   ]
+  },
+  {
+   "id": "w:Locking (dance)",
+   "name": "Locking",
+   "title": "Locking (dance)",
+   "tier": "rare",
+   "accept": [
+    "locking"
+   ]
+  },
+  {
+   "id": "w:Bharatanatyam",
+   "name": "Bharatanatyam",
+   "title": "Bharatanatyam",
+   "tier": "rare",
+   "accept": [
+    "bharatanatyam"
+   ]
+  },
+  {
+   "id": "w:Reggaeton",
+   "name": "Reggaeton",
+   "title": "Reggaeton",
+   "tier": "rare",
+   "accept": [
+    "reggaeton"
+   ]
+  },
+  {
+   "id": "w:Viennese waltz",
+   "name": "Viennese waltz",
+   "title": "Viennese waltz",
+   "tier": "rare",
+   "accept": [
+    "viennese waltz"
+   ]
+  },
+  {
+   "id": "w:Minuet",
+   "name": "Minuet",
+   "title": "Minuet",
+   "tier": "rare",
+   "accept": [
+    "minuet"
+   ]
+  },
+  {
+   "id": "w:Bolero",
+   "name": "Bolero",
+   "title": "Bolero",
+   "tier": "rare",
+   "accept": [
+    "bolero"
+   ]
+  },
+  {
+   "id": "w:Jitterbug",
+   "name": "Jitterbug",
+   "title": "Jitterbug",
+   "tier": "rare",
+   "accept": [
+    "jitterbug"
+   ]
+  },
+  {
+   "id": "w:Lambada",
+   "name": "Lambada",
+   "title": "Lambada",
+   "tier": "rare",
+   "accept": [
+    "lambada"
+   ]
+  },
+  {
+   "id": "w:Kathak",
+   "name": "Kathak",
+   "title": "Kathak",
+   "tier": "rare",
+   "accept": [
+    "kathak"
+   ]
+  },
+  {
+   "id": "w:Dabke",
+   "name": "Dabke",
+   "title": "Dabke",
+   "tier": "rare",
+   "accept": [
+    "dabke"
+   ]
+  },
+  {
+   "id": "w:Haka",
+   "name": "Haka",
+   "title": "Haka",
+   "tier": "rare",
+   "accept": [
+    "haka"
+   ]
+  },
+  {
+   "id": "w:Clogging",
+   "name": "Clogging",
+   "title": "Clogging",
+   "tier": "rare",
+   "accept": [
+    "clogging"
+   ]
+  },
+  {
+   "id": "w:Boogie-woogie (dance)",
+   "name": "Boogie-woogie",
+   "title": "Boogie-woogie (dance)",
+   "tier": "rare",
+   "accept": [
+    "boogie woogie"
+   ]
+  },
+  {
+   "id": "w:Vogue (dance)",
+   "name": "Vogue",
+   "title": "Vogue (dance)",
+   "tier": "rare",
+   "accept": [
+    "vogue",
+    "voguing"
+   ]
+  },
+  {
+   "id": "w:House dance",
+   "name": "House dance",
+   "title": "House dance",
+   "tier": "rare",
+   "accept": [
+    "house dance"
+   ]
+  },
+  {
+   "id": "w:Macarena (dance)",
+   "name": "Macarena",
+   "title": "Macarena (dance)",
+   "tier": "rare",
+   "accept": [
+    "macarena"
+   ]
+  },
+  {
+   "id": "w:Jig",
+   "name": "Jig",
+   "title": "Jig",
+   "tier": "rare",
+   "accept": [
+    "jig"
+   ]
+  },
+  {
+   "id": "w:Mazurka",
+   "name": "Mazurka",
+   "title": "Mazurka",
+   "tier": "rare",
+   "accept": [
+    "mazurka"
+   ]
+  },
+  {
+   "id": "w:Barn dance",
+   "name": "Barn dance",
+   "title": "Barn dance",
+   "tier": "rare",
+   "accept": [
+    "barn dance"
+   ]
+  },
+  {
+   "id": "w:Cumbia",
+   "name": "Cumbia",
+   "title": "Cumbia",
+   "tier": "rare",
+   "accept": [
+    "cumbia"
+   ]
+  },
+  {
+   "id": "w:Zumba",
+   "name": "Zumba",
+   "title": "Zumba",
+   "tier": "rare",
+   "accept": [
+    "zumba"
+   ]
+  },
+  {
+   "id": "w:West Coast Swing",
+   "name": "West Coast Swing",
+   "title": "West Coast Swing",
+   "tier": "rare",
+   "accept": [
+    "west coast swing"
+   ]
+  },
+  {
+   "id": "w:Zouk",
+   "name": "Zouk",
+   "title": "Zouk",
+   "tier": "rare",
+   "accept": [
+    "zouk"
+   ]
+  },
+  {
+   "id": "w:Kizomba",
+   "name": "Kizomba",
+   "title": "Kizomba",
+   "tier": "rare",
+   "accept": [
+    "kizomba"
+   ]
+  },
+  {
+   "id": "w:Shuffle (dance)",
+   "name": "Shuffle",
+   "title": "Shuffle (dance)",
+   "tier": "rare",
+   "accept": [
+    "shuffle"
+   ]
+  },
+  {
+   "id": "w:Two-step (dance move)",
+   "name": "Two-step",
+   "title": "Two-step (dance move)",
+   "tier": "rare",
+   "accept": [
+    "two step"
+   ]
+  },
+  {
+   "id": "w:Garba (dance)",
+   "name": "Garba",
+   "title": "Garba (dance)",
+   "tier": "rare",
+   "accept": [
+    "garba"
+   ]
+  },
+  {
+   "id": "w:Kathakali",
+   "name": "Kathakali",
+   "title": "Kathakali",
+   "tier": "rare",
+   "accept": [
+    "kathakali"
+   ]
+  },
+  {
+   "id": "w:Hustle (dance)",
+   "name": "Hustle",
+   "title": "Hustle (dance)",
+   "tier": "rare",
+   "accept": [
+    "hustle"
+   ]
+  },
+  {
+   "id": "w:Scottish country dance",
+   "name": "Scottish country dance",
+   "title": "Scottish country dance",
+   "tier": "rare",
+   "accept": [
+    "scottish country dance"
+   ]
+  },
+  {
+   "id": "w:Turfing",
+   "name": "Turfing",
+   "title": "Turfing",
+   "tier": "rare",
+   "accept": [
+    "turfing"
+   ]
+  },
+  {
+   "id": "w:Odissi",
+   "name": "Odissi",
+   "title": "Odissi",
+   "tier": "buried",
+   "accept": [
+    "odissi"
+   ]
+  },
+  {
+   "id": "w:Kuchipudi",
+   "name": "Kuchipudi",
+   "title": "Kuchipudi",
+   "tier": "buried",
+   "accept": [
+    "kuchipudi"
+   ]
+  },
+  {
+   "id": "w:Turkish dance",
+   "name": "Turkish dance",
+   "title": "Turkish dance",
+   "tier": "buried",
+   "accept": [
+    "turkish dance"
+   ]
+  },
+  {
+   "id": "w:Hopak",
+   "name": "Hopak",
+   "title": "Hopak",
+   "tier": "buried",
+   "accept": [
+    "hopak"
+   ]
+  },
+  {
+   "id": "w:Tarantella",
+   "name": "Tarantella",
+   "title": "Tarantella",
+   "tier": "buried",
+   "accept": [
+    "tarantella"
+   ]
+  },
+  {
+   "id": "w:Gavotte",
+   "name": "Gavotte",
+   "title": "Gavotte",
+   "tier": "buried",
+   "accept": [
+    "gavotte"
+   ]
+  },
+  {
+   "id": "w:Black Bottom (dance)",
+   "name": "Black Bottom",
+   "title": "Black Bottom (dance)",
+   "tier": "buried",
+   "accept": [
+    "black bottom"
+   ]
+  },
+  {
+   "id": "w:Butoh",
+   "name": "Butoh",
+   "title": "Butoh",
+   "tier": "buried",
+   "accept": [
+    "butoh"
+   ]
+  },
+  {
+   "id": "w:Balboa (dance)",
+   "name": "Balboa",
+   "title": "Balboa (dance)",
+   "tier": "buried",
+   "accept": [
+    "balboa"
+   ]
+  },
+  {
+   "id": "w:Shag (dance)",
+   "name": "Shag",
+   "title": "Shag (dance)",
+   "tier": "buried",
+   "accept": [
+    "shag"
+   ]
+  },
+  {
+   "id": "w:Reel (dance)",
+   "name": "Reel",
+   "title": "Reel (dance)",
+   "tier": "buried",
+   "accept": [
+    "reel"
+   ]
+  },
+  {
+   "id": "w:Sirtaki",
+   "name": "Sirtaki",
+   "title": "Sirtaki",
+   "tier": "buried",
+   "accept": [
+    "sirtaki"
+   ]
+  },
+  {
+   "id": "w:Quadrille",
+   "name": "Quadrille",
+   "title": "Quadrille",
+   "tier": "buried",
+   "accept": [
+    "quadrille"
+   ]
+  },
+  {
+   "id": "w:Cotillion",
+   "name": "Cotillion",
+   "title": "Cotillion",
+   "tier": "buried",
+   "accept": [
+    "cotillion"
+   ]
+  },
+  {
+   "id": "w:Sarabande",
+   "name": "Sarabande",
+   "title": "Sarabande",
+   "tier": "buried",
+   "accept": [
+    "sarabande"
+   ]
+  },
+  {
+   "id": "w:Polonaise (dance)",
+   "name": "Polonaise",
+   "title": "Polonaise (dance)",
+   "tier": "buried",
+   "accept": [
+    "polonaise"
+   ]
+  },
+  {
+   "id": "w:Pavane",
+   "name": "Pavane",
+   "title": "Pavane",
+   "tier": "buried",
+   "accept": [
+    "pavane"
+   ]
+  },
+  {
+   "id": "w:Galop",
+   "name": "Galop",
+   "title": "Galop",
+   "tier": "buried",
+   "accept": [
+    "galop"
+   ]
+  },
+  {
+   "id": "w:Manipuri dance",
+   "name": "Manipuri dance",
+   "title": "Manipuri dance",
+   "tier": "buried",
+   "accept": [
+    "manipuri dance"
+   ]
+  },
+  {
+   "id": "w:Adumu",
+   "name": "Adumu",
+   "title": "Adumu",
+   "tier": "buried",
+   "accept": [
+    "adumu"
+   ]
+  },
+  {
+   "id": "w:Joget",
+   "name": "Joget",
+   "title": "Joget",
+   "tier": "buried",
+   "accept": [
+    "joget"
+   ]
+  },
+  {
+   "id": "w:Attan",
+   "name": "Attan",
+   "title": "Attan",
+   "tier": "buried",
+   "accept": [
+    "attan"
+   ]
+  },
+  {
+   "id": "w:Contra dance",
+   "name": "Contra dance",
+   "title": "Contra dance",
+   "tier": "buried",
+   "accept": [
+    "contra dance"
+   ]
+  },
+  {
+   "id": "w:Mohiniyattam",
+   "name": "Mohiniyattam",
+   "title": "Mohiniyattam",
+   "tier": "buried",
+   "accept": [
+    "mohiniyattam"
+   ]
+  },
+  {
+   "id": "w:Sword dance",
+   "name": "Sword dance",
+   "title": "Sword dance",
+   "tier": "buried",
+   "accept": [
+    "sword dance"
+   ]
+  },
+  {
+   "id": "w:Maypole dance",
+   "name": "Maypole dance",
+   "title": "Maypole dance",
+   "tier": "buried",
+   "accept": [
+    "maypole dance"
+   ]
+  },
+  {
+   "id": "w:Circle dance",
+   "name": "Circle dance",
+   "title": "Circle dance",
+   "tier": "buried",
+   "accept": [
+    "circle dance"
+   ]
+  },
+  {
+   "id": "w:Wacking",
+   "name": "Wacking",
+   "title": "Wacking",
+   "tier": "buried",
+   "accept": [
+    "wacking"
+   ]
+  },
+  {
+   "id": "w:Schottische",
+   "name": "Schottische",
+   "title": "Schottische",
+   "tier": "buried",
+   "accept": [
+    "schottische"
+   ]
+  },
+  {
+   "id": "w:Cakewalk",
+   "name": "Cakewalk",
+   "title": "Cakewalk",
+   "tier": "buried",
+   "accept": [
+    "cakewalk"
+   ]
+  },
+  {
+   "id": "w:Turkey trot (dance)",
+   "name": "Turkey trot",
+   "title": "Turkey trot (dance)",
+   "tier": "buried",
+   "accept": [
+    "turkey trot"
+   ]
+  },
+  {
+   "id": "w:Gumboot dance",
+   "name": "Gumboot dance",
+   "title": "Gumboot dance",
+   "tier": "buried",
+   "accept": [
+    "gumboot dance"
+   ]
+  },
+  {
+   "id": "w:Bunny hop (dance)",
+   "name": "Bunny hop",
+   "title": "Bunny hop (dance)",
+   "tier": "buried",
+   "accept": [
+    "bunny hop"
+   ]
+  },
+  {
+   "id": "w:Eskista",
+   "name": "Eskista",
+   "title": "Eskista",
+   "tier": "buried",
+   "accept": [
+    "eskista"
+   ]
+  },
+  {
+   "id": "w:Jarabe tapatío",
+   "name": "Jarabe tapatío",
+   "title": "Jarabe tapatío",
+   "tier": "buried",
+   "accept": [
+    "jarabe tapatio"
+   ]
+  },
+  {
+   "id": "w:Volta (dance)",
+   "name": "Volta",
+   "title": "Volta (dance)",
+   "tier": "gem",
+   "accept": [
+    "volta"
+   ]
+  },
+  {
+   "id": "w:Galliard",
+   "name": "Galliard",
+   "title": "Galliard",
+   "tier": "gem",
+   "accept": [
+    "galliard"
+   ]
+  },
+  {
+   "id": "w:Sattriya",
+   "name": "Sattriya",
+   "title": "Sattriya",
+   "tier": "gem",
+   "accept": [
+    "sattriya"
+   ]
+  },
+  {
+   "id": "w:Courante",
+   "name": "Courante",
+   "title": "Courante",
+   "tier": "gem",
+   "accept": [
+    "courante"
+   ]
+  },
+  {
+   "id": "w:Rigaudon",
+   "name": "Rigaudon",
+   "title": "Rigaudon",
+   "tier": "gem",
+   "accept": [
+    "rigaudon"
+   ]
+  },
+  {
+   "id": "w:Bourrée",
+   "name": "Bourrée",
+   "title": "Bourrée",
+   "tier": "gem",
+   "accept": [
+    "bourree"
+   ]
+  },
+  {
+   "id": "w:Gigue",
+   "name": "Gigue",
+   "title": "Gigue",
+   "tier": "gem",
+   "accept": [
+    "gigue"
+   ]
+  },
+  {
+   "id": "w:Allemande",
+   "name": "Allemande",
+   "title": "Allemande",
+   "tier": "gem",
+   "accept": [
+    "allemande"
+   ]
+  },
+  {
+   "id": "w:Branle",
+   "name": "Branle",
+   "title": "Branle",
+   "tier": "gem",
+   "accept": [
+    "branle"
+   ]
+  },
+  {
+   "id": "w:Csárdás",
+   "name": "Csárdás",
+   "title": "Csárdás",
+   "tier": "gem",
+   "accept": [
+    "csardas"
+   ]
+  },
+  {
+   "id": "w:Écossaise",
+   "name": "Écossaise",
+   "title": "Écossaise",
+   "tier": "gem",
+   "accept": [
+    "ecossaise"
+   ]
+  },
+  {
+   "id": "w:Forró",
+   "name": "Forró",
+   "title": "Forró",
+   "tier": "gem",
+   "accept": [
+    "forro"
+   ]
+  },
+  {
+   "id": "w:Halling (dance)",
+   "name": "Halling",
+   "title": "Halling (dance)",
+   "tier": "gem",
+   "accept": [
+    "halling"
+   ]
+  }
+ ]
+}

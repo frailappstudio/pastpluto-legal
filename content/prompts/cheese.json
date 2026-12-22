@@ -1,0 +1,1591 @@
+{
+ "id": "cheese",
+ "prompt": "Name a cheese",
+ "answers": [
+  {
+   "id": "w:Cheddar cheese",
+   "name": "Cheddar cheese",
+   "title": "Cheddar cheese",
+   "tier": "common",
+   "accept": [
+    "cheddar",
+    "cheddar cheese"
+   ]
+  },
+  {
+   "id": "w:Mozzarella",
+   "name": "Mozzarella",
+   "title": "Mozzarella",
+   "tier": "common",
+   "accept": [
+    "mozzarella"
+   ]
+  },
+  {
+   "id": "w:Parmesan",
+   "name": "Parmesan",
+   "title": "Parmesan",
+   "tier": "common",
+   "accept": [
+    "parmesan",
+    "parmigiano reggiano"
+   ]
+  },
+  {
+   "id": "w:Brie",
+   "name": "Brie",
+   "title": "Brie",
+   "tier": "common",
+   "accept": [
+    "brie"
+   ]
+  },
+  {
+   "id": "w:Feta",
+   "name": "Feta",
+   "title": "Feta",
+   "tier": "common",
+   "accept": [
+    "feta"
+   ]
+  },
+  {
+   "id": "w:Gouda cheese",
+   "name": "Gouda cheese",
+   "title": "Gouda cheese",
+   "tier": "known",
+   "accept": [
+    "gouda",
+    "gouda cheese"
+   ]
+  },
+  {
+   "id": "w:Blue cheese",
+   "name": "Blue cheese",
+   "title": "Blue cheese",
+   "tier": "known",
+   "accept": [
+    "blue",
+    "blue cheese"
+   ]
+  },
+  {
+   "id": "w:Swiss cheese",
+   "name": "Swiss cheese",
+   "title": "Swiss cheese",
+   "tier": "known",
+   "accept": [
+    "swiss",
+    "swiss cheese"
+   ]
+  },
+  {
+   "id": "w:Cream cheese",
+   "name": "Cream cheese",
+   "title": "Cream cheese",
+   "tier": "known",
+   "accept": [
+    "cream",
+    "cream cheese"
+   ]
+  },
+  {
+   "id": "w:Goat cheese",
+   "name": "Goat cheese",
+   "title": "Goat cheese",
+   "tier": "known",
+   "accept": [
+    "chevre",
+    "goat",
+    "goat cheese",
+    "goats",
+    "goats cheese"
+   ]
+  },
+  {
+   "id": "w:Cottage cheese",
+   "name": "Cottage cheese",
+   "title": "Cottage cheese",
+   "tier": "known",
+   "accept": [
+    "cottage",
+    "cottage cheese"
+   ]
+  },
+  {
+   "id": "w:Camembert",
+   "name": "Camembert",
+   "title": "Camembert",
+   "tier": "known",
+   "accept": [
+    "camembert"
+   ]
+  },
+  {
+   "id": "w:Ricotta",
+   "name": "Ricotta",
+   "title": "Ricotta",
+   "tier": "known",
+   "accept": [
+    "ricotta"
+   ]
+  },
+  {
+   "id": "w:Halloumi",
+   "name": "Halloumi",
+   "title": "Halloumi",
+   "tier": "known",
+   "accept": [
+    "halloumi"
+   ]
+  },
+  {
+   "id": "w:American cheese",
+   "name": "American cheese",
+   "title": "American cheese",
+   "tier": "known",
+   "accept": [
+    "american",
+    "american cheese"
+   ]
+  },
+  {
+   "id": "w:Edam cheese",
+   "name": "Edam cheese",
+   "title": "Edam cheese",
+   "tier": "known",
+   "accept": [
+    "edam",
+    "edam cheese"
+   ]
+  },
+  {
+   "id": "w:Stilton cheese",
+   "name": "Stilton cheese",
+   "title": "Stilton cheese",
+   "tier": "known",
+   "accept": [
+    "stilton",
+    "stilton cheese"
+   ]
+  },
+  {
+   "id": "w:Red Leicester",
+   "name": "Red Leicester",
+   "title": "Red Leicester",
+   "tier": "known",
+   "accept": [
+    "red leicester"
+   ]
+  },
+  {
+   "id": "w:Emmental cheese",
+   "name": "Emmental cheese",
+   "title": "Emmental cheese",
+   "tier": "known",
+   "accept": [
+    "emmental",
+    "emmental cheese",
+    "emmentaler"
+   ]
+  },
+  {
+   "id": "w:Gruyère cheese",
+   "name": "Gruyère cheese",
+   "title": "Gruyère cheese",
+   "tier": "uncommon",
+   "accept": [
+    "gruyere",
+    "gruyere cheese"
+   ]
+  },
+  {
+   "id": "w:Provolone",
+   "name": "Provolone",
+   "title": "Provolone",
+   "tier": "uncommon",
+   "accept": [
+    "provolone"
+   ]
+  },
+  {
+   "id": "w:Mascarpone",
+   "name": "Mascarpone",
+   "title": "Mascarpone",
+   "tier": "uncommon",
+   "accept": [
+    "mascarpone"
+   ]
+  },
+  {
+   "id": "w:Monterey Jack",
+   "name": "Monterey Jack",
+   "title": "Monterey Jack",
+   "tier": "uncommon",
+   "accept": [
+    "monterey jack"
+   ]
+  },
+  {
+   "id": "w:Gorgonzola",
+   "name": "Gorgonzola",
+   "title": "Gorgonzola",
+   "tier": "uncommon",
+   "accept": [
+    "gorgonzola"
+   ]
+  },
+  {
+   "id": "w:Paneer",
+   "name": "Paneer",
+   "title": "Paneer",
+   "tier": "uncommon",
+   "accept": [
+    "paneer"
+   ]
+  },
+  {
+   "id": "w:Roquefort",
+   "name": "Roquefort",
+   "title": "Roquefort",
+   "tier": "uncommon",
+   "accept": [
+    "roquefort"
+   ]
+  },
+  {
+   "id": "w:Pecorino Romano",
+   "name": "Pecorino Romano",
+   "title": "Pecorino Romano",
+   "tier": "uncommon",
+   "accept": [
+    "pecorino romano"
+   ]
+  },
+  {
+   "id": "w:Manchego",
+   "name": "Manchego",
+   "title": "Manchego",
+   "tier": "uncommon",
+   "accept": [
+    "manchego"
+   ]
+  },
+  {
+   "id": "w:Wensleydale cheese",
+   "name": "Wensleydale cheese",
+   "title": "Wensleydale cheese",
+   "tier": "uncommon",
+   "accept": [
+    "wensleydale",
+    "wensleydale cheese"
+   ]
+  },
+  {
+   "id": "w:Colby cheese",
+   "name": "Colby cheese",
+   "title": "Colby cheese",
+   "tier": "uncommon",
+   "accept": [
+    "colby",
+    "colby cheese"
+   ]
+  },
+  {
+   "id": "w:Burrata",
+   "name": "Burrata",
+   "title": "Burrata",
+   "tier": "uncommon",
+   "accept": [
+    "burrata"
+   ]
+  },
+  {
+   "id": "w:Cheese curd",
+   "name": "Cheese curd",
+   "title": "Cheese curd",
+   "tier": "uncommon",
+   "accept": [
+    "cheese curd",
+    "cheese curds"
+   ]
+  },
+  {
+   "id": "w:Pepper jack cheese",
+   "name": "Pepper jack cheese",
+   "title": "Pepper jack cheese",
+   "tier": "uncommon",
+   "accept": [
+    "pepper jack",
+    "pepper jack cheese"
+   ]
+  },
+  {
+   "id": "w:String cheese",
+   "name": "String cheese",
+   "title": "String cheese",
+   "tier": "uncommon",
+   "accept": [
+    "string",
+    "string cheese"
+   ]
+  },
+  {
+   "id": "w:Double Gloucester",
+   "name": "Double Gloucester",
+   "title": "Double Gloucester",
+   "tier": "uncommon",
+   "accept": [
+    "double gloucester"
+   ]
+  },
+  {
+   "id": "w:Havarti",
+   "name": "Havarti",
+   "title": "Havarti",
+   "tier": "uncommon",
+   "accept": [
+    "havarti"
+   ]
+  },
+  {
+   "id": "w:Grana Padano",
+   "name": "Grana Padano",
+   "title": "Grana Padano",
+   "tier": "rare",
+   "accept": [
+    "grana padano"
+   ]
+  },
+  {
+   "id": "w:Pecorino",
+   "name": "Pecorino",
+   "title": "Pecorino",
+   "tier": "rare",
+   "accept": [
+    "pecorino"
+   ]
+  },
+  {
+   "id": "w:Asiago cheese",
+   "name": "Asiago cheese",
+   "title": "Asiago cheese",
+   "tier": "rare",
+   "accept": [
+    "asiago",
+    "asiago cheese"
+   ]
+  },
+  {
+   "id": "w:Raclette",
+   "name": "Raclette",
+   "title": "Raclette",
+   "tier": "rare",
+   "accept": [
+    "raclette"
+   ]
+  },
+  {
+   "id": "w:Jarlsberg cheese",
+   "name": "Jarlsberg cheese",
+   "title": "Jarlsberg cheese",
+   "tier": "rare",
+   "accept": [
+    "jarlsberg",
+    "jarlsberg cheese"
+   ]
+  },
+  {
+   "id": "w:Lancashire cheese",
+   "name": "Lancashire cheese",
+   "title": "Lancashire cheese",
+   "tier": "rare",
+   "accept": [
+    "lancashire",
+    "lancashire cheese"
+   ]
+  },
+  {
+   "id": "w:Cheshire cheese",
+   "name": "Cheshire cheese",
+   "title": "Cheshire cheese",
+   "tier": "rare",
+   "accept": [
+    "cheshire",
+    "cheshire cheese"
+   ]
+  },
+  {
+   "id": "w:Fontina",
+   "name": "Fontina",
+   "title": "Fontina",
+   "tier": "rare",
+   "accept": [
+    "fontina"
+   ]
+  },
+  {
+   "id": "w:Muenster cheese",
+   "name": "Muenster cheese",
+   "title": "Muenster cheese",
+   "tier": "rare",
+   "accept": [
+    "muenster",
+    "muenster cheese"
+   ]
+  },
+  {
+   "id": "w:Port Salut",
+   "name": "Port Salut",
+   "title": "Port Salut",
+   "tier": "rare",
+   "accept": [
+    "port salut"
+   ]
+  },
+  {
+   "id": "w:Limburger",
+   "name": "Limburger",
+   "title": "Limburger",
+   "tier": "rare",
+   "accept": [
+    "limburger"
+   ]
+  },
+  {
+   "id": "w:Caerphilly cheese",
+   "name": "Caerphilly cheese",
+   "title": "Caerphilly cheese",
+   "tier": "rare",
+   "accept": [
+    "caerphilly",
+    "caerphilly cheese"
+   ]
+  },
+  {
+   "id": "w:Oaxaca cheese",
+   "name": "Oaxaca cheese",
+   "title": "Oaxaca cheese",
+   "tier": "rare",
+   "accept": [
+    "oaxaca",
+    "oaxaca cheese"
+   ]
+  },
+  {
+   "id": "w:Quark (dairy product)",
+   "name": "Quark",
+   "title": "Quark (dairy product)",
+   "tier": "rare",
+   "accept": [
+    "quark"
+   ]
+  },
+  {
+   "id": "w:Taleggio cheese",
+   "name": "Taleggio cheese",
+   "title": "Taleggio cheese",
+   "tier": "rare",
+   "accept": [
+    "taleggio",
+    "taleggio cheese"
+   ]
+  },
+  {
+   "id": "w:Boursin cheese",
+   "name": "Boursin cheese",
+   "title": "Boursin cheese",
+   "tier": "rare",
+   "accept": [
+    "boursin",
+    "boursin cheese"
+   ]
+  },
+  {
+   "id": "w:Cotija cheese",
+   "name": "Cotija cheese",
+   "title": "Cotija cheese",
+   "tier": "rare",
+   "accept": [
+    "cotija",
+    "cotija cheese"
+   ]
+  },
+  {
+   "id": "w:Queso blanco",
+   "name": "Queso blanco",
+   "title": "Queso blanco",
+   "tier": "rare",
+   "accept": [
+    "queso",
+    "queso blanco"
+   ]
+  },
+  {
+   "id": "w:Reblochon",
+   "name": "Reblochon",
+   "title": "Reblochon",
+   "tier": "rare",
+   "accept": [
+    "reblochon"
+   ]
+  },
+  {
+   "id": "w:Cornish Yarg",
+   "name": "Cornish Yarg",
+   "title": "Cornish Yarg",
+   "tier": "rare",
+   "accept": [
+    "cornish yarg"
+   ]
+  },
+  {
+   "id": "w:Casu martzu",
+   "name": "Casu martzu",
+   "title": "Casu martzu",
+   "tier": "rare",
+   "accept": [
+    "casu martzu"
+   ]
+  },
+  {
+   "id": "w:Brunost",
+   "name": "Brunost",
+   "title": "Brunost",
+   "tier": "rare",
+   "accept": [
+    "brown",
+    "brown cheese",
+    "brunost"
+   ]
+  },
+  {
+   "id": "w:Appenzeller cheese",
+   "name": "Appenzeller cheese",
+   "title": "Appenzeller cheese",
+   "tier": "rare",
+   "accept": [
+    "appenzeller",
+    "appenzeller cheese"
+   ]
+  },
+  {
+   "id": "w:Munster cheese",
+   "name": "Munster cheese",
+   "title": "Munster cheese",
+   "tier": "rare",
+   "accept": [
+    "munster",
+    "munster cheese"
+   ]
+  },
+  {
+   "id": "w:Stracciatella di bufala",
+   "name": "Stracciatella di bufala",
+   "title": "Stracciatella di bufala",
+   "tier": "rare",
+   "accept": [
+    "stracciatella di bufala"
+   ]
+  },
+  {
+   "id": "w:Queso fresco",
+   "name": "Queso fresco",
+   "title": "Queso fresco",
+   "tier": "rare",
+   "accept": [
+    "queso fresco"
+   ]
+  },
+  {
+   "id": "w:Labneh",
+   "name": "Labneh",
+   "title": "Labneh",
+   "tier": "rare",
+   "accept": [
+    "labneh"
+   ]
+  },
+  {
+   "id": "w:Red Windsor",
+   "name": "Red Windsor",
+   "title": "Red Windsor",
+   "tier": "rare",
+   "accept": [
+    "red windsor"
+   ]
+  },
+  {
+   "id": "w:Dolcelatte",
+   "name": "Dolcelatte",
+   "title": "Dolcelatte",
+   "tier": "rare",
+   "accept": [
+    "dolcelatte"
+   ]
+  },
+  {
+   "id": "w:Babybel",
+   "name": "Babybel",
+   "title": "Babybel",
+   "tier": "rare",
+   "accept": [
+    "babybel"
+   ]
+  },
+  {
+   "id": "w:Bel Paese",
+   "name": "Bel Paese",
+   "title": "Bel Paese",
+   "tier": "rare",
+   "accept": [
+    "bel paese"
+   ]
+  },
+  {
+   "id": "w:Stinking Bishop",
+   "name": "Stinking Bishop",
+   "title": "Stinking Bishop",
+   "tier": "rare",
+   "accept": [
+    "stinking bishop"
+   ]
+  },
+  {
+   "id": "w:Comté cheese",
+   "name": "Comté cheese",
+   "title": "Comté cheese",
+   "tier": "rare",
+   "accept": [
+    "comte",
+    "comte cheese"
+   ]
+  },
+  {
+   "id": "w:Dorset Blue Vinney",
+   "name": "Dorset Blue Vinney",
+   "title": "Dorset Blue Vinney",
+   "tier": "rare",
+   "accept": [
+    "dorset blue vinney"
+   ]
+  },
+  {
+   "id": "w:Colby-Jack",
+   "name": "Colby-Jack",
+   "title": "Colby-Jack",
+   "tier": "rare",
+   "accept": [
+    "colby jack",
+    "marble",
+    "marble cheese"
+   ]
+  },
+  {
+   "id": "w:Cambozola",
+   "name": "Cambozola",
+   "title": "Cambozola",
+   "tier": "rare",
+   "accept": [
+    "cambozola"
+   ]
+  },
+  {
+   "id": "w:Shropshire Blue",
+   "name": "Shropshire Blue",
+   "title": "Shropshire Blue",
+   "tier": "rare",
+   "accept": [
+    "shropshire blue"
+   ]
+  },
+  {
+   "id": "w:Scamorza",
+   "name": "Scamorza",
+   "title": "Scamorza",
+   "tier": "buried",
+   "accept": [
+    "scamorza"
+   ]
+  },
+  {
+   "id": "w:Caciocavallo",
+   "name": "Caciocavallo",
+   "title": "Caciocavallo",
+   "tier": "buried",
+   "accept": [
+    "caciocavallo"
+   ]
+  },
+  {
+   "id": "w:Beaufort cheese",
+   "name": "Beaufort cheese",
+   "title": "Beaufort cheese",
+   "tier": "buried",
+   "accept": [
+    "beaufort",
+    "beaufort cheese"
+   ]
+  },
+  {
+   "id": "w:Cantal cheese",
+   "name": "Cantal cheese",
+   "title": "Cantal cheese",
+   "tier": "buried",
+   "accept": [
+    "cantal",
+    "cantal cheese"
+   ]
+  },
+  {
+   "id": "w:Époisses cheese",
+   "name": "Époisses cheese",
+   "title": "Époisses cheese",
+   "tier": "buried",
+   "accept": [
+    "epoisses",
+    "epoisses cheese"
+   ]
+  },
+  {
+   "id": "w:Morbier cheese",
+   "name": "Morbier cheese",
+   "title": "Morbier cheese",
+   "tier": "buried",
+   "accept": [
+    "morbier",
+    "morbier cheese"
+   ]
+  },
+  {
+   "id": "w:Neufchâtel cheese",
+   "name": "Neufchâtel cheese",
+   "title": "Neufchâtel cheese",
+   "tier": "buried",
+   "accept": [
+    "neufchatel",
+    "neufchatel cheese"
+   ]
+  },
+  {
+   "id": "w:Pont-l'Évêque cheese",
+   "name": "Pont-l'Évêque cheese",
+   "title": "Pont-l'Évêque cheese",
+   "tier": "buried",
+   "accept": [
+    "pont leveque",
+    "pont leveque cheese"
+   ]
+  },
+  {
+   "id": "w:Livarot cheese",
+   "name": "Livarot cheese",
+   "title": "Livarot cheese",
+   "tier": "buried",
+   "accept": [
+    "livarot",
+    "livarot cheese"
+   ]
+  },
+  {
+   "id": "w:Saint-Nectaire",
+   "name": "Saint-Nectaire",
+   "title": "Saint-Nectaire",
+   "tier": "buried",
+   "accept": [
+    "saint nectaire"
+   ]
+  },
+  {
+   "id": "w:Chaource cheese",
+   "name": "Chaource cheese",
+   "title": "Chaource cheese",
+   "tier": "buried",
+   "accept": [
+    "chaource",
+    "chaource cheese"
+   ]
+  },
+  {
+   "id": "w:Mimolette",
+   "name": "Mimolette",
+   "title": "Mimolette",
+   "tier": "buried",
+   "accept": [
+    "mimolette"
+   ]
+  },
+  {
+   "id": "w:Leerdammer",
+   "name": "Leerdammer",
+   "title": "Leerdammer",
+   "tier": "buried",
+   "accept": [
+    "leerdammer"
+   ]
+  },
+  {
+   "id": "w:Danish Blue",
+   "name": "Danish Blue",
+   "title": "Danish Blue",
+   "tier": "buried",
+   "accept": [
+    "danish blue"
+   ]
+  },
+  {
+   "id": "w:Derby cheese",
+   "name": "Derby cheese",
+   "title": "Derby cheese",
+   "tier": "buried",
+   "accept": [
+    "derby",
+    "derby cheese"
+   ]
+  },
+  {
+   "id": "w:Sage Derby",
+   "name": "Sage Derby",
+   "title": "Sage Derby",
+   "tier": "buried",
+   "accept": [
+    "sage derby"
+   ]
+  },
+  {
+   "id": "w:Robiola",
+   "name": "Robiola",
+   "title": "Robiola",
+   "tier": "buried",
+   "accept": [
+    "robiola"
+   ]
+  },
+  {
+   "id": "w:Idiazabal cheese",
+   "name": "Idiazabal cheese",
+   "title": "Idiazabal cheese",
+   "tier": "buried",
+   "accept": [
+    "idiazabal",
+    "idiazabal cheese"
+   ]
+  },
+  {
+   "id": "w:Cabrales cheese",
+   "name": "Cabrales cheese",
+   "title": "Cabrales cheese",
+   "tier": "buried",
+   "accept": [
+    "cabrales",
+    "cabrales cheese"
+   ]
+  },
+  {
+   "id": "w:Tetilla cheese",
+   "name": "Tetilla cheese",
+   "title": "Tetilla cheese",
+   "tier": "buried",
+   "accept": [
+    "tetilla",
+    "tetilla cheese"
+   ]
+  },
+  {
+   "id": "w:Mahón cheese",
+   "name": "Mahón cheese",
+   "title": "Mahón cheese",
+   "tier": "buried",
+   "accept": [
+    "mahon",
+    "mahon cheese"
+   ]
+  },
+  {
+   "id": "w:Chhena",
+   "name": "Chhena",
+   "title": "Chhena",
+   "tier": "buried",
+   "accept": [
+    "chhena"
+   ]
+  },
+  {
+   "id": "w:Akkawi",
+   "name": "Akkawi",
+   "title": "Akkawi",
+   "tier": "buried",
+   "accept": [
+    "akkawi"
+   ]
+  },
+  {
+   "id": "w:Nabulsi cheese",
+   "name": "Nabulsi cheese",
+   "title": "Nabulsi cheese",
+   "tier": "buried",
+   "accept": [
+    "nabulsi",
+    "nabulsi cheese"
+   ]
+  },
+  {
+   "id": "w:Kashkaval",
+   "name": "Kashkaval",
+   "title": "Kashkaval",
+   "tier": "buried",
+   "accept": [
+    "kashkaval"
+   ]
+  },
+  {
+   "id": "w:Kasseri",
+   "name": "Kasseri",
+   "title": "Kasseri",
+   "tier": "buried",
+   "accept": [
+    "kasseri"
+   ]
+  },
+  {
+   "id": "w:Kefalotyri",
+   "name": "Kefalotyri",
+   "title": "Kefalotyri",
+   "tier": "buried",
+   "accept": [
+    "kefalotyri"
+   ]
+  },
+  {
+   "id": "w:Graviera",
+   "name": "Graviera",
+   "title": "Graviera",
+   "tier": "buried",
+   "accept": [
+    "graviera"
+   ]
+  },
+  {
+   "id": "w:Mizithra",
+   "name": "Mizithra",
+   "title": "Mizithra",
+   "tier": "buried",
+   "accept": [
+    "mizithra"
+   ]
+  },
+  {
+   "id": "w:Leipäjuusto",
+   "name": "Leipäjuusto",
+   "title": "Leipäjuusto",
+   "tier": "buried",
+   "accept": [
+    "leipajuusto"
+   ]
+  },
+  {
+   "id": "w:Västerbotten cheese",
+   "name": "Västerbotten cheese",
+   "title": "Västerbotten cheese",
+   "tier": "buried",
+   "accept": [
+    "vasterbotten",
+    "vasterbotten cheese"
+   ]
+  },
+  {
+   "id": "w:Oscypek",
+   "name": "Oscypek",
+   "title": "Oscypek",
+   "tier": "buried",
+   "accept": [
+    "oscypek"
+   ]
+  },
+  {
+   "id": "w:Oka cheese",
+   "name": "Oka cheese",
+   "title": "Oka cheese",
+   "tier": "buried",
+   "accept": [
+    "oka",
+    "oka cheese"
+   ]
+  },
+  {
+   "id": "w:Tilsit cheese",
+   "name": "Tilsit cheese",
+   "title": "Tilsit cheese",
+   "tier": "buried",
+   "accept": [
+    "tilsit",
+    "tilsit cheese"
+   ]
+  },
+  {
+   "id": "w:Vacherin",
+   "name": "Vacherin",
+   "title": "Vacherin",
+   "tier": "buried",
+   "accept": [
+    "vacherin"
+   ]
+  },
+  {
+   "id": "w:Vacherin Mont d'Or",
+   "name": "Vacherin Mont d'Or",
+   "title": "Vacherin Mont d'Or",
+   "tier": "buried",
+   "accept": [
+    "vacherin mont dor"
+   ]
+  },
+  {
+   "id": "w:Sbrinz",
+   "name": "Sbrinz",
+   "title": "Sbrinz",
+   "tier": "buried",
+   "accept": [
+    "sbrinz"
+   ]
+  },
+  {
+   "id": "w:Tête de Moine",
+   "name": "Tête de Moine",
+   "title": "Tête de Moine",
+   "tier": "buried",
+   "accept": [
+    "tete de moine"
+   ]
+  },
+  {
+   "id": "w:Bleu d'Auvergne",
+   "name": "Bleu d'Auvergne",
+   "title": "Bleu d'Auvergne",
+   "tier": "buried",
+   "accept": [
+    "bleu dauvergne"
+   ]
+  },
+  {
+   "id": "w:Fourme d'Ambert",
+   "name": "Fourme d'Ambert",
+   "title": "Fourme d'Ambert",
+   "tier": "buried",
+   "accept": [
+    "fourme dambert"
+   ]
+  },
+  {
+   "id": "w:Saint-Marcellin",
+   "name": "Saint-Marcellin",
+   "title": "Saint-Marcellin",
+   "tier": "buried",
+   "accept": [
+    "saint marcellin"
+   ]
+  },
+  {
+   "id": "w:Ossau-Iraty",
+   "name": "Ossau-Iraty",
+   "title": "Ossau-Iraty",
+   "tier": "buried",
+   "accept": [
+    "ossau iraty"
+   ]
+  },
+  {
+   "id": "w:Valençay cheese",
+   "name": "Valençay cheese",
+   "title": "Valençay cheese",
+   "tier": "buried",
+   "accept": [
+    "valencay",
+    "valencay cheese"
+   ]
+  },
+  {
+   "id": "w:Maasdam cheese",
+   "name": "Maasdam cheese",
+   "title": "Maasdam cheese",
+   "tier": "buried",
+   "accept": [
+    "maasdam",
+    "maasdam cheese"
+   ]
+  },
+  {
+   "id": "w:Leyden cheese",
+   "name": "Leyden cheese",
+   "title": "Leyden cheese",
+   "tier": "buried",
+   "accept": [
+    "leyden",
+    "leyden cheese"
+   ]
+  },
+  {
+   "id": "w:Cashel Blue",
+   "name": "Cashel Blue",
+   "title": "Cashel Blue",
+   "tier": "buried",
+   "accept": [
+    "cashel blue"
+   ]
+  },
+  {
+   "id": "w:Dubliner cheese",
+   "name": "Dubliner cheese",
+   "title": "Dubliner cheese",
+   "tier": "buried",
+   "accept": [
+    "dubliner",
+    "dubliner cheese"
+   ]
+  },
+  {
+   "id": "w:Serra da Estrela cheese",
+   "name": "Serra da Estrela cheese",
+   "title": "Serra da Estrela cheese",
+   "tier": "buried",
+   "accept": [
+    "serra da estrela",
+    "serra da estrela cheese"
+   ]
+  },
+  {
+   "id": "w:Liptauer",
+   "name": "Liptauer",
+   "title": "Liptauer",
+   "tier": "buried",
+   "accept": [
+    "liptauer"
+   ]
+  },
+  {
+   "id": "w:Humboldt Fog",
+   "name": "Humboldt Fog",
+   "title": "Humboldt Fog",
+   "tier": "buried",
+   "accept": [
+    "humboldt fog"
+   ]
+  },
+  {
+   "id": "w:Oxford Blue",
+   "name": "Oxford Blue",
+   "title": "Oxford Blue",
+   "tier": "buried",
+   "accept": [
+    "oxford blue"
+   ]
+  },
+  {
+   "id": "w:Cornish Blue",
+   "name": "Cornish Blue",
+   "title": "Cornish Blue",
+   "tier": "buried",
+   "accept": [
+    "cornish blue"
+   ]
+  },
+  {
+   "id": "w:Swaledale cheese",
+   "name": "Swaledale cheese",
+   "title": "Swaledale cheese",
+   "tier": "buried",
+   "accept": [
+    "swaledale",
+    "swaledale cheese"
+   ]
+  },
+  {
+   "id": "w:Brick cheese",
+   "name": "Brick cheese",
+   "title": "Brick cheese",
+   "tier": "buried",
+   "accept": [
+    "brick",
+    "brick cheese"
+   ]
+  },
+  {
+   "id": "w:Farmer cheese",
+   "name": "Farmer cheese",
+   "title": "Farmer cheese",
+   "tier": "buried",
+   "accept": [
+    "farmer",
+    "farmer cheese"
+   ]
+  },
+  {
+   "id": "w:Provel cheese",
+   "name": "Provel cheese",
+   "title": "Provel cheese",
+   "tier": "buried",
+   "accept": [
+    "provel",
+    "provel cheese"
+   ]
+  },
+  {
+   "id": "w:Butterkäse",
+   "name": "Butterkäse",
+   "title": "Butterkäse",
+   "tier": "buried",
+   "accept": [
+    "butterkase"
+   ]
+  },
+  {
+   "id": "w:Crescenza",
+   "name": "Crescenza",
+   "title": "Crescenza",
+   "tier": "buried",
+   "accept": [
+    "crescenza"
+   ]
+  },
+  {
+   "id": "w:Montasio",
+   "name": "Montasio",
+   "title": "Montasio",
+   "tier": "buried",
+   "accept": [
+    "montasio"
+   ]
+  },
+  {
+   "id": "w:Piave cheese",
+   "name": "Piave cheese",
+   "title": "Piave cheese",
+   "tier": "buried",
+   "accept": [
+    "piave",
+    "piave cheese"
+   ]
+  },
+  {
+   "id": "w:Brocciu",
+   "name": "Brocciu",
+   "title": "Brocciu",
+   "tier": "buried",
+   "accept": [
+    "brocciu"
+   ]
+  },
+  {
+   "id": "w:Fromage blanc",
+   "name": "Fromage blanc",
+   "title": "Fromage blanc",
+   "tier": "buried",
+   "accept": [
+    "fromage blanc"
+   ]
+  },
+  {
+   "id": "w:Saint-Félicien cheese",
+   "name": "Saint-Félicien cheese",
+   "title": "Saint-Félicien cheese",
+   "tier": "buried",
+   "accept": [
+    "saint felicien",
+    "saint felicien cheese"
+   ]
+  },
+  {
+   "id": "w:Maroilles cheese",
+   "name": "Maroilles cheese",
+   "title": "Maroilles cheese",
+   "tier": "buried",
+   "accept": [
+    "maroilles",
+    "maroilles cheese"
+   ]
+  },
+  {
+   "id": "w:Langres cheese",
+   "name": "Langres cheese",
+   "title": "Langres cheese",
+   "tier": "buried",
+   "accept": [
+    "langres",
+    "langres cheese"
+   ]
+  },
+  {
+   "id": "w:Brillat-Savarin cheese",
+   "name": "Brillat-Savarin cheese",
+   "title": "Brillat-Savarin cheese",
+   "tier": "buried",
+   "accept": [
+    "brillat savarin",
+    "brillat savarin cheese"
+   ]
+  },
+  {
+   "id": "w:Sainte-Maure de Touraine",
+   "name": "Sainte-Maure de Touraine",
+   "title": "Sainte-Maure de Touraine",
+   "tier": "buried",
+   "accept": [
+    "sainte maure de touraine"
+   ]
+  },
+  {
+   "id": "w:Anari cheese",
+   "name": "Anari cheese",
+   "title": "Anari cheese",
+   "tier": "buried",
+   "accept": [
+    "anari",
+    "anari cheese"
+   ]
+  },
+  {
+   "id": "w:Chechil",
+   "name": "Chechil",
+   "title": "Chechil",
+   "tier": "buried",
+   "accept": [
+    "chechil"
+   ]
+  },
+  {
+   "id": "w:Sulguni",
+   "name": "Sulguni",
+   "title": "Sulguni",
+   "tier": "buried",
+   "accept": [
+    "sulguni"
+   ]
+  },
+  {
+   "id": "w:Chhurpi",
+   "name": "Chhurpi",
+   "title": "Chhurpi",
+   "tier": "buried",
+   "accept": [
+    "chhurpi"
+   ]
+  },
+  {
+   "id": "w:Jibneh Arabieh",
+   "name": "Jibneh Arabieh",
+   "title": "Jibneh Arabieh",
+   "tier": "buried",
+   "accept": [
+    "jibneh arabieh"
+   ]
+  },
+  {
+   "id": "w:Beyaz peynir",
+   "name": "Beyaz peynir",
+   "title": "Beyaz peynir",
+   "tier": "buried",
+   "accept": [
+    "beyaz peynir"
+   ]
+  },
+  {
+   "id": "w:Queijo Coalho",
+   "name": "Queijo Coalho",
+   "title": "Queijo Coalho",
+   "tier": "buried",
+   "accept": [
+    "queijo coalho"
+   ]
+  },
+  {
+   "id": "w:Minas cheese",
+   "name": "Minas cheese",
+   "title": "Minas cheese",
+   "tier": "buried",
+   "accept": [
+    "minas",
+    "minas cheese"
+   ]
+  },
+  {
+   "id": "w:Pule cheese",
+   "name": "Pule cheese",
+   "title": "Pule cheese",
+   "tier": "buried",
+   "accept": [
+    "pule",
+    "pule cheese"
+   ]
+  },
+  {
+   "id": "w:Olomoucké syrečky",
+   "name": "Olomoucké syrečky",
+   "title": "Olomoucké syrečky",
+   "tier": "gem",
+   "accept": [
+    "olomoucke syrecky"
+   ]
+  },
+  {
+   "id": "w:Milbenkäse",
+   "name": "Milbenkäse",
+   "title": "Milbenkäse",
+   "tier": "gem",
+   "accept": [
+    "milbenkase"
+   ]
+  },
+  {
+   "id": "w:Flower of Rajya",
+   "name": "Flower of Rajya",
+   "title": "Flower of Rajya",
+   "tier": "gem",
+   "accept": [
+    "flower of rajya"
+   ]
+  },
+  {
+   "id": "w:Rubing",
+   "name": "Rubing",
+   "title": "Rubing",
+   "tier": "gem",
+   "accept": [
+    "rubing"
+   ]
+  },
+  {
+   "id": "w:Rushan cheese",
+   "name": "Rushan cheese",
+   "title": "Rushan cheese",
+   "tier": "gem",
+   "accept": [
+    "rushan",
+    "rushan cheese"
+   ]
+  },
+  {
+   "id": "w:Kalari cheese",
+   "name": "Kalari cheese",
+   "title": "Kalari cheese",
+   "tier": "gem",
+   "accept": [
+    "kalari",
+    "kalari cheese"
+   ]
+  },
+  {
+   "id": "w:Caravane cheese",
+   "name": "Caravane cheese",
+   "title": "Caravane cheese",
+   "tier": "gem",
+   "accept": [
+    "caravane",
+    "caravane cheese"
+   ]
+  },
+  {
+   "id": "w:Vieux-Boulogne",
+   "name": "Vieux-Boulogne",
+   "title": "Vieux-Boulogne",
+   "tier": "gem",
+   "accept": [
+    "vieux boulogne"
+   ]
+  },
+  {
+   "id": "w:Gamalost",
+   "name": "Gamalost",
+   "title": "Gamalost",
+   "tier": "gem",
+   "accept": [
+    "gamalost"
+   ]
+  },
+  {
+   "id": "w:Pultost",
+   "name": "Pultost",
+   "title": "Pultost",
+   "tier": "gem",
+   "accept": [
+    "pultost"
+   ]
+  },
+  {
+   "id": "w:Salers cheese",
+   "name": "Salers cheese",
+   "title": "Salers cheese",
+   "tier": "gem",
+   "accept": [
+    "salers",
+    "salers cheese"
+   ]
+  },
+  {
+   "id": "w:Laguiole cheese",
+   "name": "Laguiole cheese",
+   "title": "Laguiole cheese",
+   "tier": "gem",
+   "accept": [
+    "laguiole",
+    "laguiole cheese"
+   ]
+  },
+  {
+   "id": "w:Bitto",
+   "name": "Bitto",
+   "title": "Bitto",
+   "tier": "gem",
+   "accept": [
+    "bitto"
+   ]
+  },
+  {
+   "id": "w:Castelmagno cheese",
+   "name": "Castelmagno cheese",
+   "title": "Castelmagno cheese",
+   "tier": "gem",
+   "accept": [
+    "castelmagno",
+    "castelmagno cheese"
+   ]
+  },
+  {
+   "id": "w:Bandel cheese",
+   "name": "Bandel cheese",
+   "title": "Bandel cheese",
+   "tier": "gem",
+   "accept": [
+    "bandel",
+    "bandel cheese"
+   ]
+  },
+  {
+   "id": "w:São Jorge cheese",
+   "name": "São Jorge cheese",
+   "title": "São Jorge cheese",
+   "tier": "gem",
+   "accept": [
+    "sao jorge",
+    "sao jorge cheese"
+   ]
+  },
+  {
+   "id": "w:Gräddost",
+   "name": "Gräddost",
+   "title": "Gräddost",
+   "tier": "gem",
+   "accept": [
+    "graddost"
+   ]
+  },
+  {
+   "id": "w:Formaggio di Fossa",
+   "name": "Formaggio di Fossa",
+   "title": "Formaggio di Fossa",
+   "tier": "gem",
+   "accept": [
+    "formaggio di fossa"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,537 @@
+{
+ "id": "nba-team",
+ "prompt": "Name an NBA team",
+ "answers": [
+  {
+   "id": "Q121783",
+   "name": "Los Angeles Lakers",
+   "title": "Los Angeles Lakers",
+   "tier": "common",
+   "accept": [
+    "la laker",
+    "la lakers",
+    "lake show",
+    "lakers",
+    "lakerscom",
+    "lakeshow",
+    "los angeles laker",
+    "los angeles lakers",
+    "los angles lakers",
+    "losangeles lakers",
+    "minneapolis lakers",
+    "minnesota lakers",
+    "nba lakers",
+    "purple and gold"
+   ]
+  },
+  {
+   "id": "Q157376",
+   "name": "Golden State Warriors",
+   "title": "Golden State Warriors",
+   "tier": "common",
+   "accept": [
+    "dub nation",
+    "golden gate warriors",
+    "golden st warriors",
+    "golden state warrior",
+    "golden state warriors",
+    "goldens state warriors",
+    "goldenstatewarriors",
+    "gs warriors",
+    "gs warrriors",
+    "gsw",
+    "nba warriors",
+    "oakland warriors",
+    "philadelphia warriors",
+    "san francisco warriors",
+    "warriors",
+    "warriorscom"
+   ]
+  },
+  {
+   "id": "Q128109",
+   "name": "Chicago Bulls",
+   "title": "Chicago Bulls",
+   "tier": "common",
+   "accept": [
+    "bulls",
+    "chicago basketball team",
+    "chicago bull",
+    "chicago bulls",
+    "john ligmanowski"
+   ]
+  },
+  {
+   "id": "Q131371",
+   "name": "Boston Celtics",
+   "title": "Boston Celtics",
+   "tier": "common",
+   "accept": [
+    "bc celtics",
+    "boston basketball partners",
+    "boston basketball partners llc",
+    "boston basketball team",
+    "boston celtic",
+    "boston celtics",
+    "boston celts",
+    "boston seltics",
+    "celtics",
+    "celts",
+    "green and white",
+    "nba celtics",
+    "seltics"
+   ]
+  },
+  {
+   "id": "Q169138",
+   "name": "Miami Heat",
+   "title": "Miami Heat",
+   "tier": "common",
+   "accept": [
+    "head coaches of the miami heat",
+    "heat",
+    "heat basketball",
+    "heat culture",
+    "miami basketball team",
+    "miami heat"
+   ]
+  },
+  {
+   "id": "Q131364",
+   "name": "New York Knicks",
+   "title": "New York Knicks",
+   "tier": "common",
+   "accept": [
+    "dick helm",
+    "knicks",
+    "knicks basketball team",
+    "manhattan knicks",
+    "minutemen",
+    "new york basketball team",
+    "new york knick",
+    "new york knickerbockers",
+    "new york knicks",
+    "new york knicks city dancers",
+    "new york knicks city kids",
+    "new york nicks",
+    "nicks",
+    "ny knickerbockers",
+    "ny knicks",
+    "nyk"
+   ]
+  },
+  {
+   "id": "Q572134",
+   "name": "Brooklyn Nets",
+   "title": "Brooklyn Nets",
+   "tier": "known",
+   "accept": [
+    "brooklyn basketball team",
+    "brooklyn nets",
+    "jeffrey b gewirtz",
+    "nba nets",
+    "nets",
+    "new jersey americans",
+    "new jersey brooklyn nets",
+    "new jersey nets",
+    "new york freighters",
+    "new york nets",
+    "nj nets",
+    "njnets"
+   ]
+  },
+  {
+   "id": "Q132893",
+   "name": "Dallas Mavericks",
+   "title": "Dallas Mavericks",
+   "tier": "known",
+   "accept": [
+    "champ and mavs man",
+    "d mavs",
+    "dalas mavericks",
+    "dallas basketball team",
+    "dallas maverick",
+    "dallas mavericks",
+    "dallas mavricks",
+    "dallas mavs",
+    "mavericks",
+    "mavs"
+   ]
+  },
+  {
+   "id": "Q161345",
+   "name": "Houston Rockets",
+   "title": "Houston Rockets",
+   "tier": "known",
+   "accept": [
+    "charlie thomas",
+    "houston basketball team",
+    "houston rocket",
+    "houston rockets",
+    "rockets",
+    "san diego rockets"
+   ]
+  },
+  {
+   "id": "Q138089",
+   "name": "Philadelphia 76ers",
+   "title": "Philadelphia 76ers",
+   "tier": "known",
+   "accept": [
+    "6ers",
+    "76ers",
+    "phila 76ers",
+    "phila sixers",
+    "philadelphia 76er",
+    "philadelphia 76ers",
+    "philadelphia basketball team",
+    "philadelphia sixers",
+    "phildelphia 76ers",
+    "philedelphia 76ers",
+    "philidelphia 76ers",
+    "philly 76ers",
+    "philly sixers",
+    "sixers",
+    "syracuse nationals",
+    "syracuse nats"
+   ]
+  },
+  {
+   "id": "Q159729",
+   "name": "San Antonio Spurs",
+   "title": "San Antonio Spurs",
+   "tier": "known",
+   "accept": [
+    "dallas chaparrals",
+    "los spurs",
+    "peter j holt",
+    "sa spurs",
+    "san antonio basketball team",
+    "san antonio gunslingers",
+    "san antonio spur",
+    "san antonio spurs",
+    "spurs",
+    "texas chaparrals"
+   ]
+  },
+  {
+   "id": "Q169637",
+   "name": "Milwaukee Bucks",
+   "title": "Milwaukee Bucks",
+   "tier": "known",
+   "accept": [
+    "bucks",
+    "milwaukee basketball team",
+    "milwaukee buccaneers",
+    "milwaukee bucks",
+    "milwaukee robins"
+   ]
+  },
+  {
+   "id": "Q164177",
+   "name": "Phoenix Suns",
+   "title": "Phoenix Suns",
+   "tier": "known",
+   "accept": [
+    "arizona suns",
+    "phoenix basketball team",
+    "phoenix sun",
+    "phoenix suns",
+    "phx suns",
+    "suns"
+   ]
+  },
+  {
+   "id": "Q162954",
+   "name": "Denver Nuggets",
+   "title": "Denver Nuggets",
+   "tier": "known",
+   "accept": [
+    "colorado nuggets",
+    "denver basketball team",
+    "denver larks",
+    "denver nuggets",
+    "denver nuggetts",
+    "denver rockets",
+    "jonathon herrera",
+    "nuggets",
+    "nugs"
+   ]
+  },
+  {
+   "id": "Q132880",
+   "name": "Toronto Raptors",
+   "title": "Toronto Raptors",
+   "tier": "known",
+   "accept": [
+    "raptors",
+    "raptorschat",
+    "tampa bay raptors",
+    "toronto basketball team",
+    "toronto rapters",
+    "toronto raptor",
+    "toronto raptors",
+    "we the north"
+   ]
+  },
+  {
+   "id": "Q976396",
+   "name": "Los Angeles Clippers",
+   "title": "Los Angeles Clippers",
+   "tier": "uncommon",
+   "accept": [
+    "buffalo braves",
+    "clippers",
+    "clippers los angeles",
+    "clips",
+    "la chokers",
+    "la clippers",
+    "los angeles clipper",
+    "los angeles clippers",
+    "los clippers",
+    "san diego clippers"
+   ]
+  },
+  {
+   "id": "Q162990",
+   "name": "Cleveland Cavaliers",
+   "title": "Cleveland Cavaliers",
+   "tier": "uncommon",
+   "accept": [
+    "cavaliers",
+    "cavaliers cleveland",
+    "cavs",
+    "cleaveland cavaliers",
+    "cleveland basketball team",
+    "cleveland cavalier",
+    "cleveland cavaliers",
+    "cleveland cavs"
+   ]
+  },
+  {
+   "id": "Q180950",
+   "name": "Oklahoma City Thunder",
+   "title": "Oklahoma City Thunder",
+   "tier": "uncommon",
+   "accept": [
+    "nba oklahoma city",
+    "nba oklahoma city franchise",
+    "ok thunder",
+    "okc nba",
+    "okc thunder",
+    "okla city thunder",
+    "oklahoma city basketball team",
+    "oklahoma city national basketball association franchise",
+    "oklahoma city national basketball association team",
+    "oklahoma city nba",
+    "oklahoma city nba franchise",
+    "oklahoma city nba team",
+    "oklahoma city thunder",
+    "oklahoma city thunders",
+    "thunder"
+   ]
+  },
+  {
+   "id": "Q159893",
+   "name": "Atlanta Hawks",
+   "title": "Atlanta Hawks",
+   "tier": "uncommon",
+   "accept": [
+    "atl hawks",
+    "atlanta hawks",
+    "atlanta hawks basketball club",
+    "buffalo bisons",
+    "hawks",
+    "milwaukee hawks",
+    "nba hawks",
+    "saint louis hawks",
+    "st louis hawks",
+    "tri cities blackhawks"
+   ]
+  },
+  {
+   "id": "Q170649",
+   "name": "Utah Jazz",
+   "title": "Utah Jazz",
+   "tier": "uncommon",
+   "accept": [
+    "jazz",
+    "new orleans jazz",
+    "salt lake city basketball team",
+    "salt lake city jazz",
+    "utah jaz",
+    "utah jazz"
+   ]
+  },
+  {
+   "id": "Q169661",
+   "name": "Detroit Pistons",
+   "title": "Detroit Pistons",
+   "tier": "uncommon",
+   "accept": [
+    "bad boys",
+    "det pistons",
+    "detroit basketball team",
+    "detroit piston",
+    "detroit pistons",
+    "fort wayne pistons",
+    "fort wayne zollner pistons",
+    "ft wayne zollner pistons",
+    "pistons",
+    "stons",
+    "zollner pistons"
+   ]
+  },
+  {
+   "id": "Q170329",
+   "name": "Indiana Pacers",
+   "title": "Indiana Pacers",
+   "tier": "uncommon",
+   "accept": [
+    "indiana pacers",
+    "indianapolis basketball team",
+    "indianapolis pacers",
+    "pacers",
+    "pacers sports and entertainment"
+   ]
+  },
+  {
+   "id": "Q167253",
+   "name": "Portland Trail Blazers",
+   "title": "Portland Trail Blazers",
+   "tier": "rare",
+   "accept": [
+    "blazermania",
+    "blazers",
+    "portland basketball team",
+    "portland blazers",
+    "portland trail blazer",
+    "portland trail blazers",
+    "portland trailblazers",
+    "portland trial blazers",
+    "trail blazers",
+    "trial blazers"
+   ]
+  },
+  {
+   "id": "Q166105",
+   "name": "Sacramento Kings",
+   "title": "Sacramento Kings",
+   "tier": "rare",
+   "accept": [
+    "cincinatti royals",
+    "cincinnati royals",
+    "kansas city kings",
+    "kansas city omaha kings",
+    "kings",
+    "rochester royals",
+    "sac kings",
+    "sacramento basketball team",
+    "sacramento kings",
+    "sacremento kings"
+   ]
+  },
+  {
+   "id": "Q161337",
+   "name": "Orlando Magic",
+   "title": "Orlando Magic",
+   "tier": "rare",
+   "accept": [
+    "adventhealth training center",
+    "magic",
+    "magic orlando",
+    "orlando basketball team",
+    "orlando magic"
+   ]
+  },
+  {
+   "id": "Q165529",
+   "name": "Memphis Grizzlies",
+   "title": "Memphis Grizzlies",
+   "tier": "rare",
+   "accept": [
+    "dana davis",
+    "grizz",
+    "grizzlies",
+    "memphis basketball team",
+    "memphis grizzles",
+    "memphis grizzlies"
+   ]
+  },
+  {
+   "id": "Q170558",
+   "name": "Minnesota Timberwolves",
+   "title": "Minnesota Timberwolves",
+   "tier": "rare",
+   "accept": [
+    "crunch",
+    "marv wolfenson",
+    "minneapolis basketball team",
+    "minneapolis timberwolves",
+    "minnesota t wolves",
+    "minnesota timberwolves",
+    "minnesota twolves",
+    "minnesota wolves",
+    "minnesotatwolves",
+    "t wolves",
+    "timberwolves",
+    "twolves",
+    "wolves"
+   ]
+  },
+  {
+   "id": "Q172339",
+   "name": "New Orleans Pelicans",
+   "title": "New Orleans Pelicans",
+   "tier": "buried",
+   "accept": [
+    "hornets new orleans",
+    "new orleans basketball team",
+    "new orleans hornets",
+    "new orleans oklahoma city hornets",
+    "new orleans pelicans",
+    "no oklahoma city hornets",
+    "no pelicans",
+    "nola pelicans",
+    "pelicans",
+    "raleigh pelicans"
+   ]
+  },
+  {
+   "id": "Q169165",
+   "name": "Washington Wizards",
+   "title": "Washington Wizards",
+   "tier": "buried",
+   "accept": [
+    "baltimore bullets",
+    "capital bullets",
+    "chicago packers",
+    "chicago zephyrs",
+    "lossington lizards",
+    "washingotn wiziards",
+    "washington bullets",
+    "washington wiz",
+    "washington wizards",
+    "wiz",
+    "wizards"
+   ]
+  },
+  {
+   "id": "Q163480",
+   "name": "Charlotte Hornets",
+   "title": "Charlotte Hornets",
+   "tier": "gem",
+   "accept": [
+    "2003 04 charlotte bobcats season",
+    "carolina hornets",
+    "charlotte basketball team",
+    "charlotte bobcats",
+    "charlotte flight",
+    "charlotte hornets",
+    "charlotte hornets bobcats",
+    "hornets",
+    "nba hornets"
+   ]
+  }
+ ]
+}

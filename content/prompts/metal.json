@@ -1,0 +1,1268 @@
+{
+ "id": "metal",
+ "prompt": "Name a metal",
+ "answers": [
+  {
+   "id": "w:Iron",
+   "name": "Iron",
+   "title": "Iron",
+   "tier": "common",
+   "accept": [
+    "fe",
+    "iron"
+   ]
+  },
+  {
+   "id": "w:Gold",
+   "name": "Gold",
+   "title": "Gold",
+   "tier": "common",
+   "accept": [
+    "au",
+    "gold"
+   ]
+  },
+  {
+   "id": "w:Silver",
+   "name": "Silver",
+   "title": "Silver",
+   "tier": "common",
+   "accept": [
+    "ag",
+    "silver"
+   ]
+  },
+  {
+   "id": "w:Copper",
+   "name": "Copper",
+   "title": "Copper",
+   "tier": "common",
+   "accept": [
+    "copper",
+    "cu"
+   ]
+  },
+  {
+   "id": "w:Aluminium",
+   "name": "Aluminium",
+   "title": "Aluminium",
+   "tier": "common",
+   "accept": [
+    "aluminium",
+    "aluminum"
+   ]
+  },
+  {
+   "id": "w:Steel",
+   "name": "Steel",
+   "title": "Steel",
+   "tier": "common",
+   "accept": [
+    "carbon steel",
+    "steel"
+   ]
+  },
+  {
+   "id": "w:Zinc",
+   "name": "Zinc",
+   "title": "Zinc",
+   "tier": "common",
+   "accept": [
+    "zinc",
+    "zn"
+   ]
+  },
+  {
+   "id": "w:Lead",
+   "name": "Lead",
+   "title": "Lead",
+   "tier": "common",
+   "accept": [
+    "lead",
+    "pb"
+   ]
+  },
+  {
+   "id": "w:Tin",
+   "name": "Tin",
+   "title": "Tin",
+   "tier": "common",
+   "accept": [
+    "sn",
+    "tin"
+   ]
+  },
+  {
+   "id": "w:Titanium",
+   "name": "Titanium",
+   "title": "Titanium",
+   "tier": "common",
+   "accept": [
+    "ti",
+    "titanium"
+   ]
+  },
+  {
+   "id": "w:Nickel",
+   "name": "Nickel",
+   "title": "Nickel",
+   "tier": "known",
+   "accept": [
+    "ni",
+    "nickel"
+   ]
+  },
+  {
+   "id": "w:Platinum",
+   "name": "Platinum",
+   "title": "Platinum",
+   "tier": "known",
+   "accept": [
+    "platinum",
+    "pt"
+   ]
+  },
+  {
+   "id": "w:Mercury (element)",
+   "name": "Mercury",
+   "title": "Mercury (element)",
+   "tier": "known",
+   "accept": [
+    "mercury",
+    "quicksilver"
+   ]
+  },
+  {
+   "id": "w:Brass",
+   "name": "Brass",
+   "title": "Brass",
+   "tier": "known",
+   "accept": [
+    "brass"
+   ]
+  },
+  {
+   "id": "w:Bronze",
+   "name": "Bronze",
+   "title": "Bronze",
+   "tier": "known",
+   "accept": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "w:Sodium",
+   "name": "Sodium",
+   "title": "Sodium",
+   "tier": "known",
+   "accept": [
+    "na",
+    "sodium"
+   ]
+  },
+  {
+   "id": "w:Potassium",
+   "name": "Potassium",
+   "title": "Potassium",
+   "tier": "known",
+   "accept": [
+    "k",
+    "potassium"
+   ]
+  },
+  {
+   "id": "w:Lithium",
+   "name": "Lithium",
+   "title": "Lithium",
+   "tier": "known",
+   "accept": [
+    "li",
+    "lithium"
+   ]
+  },
+  {
+   "id": "w:Magnesium",
+   "name": "Magnesium",
+   "title": "Magnesium",
+   "tier": "known",
+   "accept": [
+    "magnesium",
+    "mg"
+   ]
+  },
+  {
+   "id": "w:Calcium",
+   "name": "Calcium",
+   "title": "Calcium",
+   "tier": "known",
+   "accept": [
+    "ca",
+    "calcium"
+   ]
+  },
+  {
+   "id": "w:Uranium",
+   "name": "Uranium",
+   "title": "Uranium",
+   "tier": "known",
+   "accept": [
+    "u",
+    "uranium"
+   ]
+  },
+  {
+   "id": "w:Tungsten",
+   "name": "Tungsten",
+   "title": "Tungsten",
+   "tier": "known",
+   "accept": [
+    "tungsten",
+    "w",
+    "wolfram"
+   ]
+  },
+  {
+   "id": "w:Chromium",
+   "name": "Chromium",
+   "title": "Chromium",
+   "tier": "known",
+   "accept": [
+    "chrome",
+    "chromium",
+    "cr"
+   ]
+  },
+  {
+   "id": "w:Cobalt",
+   "name": "Cobalt",
+   "title": "Cobalt",
+   "tier": "known",
+   "accept": [
+    "co",
+    "cobalt"
+   ]
+  },
+  {
+   "id": "w:Manganese",
+   "name": "Manganese",
+   "title": "Manganese",
+   "tier": "known",
+   "accept": [
+    "manganese",
+    "mn"
+   ]
+  },
+  {
+   "id": "w:Cadmium",
+   "name": "Cadmium",
+   "title": "Cadmium",
+   "tier": "known",
+   "accept": [
+    "cadmium",
+    "cd"
+   ]
+  },
+  {
+   "id": "w:Palladium",
+   "name": "Palladium",
+   "title": "Palladium",
+   "tier": "known",
+   "accept": [
+    "palladium",
+    "pd"
+   ]
+  },
+  {
+   "id": "w:Plutonium",
+   "name": "Plutonium",
+   "title": "Plutonium",
+   "tier": "known",
+   "accept": [
+    "plutonium",
+    "pu"
+   ]
+  },
+  {
+   "id": "w:Pewter",
+   "name": "Pewter",
+   "title": "Pewter",
+   "tier": "known",
+   "accept": [
+    "pewter",
+    "pewter alloy"
+   ]
+  },
+  {
+   "id": "w:Solder",
+   "name": "Solder",
+   "title": "Solder",
+   "tier": "known",
+   "accept": [
+    "solder",
+    "soldering"
+   ]
+  },
+  {
+   "id": "w:Zirconium",
+   "name": "Zirconium",
+   "title": "Zirconium",
+   "tier": "known",
+   "accept": [
+    "zirconium",
+    "zr"
+   ]
+  },
+  {
+   "id": "w:Vanadium",
+   "name": "Vanadium",
+   "title": "Vanadium",
+   "tier": "known",
+   "accept": [
+    "v",
+    "vanadium"
+   ]
+  },
+  {
+   "id": "w:Beryllium",
+   "name": "Beryllium",
+   "title": "Beryllium",
+   "tier": "known",
+   "accept": [
+    "be",
+    "beryllium"
+   ]
+  },
+  {
+   "id": "w:Molybdenum",
+   "name": "Molybdenum",
+   "title": "Molybdenum",
+   "tier": "uncommon",
+   "accept": [
+    "molybdenum"
+   ]
+  },
+  {
+   "id": "w:Niobium",
+   "name": "Niobium",
+   "title": "Niobium",
+   "tier": "uncommon",
+   "accept": [
+    "niobium"
+   ]
+  },
+  {
+   "id": "w:Tantalum",
+   "name": "Tantalum",
+   "title": "Tantalum",
+   "tier": "uncommon",
+   "accept": [
+    "tantalum"
+   ]
+  },
+  {
+   "id": "w:Rhodium",
+   "name": "Rhodium",
+   "title": "Rhodium",
+   "tier": "uncommon",
+   "accept": [
+    "rhodium"
+   ]
+  },
+  {
+   "id": "w:Iridium",
+   "name": "Iridium",
+   "title": "Iridium",
+   "tier": "uncommon",
+   "accept": [
+    "iridium"
+   ]
+  },
+  {
+   "id": "w:Osmium",
+   "name": "Osmium",
+   "title": "Osmium",
+   "tier": "uncommon",
+   "accept": [
+    "osmium"
+   ]
+  },
+  {
+   "id": "w:Ruthenium",
+   "name": "Ruthenium",
+   "title": "Ruthenium",
+   "tier": "uncommon",
+   "accept": [
+    "ruthenium"
+   ]
+  },
+  {
+   "id": "w:Rhenium",
+   "name": "Rhenium",
+   "title": "Rhenium",
+   "tier": "uncommon",
+   "accept": [
+    "rhenium"
+   ]
+  },
+  {
+   "id": "w:Gallium",
+   "name": "Gallium",
+   "title": "Gallium",
+   "tier": "uncommon",
+   "accept": [
+    "ga",
+    "gallium"
+   ]
+  },
+  {
+   "id": "w:Indium",
+   "name": "Indium",
+   "title": "Indium",
+   "tier": "uncommon",
+   "accept": [
+    "in",
+    "indium"
+   ]
+  },
+  {
+   "id": "w:Thallium",
+   "name": "Thallium",
+   "title": "Thallium",
+   "tier": "uncommon",
+   "accept": [
+    "thallium"
+   ]
+  },
+  {
+   "id": "w:Bismuth",
+   "name": "Bismuth",
+   "title": "Bismuth",
+   "tier": "uncommon",
+   "accept": [
+    "bismuth"
+   ]
+  },
+  {
+   "id": "w:Barium",
+   "name": "Barium",
+   "title": "Barium",
+   "tier": "uncommon",
+   "accept": [
+    "barium"
+   ]
+  },
+  {
+   "id": "w:Strontium",
+   "name": "Strontium",
+   "title": "Strontium",
+   "tier": "uncommon",
+   "accept": [
+    "strontium"
+   ]
+  },
+  {
+   "id": "w:Caesium",
+   "name": "Caesium",
+   "title": "Caesium",
+   "tier": "uncommon",
+   "accept": [
+    "caesium",
+    "cesium"
+   ]
+  },
+  {
+   "id": "w:Rubidium",
+   "name": "Rubidium",
+   "title": "Rubidium",
+   "tier": "uncommon",
+   "accept": [
+    "rubidium"
+   ]
+  },
+  {
+   "id": "w:Radium",
+   "name": "Radium",
+   "title": "Radium",
+   "tier": "uncommon",
+   "accept": [
+    "radium"
+   ]
+  },
+  {
+   "id": "w:Thorium",
+   "name": "Thorium",
+   "title": "Thorium",
+   "tier": "uncommon",
+   "accept": [
+    "thorium"
+   ]
+  },
+  {
+   "id": "w:Francium",
+   "name": "Francium",
+   "title": "Francium",
+   "tier": "uncommon",
+   "accept": [
+    "francium"
+   ]
+  },
+  {
+   "id": "w:Hafnium",
+   "name": "Hafnium",
+   "title": "Hafnium",
+   "tier": "uncommon",
+   "accept": [
+    "hafnium"
+   ]
+  },
+  {
+   "id": "w:Scandium",
+   "name": "Scandium",
+   "title": "Scandium",
+   "tier": "uncommon",
+   "accept": [
+    "scandium"
+   ]
+  },
+  {
+   "id": "w:Yttrium",
+   "name": "Yttrium",
+   "title": "Yttrium",
+   "tier": "uncommon",
+   "accept": [
+    "yttrium"
+   ]
+  },
+  {
+   "id": "w:Neodymium",
+   "name": "Neodymium",
+   "title": "Neodymium",
+   "tier": "uncommon",
+   "accept": [
+    "neodymium"
+   ]
+  },
+  {
+   "id": "w:Gadolinium",
+   "name": "Gadolinium",
+   "title": "Gadolinium",
+   "tier": "uncommon",
+   "accept": [
+    "gadolinium"
+   ]
+  },
+  {
+   "id": "w:Cerium",
+   "name": "Cerium",
+   "title": "Cerium",
+   "tier": "uncommon",
+   "accept": [
+    "cerium"
+   ]
+  },
+  {
+   "id": "w:Lanthanum",
+   "name": "Lanthanum",
+   "title": "Lanthanum",
+   "tier": "uncommon",
+   "accept": [
+    "lanthanum"
+   ]
+  },
+  {
+   "id": "w:Europium",
+   "name": "Europium",
+   "title": "Europium",
+   "tier": "uncommon",
+   "accept": [
+    "europium"
+   ]
+  },
+  {
+   "id": "w:Dysprosium",
+   "name": "Dysprosium",
+   "title": "Dysprosium",
+   "tier": "uncommon",
+   "accept": [
+    "dysprosium"
+   ]
+  },
+  {
+   "id": "w:Cast iron",
+   "name": "Cast iron",
+   "title": "Cast iron",
+   "tier": "uncommon",
+   "accept": [
+    "cast iron",
+    "castiron"
+   ]
+  },
+  {
+   "id": "w:Wrought iron",
+   "name": "Wrought iron",
+   "title": "Wrought iron",
+   "tier": "uncommon",
+   "accept": [
+    "wrought",
+    "wrought iron"
+   ]
+  },
+  {
+   "id": "w:Stainless steel",
+   "name": "Stainless steel",
+   "title": "Stainless steel",
+   "tier": "uncommon",
+   "accept": [
+    "stainless",
+    "stainless steel"
+   ]
+  },
+  {
+   "id": "w:Electrum",
+   "name": "Electrum",
+   "title": "Electrum",
+   "tier": "uncommon",
+   "accept": [
+    "electrum",
+    "white gold"
+   ]
+  },
+  {
+   "id": "w:Nichrome",
+   "name": "Nichrome",
+   "title": "Nichrome",
+   "tier": "uncommon",
+   "accept": [
+    "nichrome"
+   ]
+  },
+  {
+   "id": "w:Duralumin",
+   "name": "Duralumin",
+   "title": "Duralumin",
+   "tier": "uncommon",
+   "accept": [
+    "duralumin"
+   ]
+  },
+  {
+   "id": "w:Invar",
+   "name": "Invar",
+   "title": "Invar",
+   "tier": "uncommon",
+   "accept": [
+    "invar"
+   ]
+  },
+  {
+   "id": "w:Monel",
+   "name": "Monel",
+   "title": "Monel",
+   "tier": "uncommon",
+   "accept": [
+    "monel"
+   ]
+  },
+  {
+   "id": "w:Constantan",
+   "name": "Constantan",
+   "title": "Constantan",
+   "tier": "uncommon",
+   "accept": [
+    "constantan"
+   ]
+  },
+  {
+   "id": "w:Gunmetal",
+   "name": "Gunmetal",
+   "title": "Gunmetal",
+   "tier": "uncommon",
+   "accept": [
+    "gun metal",
+    "gunmetal"
+   ]
+  },
+  {
+   "id": "w:Babbitt metal",
+   "name": "Babbitt metal",
+   "title": "Babbitt metal",
+   "tier": "uncommon",
+   "accept": [
+    "babbitt metal"
+   ]
+  },
+  {
+   "id": "w:Technetium",
+   "name": "Technetium",
+   "title": "Technetium",
+   "tier": "rare",
+   "accept": [
+    "technetium"
+   ]
+  },
+  {
+   "id": "w:Promethium",
+   "name": "Promethium",
+   "title": "Promethium",
+   "tier": "rare",
+   "accept": [
+    "promethium"
+   ]
+  },
+  {
+   "id": "w:Polonium",
+   "name": "Polonium",
+   "title": "Polonium",
+   "tier": "rare",
+   "accept": [
+    "polonium"
+   ]
+  },
+  {
+   "id": "w:Americium",
+   "name": "Americium",
+   "title": "Americium",
+   "tier": "rare",
+   "accept": [
+    "americium"
+   ]
+  },
+  {
+   "id": "w:Curium",
+   "name": "Curium",
+   "title": "Curium",
+   "tier": "rare",
+   "accept": [
+    "curium"
+   ]
+  },
+  {
+   "id": "w:Berkelium",
+   "name": "Berkelium",
+   "title": "Berkelium",
+   "tier": "rare",
+   "accept": [
+    "berkelium"
+   ]
+  },
+  {
+   "id": "w:Californium",
+   "name": "Californium",
+   "title": "Californium",
+   "tier": "rare",
+   "accept": [
+    "californium"
+   ]
+  },
+  {
+   "id": "w:Einsteinium",
+   "name": "Einsteinium",
+   "title": "Einsteinium",
+   "tier": "rare",
+   "accept": [
+    "einsteinium"
+   ]
+  },
+  {
+   "id": "w:Fermium",
+   "name": "Fermium",
+   "title": "Fermium",
+   "tier": "rare",
+   "accept": [
+    "fermium"
+   ]
+  },
+  {
+   "id": "w:Mendelevium",
+   "name": "Mendelevium",
+   "title": "Mendelevium",
+   "tier": "rare",
+   "accept": [
+    "mendelevium"
+   ]
+  },
+  {
+   "id": "w:Nobelium",
+   "name": "Nobelium",
+   "title": "Nobelium",
+   "tier": "rare",
+   "accept": [
+    "nobelium"
+   ]
+  },
+  {
+   "id": "w:Lawrencium",
+   "name": "Lawrencium",
+   "title": "Lawrencium",
+   "tier": "rare",
+   "accept": [
+    "lawrencium"
+   ]
+  },
+  {
+   "id": "w:Rutherfordium",
+   "name": "Rutherfordium",
+   "title": "Rutherfordium",
+   "tier": "rare",
+   "accept": [
+    "rutherfordium"
+   ]
+  },
+  {
+   "id": "w:Dubnium",
+   "name": "Dubnium",
+   "title": "Dubnium",
+   "tier": "rare",
+   "accept": [
+    "dubnium"
+   ]
+  },
+  {
+   "id": "w:Seaborgium",
+   "name": "Seaborgium",
+   "title": "Seaborgium",
+   "tier": "rare",
+   "accept": [
+    "seaborgium"
+   ]
+  },
+  {
+   "id": "w:Bohrium",
+   "name": "Bohrium",
+   "title": "Bohrium",
+   "tier": "rare",
+   "accept": [
+    "bohrium"
+   ]
+  },
+  {
+   "id": "w:Hassium",
+   "name": "Hassium",
+   "title": "Hassium",
+   "tier": "rare",
+   "accept": [
+    "hassium"
+   ]
+  },
+  {
+   "id": "w:Meitnerium",
+   "name": "Meitnerium",
+   "title": "Meitnerium",
+   "tier": "rare",
+   "accept": [
+    "meitnerium"
+   ]
+  },
+  {
+   "id": "w:Darmstadtium",
+   "name": "Darmstadtium",
+   "title": "Darmstadtium",
+   "tier": "rare",
+   "accept": [
+    "darmstadtium"
+   ]
+  },
+  {
+   "id": "w:Roentgenium",
+   "name": "Roentgenium",
+   "title": "Roentgenium",
+   "tier": "rare",
+   "accept": [
+    "roentgenium"
+   ]
+  },
+  {
+   "id": "w:Copernicium",
+   "name": "Copernicium",
+   "title": "Copernicium",
+   "tier": "rare",
+   "accept": [
+    "copernicium"
+   ]
+  },
+  {
+   "id": "w:Nihonium",
+   "name": "Nihonium",
+   "title": "Nihonium",
+   "tier": "rare",
+   "accept": [
+    "nihonium"
+   ]
+  },
+  {
+   "id": "w:Flerovium",
+   "name": "Flerovium",
+   "title": "Flerovium",
+   "tier": "rare",
+   "accept": [
+    "flerovium"
+   ]
+  },
+  {
+   "id": "w:Moscovium",
+   "name": "Moscovium",
+   "title": "Moscovium",
+   "tier": "rare",
+   "accept": [
+    "moscovium"
+   ]
+  },
+  {
+   "id": "w:Livermorium",
+   "name": "Livermorium",
+   "title": "Livermorium",
+   "tier": "rare",
+   "accept": [
+    "livermorium"
+   ]
+  },
+  {
+   "id": "w:Samarium",
+   "name": "Samarium",
+   "title": "Samarium",
+   "tier": "rare",
+   "accept": [
+    "samarium"
+   ]
+  },
+  {
+   "id": "w:Terbium",
+   "name": "Terbium",
+   "title": "Terbium",
+   "tier": "rare",
+   "accept": [
+    "terbium"
+   ]
+  },
+  {
+   "id": "w:Holmium",
+   "name": "Holmium",
+   "title": "Holmium",
+   "tier": "rare",
+   "accept": [
+    "holmium"
+   ]
+  },
+  {
+   "id": "w:Erbium",
+   "name": "Erbium",
+   "title": "Erbium",
+   "tier": "rare",
+   "accept": [
+    "erbium"
+   ]
+  },
+  {
+   "id": "w:Thulium",
+   "name": "Thulium",
+   "title": "Thulium",
+   "tier": "rare",
+   "accept": [
+    "thulium"
+   ]
+  },
+  {
+   "id": "w:Ytterbium",
+   "name": "Ytterbium",
+   "title": "Ytterbium",
+   "tier": "rare",
+   "accept": [
+    "ytterbium"
+   ]
+  },
+  {
+   "id": "w:Lutetium",
+   "name": "Lutetium",
+   "title": "Lutetium",
+   "tier": "rare",
+   "accept": [
+    "lutetium"
+   ]
+  },
+  {
+   "id": "w:Praseodymium",
+   "name": "Praseodymium",
+   "title": "Praseodymium",
+   "tier": "rare",
+   "accept": [
+    "praseodymium"
+   ]
+  },
+  {
+   "id": "w:Protactinium",
+   "name": "Protactinium",
+   "title": "Protactinium",
+   "tier": "rare",
+   "accept": [
+    "protactinium"
+   ]
+  },
+  {
+   "id": "w:Neptunium",
+   "name": "Neptunium",
+   "title": "Neptunium",
+   "tier": "rare",
+   "accept": [
+    "neptunium"
+   ]
+  },
+  {
+   "id": "w:Actinium",
+   "name": "Actinium",
+   "title": "Actinium",
+   "tier": "rare",
+   "accept": [
+    "actinium"
+   ]
+  },
+  {
+   "id": "w:Wood's metal",
+   "name": "Wood's metal",
+   "title": "Wood's metal",
+   "tier": "buried",
+   "accept": [
+    "woods metal"
+   ]
+  },
+  {
+   "id": "w:Field's metal",
+   "name": "Field's metal",
+   "title": "Field's metal",
+   "tier": "buried",
+   "accept": [
+    "fields metal"
+   ]
+  },
+  {
+   "id": "w:Galinstan",
+   "name": "Galinstan",
+   "title": "Galinstan",
+   "tier": "buried",
+   "accept": [
+    "galinstan"
+   ]
+  },
+  {
+   "id": "w:Rose's metal",
+   "name": "Rose's metal",
+   "title": "Rose's metal",
+   "tier": "buried",
+   "accept": [
+    "roses metal"
+   ]
+  },
+  {
+   "id": "w:Britannia metal",
+   "name": "Britannia metal",
+   "title": "Britannia metal",
+   "tier": "buried",
+   "accept": [
+    "britannia metal"
+   ]
+  },
+  {
+   "id": "w:Tombac",
+   "name": "Tombac",
+   "title": "Tombac",
+   "tier": "buried",
+   "accept": [
+    "tombac"
+   ]
+  },
+  {
+   "id": "w:Prince's metal",
+   "name": "Prince's metal",
+   "title": "Prince's metal",
+   "tier": "buried",
+   "accept": [
+    "princes metal"
+   ]
+  },
+  {
+   "id": "w:Pinchbeck",
+   "name": "Pinchbeck",
+   "title": "Pinchbeck",
+   "tier": "buried",
+   "accept": [
+    "pinchbeck"
+   ]
+  },
+  {
+   "id": "w:Ormolu",
+   "name": "Ormolu",
+   "title": "Ormolu",
+   "tier": "buried",
+   "accept": [
+    "ormolu"
+   ]
+  },
+  {
+   "id": "w:Orichalcum",
+   "name": "Orichalcum",
+   "title": "Orichalcum",
+   "tier": "gem",
+   "accept": [
+    "orichalcum"
+   ]
+  },
+  {
+   "id": "w:Shakudo",
+   "name": "Shakudo",
+   "title": "Shakudo",
+   "tier": "gem",
+   "accept": [
+    "shakudo"
+   ]
+  },
+  {
+   "id": "w:Shibuichi",
+   "name": "Shibuichi",
+   "title": "Shibuichi",
+   "tier": "gem",
+   "accept": [
+    "shibuichi"
+   ]
+  },
+  {
+   "id": "w:Tumbaga",
+   "name": "Tumbaga",
+   "title": "Tumbaga",
+   "tier": "gem",
+   "accept": [
+    "tumbaga"
+   ]
+  },
+  {
+   "id": "w:Billon (alloy)",
+   "name": "Billon",
+   "title": "Billon (alloy)",
+   "tier": "gem",
+   "accept": [
+    "billon"
+   ]
+  },
+  {
+   "id": "w:Speculum metal",
+   "name": "Speculum metal",
+   "title": "Speculum metal",
+   "tier": "gem",
+   "accept": [
+    "speculum metal"
+   ]
+  },
+  {
+   "id": "w:Bell metal",
+   "name": "Bell metal",
+   "title": "Bell metal",
+   "tier": "gem",
+   "accept": [
+    "bell metal",
+    "bellmetal"
+   ]
+  },
+  {
+   "id": "w:Cupronickel",
+   "name": "Cupronickel",
+   "title": "Cupronickel",
+   "tier": "gem",
+   "accept": [
+    "cupronickel"
+   ]
+  },
+  {
+   "id": "w:Nickel silver",
+   "name": "Nickel silver",
+   "title": "Nickel silver",
+   "tier": "gem",
+   "accept": [
+    "nickel silver"
+   ]
+  },
+  {
+   "id": "w:Rolled gold",
+   "name": "Rolled gold",
+   "title": "Rolled gold",
+   "tier": "gem",
+   "accept": [
+    "gold plate",
+    "gold plated",
+    "rolled gold"
+   ]
+  },
+  {
+   "id": "w:Vermeil",
+   "name": "Vermeil",
+   "title": "Vermeil",
+   "tier": "gem",
+   "accept": [
+    "vermeil"
+   ]
+  },
+  {
+   "id": "w:Sterling silver",
+   "name": "Sterling silver",
+   "title": "Sterling silver",
+   "tier": "gem",
+   "accept": [
+    "sterling",
+    "sterling silver"
+   ]
+  },
+  {
+   "id": "w:Damascus steel",
+   "name": "Damascus steel",
+   "title": "Damascus steel",
+   "tier": "gem",
+   "accept": [
+    "damascus",
+    "damascus steel"
+   ]
+  },
+  {
+   "id": "w:Wootz steel",
+   "name": "Wootz steel",
+   "title": "Wootz steel",
+   "tier": "gem",
+   "accept": [
+    "wootz",
+    "wootz steel"
+   ]
+  },
+  {
+   "id": "w:Crucible steel",
+   "name": "Crucible steel",
+   "title": "Crucible steel",
+   "tier": "gem",
+   "accept": [
+    "crucible steel"
+   ]
+  },
+  {
+   "id": "w:Maraging steel",
+   "name": "Maraging steel",
+   "title": "Maraging steel",
+   "tier": "gem",
+   "accept": [
+    "maraging steel"
+   ]
+  },
+  {
+   "id": "w:Hadfield steel",
+   "name": "Hadfield steel",
+   "title": "Hadfield steel",
+   "tier": "gem",
+   "accept": [
+    "hadfield steel"
+   ]
+  },
+  {
+   "id": "w:Bessemer steel",
+   "name": "Bessemer steel",
+   "title": "Bessemer steel",
+   "tier": "gem",
+   "accept": [
+    "bessemer steel"
+   ]
+  }
+ ]
+}

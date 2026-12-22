@@ -1,0 +1,2078 @@
+{
+ "id": "landmark",
+ "prompt": "Name a famous landmark",
+ "answers": [
+  {
+   "id": "w:Eiffel Tower",
+   "name": "Eiffel Tower",
+   "title": "Eiffel Tower",
+   "tier": "common",
+   "accept": [
+    "eiffel",
+    "eiffel tower",
+    "tour eiffel"
+   ]
+  },
+  {
+   "id": "w:Statue of Liberty",
+   "name": "Statue of Liberty",
+   "title": "Statue of Liberty",
+   "tier": "common",
+   "accept": [
+    "lady liberty",
+    "liberty statue",
+    "statue of liberty"
+   ]
+  },
+  {
+   "id": "w:Big Ben",
+   "name": "Big Ben",
+   "title": "Big Ben",
+   "tier": "common",
+   "accept": [
+    "big ben",
+    "elizabeth tower"
+   ]
+  },
+  {
+   "id": "w:Taj Mahal",
+   "name": "Taj Mahal",
+   "title": "Taj Mahal",
+   "tier": "common",
+   "accept": [
+    "taj",
+    "taj mahal",
+    "tajmahal"
+   ]
+  },
+  {
+   "id": "w:Great Wall of China",
+   "name": "Great Wall of China",
+   "title": "Great Wall of China",
+   "tier": "common",
+   "accept": [
+    "chinese wall",
+    "great wall",
+    "great wall of china"
+   ]
+  },
+  {
+   "id": "w:Colosseum",
+   "name": "Colosseum",
+   "title": "Colosseum",
+   "tier": "common",
+   "accept": [
+    "coliseum",
+    "colosseum",
+    "roman colosseum"
+   ]
+  },
+  {
+   "id": "w:Pyramids of Giza",
+   "name": "Pyramids of Giza",
+   "title": "Pyramids of Giza",
+   "tier": "common",
+   "accept": [
+    "giza",
+    "giza pyramids",
+    "great pyramid",
+    "great pyramid of giza",
+    "pyramids",
+    "pyramids of giza"
+   ]
+  },
+  {
+   "id": "w:Leaning Tower of Pisa",
+   "name": "Leaning Tower of Pisa",
+   "title": "Leaning Tower of Pisa",
+   "tier": "common",
+   "accept": [
+    "leaning tower",
+    "leaning tower of pisa",
+    "pisa",
+    "tower of pisa"
+   ]
+  },
+  {
+   "id": "w:Sydney Opera House",
+   "name": "Sydney Opera House",
+   "title": "Sydney Opera House",
+   "tier": "common",
+   "accept": [
+    "opera house",
+    "sydney opera",
+    "sydney opera house"
+   ]
+  },
+  {
+   "id": "w:Golden Gate Bridge",
+   "name": "Golden Gate Bridge",
+   "title": "Golden Gate Bridge",
+   "tier": "common",
+   "accept": [
+    "golden gate",
+    "golden gate bridge"
+   ]
+  },
+  {
+   "id": "w:Mount Rushmore",
+   "name": "Mount Rushmore",
+   "title": "Mount Rushmore",
+   "tier": "common",
+   "accept": [
+    "mount rushmore",
+    "rushmore"
+   ]
+  },
+  {
+   "id": "w:Stonehenge",
+   "name": "Stonehenge",
+   "title": "Stonehenge",
+   "tier": "common",
+   "accept": [
+    "stonehenge"
+   ]
+  },
+  {
+   "id": "w:Buckingham Palace",
+   "name": "Buckingham Palace",
+   "title": "Buckingham Palace",
+   "tier": "common",
+   "accept": [
+    "buckingham",
+    "buckingham palace"
+   ]
+  },
+  {
+   "id": "w:Tower Bridge",
+   "name": "Tower Bridge",
+   "title": "Tower Bridge",
+   "tier": "common",
+   "accept": [
+    "london bridge",
+    "tower bridge"
+   ]
+  },
+  {
+   "id": "w:Burj Khalifa",
+   "name": "Burj Khalifa",
+   "title": "Burj Khalifa",
+   "tier": "common",
+   "accept": [
+    "burj",
+    "burj dubai",
+    "burj khalifa"
+   ]
+  },
+  {
+   "id": "w:Machu Picchu",
+   "name": "Machu Picchu",
+   "title": "Machu Picchu",
+   "tier": "common",
+   "accept": [
+    "macchu picchu",
+    "machu picchu",
+    "machu pichu"
+   ]
+  },
+  {
+   "id": "w:Christ the Redeemer (statue)",
+   "name": "Christ the Redeemer",
+   "title": "Christ the Redeemer (statue)",
+   "tier": "common",
+   "accept": [
+    "christ redeemer",
+    "christ the redeemer",
+    "cristo redentor"
+   ]
+  },
+  {
+   "id": "w:Empire State Building",
+   "name": "Empire State Building",
+   "title": "Empire State Building",
+   "tier": "known",
+   "accept": [
+    "empire state",
+    "empire state building"
+   ]
+  },
+  {
+   "id": "w:Times Square",
+   "name": "Times Square",
+   "title": "Times Square",
+   "tier": "known",
+   "accept": [
+    "times sq",
+    "times square"
+   ]
+  },
+  {
+   "id": "w:Brooklyn Bridge",
+   "name": "Brooklyn Bridge",
+   "title": "Brooklyn Bridge",
+   "tier": "known",
+   "accept": [
+    "brooklyn",
+    "brooklyn bridge"
+   ]
+  },
+  {
+   "id": "w:White House",
+   "name": "White House",
+   "title": "White House",
+   "tier": "known",
+   "accept": [
+    "white house"
+   ]
+  },
+  {
+   "id": "w:Niagara Falls",
+   "name": "Niagara Falls",
+   "title": "Niagara Falls",
+   "tier": "known",
+   "accept": [
+    "niagara",
+    "niagara falls"
+   ]
+  },
+  {
+   "id": "w:Grand Canyon",
+   "name": "Grand Canyon",
+   "title": "Grand Canyon",
+   "tier": "known",
+   "accept": [
+    "grand canyon"
+   ]
+  },
+  {
+   "id": "w:Hollywood Sign",
+   "name": "Hollywood Sign",
+   "title": "Hollywood Sign",
+   "tier": "known",
+   "accept": [
+    "hollywood",
+    "hollywood sign"
+   ]
+  },
+  {
+   "id": "w:Space Needle",
+   "name": "Space Needle",
+   "title": "Space Needle",
+   "tier": "known",
+   "accept": [
+    "space needle"
+   ]
+  },
+  {
+   "id": "w:Alcatraz Island",
+   "name": "Alcatraz Island",
+   "title": "Alcatraz Island",
+   "tier": "known",
+   "accept": [
+    "alcatraz",
+    "alcatraz island"
+   ]
+  },
+  {
+   "id": "w:Notre-Dame de Paris",
+   "name": "Notre-Dame de Paris",
+   "title": "Notre-Dame de Paris",
+   "tier": "known",
+   "accept": [
+    "notre dame",
+    "notre dame cathedral",
+    "notre dame de paris"
+   ]
+  },
+  {
+   "id": "w:Arc de Triomphe",
+   "name": "Arc de Triomphe",
+   "title": "Arc de Triomphe",
+   "tier": "known",
+   "accept": [
+    "arc de triomphe",
+    "arc de triumph"
+   ]
+  },
+  {
+   "id": "w:Louvre",
+   "name": "Louvre",
+   "title": "Louvre",
+   "tier": "known",
+   "accept": [
+    "louvre",
+    "louvre museum"
+   ]
+  },
+  {
+   "id": "w:Versailles",
+   "name": "Versailles",
+   "title": "Versailles",
+   "tier": "known",
+   "accept": [
+    "chateau de versailles",
+    "palace of versailles",
+    "versailles"
+   ]
+  },
+  {
+   "id": "w:Sagrada Família",
+   "name": "Sagrada Família",
+   "title": "Sagrada Família",
+   "tier": "known",
+   "accept": [
+    "la sagrada familia",
+    "sagrada familia"
+   ]
+  },
+  {
+   "id": "w:Alhambra",
+   "name": "Alhambra",
+   "title": "Alhambra",
+   "tier": "known",
+   "accept": [
+    "alhambra"
+   ]
+  },
+  {
+   "id": "w:Acropolis of Athens",
+   "name": "Acropolis of Athens",
+   "title": "Acropolis of Athens",
+   "tier": "known",
+   "accept": [
+    "acropolis",
+    "acropolis of athens"
+   ]
+  },
+  {
+   "id": "w:Parthenon",
+   "name": "Parthenon",
+   "title": "Parthenon",
+   "tier": "known",
+   "accept": [
+    "parthenon"
+   ]
+  },
+  {
+   "id": "w:Hagia Sophia",
+   "name": "Hagia Sophia",
+   "title": "Hagia Sophia",
+   "tier": "known",
+   "accept": [
+    "aya sofya",
+    "ayasofya",
+    "hagia sophia"
+   ]
+  },
+  {
+   "id": "w:Blue Mosque",
+   "name": "Blue Mosque",
+   "title": "Blue Mosque",
+   "tier": "known",
+   "accept": [
+    "blue mosque",
+    "sultan ahmed mosque",
+    "sultanahmet"
+   ]
+  },
+  {
+   "id": "w:Petra",
+   "name": "Petra",
+   "title": "Petra",
+   "tier": "known",
+   "accept": [
+    "petra",
+    "petra jordan"
+   ]
+  },
+  {
+   "id": "w:Angkor Wat",
+   "name": "Angkor Wat",
+   "title": "Angkor Wat",
+   "tier": "known",
+   "accept": [
+    "angkor",
+    "angkor wat"
+   ]
+  },
+  {
+   "id": "w:Forbidden City",
+   "name": "Forbidden City",
+   "title": "Forbidden City",
+   "tier": "known",
+   "accept": [
+    "forbidden city",
+    "forbidden palace"
+   ]
+  },
+  {
+   "id": "w:Terracotta Army",
+   "name": "Terracotta Army",
+   "title": "Terracotta Army",
+   "tier": "known",
+   "accept": [
+    "terracotta army",
+    "terracotta soldiers",
+    "terracotta warriors"
+   ]
+  },
+  {
+   "id": "w:Tokyo Tower",
+   "name": "Tokyo Tower",
+   "title": "Tokyo Tower",
+   "tier": "known",
+   "accept": [
+    "tokyo tower"
+   ]
+  },
+  {
+   "id": "w:Mount Fuji",
+   "name": "Mount Fuji",
+   "title": "Mount Fuji",
+   "tier": "known",
+   "accept": [
+    "mount fuji"
+   ]
+  },
+  {
+   "id": "w:Petronas Towers",
+   "name": "Petronas Towers",
+   "title": "Petronas Towers",
+   "tier": "known",
+   "accept": [
+    "petronas",
+    "petronas towers",
+    "petronas twin towers"
+   ]
+  },
+  {
+   "id": "w:Marina Bay Sands",
+   "name": "Marina Bay Sands",
+   "title": "Marina Bay Sands",
+   "tier": "known",
+   "accept": [
+    "marina bay",
+    "marina bay sands"
+   ]
+  },
+  {
+   "id": "w:Merlion",
+   "name": "Merlion",
+   "title": "Merlion",
+   "tier": "known",
+   "accept": [
+    "merlion"
+   ]
+  },
+  {
+   "id": "w:Table Mountain",
+   "name": "Table Mountain",
+   "title": "Table Mountain",
+   "tier": "known",
+   "accept": [
+    "table mountain"
+   ]
+  },
+  {
+   "id": "w:Victoria Falls",
+   "name": "Victoria Falls",
+   "title": "Victoria Falls",
+   "tier": "known",
+   "accept": [
+    "victoria falls"
+   ]
+  },
+  {
+   "id": "w:Chichen Itza",
+   "name": "Chichen Itza",
+   "title": "Chichen Itza",
+   "tier": "known",
+   "accept": [
+    "chichen itza"
+   ]
+  },
+  {
+   "id": "w:Easter Island",
+   "name": "Easter Island",
+   "title": "Easter Island",
+   "tier": "known",
+   "accept": [
+    "easter island"
+   ]
+  },
+  {
+   "id": "w:Neuschwanstein Castle",
+   "name": "Neuschwanstein Castle",
+   "title": "Neuschwanstein Castle",
+   "tier": "known",
+   "accept": [
+    "neuschwanstein",
+    "neuschwanstein castle"
+   ]
+  },
+  {
+   "id": "w:Brandenburg Gate",
+   "name": "Brandenburg Gate",
+   "title": "Brandenburg Gate",
+   "tier": "known",
+   "accept": [
+    "brandenburg gate",
+    "brandenburger tor"
+   ]
+  },
+  {
+   "id": "w:Berlin Wall",
+   "name": "Berlin Wall",
+   "title": "Berlin Wall",
+   "tier": "known",
+   "accept": [
+    "berlin wall"
+   ]
+  },
+  {
+   "id": "w:Red Square",
+   "name": "Red Square",
+   "title": "Red Square",
+   "tier": "known",
+   "accept": [
+    "red square"
+   ]
+  },
+  {
+   "id": "w:Saint Basil's Cathedral",
+   "name": "Saint Basil's Cathedral",
+   "title": "Saint Basil's Cathedral",
+   "tier": "known",
+   "accept": [
+    "saint basils cathedral",
+    "st basils",
+    "st basils cathedral"
+   ]
+  },
+  {
+   "id": "w:Kremlin",
+   "name": "Kremlin",
+   "title": "Kremlin",
+   "tier": "known",
+   "accept": [
+    "kremlin",
+    "moscow kremlin"
+   ]
+  },
+  {
+   "id": "w:Edinburgh Castle",
+   "name": "Edinburgh Castle",
+   "title": "Edinburgh Castle",
+   "tier": "known",
+   "accept": [
+    "edinburgh castle"
+   ]
+  },
+  {
+   "id": "w:Tower of London",
+   "name": "Tower of London",
+   "title": "Tower of London",
+   "tier": "known",
+   "accept": [
+    "tower of london"
+   ]
+  },
+  {
+   "id": "w:London Eye",
+   "name": "London Eye",
+   "title": "London Eye",
+   "tier": "known",
+   "accept": [
+    "london eye",
+    "millennium wheel"
+   ]
+  },
+  {
+   "id": "w:Westminster Abbey",
+   "name": "Westminster Abbey",
+   "title": "Westminster Abbey",
+   "tier": "known",
+   "accept": [
+    "westminster",
+    "westminster abbey"
+   ]
+  },
+  {
+   "id": "w:St Paul's Cathedral",
+   "name": "St Paul's Cathedral",
+   "title": "St Paul's Cathedral",
+   "tier": "known",
+   "accept": [
+    "saint pauls cathedral",
+    "st pauls",
+    "st pauls cathedral"
+   ]
+  },
+  {
+   "id": "w:Trevi Fountain",
+   "name": "Trevi Fountain",
+   "title": "Trevi Fountain",
+   "tier": "known",
+   "accept": [
+    "fontana di trevi",
+    "trevi",
+    "trevi fountain"
+   ]
+  },
+  {
+   "id": "w:Spanish Steps",
+   "name": "Spanish Steps",
+   "title": "Spanish Steps",
+   "tier": "known",
+   "accept": [
+    "spanish steps"
+   ]
+  },
+  {
+   "id": "w:Pantheon, Rome",
+   "name": "Pantheon, Rome",
+   "title": "Pantheon, Rome",
+   "tier": "known",
+   "accept": [
+    "pantheon",
+    "pantheon rome"
+   ]
+  },
+  {
+   "id": "w:St. Peter's Basilica",
+   "name": "St. Peter's Basilica",
+   "title": "St. Peter's Basilica",
+   "tier": "known",
+   "accept": [
+    "saint peters basilica",
+    "st peters",
+    "st peters basilica"
+   ]
+  },
+  {
+   "id": "w:Vatican City",
+   "name": "Vatican City",
+   "title": "Vatican City",
+   "tier": "known",
+   "accept": [
+    "vatican",
+    "vatican city"
+   ]
+  },
+  {
+   "id": "w:Rialto Bridge",
+   "name": "Rialto Bridge",
+   "title": "Rialto Bridge",
+   "tier": "known",
+   "accept": [
+    "rialto",
+    "rialto bridge"
+   ]
+  },
+  {
+   "id": "w:Doge's Palace",
+   "name": "Doge's Palace",
+   "title": "Doge's Palace",
+   "tier": "known",
+   "accept": [
+    "doges palace",
+    "palazzo ducale"
+   ]
+  },
+  {
+   "id": "w:Atomium",
+   "name": "Atomium",
+   "title": "Atomium",
+   "tier": "known",
+   "accept": [
+    "atomium"
+   ]
+  },
+  {
+   "id": "w:Manneken Pis",
+   "name": "Manneken Pis",
+   "title": "Manneken Pis",
+   "tier": "known",
+   "accept": [
+    "manneken pis"
+   ]
+  },
+  {
+   "id": "w:Little Mermaid (statue)",
+   "name": "Little Mermaid",
+   "title": "Little Mermaid (statue)",
+   "tier": "known",
+   "accept": [
+    "den lille havfrue",
+    "little mermaid"
+   ]
+  },
+  {
+   "id": "w:Badshahi Mosque",
+   "name": "Badshahi Mosque",
+   "title": "Badshahi Mosque",
+   "tier": "uncommon",
+   "accept": [
+    "badshahi",
+    "badshahi masjid",
+    "badshahi mosque"
+   ]
+  },
+  {
+   "id": "w:Lahore Fort",
+   "name": "Lahore Fort",
+   "title": "Lahore Fort",
+   "tier": "uncommon",
+   "accept": [
+    "lahore fort",
+    "lahore qila",
+    "shahi qila"
+   ]
+  },
+  {
+   "id": "w:Faisal Mosque",
+   "name": "Faisal Mosque",
+   "title": "Faisal Mosque",
+   "tier": "uncommon",
+   "accept": [
+    "faisal masjid",
+    "faisal mosque"
+   ]
+  },
+  {
+   "id": "w:Minar-e-Pakistan",
+   "name": "Minar-e-Pakistan",
+   "title": "Minar-e-Pakistan",
+   "tier": "uncommon",
+   "accept": [
+    "minar e pakistan",
+    "minar pakistan"
+   ]
+  },
+  {
+   "id": "w:Mohenjo-daro",
+   "name": "Mohenjo-daro",
+   "title": "Mohenjo-daro",
+   "tier": "uncommon",
+   "accept": [
+    "moenjodaro",
+    "mohenjo daro",
+    "mohenjodaro"
+   ]
+  },
+  {
+   "id": "w:Shalimar Gardens (Lahore)",
+   "name": "Shalimar Gardens",
+   "title": "Shalimar Gardens (Lahore)",
+   "tier": "uncommon",
+   "accept": [
+    "shalimar",
+    "shalimar bagh",
+    "shalimar gardens"
+   ]
+  },
+  {
+   "id": "w:Wazir Khan Mosque",
+   "name": "Wazir Khan Mosque",
+   "title": "Wazir Khan Mosque",
+   "tier": "uncommon",
+   "accept": [
+    "wazir khan",
+    "wazir khan mosque"
+   ]
+  },
+  {
+   "id": "w:Derawar Fort",
+   "name": "Derawar Fort",
+   "title": "Derawar Fort",
+   "tier": "uncommon",
+   "accept": [
+    "derawar",
+    "derawar fort"
+   ]
+  },
+  {
+   "id": "w:Rohtas Fort",
+   "name": "Rohtas Fort",
+   "title": "Rohtas Fort",
+   "tier": "uncommon",
+   "accept": [
+    "qila rohtas",
+    "rohtas",
+    "rohtas fort"
+   ]
+  },
+  {
+   "id": "w:Quaid-e-Azam Mausoleum",
+   "name": "Quaid-e-Azam Mausoleum",
+   "title": "Quaid-e-Azam Mausoleum",
+   "tier": "uncommon",
+   "accept": [
+    "jinnah mausoleum",
+    "mazar e quaid",
+    "quaid e azam mausoleum"
+   ]
+  },
+  {
+   "id": "w:Khyber Pass",
+   "name": "Khyber Pass",
+   "title": "Khyber Pass",
+   "tier": "uncommon",
+   "accept": [
+    "khyber",
+    "khyber pass"
+   ]
+  },
+  {
+   "id": "w:Hunza Valley",
+   "name": "Hunza Valley",
+   "title": "Hunza Valley",
+   "tier": "uncommon",
+   "accept": [
+    "hunza",
+    "hunza valley"
+   ]
+  },
+  {
+   "id": "w:Gateway of India",
+   "name": "Gateway of India",
+   "title": "Gateway of India",
+   "tier": "uncommon",
+   "accept": [
+    "gateway of india",
+    "gateway to india"
+   ]
+  },
+  {
+   "id": "w:India Gate",
+   "name": "India Gate",
+   "title": "India Gate",
+   "tier": "uncommon",
+   "accept": [
+    "india gate",
+    "indiagate"
+   ]
+  },
+  {
+   "id": "w:Red Fort",
+   "name": "Red Fort",
+   "title": "Red Fort",
+   "tier": "uncommon",
+   "accept": [
+    "lal qila",
+    "lal quila",
+    "red fort"
+   ]
+  },
+  {
+   "id": "w:Qutub Minar",
+   "name": "Qutub Minar",
+   "title": "Qutub Minar",
+   "tier": "uncommon",
+   "accept": [
+    "qutab minar",
+    "qutb minar",
+    "qutub minar"
+   ]
+  },
+  {
+   "id": "w:Humayun's Tomb",
+   "name": "Humayun's Tomb",
+   "title": "Humayun's Tomb",
+   "tier": "uncommon",
+   "accept": [
+    "humayuns tomb"
+   ]
+  },
+  {
+   "id": "w:Lotus Temple",
+   "name": "Lotus Temple",
+   "title": "Lotus Temple",
+   "tier": "uncommon",
+   "accept": [
+    "lotus temple"
+   ]
+  },
+  {
+   "id": "w:Golden Temple",
+   "name": "Golden Temple",
+   "title": "Golden Temple",
+   "tier": "uncommon",
+   "accept": [
+    "darbar sahib",
+    "golden temple",
+    "harmandir sahib"
+   ]
+  },
+  {
+   "id": "w:Hawa Mahal",
+   "name": "Hawa Mahal",
+   "title": "Hawa Mahal",
+   "tier": "uncommon",
+   "accept": [
+    "hawa mahal"
+   ]
+  },
+  {
+   "id": "w:Amer Fort",
+   "name": "Amer Fort",
+   "title": "Amer Fort",
+   "tier": "uncommon",
+   "accept": [
+    "amber fort",
+    "amer fort"
+   ]
+  },
+  {
+   "id": "w:Mysore Palace",
+   "name": "Mysore Palace",
+   "title": "Mysore Palace",
+   "tier": "uncommon",
+   "accept": [
+    "mysore palace"
+   ]
+  },
+  {
+   "id": "w:Charminar",
+   "name": "Charminar",
+   "title": "Charminar",
+   "tier": "uncommon",
+   "accept": [
+    "charminar"
+   ]
+  },
+  {
+   "id": "w:Victoria Memorial",
+   "name": "Victoria Memorial",
+   "title": "Victoria Memorial",
+   "tier": "uncommon",
+   "accept": [
+    "victoria memorial"
+   ]
+  },
+  {
+   "id": "w:Sun Temple, Konark",
+   "name": "Sun Temple, Konark",
+   "title": "Sun Temple, Konark",
+   "tier": "uncommon",
+   "accept": [
+    "konark",
+    "konark sun temple",
+    "sun temple konark"
+   ]
+  },
+  {
+   "id": "w:Khajuraho Group of Monuments",
+   "name": "Khajuraho Group of Monuments",
+   "title": "Khajuraho Group of Monuments",
+   "tier": "uncommon",
+   "accept": [
+    "khajuraho",
+    "khajuraho group of monuments"
+   ]
+  },
+  {
+   "id": "w:Ajanta Caves",
+   "name": "Ajanta Caves",
+   "title": "Ajanta Caves",
+   "tier": "uncommon",
+   "accept": [
+    "ajanta",
+    "ajanta caves"
+   ]
+  },
+  {
+   "id": "w:Ellora Caves",
+   "name": "Ellora Caves",
+   "title": "Ellora Caves",
+   "tier": "uncommon",
+   "accept": [
+    "ellora",
+    "ellora caves"
+   ]
+  },
+  {
+   "id": "w:Burj Al Arab",
+   "name": "Burj Al Arab",
+   "title": "Burj Al Arab",
+   "tier": "uncommon",
+   "accept": [
+    "burj al arab"
+   ]
+  },
+  {
+   "id": "w:Palm Jumeirah",
+   "name": "Palm Jumeirah",
+   "title": "Palm Jumeirah",
+   "tier": "uncommon",
+   "accept": [
+    "palm",
+    "palm jumeirah"
+   ]
+  },
+  {
+   "id": "w:Sheikh Zayed Grand Mosque",
+   "name": "Sheikh Zayed Grand Mosque",
+   "title": "Sheikh Zayed Grand Mosque",
+   "tier": "uncommon",
+   "accept": [
+    "grand mosque abu dhabi",
+    "sheikh zayed grand mosque",
+    "sheikh zayed mosque"
+   ]
+  },
+  {
+   "id": "w:Kaaba",
+   "name": "Kaaba",
+   "title": "Kaaba",
+   "tier": "uncommon",
+   "accept": [
+    "kaaba",
+    "kaabah",
+    "kabah",
+    "kabba"
+   ]
+  },
+  {
+   "id": "w:Masjid al-Nabawi",
+   "name": "Masjid al-Nabawi",
+   "title": "Masjid al-Nabawi",
+   "tier": "uncommon",
+   "accept": [
+    "al masjid an nabawi",
+    "masjid al nabawi",
+    "masjid e nabawi",
+    "prophets mosque"
+   ]
+  },
+  {
+   "id": "w:Dome of the Rock",
+   "name": "Dome of the Rock",
+   "title": "Dome of the Rock",
+   "tier": "uncommon",
+   "accept": [
+    "dome of rock",
+    "dome of the rock"
+   ]
+  },
+  {
+   "id": "w:Western Wall",
+   "name": "Western Wall",
+   "title": "Western Wall",
+   "tier": "uncommon",
+   "accept": [
+    "wailing wall",
+    "western wall"
+   ]
+  },
+  {
+   "id": "w:Church of the Holy Sepulchre",
+   "name": "Church of the Holy Sepulchre",
+   "title": "Church of the Holy Sepulchre",
+   "tier": "uncommon",
+   "accept": [
+    "church of the holy sepulchre",
+    "holy sepulchre"
+   ]
+  },
+  {
+   "id": "w:Mount of Olives",
+   "name": "Mount of Olives",
+   "title": "Mount of Olives",
+   "tier": "uncommon",
+   "accept": [
+    "mount of olives"
+   ]
+  },
+  {
+   "id": "w:Sphinx",
+   "name": "Sphinx",
+   "title": "Sphinx",
+   "tier": "uncommon",
+   "accept": [
+    "great sphinx",
+    "sphinx",
+    "sphinx of giza"
+   ]
+  },
+  {
+   "id": "w:Abu Simbel",
+   "name": "Abu Simbel",
+   "title": "Abu Simbel",
+   "tier": "uncommon",
+   "accept": [
+    "abu simbel"
+   ]
+  },
+  {
+   "id": "w:Karnak",
+   "name": "Karnak",
+   "title": "Karnak",
+   "tier": "uncommon",
+   "accept": [
+    "karnak",
+    "karnak temple"
+   ]
+  },
+  {
+   "id": "w:Valley of the Kings",
+   "name": "Valley of the Kings",
+   "title": "Valley of the Kings",
+   "tier": "uncommon",
+   "accept": [
+    "valley of kings",
+    "valley of the kings"
+   ]
+  },
+  {
+   "id": "w:Luxor Temple",
+   "name": "Luxor Temple",
+   "title": "Luxor Temple",
+   "tier": "uncommon",
+   "accept": [
+    "luxor temple"
+   ]
+  },
+  {
+   "id": "w:Library of Alexandria",
+   "name": "Library of Alexandria",
+   "title": "Library of Alexandria",
+   "tier": "uncommon",
+   "accept": [
+    "alexandria library",
+    "library of alexandria"
+   ]
+  },
+  {
+   "id": "w:Pharos of Alexandria",
+   "name": "Pharos of Alexandria",
+   "title": "Pharos of Alexandria",
+   "tier": "uncommon",
+   "accept": [
+    "lighthouse of alexandria",
+    "pharos",
+    "pharos of alexandria"
+   ]
+  },
+  {
+   "id": "w:Shwedagon Pagoda",
+   "name": "Shwedagon Pagoda",
+   "title": "Shwedagon Pagoda",
+   "tier": "rare",
+   "accept": [
+    "shwedagon",
+    "shwedagon pagoda"
+   ]
+  },
+  {
+   "id": "w:Borobudur",
+   "name": "Borobudur",
+   "title": "Borobudur",
+   "tier": "rare",
+   "accept": [
+    "borobudur",
+    "borobudur temple"
+   ]
+  },
+  {
+   "id": "w:Prambanan",
+   "name": "Prambanan",
+   "title": "Prambanan",
+   "tier": "rare",
+   "accept": [
+    "prambanan"
+   ]
+  },
+  {
+   "id": "w:Wat Arun",
+   "name": "Wat Arun",
+   "title": "Wat Arun",
+   "tier": "rare",
+   "accept": [
+    "wat arun"
+   ]
+  },
+  {
+   "id": "w:Grand Palace (Bangkok)",
+   "name": "Grand Palace",
+   "title": "Grand Palace (Bangkok)",
+   "tier": "rare",
+   "accept": [
+    "grand palace"
+   ]
+  },
+  {
+   "id": "w:Wat Pho",
+   "name": "Wat Pho",
+   "title": "Wat Pho",
+   "tier": "rare",
+   "accept": [
+    "wat pho"
+   ]
+  },
+  {
+   "id": "w:Ha Long Bay",
+   "name": "Ha Long Bay",
+   "title": "Ha Long Bay",
+   "tier": "rare",
+   "accept": [
+    "ha long",
+    "ha long bay",
+    "halong bay"
+   ]
+  },
+  {
+   "id": "w:Hoi An",
+   "name": "Hoi An",
+   "title": "Hoi An",
+   "tier": "rare",
+   "accept": [
+    "hoi an"
+   ]
+  },
+  {
+   "id": "w:Great Buddha of Kamakura",
+   "name": "Great Buddha of Kamakura",
+   "title": "Great Buddha of Kamakura",
+   "tier": "rare",
+   "accept": [
+    "daibutsu",
+    "great buddha of kamakura",
+    "kamakura buddha"
+   ]
+  },
+  {
+   "id": "w:Todai-ji",
+   "name": "Todai-ji",
+   "title": "Todai-ji",
+   "tier": "rare",
+   "accept": [
+    "todai ji"
+   ]
+  },
+  {
+   "id": "w:Fushimi Inari-taisha",
+   "name": "Fushimi Inari-taisha",
+   "title": "Fushimi Inari-taisha",
+   "tier": "rare",
+   "accept": [
+    "fushimi inari",
+    "fushimi inari taisha"
+   ]
+  },
+  {
+   "id": "w:Kinkaku-ji",
+   "name": "Kinkaku-ji",
+   "title": "Kinkaku-ji",
+   "tier": "rare",
+   "accept": [
+    "golden pavilion",
+    "kinkaku ji",
+    "kinkakuji"
+   ]
+  },
+  {
+   "id": "w:Himeji Castle",
+   "name": "Himeji Castle",
+   "title": "Himeji Castle",
+   "tier": "rare",
+   "accept": [
+    "himeji",
+    "himeji castle"
+   ]
+  },
+  {
+   "id": "w:Hiroshima Peace Memorial",
+   "name": "Hiroshima Peace Memorial",
+   "title": "Hiroshima Peace Memorial",
+   "tier": "rare",
+   "accept": [
+    "hiroshima peace memorial"
+   ]
+  },
+  {
+   "id": "w:Itsukushima Shrine",
+   "name": "Itsukushima Shrine",
+   "title": "Itsukushima Shrine",
+   "tier": "rare",
+   "accept": [
+    "itsukushima shrine"
+   ]
+  },
+  {
+   "id": "w:Gyeongbokgung",
+   "name": "Gyeongbokgung",
+   "title": "Gyeongbokgung",
+   "tier": "rare",
+   "accept": [
+    "gyeongbokgung"
+   ]
+  },
+  {
+   "id": "w:N Seoul Tower",
+   "name": "N Seoul Tower",
+   "title": "N Seoul Tower",
+   "tier": "rare",
+   "accept": [
+    "n seoul tower"
+   ]
+  },
+  {
+   "id": "w:Potala Palace",
+   "name": "Potala Palace",
+   "title": "Potala Palace",
+   "tier": "rare",
+   "accept": [
+    "potala",
+    "potala palace"
+   ]
+  },
+  {
+   "id": "w:Jokhang",
+   "name": "Jokhang",
+   "title": "Jokhang",
+   "tier": "rare",
+   "accept": [
+    "jokhang"
+   ]
+  },
+  {
+   "id": "w:Bayon",
+   "name": "Bayon",
+   "title": "Bayon",
+   "tier": "rare",
+   "accept": [
+    "bayon"
+   ]
+  },
+  {
+   "id": "w:Sigiriya",
+   "name": "Sigiriya",
+   "title": "Sigiriya",
+   "tier": "rare",
+   "accept": [
+    "lion rock",
+    "sigiriya"
+   ]
+  },
+  {
+   "id": "w:Temple of the Tooth",
+   "name": "Temple of the Tooth",
+   "title": "Temple of the Tooth",
+   "tier": "rare",
+   "accept": [
+    "sri dalada maligawa",
+    "temple of the tooth",
+    "temple of tooth"
+   ]
+  },
+  {
+   "id": "w:Lotus Tower",
+   "name": "Lotus Tower",
+   "title": "Lotus Tower",
+   "tier": "rare",
+   "accept": [
+    "lotus tower"
+   ]
+  },
+  {
+   "id": "w:Gol Gumbaz",
+   "name": "Gol Gumbaz",
+   "title": "Gol Gumbaz",
+   "tier": "rare",
+   "accept": [
+    "gol gumbaz"
+   ]
+  },
+  {
+   "id": "w:Hampi",
+   "name": "Hampi",
+   "title": "Hampi",
+   "tier": "rare",
+   "accept": [
+    "hampi"
+   ]
+  },
+  {
+   "id": "w:Brihadisvara Temple",
+   "name": "Brihadisvara Temple",
+   "title": "Brihadisvara Temple",
+   "tier": "rare",
+   "accept": [
+    "big temple",
+    "brihadeeswara temple",
+    "brihadisvara temple",
+    "thanjavur temple"
+   ]
+  },
+  {
+   "id": "w:Meenakshi Temple",
+   "name": "Meenakshi Temple",
+   "title": "Meenakshi Temple",
+   "tier": "rare",
+   "accept": [
+    "meenakshi",
+    "meenakshi amman temple",
+    "meenakshi temple"
+   ]
+  },
+  {
+   "id": "w:Ramanathaswamy Temple",
+   "name": "Ramanathaswamy Temple",
+   "title": "Ramanathaswamy Temple",
+   "tier": "rare",
+   "accept": [
+    "ramanathaswamy temple"
+   ]
+  },
+  {
+   "id": "w:Tirumala Venkateswara Temple",
+   "name": "Tirumala Venkateswara Temple",
+   "title": "Tirumala Venkateswara Temple",
+   "tier": "rare",
+   "accept": [
+    "tirumala venkateswara temple"
+   ]
+  },
+  {
+   "id": "w:Somnath temple",
+   "name": "Somnath temple",
+   "title": "Somnath temple",
+   "tier": "rare",
+   "accept": [
+    "somnath temple"
+   ]
+  },
+  {
+   "id": "w:Dwarkadhish Temple",
+   "name": "Dwarkadhish Temple",
+   "title": "Dwarkadhish Temple",
+   "tier": "rare",
+   "accept": [
+    "dwarkadhish temple"
+   ]
+  },
+  {
+   "id": "w:Kedarnath Temple",
+   "name": "Kedarnath Temple",
+   "title": "Kedarnath Temple",
+   "tier": "rare",
+   "accept": [
+    "kedarnath temple"
+   ]
+  },
+  {
+   "id": "w:Badrinath Temple",
+   "name": "Badrinath Temple",
+   "title": "Badrinath Temple",
+   "tier": "rare",
+   "accept": [
+    "badrinath temple"
+   ]
+  },
+  {
+   "id": "w:Mont-Saint-Michel",
+   "name": "Mont-Saint-Michel",
+   "title": "Mont-Saint-Michel",
+   "tier": "buried",
+   "accept": [
+    "mont saint michel",
+    "mont st michel"
+   ]
+  },
+  {
+   "id": "w:Pont du Gard",
+   "name": "Pont du Gard",
+   "title": "Pont du Gard",
+   "tier": "buried",
+   "accept": [
+    "pont du gard"
+   ]
+  },
+  {
+   "id": "w:Carcassonne",
+   "name": "Carcassonne",
+   "title": "Carcassonne",
+   "tier": "buried",
+   "accept": [
+    "carcassonne"
+   ]
+  },
+  {
+   "id": "w:Chartres Cathedral",
+   "name": "Chartres Cathedral",
+   "title": "Chartres Cathedral",
+   "tier": "buried",
+   "accept": [
+    "chartres cathedral"
+   ]
+  },
+  {
+   "id": "w:Reims Cathedral",
+   "name": "Reims Cathedral",
+   "title": "Reims Cathedral",
+   "tier": "buried",
+   "accept": [
+    "reims cathedral"
+   ]
+  },
+  {
+   "id": "w:Palace of Fontainebleau",
+   "name": "Palace of Fontainebleau",
+   "title": "Palace of Fontainebleau",
+   "tier": "buried",
+   "accept": [
+    "palace of fontainebleau"
+   ]
+  },
+  {
+   "id": "w:Château de Chambord",
+   "name": "Château de Chambord",
+   "title": "Château de Chambord",
+   "tier": "buried",
+   "accept": [
+    "chateau de chambord"
+   ]
+  },
+  {
+   "id": "w:Pont d'Avignon",
+   "name": "Pont d'Avignon",
+   "title": "Pont d'Avignon",
+   "tier": "buried",
+   "accept": [
+    "pont davignon"
+   ]
+  },
+  {
+   "id": "w:Roman Theatre, Orange",
+   "name": "Roman Theatre, Orange",
+   "title": "Roman Theatre, Orange",
+   "tier": "buried",
+   "accept": [
+    "roman theatre orange"
+   ]
+  },
+  {
+   "id": "w:Maison Carrée",
+   "name": "Maison Carrée",
+   "title": "Maison Carrée",
+   "tier": "buried",
+   "accept": [
+    "maison carree"
+   ]
+  },
+  {
+   "id": "w:Lascaux",
+   "name": "Lascaux",
+   "title": "Lascaux",
+   "tier": "buried",
+   "accept": [
+    "lascaux"
+   ]
+  },
+  {
+   "id": "w:Carnac stones",
+   "name": "Carnac stones",
+   "title": "Carnac stones",
+   "tier": "buried",
+   "accept": [
+    "carnac",
+    "carnac stones"
+   ]
+  },
+  {
+   "id": "w:Skara Brae",
+   "name": "Skara Brae",
+   "title": "Skara Brae",
+   "tier": "buried",
+   "accept": [
+    "skara brae"
+   ]
+  },
+  {
+   "id": "w:Newgrange",
+   "name": "Newgrange",
+   "title": "Newgrange",
+   "tier": "buried",
+   "accept": [
+    "newgrange"
+   ]
+  },
+  {
+   "id": "w:Hadrian's Wall",
+   "name": "Hadrian's Wall",
+   "title": "Hadrian's Wall",
+   "tier": "buried",
+   "accept": [
+    "hadrians wall"
+   ]
+  },
+  {
+   "id": "w:Giant's Causeway",
+   "name": "Giant's Causeway",
+   "title": "Giant's Causeway",
+   "tier": "buried",
+   "accept": [
+    "giants causeway"
+   ]
+  },
+  {
+   "id": "w:Cliffs of Moher",
+   "name": "Cliffs of Moher",
+   "title": "Cliffs of Moher",
+   "tier": "buried",
+   "accept": [
+    "cliffs of moher",
+    "moher"
+   ]
+  },
+  {
+   "id": "w:Blarney Castle",
+   "name": "Blarney Castle",
+   "title": "Blarney Castle",
+   "tier": "buried",
+   "accept": [
+    "blarney castle"
+   ]
+  },
+  {
+   "id": "w:Rock of Cashel",
+   "name": "Rock of Cashel",
+   "title": "Rock of Cashel",
+   "tier": "buried",
+   "accept": [
+    "cashel",
+    "rock of cashel"
+   ]
+  },
+  {
+   "id": "w:Glendalough",
+   "name": "Glendalough",
+   "title": "Glendalough",
+   "tier": "buried",
+   "accept": [
+    "glendalough"
+   ]
+  },
+  {
+   "id": "w:Fingal's Cave",
+   "name": "Fingal's Cave",
+   "title": "Fingal's Cave",
+   "tier": "buried",
+   "accept": [
+    "fingals cave"
+   ]
+  },
+  {
+   "id": "w:Old Man of Hoy",
+   "name": "Old Man of Hoy",
+   "title": "Old Man of Hoy",
+   "tier": "buried",
+   "accept": [
+    "old man of hoy"
+   ]
+  },
+  {
+   "id": "w:Durdle Door",
+   "name": "Durdle Door",
+   "title": "Durdle Door",
+   "tier": "buried",
+   "accept": [
+    "durdle door"
+   ]
+  },
+  {
+   "id": "w:White Cliffs of Dover",
+   "name": "White Cliffs of Dover",
+   "title": "White Cliffs of Dover",
+   "tier": "buried",
+   "accept": [
+    "cliffs of dover",
+    "white cliffs",
+    "white cliffs of dover"
+   ]
+  },
+  {
+   "id": "w:Angel of the North",
+   "name": "Angel of the North",
+   "title": "Angel of the North",
+   "tier": "buried",
+   "accept": [
+    "angel of north",
+    "angel of the north"
+   ]
+  },
+  {
+   "id": "w:Clifton Suspension Bridge",
+   "name": "Clifton Suspension Bridge",
+   "title": "Clifton Suspension Bridge",
+   "tier": "buried",
+   "accept": [
+    "clifton bridge",
+    "clifton suspension bridge"
+   ]
+  },
+  {
+   "id": "w:Forth Bridge",
+   "name": "Forth Bridge",
+   "title": "Forth Bridge",
+   "tier": "buried",
+   "accept": [
+    "forth bridge",
+    "forth rail bridge"
+   ]
+  },
+  {
+   "id": "w:Tyne Bridge",
+   "name": "Tyne Bridge",
+   "title": "Tyne Bridge",
+   "tier": "buried",
+   "accept": [
+    "tyne bridge"
+   ]
+  },
+  {
+   "id": "w:Blackpool Tower",
+   "name": "Blackpool Tower",
+   "title": "Blackpool Tower",
+   "tier": "buried",
+   "accept": [
+    "blackpool",
+    "blackpool tower"
+   ]
+  },
+  {
+   "id": "w:Royal Albert Hall",
+   "name": "Royal Albert Hall",
+   "title": "Royal Albert Hall",
+   "tier": "buried",
+   "accept": [
+    "albert hall",
+    "royal albert hall"
+   ]
+  },
+  {
+   "id": "w:Windsor Castle",
+   "name": "Windsor Castle",
+   "title": "Windsor Castle",
+   "tier": "buried",
+   "accept": [
+    "windsor",
+    "windsor castle"
+   ]
+  },
+  {
+   "id": "w:Blenheim Palace",
+   "name": "Blenheim Palace",
+   "title": "Blenheim Palace",
+   "tier": "buried",
+   "accept": [
+    "blenheim palace"
+   ]
+  },
+  {
+   "id": "w:Moai",
+   "name": "Moai",
+   "title": "Moai",
+   "tier": "gem",
+   "accept": [
+    "easter island heads",
+    "moai"
+   ]
+  },
+  {
+   "id": "w:Nazca Lines",
+   "name": "Nazca Lines",
+   "title": "Nazca Lines",
+   "tier": "gem",
+   "accept": [
+    "nazca",
+    "nazca lines"
+   ]
+  },
+  {
+   "id": "w:Sacsayhuamán",
+   "name": "Sacsayhuamán",
+   "title": "Sacsayhuamán",
+   "tier": "gem",
+   "accept": [
+    "sacsayhuaman"
+   ]
+  },
+  {
+   "id": "w:Ollantaytambo",
+   "name": "Ollantaytambo",
+   "title": "Ollantaytambo",
+   "tier": "gem",
+   "accept": [
+    "ollantaytambo"
+   ]
+  },
+  {
+   "id": "w:Tiwanaku",
+   "name": "Tiwanaku",
+   "title": "Tiwanaku",
+   "tier": "gem",
+   "accept": [
+    "tiwanaku"
+   ]
+  },
+  {
+   "id": "w:Salar de Uyuni",
+   "name": "Salar de Uyuni",
+   "title": "Salar de Uyuni",
+   "tier": "gem",
+   "accept": [
+    "salar de uyuni",
+    "salt flats",
+    "uyuni"
+   ]
+  },
+  {
+   "id": "w:Iguazu Falls",
+   "name": "Iguazu Falls",
+   "title": "Iguazu Falls",
+   "tier": "gem",
+   "accept": [
+    "iguacu falls",
+    "iguassu falls",
+    "iguazu",
+    "iguazu falls"
+   ]
+  },
+  {
+   "id": "w:Angel Falls",
+   "name": "Angel Falls",
+   "title": "Angel Falls",
+   "tier": "gem",
+   "accept": [
+    "angel falls"
+   ]
+  },
+  {
+   "id": "w:Sugarloaf Mountain",
+   "name": "Sugarloaf Mountain",
+   "title": "Sugarloaf Mountain",
+   "tier": "gem",
+   "accept": [
+    "pao de acucar",
+    "sugarloaf",
+    "sugarloaf mountain"
+   ]
+  },
+  {
+   "id": "w:Copacabana",
+   "name": "Copacabana",
+   "title": "Copacabana",
+   "tier": "gem",
+   "accept": [
+    "copacabana"
+   ]
+  },
+  {
+   "id": "w:Torres del Paine",
+   "name": "Torres del Paine",
+   "title": "Torres del Paine",
+   "tier": "gem",
+   "accept": [
+    "torres del paine"
+   ]
+  },
+  {
+   "id": "w:Perito Moreno Glacier",
+   "name": "Perito Moreno Glacier",
+   "title": "Perito Moreno Glacier",
+   "tier": "gem",
+   "accept": [
+    "perito moreno",
+    "perito moreno glacier"
+   ]
+  },
+  {
+   "id": "w:Teotihuacan",
+   "name": "Teotihuacan",
+   "title": "Teotihuacan",
+   "tier": "gem",
+   "accept": [
+    "teotihuacan"
+   ]
+  },
+  {
+   "id": "w:Tikal",
+   "name": "Tikal",
+   "title": "Tikal",
+   "tier": "gem",
+   "accept": [
+    "tikal"
+   ]
+  },
+  {
+   "id": "w:Palenque",
+   "name": "Palenque",
+   "title": "Palenque",
+   "tier": "gem",
+   "accept": [
+    "palenque"
+   ]
+  },
+  {
+   "id": "w:Uxmal",
+   "name": "Uxmal",
+   "title": "Uxmal",
+   "tier": "gem",
+   "accept": [
+    "uxmal"
+   ]
+  },
+  {
+   "id": "w:Tulum",
+   "name": "Tulum",
+   "title": "Tulum",
+   "tier": "gem",
+   "accept": [
+    "tulum"
+   ]
+  },
+  {
+   "id": "w:Monte Albán",
+   "name": "Monte Albán",
+   "title": "Monte Albán",
+   "tier": "gem",
+   "accept": [
+    "monte alban"
+   ]
+  },
+  {
+   "id": "w:Hoover Dam",
+   "name": "Hoover Dam",
+   "title": "Hoover Dam",
+   "tier": "gem",
+   "accept": [
+    "hoover",
+    "hoover dam"
+   ]
+  },
+  {
+   "id": "w:Gateway Arch",
+   "name": "Gateway Arch",
+   "title": "Gateway Arch",
+   "tier": "gem",
+   "accept": [
+    "arch",
+    "gateway arch",
+    "st louis arch"
+   ]
+  },
+  {
+   "id": "w:Devils Tower",
+   "name": "Devils Tower",
+   "title": "Devils Tower",
+   "tier": "gem",
+   "accept": [
+    "devils tower"
+   ]
+  },
+  {
+   "id": "w:Old Faithful",
+   "name": "Old Faithful",
+   "title": "Old Faithful",
+   "tier": "gem",
+   "accept": [
+    "old faithful",
+    "old faithful geyser"
+   ]
+  },
+  {
+   "id": "w:Yellowstone",
+   "name": "Yellowstone",
+   "title": "Yellowstone",
+   "tier": "gem",
+   "accept": [
+    "yellowstone"
+   ]
+  },
+  {
+   "id": "w:Yosemite Valley",
+   "name": "Yosemite Valley",
+   "title": "Yosemite Valley",
+   "tier": "gem",
+   "accept": [
+    "yosemite",
+    "yosemite valley"
+   ]
+  },
+  {
+   "id": "w:Half Dome",
+   "name": "Half Dome",
+   "title": "Half Dome",
+   "tier": "gem",
+   "accept": [
+    "half dome"
+   ]
+  },
+  {
+   "id": "w:Antelope Canyon",
+   "name": "Antelope Canyon",
+   "title": "Antelope Canyon",
+   "tier": "gem",
+   "accept": [
+    "antelope canyon"
+   ]
+  },
+  {
+   "id": "w:Monument Valley",
+   "name": "Monument Valley",
+   "title": "Monument Valley",
+   "tier": "gem",
+   "accept": [
+    "monument valley"
+   ]
+  },
+  {
+   "id": "w:Delicate Arch",
+   "name": "Delicate Arch",
+   "title": "Delicate Arch",
+   "tier": "gem",
+   "accept": [
+    "delicate arch"
+   ]
+  },
+  {
+   "id": "w:Horseshoe Bend",
+   "name": "Horseshoe Bend",
+   "title": "Horseshoe Bend",
+   "tier": "gem",
+   "accept": [
+    "horseshoe bend"
+   ]
+  },
+  {
+   "id": "w:Cn Tower",
+   "name": "Cn Tower",
+   "title": "Cn Tower",
+   "tier": "gem",
+   "accept": [
+    "cn tower",
+    "toronto tower"
+   ]
+  },
+  {
+   "id": "w:Parliament Hill",
+   "name": "Parliament Hill",
+   "title": "Parliament Hill",
+   "tier": "gem",
+   "accept": [
+    "parliament hill"
+   ]
+  },
+  {
+   "id": "w:Peggy's Cove",
+   "name": "Peggy's Cove",
+   "title": "Peggy's Cove",
+   "tier": "gem",
+   "accept": [
+    "peggys cove"
+   ]
+  }
+ ]
+}

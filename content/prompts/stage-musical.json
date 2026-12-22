@@ -1,0 +1,1786 @@
+{
+ "id": "stage-musical",
+ "prompt": "Name a stage musical",
+ "answers": [
+  {
+   "id": "w:Hamilton (musical)",
+   "name": "Hamilton",
+   "title": "Hamilton (musical)",
+   "tier": "common",
+   "accept": [
+    "hamilton"
+   ]
+  },
+  {
+   "id": "w:The Phantom of the Opera (1986 musical)",
+   "name": "The Phantom of the Opera",
+   "title": "The Phantom of the Opera (1986 musical)",
+   "tier": "common",
+   "accept": [
+    "phantom",
+    "phantom of the opera"
+   ]
+  },
+  {
+   "id": "w:Les Misérables (musical)",
+   "name": "Les Misérables",
+   "title": "Les Misérables (musical)",
+   "tier": "common",
+   "accept": [
+    "les mis",
+    "les miserables"
+   ]
+  },
+  {
+   "id": "w:Wicked (musical)",
+   "name": "Wicked",
+   "title": "Wicked (musical)",
+   "tier": "common",
+   "accept": [
+    "wicked"
+   ]
+  },
+  {
+   "id": "w:Cats (musical)",
+   "name": "Cats",
+   "title": "Cats (musical)",
+   "tier": "common",
+   "accept": [
+    "cats"
+   ]
+  },
+  {
+   "id": "w:The Lion King (musical)",
+   "name": "The Lion King",
+   "title": "The Lion King (musical)",
+   "tier": "common",
+   "accept": [
+    "lion king"
+   ]
+  },
+  {
+   "id": "w:Mamma Mia! (musical)",
+   "name": "Mamma Mia!",
+   "title": "Mamma Mia! (musical)",
+   "tier": "common",
+   "accept": [
+    "mamma mia"
+   ]
+  },
+  {
+   "id": "w:Grease (musical)",
+   "name": "Grease",
+   "title": "Grease (musical)",
+   "tier": "known",
+   "accept": [
+    "grease"
+   ]
+  },
+  {
+   "id": "w:Chicago (musical)",
+   "name": "Chicago",
+   "title": "Chicago (musical)",
+   "tier": "known",
+   "accept": [
+    "chicago"
+   ]
+  },
+  {
+   "id": "w:West Side Story",
+   "name": "West Side Story",
+   "title": "West Side Story",
+   "tier": "known",
+   "accept": [
+    "west side story"
+   ]
+  },
+  {
+   "id": "w:Matilda the Musical",
+   "name": "Matilda the Musical",
+   "title": "Matilda the Musical",
+   "tier": "known",
+   "accept": [
+    "matilda",
+    "matilda the musical"
+   ]
+  },
+  {
+   "id": "w:Hairspray (musical)",
+   "name": "Hairspray",
+   "title": "Hairspray (musical)",
+   "tier": "known",
+   "accept": [
+    "hairspray"
+   ]
+  },
+  {
+   "id": "w:Rent (musical)",
+   "name": "Rent",
+   "title": "Rent (musical)",
+   "tier": "known",
+   "accept": [
+    "rent"
+   ]
+  },
+  {
+   "id": "w:The Sound of Music",
+   "name": "The Sound of Music",
+   "title": "The Sound of Music",
+   "tier": "known",
+   "accept": [
+    "sound of music"
+   ]
+  },
+  {
+   "id": "w:The Book of Mormon (musical)",
+   "name": "The Book of Mormon",
+   "title": "The Book of Mormon (musical)",
+   "tier": "known",
+   "accept": [
+    "book of mormon"
+   ]
+  },
+  {
+   "id": "w:Annie (musical)",
+   "name": "Annie",
+   "title": "Annie (musical)",
+   "tier": "known",
+   "accept": [
+    "annie"
+   ]
+  },
+  {
+   "id": "w:Oliver!",
+   "name": "Oliver!",
+   "title": "Oliver!",
+   "tier": "known",
+   "accept": [
+    "oliver"
+   ]
+  },
+  {
+   "id": "w:The Rocky Horror Show",
+   "name": "The Rocky Horror Show",
+   "title": "The Rocky Horror Show",
+   "tier": "known",
+   "accept": [
+    "rocky horror",
+    "rocky horror picture show",
+    "rocky horror show"
+   ]
+  },
+  {
+   "id": "w:Billy Elliot the Musical",
+   "name": "Billy Elliot the Musical",
+   "title": "Billy Elliot the Musical",
+   "tier": "known",
+   "accept": [
+    "billy elliot",
+    "billy elliot the musical"
+   ]
+  },
+  {
+   "id": "w:Dear Evan Hansen",
+   "name": "Dear Evan Hansen",
+   "title": "Dear Evan Hansen",
+   "tier": "known",
+   "accept": [
+    "dear evan hansen"
+   ]
+  },
+  {
+   "id": "w:Mary Poppins (musical)",
+   "name": "Mary Poppins",
+   "title": "Mary Poppins (musical)",
+   "tier": "known",
+   "accept": [
+    "mary poppins"
+   ]
+  },
+  {
+   "id": "w:Miss Saigon",
+   "name": "Miss Saigon",
+   "title": "Miss Saigon",
+   "tier": "uncommon",
+   "accept": [
+    "miss saigon"
+   ]
+  },
+  {
+   "id": "w:Evita (musical)",
+   "name": "Evita",
+   "title": "Evita (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "evita"
+   ]
+  },
+  {
+   "id": "w:Jesus Christ Superstar",
+   "name": "Jesus Christ Superstar",
+   "title": "Jesus Christ Superstar",
+   "tier": "uncommon",
+   "accept": [
+    "jesus christ superstar"
+   ]
+  },
+  {
+   "id": "w:Joseph and the Amazing Technicolor Dreamcoat",
+   "name": "Joseph and the Amazing Technicolor Dreamcoat",
+   "title": "Joseph and the Amazing Technicolor Dreamcoat",
+   "tier": "uncommon",
+   "accept": [
+    "joseph",
+    "joseph and the amazing technicolor dreamcoat"
+   ]
+  },
+  {
+   "id": "w:Fiddler on the Roof",
+   "name": "Fiddler on the Roof",
+   "title": "Fiddler on the Roof",
+   "tier": "uncommon",
+   "accept": [
+    "fiddler on the roof"
+   ]
+  },
+  {
+   "id": "w:Six (musical)",
+   "name": "Six",
+   "title": "Six (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "six"
+   ]
+  },
+  {
+   "id": "w:Cabaret (musical)",
+   "name": "Cabaret",
+   "title": "Cabaret (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "cabaret"
+   ]
+  },
+  {
+   "id": "w:Little Shop of Horrors (musical)",
+   "name": "Little Shop of Horrors",
+   "title": "Little Shop of Horrors (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "little shop of horrors"
+   ]
+  },
+  {
+   "id": "w:Guys and Dolls",
+   "name": "Guys and Dolls",
+   "title": "Guys and Dolls",
+   "tier": "uncommon",
+   "accept": [
+    "guys and dolls"
+   ]
+  },
+  {
+   "id": "w:A Chorus Line",
+   "name": "A Chorus Line",
+   "title": "A Chorus Line",
+   "tier": "uncommon",
+   "accept": [
+    "a chorus line"
+   ]
+  },
+  {
+   "id": "w:Beetlejuice (musical)",
+   "name": "Beetlejuice",
+   "title": "Beetlejuice (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "beetlejuice"
+   ]
+  },
+  {
+   "id": "w:Sweeney Todd: The Demon Barber of Fleet Street",
+   "name": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "title": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tier": "uncommon",
+   "accept": [
+    "sweeney todd",
+    "sweeney todd the demon barber of fleet street"
+   ]
+  },
+  {
+   "id": "w:Legally Blonde (musical)",
+   "name": "Legally Blonde",
+   "title": "Legally Blonde (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "legally blonde"
+   ]
+  },
+  {
+   "id": "w:Oklahoma!",
+   "name": "Oklahoma!",
+   "title": "Oklahoma!",
+   "tier": "uncommon",
+   "accept": [
+    "oklahoma"
+   ]
+  },
+  {
+   "id": "w:The King and I",
+   "name": "The King and I",
+   "title": "The King and I",
+   "tier": "uncommon",
+   "accept": [
+    "king and i"
+   ]
+  },
+  {
+   "id": "w:My Fair Lady",
+   "name": "My Fair Lady",
+   "title": "My Fair Lady",
+   "tier": "uncommon",
+   "accept": [
+    "my fair lady"
+   ]
+  },
+  {
+   "id": "w:Waitress (musical)",
+   "name": "Waitress",
+   "title": "Waitress (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "waitress"
+   ]
+  },
+  {
+   "id": "w:Kinky Boots (musical)",
+   "name": "Kinky Boots",
+   "title": "Kinky Boots (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "kinky boots"
+   ]
+  },
+  {
+   "id": "w:Hadestown",
+   "name": "Hadestown",
+   "title": "Hadestown",
+   "tier": "uncommon",
+   "accept": [
+    "hadestown"
+   ]
+  },
+  {
+   "id": "w:Jersey Boys",
+   "name": "Jersey Boys",
+   "title": "Jersey Boys",
+   "tier": "uncommon",
+   "accept": [
+    "jersey boys"
+   ]
+  },
+  {
+   "id": "w:Frozen (musical)",
+   "name": "Frozen",
+   "title": "Frozen (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "frozen"
+   ]
+  },
+  {
+   "id": "w:We Will Rock You (musical)",
+   "name": "We Will Rock You",
+   "title": "We Will Rock You (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "we will rock you"
+   ]
+  },
+  {
+   "id": "w:School of Rock (musical)",
+   "name": "School of Rock",
+   "title": "School of Rock (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "school of rock"
+   ]
+  },
+  {
+   "id": "w:Hair (musical)",
+   "name": "Hair",
+   "title": "Hair (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "hair"
+   ]
+  },
+  {
+   "id": "w:Back to the Future: The Musical",
+   "name": "Back to the Future: The Musical",
+   "title": "Back to the Future: The Musical",
+   "tier": "uncommon",
+   "accept": [
+    "back to the future",
+    "back to the future the musical"
+   ]
+  },
+  {
+   "id": "w:Moulin Rouge! (musical)",
+   "name": "Moulin Rouge!",
+   "title": "Moulin Rouge! (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "moulin rouge"
+   ]
+  },
+  {
+   "id": "w:Starlight Express",
+   "name": "Starlight Express",
+   "title": "Starlight Express",
+   "tier": "uncommon",
+   "accept": [
+    "starlight express"
+   ]
+  },
+  {
+   "id": "w:Mean Girls (musical)",
+   "name": "Mean Girls",
+   "title": "Mean Girls (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "mean girls"
+   ]
+  },
+  {
+   "id": "w:Heathers: The Musical",
+   "name": "Heathers: The Musical",
+   "title": "Heathers: The Musical",
+   "tier": "uncommon",
+   "accept": [
+    "heathers",
+    "heathers the musical"
+   ]
+  },
+  {
+   "id": "w:Singin' in the Rain (musical)",
+   "name": "Singin' in the Rain",
+   "title": "Singin' in the Rain (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "singin in the rain"
+   ]
+  },
+  {
+   "id": "w:Into the Woods",
+   "name": "Into the Woods",
+   "title": "Into the Woods",
+   "tier": "uncommon",
+   "accept": [
+    "into the woods"
+   ]
+  },
+  {
+   "id": "w:Aladdin (2011 musical)",
+   "name": "Aladdin",
+   "title": "Aladdin (2011 musical)",
+   "tier": "uncommon",
+   "accept": [
+    "aladdin"
+   ]
+  },
+  {
+   "id": "w:Beauty and the Beast (musical)",
+   "name": "Beauty and the Beast",
+   "title": "Beauty and the Beast (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "beauty and the beast"
+   ]
+  },
+  {
+   "id": "w:Come from Away",
+   "name": "Come from Away",
+   "title": "Come from Away",
+   "tier": "uncommon",
+   "accept": [
+    "come from away"
+   ]
+  },
+  {
+   "id": "w:Shrek The Musical",
+   "name": "Shrek The Musical",
+   "title": "Shrek The Musical",
+   "tier": "uncommon",
+   "accept": [
+    "shrek",
+    "shrek the musical"
+   ]
+  },
+  {
+   "id": "w:Bugsy Malone (musical)",
+   "name": "Bugsy Malone",
+   "title": "Bugsy Malone (musical)",
+   "tier": "uncommon",
+   "accept": [
+    "bugsy malone"
+   ]
+  },
+  {
+   "id": "w:Spring Awakening (musical)",
+   "name": "Spring Awakening",
+   "title": "Spring Awakening (musical)",
+   "tier": "rare",
+   "accept": [
+    "spring awakening"
+   ]
+  },
+  {
+   "id": "w:Avenue Q",
+   "name": "Avenue Q",
+   "title": "Avenue Q",
+   "tier": "rare",
+   "accept": [
+    "avenue q"
+   ]
+  },
+  {
+   "id": "w:South Pacific (musical)",
+   "name": "South Pacific",
+   "title": "South Pacific (musical)",
+   "tier": "rare",
+   "accept": [
+    "south pacific"
+   ]
+  },
+  {
+   "id": "w:Kiss Me, Kate",
+   "name": "Kiss Me, Kate",
+   "title": "Kiss Me, Kate",
+   "tier": "rare",
+   "accept": [
+    "kiss me kate"
+   ]
+  },
+  {
+   "id": "w:Anything Goes",
+   "name": "Anything Goes",
+   "title": "Anything Goes",
+   "tier": "rare",
+   "accept": [
+    "anything goes"
+   ]
+  },
+  {
+   "id": "w:Company (musical)",
+   "name": "Company",
+   "title": "Company (musical)",
+   "tier": "rare",
+   "accept": [
+    "company"
+   ]
+  },
+  {
+   "id": "w:Blood Brothers (musical)",
+   "name": "Blood Brothers",
+   "title": "Blood Brothers (musical)",
+   "tier": "rare",
+   "accept": [
+    "blood brothers"
+   ]
+  },
+  {
+   "id": "w:Newsies (musical)",
+   "name": "Newsies",
+   "title": "Newsies (musical)",
+   "tier": "rare",
+   "accept": [
+    "newsies"
+   ]
+  },
+  {
+   "id": "w:Godspell",
+   "name": "Godspell",
+   "title": "Godspell",
+   "tier": "rare",
+   "accept": [
+    "godspell"
+   ]
+  },
+  {
+   "id": "w:Carousel (musical)",
+   "name": "Carousel",
+   "title": "Carousel (musical)",
+   "tier": "rare",
+   "accept": [
+    "carousel"
+   ]
+  },
+  {
+   "id": "w:Funny Girl (musical)",
+   "name": "Funny Girl",
+   "title": "Funny Girl (musical)",
+   "tier": "rare",
+   "accept": [
+    "funny girl"
+   ]
+  },
+  {
+   "id": "w:The Wiz",
+   "name": "The Wiz",
+   "title": "The Wiz",
+   "tier": "rare",
+   "accept": [
+    "wiz"
+   ]
+  },
+  {
+   "id": "w:Gypsy (musical)",
+   "name": "Gypsy",
+   "title": "Gypsy (musical)",
+   "tier": "rare",
+   "accept": [
+    "gypsy"
+   ]
+  },
+  {
+   "id": "w:The Producers (musical)",
+   "name": "The Producers",
+   "title": "The Producers (musical)",
+   "tier": "rare",
+   "accept": [
+    "producers"
+   ]
+  },
+  {
+   "id": "w:Spamalot",
+   "name": "Spamalot",
+   "title": "Spamalot",
+   "tier": "rare",
+   "accept": [
+    "spamalot"
+   ]
+  },
+  {
+   "id": "w:Sunset Boulevard (musical)",
+   "name": "Sunset Boulevard",
+   "title": "Sunset Boulevard (musical)",
+   "tier": "rare",
+   "accept": [
+    "sunset boulevard"
+   ]
+  },
+  {
+   "id": "w:Chess (musical)",
+   "name": "Chess",
+   "title": "Chess (musical)",
+   "tier": "rare",
+   "accept": [
+    "chess"
+   ]
+  },
+  {
+   "id": "w:42nd Street (musical)",
+   "name": "42nd Street",
+   "title": "42nd Street (musical)",
+   "tier": "rare",
+   "accept": [
+    "42nd street"
+   ]
+  },
+  {
+   "id": "w:In the Heights",
+   "name": "In the Heights",
+   "title": "In the Heights",
+   "tier": "rare",
+   "accept": [
+    "in the heights"
+   ]
+  },
+  {
+   "id": "w:Dreamgirls",
+   "name": "Dreamgirls",
+   "title": "Dreamgirls",
+   "tier": "rare",
+   "accept": [
+    "dreamgirls"
+   ]
+  },
+  {
+   "id": "w:Anastasia (musical)",
+   "name": "Anastasia",
+   "title": "Anastasia (musical)",
+   "tier": "rare",
+   "accept": [
+    "anastasia"
+   ]
+  },
+  {
+   "id": "w:Hello, Dolly! (musical)",
+   "name": "Hello, Dolly!",
+   "title": "Hello, Dolly! (musical)",
+   "tier": "rare",
+   "accept": [
+    "hello dolly"
+   ]
+  },
+  {
+   "id": "w:Once (musical)",
+   "name": "Once",
+   "title": "Once (musical)",
+   "tier": "rare",
+   "accept": [
+    "once"
+   ]
+  },
+  {
+   "id": "w:The Music Man",
+   "name": "The Music Man",
+   "title": "The Music Man",
+   "tier": "rare",
+   "accept": [
+    "music man"
+   ]
+  },
+  {
+   "id": "w:Xanadu (musical)",
+   "name": "Xanadu",
+   "title": "Xanadu (musical)",
+   "tier": "rare",
+   "accept": [
+    "xanadu"
+   ]
+  },
+  {
+   "id": "w:Be More Chill (musical)",
+   "name": "Be More Chill",
+   "title": "Be More Chill (musical)",
+   "tier": "rare",
+   "accept": [
+    "be more chill"
+   ]
+  },
+  {
+   "id": "w:The Little Mermaid (musical)",
+   "name": "The Little Mermaid",
+   "title": "The Little Mermaid (musical)",
+   "tier": "rare",
+   "accept": [
+    "little mermaid"
+   ]
+  },
+  {
+   "id": "w:Seussical",
+   "name": "Seussical",
+   "title": "Seussical",
+   "tier": "rare",
+   "accept": [
+    "seussical"
+   ]
+  },
+  {
+   "id": "w:Pippin (musical)",
+   "name": "Pippin",
+   "title": "Pippin (musical)",
+   "tier": "rare",
+   "accept": [
+    "pippin"
+   ]
+  },
+  {
+   "id": "w:Follies",
+   "name": "Follies",
+   "title": "Follies",
+   "tier": "rare",
+   "accept": [
+    "follies"
+   ]
+  },
+  {
+   "id": "w:A Little Night Music",
+   "name": "A Little Night Music",
+   "title": "A Little Night Music",
+   "tier": "rare",
+   "accept": [
+    "a little night music"
+   ]
+  },
+  {
+   "id": "w:Sunday in the Park with George",
+   "name": "Sunday in the Park with George",
+   "title": "Sunday in the Park with George",
+   "tier": "rare",
+   "accept": [
+    "sunday in the park with george"
+   ]
+  },
+  {
+   "id": "w:Kiss of the Spider Woman (musical)",
+   "name": "Kiss of the Spider Woman",
+   "title": "Kiss of the Spider Woman (musical)",
+   "tier": "rare",
+   "accept": [
+    "kiss of the spider woman"
+   ]
+  },
+  {
+   "id": "w:Priscilla, Queen of the Desert (musical)",
+   "name": "Priscilla, Queen of the Desert",
+   "title": "Priscilla, Queen of the Desert (musical)",
+   "tier": "rare",
+   "accept": [
+    "priscilla",
+    "priscilla queen of the desert"
+   ]
+  },
+  {
+   "id": "w:The Addams Family (musical)",
+   "name": "The Addams Family",
+   "title": "The Addams Family (musical)",
+   "tier": "rare",
+   "accept": [
+    "addams family"
+   ]
+  },
+  {
+   "id": "w:Show Boat",
+   "name": "Show Boat",
+   "title": "Show Boat",
+   "tier": "rare",
+   "accept": [
+    "show boat"
+   ]
+  },
+  {
+   "id": "w:Man of La Mancha",
+   "name": "Man of La Mancha",
+   "title": "Man of La Mancha",
+   "tier": "rare",
+   "accept": [
+    "man of la mancha"
+   ]
+  },
+  {
+   "id": "w:Charlie and the Chocolate Factory (musical)",
+   "name": "Charlie and the Chocolate Factory",
+   "title": "Charlie and the Chocolate Factory (musical)",
+   "tier": "rare",
+   "accept": [
+    "charlie and the chocolate factory"
+   ]
+  },
+  {
+   "id": "w:Fame (musical)",
+   "name": "Fame",
+   "title": "Fame (musical)",
+   "tier": "rare",
+   "accept": [
+    "fame"
+   ]
+  },
+  {
+   "id": "w:Death Becomes Her (musical)",
+   "name": "Death Becomes Her",
+   "title": "Death Becomes Her (musical)",
+   "tier": "rare",
+   "accept": [
+    "death becomes her"
+   ]
+  },
+  {
+   "id": "w:Flashdance (musical)",
+   "name": "Flashdance",
+   "title": "Flashdance (musical)",
+   "tier": "rare",
+   "accept": [
+    "flashdance"
+   ]
+  },
+  {
+   "id": "w:Kimberly Akimbo",
+   "name": "Kimberly Akimbo",
+   "title": "Kimberly Akimbo",
+   "tier": "rare",
+   "accept": [
+    "kimberly akimbo"
+   ]
+  },
+  {
+   "id": "w:Next to Normal",
+   "name": "Next to Normal",
+   "title": "Next to Normal",
+   "tier": "rare",
+   "accept": [
+    "next to normal"
+   ]
+  },
+  {
+   "id": "w:Tina (musical)",
+   "name": "Tina",
+   "title": "Tina (musical)",
+   "tier": "rare",
+   "accept": [
+    "tina"
+   ]
+  },
+  {
+   "id": "w:MJ the Musical",
+   "name": "MJ the Musical",
+   "title": "MJ the Musical",
+   "tier": "rare",
+   "accept": [
+    "mj",
+    "mj the musical"
+   ]
+  },
+  {
+   "id": "w:& Juliet",
+   "name": "& Juliet",
+   "title": "& Juliet",
+   "tier": "rare",
+   "accept": [
+    "and juliet"
+   ]
+  },
+  {
+   "id": "w:Ain't Too Proud",
+   "name": "Ain't Too Proud",
+   "title": "Ain't Too Proud",
+   "tier": "rare",
+   "accept": [
+    "aint too proud"
+   ]
+  },
+  {
+   "id": "w:The Outsiders (musical)",
+   "name": "The Outsiders",
+   "title": "The Outsiders (musical)",
+   "tier": "rare",
+   "accept": [
+    "outsiders"
+   ]
+  },
+  {
+   "id": "w:Everybody's Talking About Jamie (musical)",
+   "name": "Everybody's Talking About Jamie",
+   "title": "Everybody's Talking About Jamie (musical)",
+   "tier": "rare",
+   "accept": [
+    "everybodys talking about jamie"
+   ]
+  },
+  {
+   "id": "w:Ragtime (musical)",
+   "name": "Ragtime",
+   "title": "Ragtime (musical)",
+   "tier": "rare",
+   "accept": [
+    "ragtime"
+   ]
+  },
+  {
+   "id": "w:Merrily We Roll Along (musical)",
+   "name": "Merrily We Roll Along",
+   "title": "Merrily We Roll Along (musical)",
+   "tier": "rare",
+   "accept": [
+    "merrily we roll along"
+   ]
+  },
+  {
+   "id": "w:Sweet Charity",
+   "name": "Sweet Charity",
+   "title": "Sweet Charity",
+   "tier": "rare",
+   "accept": [
+    "sweet charity"
+   ]
+  },
+  {
+   "id": "w:Pretty Woman: The Musical",
+   "name": "Pretty Woman: The Musical",
+   "title": "Pretty Woman: The Musical",
+   "tier": "rare",
+   "accept": [
+    "pretty woman",
+    "pretty woman the musical"
+   ]
+  },
+  {
+   "id": "w:Maybe Happy Ending",
+   "name": "Maybe Happy Ending",
+   "title": "Maybe Happy Ending",
+   "tier": "rare",
+   "accept": [
+    "maybe happy ending"
+   ]
+  },
+  {
+   "id": "w:Barnum (musical)",
+   "name": "Barnum",
+   "title": "Barnum (musical)",
+   "tier": "rare",
+   "accept": [
+    "barnum"
+   ]
+  },
+  {
+   "id": "w:Half a Sixpence",
+   "name": "Half a Sixpence",
+   "title": "Half a Sixpence",
+   "tier": "rare",
+   "accept": [
+    "half a sixpence"
+   ]
+  },
+  {
+   "id": "w:Mame (musical)",
+   "name": "Mame",
+   "title": "Mame (musical)",
+   "tier": "rare",
+   "accept": [
+    "mame"
+   ]
+  },
+  {
+   "id": "w:Camelot (musical)",
+   "name": "Camelot",
+   "title": "Camelot (musical)",
+   "tier": "rare",
+   "accept": [
+    "camelot"
+   ]
+  },
+  {
+   "id": "w:Brigadoon",
+   "name": "Brigadoon",
+   "title": "Brigadoon",
+   "tier": "rare",
+   "accept": [
+    "brigadoon"
+   ]
+  },
+  {
+   "id": "w:Annie Get Your Gun (musical)",
+   "name": "Annie Get Your Gun",
+   "title": "Annie Get Your Gun (musical)",
+   "tier": "rare",
+   "accept": [
+    "annie get your gun"
+   ]
+  },
+  {
+   "id": "w:Bye Bye Birdie",
+   "name": "Bye Bye Birdie",
+   "title": "Bye Bye Birdie",
+   "tier": "rare",
+   "accept": [
+    "bye bye birdie"
+   ]
+  },
+  {
+   "id": "w:Damn Yankees",
+   "name": "Damn Yankees",
+   "title": "Damn Yankees",
+   "tier": "rare",
+   "accept": [
+    "damn yankees"
+   ]
+  },
+  {
+   "id": "w:The Pajama Game",
+   "name": "The Pajama Game",
+   "title": "The Pajama Game",
+   "tier": "rare",
+   "accept": [
+    "pajama game"
+   ]
+  },
+  {
+   "id": "w:Chitty Chitty Bang Bang (musical)",
+   "name": "Chitty Chitty Bang Bang",
+   "title": "Chitty Chitty Bang Bang (musical)",
+   "tier": "rare",
+   "accept": [
+    "chitty chitty bang bang"
+   ]
+  },
+  {
+   "id": "w:Operation Mincemeat (musical)",
+   "name": "Operation Mincemeat",
+   "title": "Operation Mincemeat (musical)",
+   "tier": "rare",
+   "accept": [
+    "operation mincemeat"
+   ]
+  },
+  {
+   "id": "w:Titanic (musical)",
+   "name": "Titanic",
+   "title": "Titanic (musical)",
+   "tier": "rare",
+   "accept": [
+    "titanic"
+   ]
+  },
+  {
+   "id": "w:Crazy for You (musical)",
+   "name": "Crazy for You",
+   "title": "Crazy for You (musical)",
+   "tier": "rare",
+   "accept": [
+    "crazy for you"
+   ]
+  },
+  {
+   "id": "w:Tarzan (musical)",
+   "name": "Tarzan",
+   "title": "Tarzan (musical)",
+   "tier": "rare",
+   "accept": [
+    "tarzan"
+   ]
+  },
+  {
+   "id": "w:Aida (musical)",
+   "name": "Aida",
+   "title": "Aida (musical)",
+   "tier": "rare",
+   "accept": [
+    "aida"
+   ]
+  },
+  {
+   "id": "w:Elf (musical)",
+   "name": "Elf",
+   "title": "Elf (musical)",
+   "tier": "rare",
+   "accept": [
+    "elf"
+   ]
+  },
+  {
+   "id": "w:Groundhog Day (musical)",
+   "name": "Groundhog Day",
+   "title": "Groundhog Day (musical)",
+   "tier": "rare",
+   "accept": [
+    "groundhog day"
+   ]
+  },
+  {
+   "id": "w:Wonderful Town",
+   "name": "Wonderful Town",
+   "title": "Wonderful Town",
+   "tier": "rare",
+   "accept": [
+    "wonderful town"
+   ]
+  },
+  {
+   "id": "w:On the Town (musical)",
+   "name": "On the Town",
+   "title": "On the Town (musical)",
+   "tier": "rare",
+   "accept": [
+    "on the town"
+   ]
+  },
+  {
+   "id": "w:Love Never Dies (musical)",
+   "name": "Love Never Dies",
+   "title": "Love Never Dies (musical)",
+   "tier": "rare",
+   "accept": [
+    "love never dies"
+   ]
+  },
+  {
+   "id": "w:Tommy (musical)",
+   "name": "Tommy",
+   "title": "Tommy (musical)",
+   "tier": "rare",
+   "accept": [
+    "tommy"
+   ]
+  },
+  {
+   "id": "w:Parade (musical)",
+   "name": "Parade",
+   "title": "Parade (musical)",
+   "tier": "rare",
+   "accept": [
+    "parade"
+   ]
+  },
+  {
+   "id": "w:Assassins (musical)",
+   "name": "Assassins",
+   "title": "Assassins (musical)",
+   "tier": "buried",
+   "accept": [
+    "assassins"
+   ]
+  },
+  {
+   "id": "w:Pacific Overtures",
+   "name": "Pacific Overtures",
+   "title": "Pacific Overtures",
+   "tier": "buried",
+   "accept": [
+    "pacific overtures"
+   ]
+  },
+  {
+   "id": "w:Porgy and Bess",
+   "name": "Porgy and Bess",
+   "title": "Porgy and Bess",
+   "tier": "buried",
+   "accept": [
+    "porgy and bess"
+   ]
+  },
+  {
+   "id": "w:Fun Home",
+   "name": "Fun Home",
+   "title": "Fun Home",
+   "tier": "buried",
+   "accept": [
+    "fun home"
+   ]
+  },
+  {
+   "id": "w:A Strange Loop",
+   "name": "A Strange Loop",
+   "title": "A Strange Loop",
+   "tier": "buried",
+   "accept": [
+    "a strange loop"
+   ]
+  },
+  {
+   "id": "w:Passion (musical)",
+   "name": "Passion",
+   "title": "Passion (musical)",
+   "tier": "buried",
+   "accept": [
+    "passion"
+   ]
+  },
+  {
+   "id": "w:Mack and Mabel",
+   "name": "Mack and Mabel",
+   "title": "Mack and Mabel",
+   "tier": "buried",
+   "accept": [
+    "mack and mabel"
+   ]
+  },
+  {
+   "id": "w:Finian's Rainbow",
+   "name": "Finian's Rainbow",
+   "title": "Finian's Rainbow",
+   "tier": "buried",
+   "accept": [
+    "finians rainbow"
+   ]
+  },
+  {
+   "id": "w:She Loves Me",
+   "name": "She Loves Me",
+   "title": "She Loves Me",
+   "tier": "buried",
+   "accept": [
+    "she loves me"
+   ]
+  },
+  {
+   "id": "w:Promises, Promises (musical)",
+   "name": "Promises, Promises",
+   "title": "Promises, Promises (musical)",
+   "tier": "buried",
+   "accept": [
+    "promises promises"
+   ]
+  },
+  {
+   "id": "w:City of Angels (musical)",
+   "name": "City of Angels",
+   "title": "City of Angels (musical)",
+   "tier": "buried",
+   "accept": [
+    "city of angels"
+   ]
+  },
+  {
+   "id": "w:A Gentleman's Guide to Love and Murder",
+   "name": "A Gentleman's Guide to Love and Murder",
+   "title": "A Gentleman's Guide to Love and Murder",
+   "tier": "buried",
+   "accept": [
+    "a gentlemans guide to love and murder"
+   ]
+  },
+  {
+   "id": "w:Natasha, Pierre & The Great Comet of 1812",
+   "name": "Natasha, Pierre & The Great Comet of 1812",
+   "title": "Natasha, Pierre & The Great Comet of 1812",
+   "tier": "buried",
+   "accept": [
+    "great comet",
+    "natasha pierre and the great comet of 1812"
+   ]
+  },
+  {
+   "id": "w:The Drowsy Chaperone",
+   "name": "The Drowsy Chaperone",
+   "title": "The Drowsy Chaperone",
+   "tier": "buried",
+   "accept": [
+    "drowsy chaperone"
+   ]
+  },
+  {
+   "id": "w:The 25th Annual Putnam County Spelling Bee",
+   "name": "The 25th Annual Putnam County Spelling Bee",
+   "title": "The 25th Annual Putnam County Spelling Bee",
+   "tier": "buried",
+   "accept": [
+    "25th annual putnam county spelling bee",
+    "spelling bee"
+   ]
+  },
+  {
+   "id": "w:Urinetown",
+   "name": "Urinetown",
+   "title": "Urinetown",
+   "tier": "buried",
+   "accept": [
+    "urinetown"
+   ]
+  },
+  {
+   "id": "w:Zorba (musical)",
+   "name": "Zorba",
+   "title": "Zorba (musical)",
+   "tier": "buried",
+   "accept": [
+    "zorba"
+   ]
+  },
+  {
+   "id": "w:Falsettos",
+   "name": "Falsettos",
+   "title": "Falsettos",
+   "tier": "buried",
+   "accept": [
+    "falsettos"
+   ]
+  },
+  {
+   "id": "w:Thoroughly Modern Millie (musical)",
+   "name": "Thoroughly Modern Millie",
+   "title": "Thoroughly Modern Millie (musical)",
+   "tier": "buried",
+   "accept": [
+    "thoroughly modern millie"
+   ]
+  },
+  {
+   "id": "w:Tick, Tick... Boom! (musical)",
+   "name": "Tick, Tick... Boom!",
+   "title": "Tick, Tick... Boom! (musical)",
+   "tier": "buried",
+   "accept": [
+    "tick tick boom"
+   ]
+  },
+  {
+   "id": "w:The Last Five Years",
+   "name": "The Last Five Years",
+   "title": "The Last Five Years",
+   "tier": "buried",
+   "accept": [
+    "last five years"
+   ]
+  },
+  {
+   "id": "w:Whistle Down the Wind (1996 musical)",
+   "name": "Whistle Down the Wind",
+   "title": "Whistle Down the Wind (1996 musical)",
+   "tier": "buried",
+   "accept": [
+    "whistle down the wind"
+   ]
+  },
+  {
+   "id": "w:Aspects of Love",
+   "name": "Aspects of Love",
+   "title": "Aspects of Love",
+   "tier": "buried",
+   "accept": [
+    "aspects of love"
+   ]
+  },
+  {
+   "id": "w:The Fantasticks",
+   "name": "The Fantasticks",
+   "title": "The Fantasticks",
+   "tier": "buried",
+   "accept": [
+    "fantasticks"
+   ]
+  },
+  {
+   "id": "w:Little Women (musical)",
+   "name": "Little Women",
+   "title": "Little Women (musical)",
+   "tier": "buried",
+   "accept": [
+    "little women"
+   ]
+  },
+  {
+   "id": "w:Jekyll & Hyde (musical)",
+   "name": "Jekyll & Hyde",
+   "title": "Jekyll & Hyde (musical)",
+   "tier": "buried",
+   "accept": [
+    "jekyll and hyde"
+   ]
+  },
+  {
+   "id": "w:Nine (musical)",
+   "name": "Nine",
+   "title": "Nine (musical)",
+   "tier": "buried",
+   "accept": [
+    "nine"
+   ]
+  },
+  {
+   "id": "w:Catch Me If You Can (musical)",
+   "name": "Catch Me If You Can",
+   "title": "Catch Me If You Can (musical)",
+   "tier": "buried",
+   "accept": [
+    "catch me if you can"
+   ]
+  },
+  {
+   "id": "w:Memphis (musical)",
+   "name": "Memphis",
+   "title": "Memphis (musical)",
+   "tier": "buried",
+   "accept": [
+    "memphis"
+   ]
+  },
+  {
+   "id": "w:Something Rotten!",
+   "name": "Something Rotten!",
+   "title": "Something Rotten!",
+   "tier": "buried",
+   "accept": [
+    "something rotten"
+   ]
+  },
+  {
+   "id": "w:The Band's Visit (musical)",
+   "name": "The Band's Visit",
+   "title": "The Band's Visit (musical)",
+   "tier": "buried",
+   "accept": [
+    "bands visit"
+   ]
+  },
+  {
+   "id": "w:Rock of Ages (musical)",
+   "name": "Rock of Ages",
+   "title": "Rock of Ages (musical)",
+   "tier": "buried",
+   "accept": [
+    "rock of ages"
+   ]
+  },
+  {
+   "id": "w:American Idiot (musical)",
+   "name": "American Idiot",
+   "title": "American Idiot (musical)",
+   "tier": "buried",
+   "accept": [
+    "american idiot"
+   ]
+  },
+  {
+   "id": "w:Jagged Little Pill (musical)",
+   "name": "Jagged Little Pill",
+   "title": "Jagged Little Pill (musical)",
+   "tier": "buried",
+   "accept": [
+    "jagged little pill"
+   ]
+  },
+  {
+   "id": "w:Strictly Ballroom (musical)",
+   "name": "Strictly Ballroom",
+   "title": "Strictly Ballroom (musical)",
+   "tier": "buried",
+   "accept": [
+    "strictly ballroom"
+   ]
+  },
+  {
+   "id": "w:Salad Days (musical)",
+   "name": "Salad Days",
+   "title": "Salad Days (musical)",
+   "tier": "buried",
+   "accept": [
+    "salad days"
+   ]
+  },
+  {
+   "id": "w:The Boy Friend (musical)",
+   "name": "The Boy Friend",
+   "title": "The Boy Friend (musical)",
+   "tier": "buried",
+   "accept": [
+    "boy friend"
+   ]
+  },
+  {
+   "id": "w:Me and My Girl",
+   "name": "Me and My Girl",
+   "title": "Me and My Girl",
+   "tier": "buried",
+   "accept": [
+    "me and my girl"
+   ]
+  },
+  {
+   "id": "w:Kismet (musical)",
+   "name": "Kismet",
+   "title": "Kismet (musical)",
+   "tier": "buried",
+   "accept": [
+    "kismet"
+   ]
+  },
+  {
+   "id": "w:Pal Joey (musical)",
+   "name": "Pal Joey",
+   "title": "Pal Joey (musical)",
+   "tier": "buried",
+   "accept": [
+    "pal joey"
+   ]
+  },
+  {
+   "id": "w:Lady in the Dark",
+   "name": "Lady in the Dark",
+   "title": "Lady in the Dark",
+   "tier": "buried",
+   "accept": [
+    "lady in the dark"
+   ]
+  },
+  {
+   "id": "w:The Threepenny Opera",
+   "name": "The Threepenny Opera",
+   "title": "The Threepenny Opera",
+   "tier": "buried",
+   "accept": [
+    "threepenny opera"
+   ]
+  },
+  {
+   "id": "w:No, No, Nanette",
+   "name": "No, No, Nanette",
+   "title": "No, No, Nanette",
+   "tier": "buried",
+   "accept": [
+    "no no nanette"
+   ]
+  },
+  {
+   "id": "w:Babes in Arms",
+   "name": "Babes in Arms",
+   "title": "Babes in Arms",
+   "tier": "buried",
+   "accept": [
+    "babes in arms"
+   ]
+  },
+  {
+   "id": "w:Starmites",
+   "name": "Starmites",
+   "title": "Starmites",
+   "tier": "gem",
+   "accept": [
+    "starmites"
+   ]
+  },
+  {
+   "id": "w:Dear World",
+   "name": "Dear World",
+   "title": "Dear World",
+   "tier": "gem",
+   "accept": [
+    "dear world"
+   ]
+  },
+  {
+   "id": "w:Flora the Red Menace",
+   "name": "Flora the Red Menace",
+   "title": "Flora the Red Menace",
+   "tier": "gem",
+   "accept": [
+    "flora the red menace"
+   ]
+  },
+  {
+   "id": "w:Baker Street (musical)",
+   "name": "Baker Street",
+   "title": "Baker Street (musical)",
+   "tier": "gem",
+   "accept": [
+    "baker street"
+   ]
+  },
+  {
+   "id": "w:The Baker's Wife",
+   "name": "The Baker's Wife",
+   "title": "The Baker's Wife",
+   "tier": "gem",
+   "accept": [
+    "bakers wife"
+   ]
+  },
+  {
+   "id": "w:Violet (musical)",
+   "name": "Violet",
+   "title": "Violet (musical)",
+   "tier": "gem",
+   "accept": [
+    "violet"
+   ]
+  },
+  {
+   "id": "w:Caroline, or Change",
+   "name": "Caroline, or Change",
+   "title": "Caroline, or Change",
+   "tier": "gem",
+   "accept": [
+    "caroline or change"
+   ]
+  },
+  {
+   "id": "w:Floyd Collins (musical)",
+   "name": "Floyd Collins",
+   "title": "Floyd Collins (musical)",
+   "tier": "gem",
+   "accept": [
+    "floyd collins"
+   ]
+  },
+  {
+   "id": "w:Allegro (musical)",
+   "name": "Allegro",
+   "title": "Allegro (musical)",
+   "tier": "gem",
+   "accept": [
+    "allegro"
+   ]
+  },
+  {
+   "id": "w:Anyone Can Whistle",
+   "name": "Anyone Can Whistle",
+   "title": "Anyone Can Whistle",
+   "tier": "gem",
+   "accept": [
+    "anyone can whistle"
+   ]
+  },
+  {
+   "id": "w:Via Galactica",
+   "name": "Via Galactica",
+   "title": "Via Galactica",
+   "tier": "gem",
+   "accept": [
+    "via galactica"
+   ]
+  },
+  {
+   "id": "w:Carrie (musical)",
+   "name": "Carrie",
+   "title": "Carrie (musical)",
+   "tier": "gem",
+   "accept": [
+    "carrie"
+   ]
+  },
+  {
+   "id": "w:Grand Hotel (musical)",
+   "name": "Grand Hotel",
+   "title": "Grand Hotel (musical)",
+   "tier": "gem",
+   "accept": [
+    "grand hotel"
+   ]
+  },
+  {
+   "id": "w:The Rink (musical)",
+   "name": "The Rink",
+   "title": "The Rink (musical)",
+   "tier": "gem",
+   "accept": [
+    "rink"
+   ]
+  },
+  {
+   "id": "w:Steel Pier (musical)",
+   "name": "Steel Pier",
+   "title": "Steel Pier (musical)",
+   "tier": "gem",
+   "accept": [
+    "steel pier"
+   ]
+  },
+  {
+   "id": "w:Of Thee I Sing",
+   "name": "Of Thee I Sing",
+   "title": "Of Thee I Sing",
+   "tier": "gem",
+   "accept": [
+    "of thee i sing"
+   ]
+  },
+  {
+   "id": "w:Fiorello!",
+   "name": "Fiorello!",
+   "title": "Fiorello!",
+   "tier": "gem",
+   "accept": [
+    "fiorello"
+   ]
+  },
+  {
+   "id": "w:The Mystery of Edwin Drood (musical)",
+   "name": "The Mystery of Edwin Drood",
+   "title": "The Mystery of Edwin Drood (musical)",
+   "tier": "gem",
+   "accept": [
+    "mystery of edwin drood"
+   ]
+  },
+  {
+   "id": "w:Shuffle Along",
+   "name": "Shuffle Along",
+   "title": "Shuffle Along",
+   "tier": "gem",
+   "accept": [
+    "shuffle along"
+   ]
+  }
+ ]
+}

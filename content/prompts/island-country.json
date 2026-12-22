@@ -1,0 +1,480 @@
+{
+ "id": "island-country",
+ "prompt": "Name an island country",
+ "answers": [
+  {
+   "id": "w:Japan",
+   "name": "Japan",
+   "title": "Japan",
+   "tier": "common",
+   "accept": [
+    "japan"
+   ]
+  },
+  {
+   "id": "w:Australia",
+   "name": "Australia",
+   "title": "Australia",
+   "tier": "common",
+   "accept": [
+    "australia"
+   ]
+  },
+  {
+   "id": "w:Cuba",
+   "name": "Cuba",
+   "title": "Cuba",
+   "tier": "common",
+   "accept": [
+    "cuba"
+   ]
+  },
+  {
+   "id": "w:Jamaica",
+   "name": "Jamaica",
+   "title": "Jamaica",
+   "tier": "common",
+   "accept": [
+    "jamaica"
+   ]
+  },
+  {
+   "id": "w:Madagascar",
+   "name": "Madagascar",
+   "title": "Madagascar",
+   "tier": "common",
+   "accept": [
+    "madagascar"
+   ]
+  },
+  {
+   "id": "w:Iceland",
+   "name": "Iceland",
+   "title": "Iceland",
+   "tier": "common",
+   "accept": [
+    "iceland"
+   ]
+  },
+  {
+   "id": "w:Republic of Ireland",
+   "name": "Republic of Ireland",
+   "title": "Republic of Ireland",
+   "tier": "common",
+   "accept": [
+    "ireland",
+    "republic of ireland"
+   ]
+  },
+  {
+   "id": "w:United Kingdom",
+   "name": "United Kingdom",
+   "title": "United Kingdom",
+   "tier": "known",
+   "accept": [
+    "britain",
+    "england",
+    "great britain",
+    "uk",
+    "united kingdom"
+   ]
+  },
+  {
+   "id": "w:New Zealand",
+   "name": "New Zealand",
+   "title": "New Zealand",
+   "tier": "known",
+   "accept": [
+    "new zealand"
+   ]
+  },
+  {
+   "id": "w:Sri Lanka",
+   "name": "Sri Lanka",
+   "title": "Sri Lanka",
+   "tier": "known",
+   "accept": [
+    "sri lanka"
+   ]
+  },
+  {
+   "id": "w:Philippines",
+   "name": "Philippines",
+   "title": "Philippines",
+   "tier": "known",
+   "accept": [
+    "philippines"
+   ]
+  },
+  {
+   "id": "w:Indonesia",
+   "name": "Indonesia",
+   "title": "Indonesia",
+   "tier": "known",
+   "accept": [
+    "indonesia"
+   ]
+  },
+  {
+   "id": "w:Maldives",
+   "name": "Maldives",
+   "title": "Maldives",
+   "tier": "known",
+   "accept": [
+    "maldives"
+   ]
+  },
+  {
+   "id": "w:Cyprus",
+   "name": "Cyprus",
+   "title": "Cyprus",
+   "tier": "known",
+   "accept": [
+    "cyprus"
+   ]
+  },
+  {
+   "id": "w:Malta",
+   "name": "Malta",
+   "title": "Malta",
+   "tier": "known",
+   "accept": [
+    "malta"
+   ]
+  },
+  {
+   "id": "w:Singapore",
+   "name": "Singapore",
+   "title": "Singapore",
+   "tier": "known",
+   "accept": [
+    "singapore"
+   ]
+  },
+  {
+   "id": "w:Fiji",
+   "name": "Fiji",
+   "title": "Fiji",
+   "tier": "known",
+   "accept": [
+    "fiji"
+   ]
+  },
+  {
+   "id": "w:The Bahamas",
+   "name": "The Bahamas",
+   "title": "The Bahamas",
+   "tier": "known",
+   "accept": [
+    "bahamas"
+   ]
+  },
+  {
+   "id": "w:Haiti",
+   "name": "Haiti",
+   "title": "Haiti",
+   "tier": "uncommon",
+   "accept": [
+    "haiti"
+   ]
+  },
+  {
+   "id": "w:Barbados",
+   "name": "Barbados",
+   "title": "Barbados",
+   "tier": "uncommon",
+   "accept": [
+    "barbados"
+   ]
+  },
+  {
+   "id": "w:Mauritius",
+   "name": "Mauritius",
+   "title": "Mauritius",
+   "tier": "uncommon",
+   "accept": [
+    "mauritius"
+   ]
+  },
+  {
+   "id": "w:Taiwan",
+   "name": "Taiwan",
+   "title": "Taiwan",
+   "tier": "uncommon",
+   "accept": [
+    "taiwan"
+   ]
+  },
+  {
+   "id": "w:Dominican Republic",
+   "name": "Dominican Republic",
+   "title": "Dominican Republic",
+   "tier": "uncommon",
+   "accept": [
+    "dominican republic"
+   ]
+  },
+  {
+   "id": "w:Trinidad and Tobago",
+   "name": "Trinidad and Tobago",
+   "title": "Trinidad and Tobago",
+   "tier": "uncommon",
+   "accept": [
+    "trinidad",
+    "trinidad and tobago"
+   ]
+  },
+  {
+   "id": "w:Bahrain",
+   "name": "Bahrain",
+   "title": "Bahrain",
+   "tier": "uncommon",
+   "accept": [
+    "bahrain"
+   ]
+  },
+  {
+   "id": "w:Seychelles",
+   "name": "Seychelles",
+   "title": "Seychelles",
+   "tier": "uncommon",
+   "accept": [
+    "seychelles"
+   ]
+  },
+  {
+   "id": "w:Papua New Guinea",
+   "name": "Papua New Guinea",
+   "title": "Papua New Guinea",
+   "tier": "uncommon",
+   "accept": [
+    "papua new guinea"
+   ]
+  },
+  {
+   "id": "w:Samoa",
+   "name": "Samoa",
+   "title": "Samoa",
+   "tier": "uncommon",
+   "accept": [
+    "samoa"
+   ]
+  },
+  {
+   "id": "w:Tonga",
+   "name": "Tonga",
+   "title": "Tonga",
+   "tier": "uncommon",
+   "accept": [
+    "tonga"
+   ]
+  },
+  {
+   "id": "w:Cape Verde",
+   "name": "Cape Verde",
+   "title": "Cape Verde",
+   "tier": "rare",
+   "accept": [
+    "cape verde"
+   ]
+  },
+  {
+   "id": "w:Grenada",
+   "name": "Grenada",
+   "title": "Grenada",
+   "tier": "rare",
+   "accept": [
+    "grenada"
+   ]
+  },
+  {
+   "id": "w:Saint Lucia",
+   "name": "Saint Lucia",
+   "title": "Saint Lucia",
+   "tier": "rare",
+   "accept": [
+    "saint lucia",
+    "st lucia"
+   ]
+  },
+  {
+   "id": "w:Antigua and Barbuda",
+   "name": "Antigua and Barbuda",
+   "title": "Antigua and Barbuda",
+   "tier": "rare",
+   "accept": [
+    "antigua",
+    "antigua and barbuda"
+   ]
+  },
+  {
+   "id": "w:Dominica",
+   "name": "Dominica",
+   "title": "Dominica",
+   "tier": "rare",
+   "accept": [
+    "dominica"
+   ]
+  },
+  {
+   "id": "w:Brunei",
+   "name": "Brunei",
+   "title": "Brunei",
+   "tier": "rare",
+   "accept": [
+    "brunei"
+   ]
+  },
+  {
+   "id": "w:Comoros",
+   "name": "Comoros",
+   "title": "Comoros",
+   "tier": "rare",
+   "accept": [
+    "comoros"
+   ]
+  },
+  {
+   "id": "w:Vanuatu",
+   "name": "Vanuatu",
+   "title": "Vanuatu",
+   "tier": "rare",
+   "accept": [
+    "vanuatu"
+   ]
+  },
+  {
+   "id": "w:Solomon Islands",
+   "name": "Solomon Islands",
+   "title": "Solomon Islands",
+   "tier": "rare",
+   "accept": [
+    "solomon islands"
+   ]
+  },
+  {
+   "id": "w:Timor-Leste",
+   "name": "Timor-Leste",
+   "title": "Timor-Leste",
+   "tier": "rare",
+   "accept": [
+    "east timor",
+    "timor leste"
+   ]
+  },
+  {
+   "id": "w:Northern Cyprus",
+   "name": "Northern Cyprus",
+   "title": "Northern Cyprus",
+   "tier": "rare",
+   "accept": [
+    "northern cyprus"
+   ]
+  },
+  {
+   "id": "w:Saint Kitts and Nevis",
+   "name": "Saint Kitts and Nevis",
+   "title": "Saint Kitts and Nevis",
+   "tier": "buried",
+   "accept": [
+    "saint kitts and nevis",
+    "st kitts",
+    "st kitts and nevis"
+   ]
+  },
+  {
+   "id": "w:Saint Vincent and the Grenadines",
+   "name": "Saint Vincent and the Grenadines",
+   "title": "Saint Vincent and the Grenadines",
+   "tier": "buried",
+   "accept": [
+    "saint vincent and the grenadines",
+    "st vincent",
+    "st vincent and the grenadines"
+   ]
+  },
+  {
+   "id": "w:Tuvalu",
+   "name": "Tuvalu",
+   "title": "Tuvalu",
+   "tier": "buried",
+   "accept": [
+    "tuvalu"
+   ]
+  },
+  {
+   "id": "w:Kiribati",
+   "name": "Kiribati",
+   "title": "Kiribati",
+   "tier": "buried",
+   "accept": [
+    "kiribati"
+   ]
+  },
+  {
+   "id": "w:Nauru",
+   "name": "Nauru",
+   "title": "Nauru",
+   "tier": "buried",
+   "accept": [
+    "nauru"
+   ]
+  },
+  {
+   "id": "w:São Tomé and Príncipe",
+   "name": "São Tomé and Príncipe",
+   "title": "São Tomé and Príncipe",
+   "tier": "buried",
+   "accept": [
+    "sao tome",
+    "sao tome and principe"
+   ]
+  },
+  {
+   "id": "w:Cook Islands",
+   "name": "Cook Islands",
+   "title": "Cook Islands",
+   "tier": "buried",
+   "accept": [
+    "cook islands"
+   ]
+  },
+  {
+   "id": "w:Niue",
+   "name": "Niue",
+   "title": "Niue",
+   "tier": "buried",
+   "accept": [
+    "niue"
+   ]
+  },
+  {
+   "id": "w:Palau",
+   "name": "Palau",
+   "title": "Palau",
+   "tier": "gem",
+   "accept": [
+    "palau"
+   ]
+  },
+  {
+   "id": "w:Marshall Islands",
+   "name": "Marshall Islands",
+   "title": "Marshall Islands",
+   "tier": "gem",
+   "accept": [
+    "marshall islands"
+   ]
+  },
+  {
+   "id": "w:Federated States of Micronesia",
+   "name": "Federated States of Micronesia",
+   "title": "Federated States of Micronesia",
+   "tier": "gem",
+   "accept": [
+    "federated states of micronesia",
+    "micronesia"
+   ]
+  }
+ ]
+}

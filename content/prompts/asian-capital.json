@@ -1,0 +1,469 @@
+{
+ "id": "asian-capital",
+ "prompt": "Name a capital city in Asia",
+ "answers": [
+  {
+   "id": "w:Tokyo",
+   "name": "Tokyo",
+   "title": "Tokyo",
+   "tier": "common",
+   "accept": [
+    "tokyo"
+   ]
+  },
+  {
+   "id": "w:Beijing",
+   "name": "Beijing",
+   "title": "Beijing",
+   "tier": "common",
+   "accept": [
+    "beijing"
+   ]
+  },
+  {
+   "id": "w:New Delhi",
+   "name": "New Delhi",
+   "title": "New Delhi",
+   "tier": "common",
+   "accept": [
+    "delhi",
+    "new delhi"
+   ]
+  },
+  {
+   "id": "w:Seoul",
+   "name": "Seoul",
+   "title": "Seoul",
+   "tier": "common",
+   "accept": [
+    "seoul"
+   ]
+  },
+  {
+   "id": "w:Bangkok",
+   "name": "Bangkok",
+   "title": "Bangkok",
+   "tier": "common",
+   "accept": [
+    "bangkok"
+   ]
+  },
+  {
+   "id": "w:Islamabad",
+   "name": "Islamabad",
+   "title": "Islamabad",
+   "tier": "known",
+   "accept": [
+    "islamabad"
+   ]
+  },
+  {
+   "id": "w:Jakarta",
+   "name": "Jakarta",
+   "title": "Jakarta",
+   "tier": "known",
+   "accept": [
+    "jakarta"
+   ]
+  },
+  {
+   "id": "w:Baghdad",
+   "name": "Baghdad",
+   "title": "Baghdad",
+   "tier": "known",
+   "accept": [
+    "baghdad"
+   ]
+  },
+  {
+   "id": "w:Tehran",
+   "name": "Tehran",
+   "title": "Tehran",
+   "tier": "known",
+   "accept": [
+    "tehran"
+   ]
+  },
+  {
+   "id": "w:Kabul",
+   "name": "Kabul",
+   "title": "Kabul",
+   "tier": "known",
+   "accept": [
+    "kabul"
+   ]
+  },
+  {
+   "id": "w:Manila",
+   "name": "Manila",
+   "title": "Manila",
+   "tier": "known",
+   "accept": [
+    "manila"
+   ]
+  },
+  {
+   "id": "w:Hanoi",
+   "name": "Hanoi",
+   "title": "Hanoi",
+   "tier": "known",
+   "accept": [
+    "hanoi"
+   ]
+  },
+  {
+   "id": "w:Kuala Lumpur",
+   "name": "Kuala Lumpur",
+   "title": "Kuala Lumpur",
+   "tier": "known",
+   "accept": [
+    "kuala lumpur"
+   ]
+  },
+  {
+   "id": "w:Singapore",
+   "name": "Singapore",
+   "title": "Singapore",
+   "tier": "known",
+   "accept": [
+    "singapore"
+   ]
+  },
+  {
+   "id": "w:Jerusalem",
+   "name": "Jerusalem",
+   "title": "Jerusalem",
+   "tier": "known",
+   "accept": [
+    "jerusalem"
+   ]
+  },
+  {
+   "id": "w:Kathmandu",
+   "name": "Kathmandu",
+   "title": "Kathmandu",
+   "tier": "known",
+   "accept": [
+    "kathmandu"
+   ]
+  },
+  {
+   "id": "w:Riyadh",
+   "name": "Riyadh",
+   "title": "Riyadh",
+   "tier": "known",
+   "accept": [
+    "riyadh"
+   ]
+  },
+  {
+   "id": "w:Dhaka",
+   "name": "Dhaka",
+   "title": "Dhaka",
+   "tier": "uncommon",
+   "accept": [
+    "dhaka"
+   ]
+  },
+  {
+   "id": "w:Damascus",
+   "name": "Damascus",
+   "title": "Damascus",
+   "tier": "uncommon",
+   "accept": [
+    "damascus"
+   ]
+  },
+  {
+   "id": "w:Beirut",
+   "name": "Beirut",
+   "title": "Beirut",
+   "tier": "uncommon",
+   "accept": [
+    "beirut"
+   ]
+  },
+  {
+   "id": "w:Doha",
+   "name": "Doha",
+   "title": "Doha",
+   "tier": "uncommon",
+   "accept": [
+    "doha"
+   ]
+  },
+  {
+   "id": "w:Pyongyang",
+   "name": "Pyongyang",
+   "title": "Pyongyang",
+   "tier": "uncommon",
+   "accept": [
+    "pyongyang"
+   ]
+  },
+  {
+   "id": "w:Ankara",
+   "name": "Ankara",
+   "title": "Ankara",
+   "tier": "uncommon",
+   "accept": [
+    "ankara"
+   ]
+  },
+  {
+   "id": "w:Abu Dhabi",
+   "name": "Abu Dhabi",
+   "title": "Abu Dhabi",
+   "tier": "uncommon",
+   "accept": [
+    "abu dhabi"
+   ]
+  },
+  {
+   "id": "w:Colombo",
+   "name": "Colombo",
+   "title": "Colombo",
+   "tier": "uncommon",
+   "accept": [
+    "colombo"
+   ]
+  },
+  {
+   "id": "w:Phnom Penh",
+   "name": "Phnom Penh",
+   "title": "Phnom Penh",
+   "tier": "uncommon",
+   "accept": [
+    "phnom penh"
+   ]
+  },
+  {
+   "id": "w:Taipei",
+   "name": "Taipei",
+   "title": "Taipei",
+   "tier": "uncommon",
+   "accept": [
+    "taipei"
+   ]
+  },
+  {
+   "id": "w:Ulaanbaatar",
+   "name": "Ulaanbaatar",
+   "title": "Ulaanbaatar",
+   "tier": "uncommon",
+   "accept": [
+    "ulaanbaatar",
+    "ulan bator"
+   ]
+  },
+  {
+   "id": "w:Amman",
+   "name": "Amman",
+   "title": "Amman",
+   "tier": "uncommon",
+   "accept": [
+    "amman"
+   ]
+  },
+  {
+   "id": "w:Kuwait City",
+   "name": "Kuwait City",
+   "title": "Kuwait City",
+   "tier": "uncommon",
+   "accept": [
+    "kuwait city"
+   ]
+  },
+  {
+   "id": "w:Muscat",
+   "name": "Muscat",
+   "title": "Muscat",
+   "tier": "rare",
+   "accept": [
+    "muscat"
+   ]
+  },
+  {
+   "id": "w:Sanaa",
+   "name": "Sanaa",
+   "title": "Sanaa",
+   "tier": "rare",
+   "accept": [
+    "sanaa"
+   ]
+  },
+  {
+   "id": "w:Vientiane",
+   "name": "Vientiane",
+   "title": "Vientiane",
+   "tier": "rare",
+   "accept": [
+    "vientiane"
+   ]
+  },
+  {
+   "id": "w:Malé",
+   "name": "Malé",
+   "title": "Malé",
+   "tier": "rare",
+   "accept": [
+    "male"
+   ]
+  },
+  {
+   "id": "w:Baku",
+   "name": "Baku",
+   "title": "Baku",
+   "tier": "rare",
+   "accept": [
+    "baku"
+   ]
+  },
+  {
+   "id": "w:Tbilisi",
+   "name": "Tbilisi",
+   "title": "Tbilisi",
+   "tier": "rare",
+   "accept": [
+    "tbilisi"
+   ]
+  },
+  {
+   "id": "w:Yerevan",
+   "name": "Yerevan",
+   "title": "Yerevan",
+   "tier": "rare",
+   "accept": [
+    "yerevan"
+   ]
+  },
+  {
+   "id": "w:Tashkent",
+   "name": "Tashkent",
+   "title": "Tashkent",
+   "tier": "rare",
+   "accept": [
+    "tashkent"
+   ]
+  },
+  {
+   "id": "w:Astana",
+   "name": "Astana",
+   "title": "Astana",
+   "tier": "rare",
+   "accept": [
+    "astana",
+    "nur sultan"
+   ]
+  },
+  {
+   "id": "w:Nicosia",
+   "name": "Nicosia",
+   "title": "Nicosia",
+   "tier": "rare",
+   "accept": [
+    "nicosia"
+   ]
+  },
+  {
+   "id": "w:Manama",
+   "name": "Manama",
+   "title": "Manama",
+   "tier": "rare",
+   "accept": [
+    "manama"
+   ]
+  },
+  {
+   "id": "w:Thimphu",
+   "name": "Thimphu",
+   "title": "Thimphu",
+   "tier": "rare",
+   "accept": [
+    "thimphu"
+   ]
+  },
+  {
+   "id": "w:Ramallah",
+   "name": "Ramallah",
+   "title": "Ramallah",
+   "tier": "rare",
+   "accept": [
+    "ramallah"
+   ]
+  },
+  {
+   "id": "w:Bishkek",
+   "name": "Bishkek",
+   "title": "Bishkek",
+   "tier": "buried",
+   "accept": [
+    "bishkek"
+   ]
+  },
+  {
+   "id": "w:Ashgabat",
+   "name": "Ashgabat",
+   "title": "Ashgabat",
+   "tier": "buried",
+   "accept": [
+    "ashgabat"
+   ]
+  },
+  {
+   "id": "w:Dushanbe",
+   "name": "Dushanbe",
+   "title": "Dushanbe",
+   "tier": "buried",
+   "accept": [
+    "dushanbe"
+   ]
+  },
+  {
+   "id": "w:Naypyidaw",
+   "name": "Naypyidaw",
+   "title": "Naypyidaw",
+   "tier": "buried",
+   "accept": [
+    "naypyidaw"
+   ]
+  },
+  {
+   "id": "w:Bandar Seri Begawan",
+   "name": "Bandar Seri Begawan",
+   "title": "Bandar Seri Begawan",
+   "tier": "buried",
+   "accept": [
+    "bandar seri begawan"
+   ]
+  },
+  {
+   "id": "w:Nusantara (city)",
+   "name": "Nusantara",
+   "title": "Nusantara (city)",
+   "tier": "buried",
+   "accept": [
+    "nusantara"
+   ]
+  },
+  {
+   "id": "w:Dili",
+   "name": "Dili",
+   "title": "Dili",
+   "tier": "gem",
+   "accept": [
+    "dili"
+   ]
+  },
+  {
+   "id": "w:Sri Jayawardenepura Kotte",
+   "name": "Sri Jayawardenepura Kotte",
+   "title": "Sri Jayawardenepura Kotte",
+   "tier": "gem",
+   "accept": [
+    "kotte",
+    "sri jayawardenepura kotte"
+   ]
+  }
+ ]
+}

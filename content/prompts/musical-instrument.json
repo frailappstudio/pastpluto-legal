@@ -1,0 +1,2813 @@
+{
+ "id": "musical-instrument",
+ "prompt": "Name a musical instrument",
+ "answers": [
+  {
+   "id": "Q6607",
+   "name": "Guitar",
+   "title": "Guitar",
+   "tier": "common",
+   "accept": [
+    "6 string guitar",
+    "belly fiddler",
+    "black plastic guitar case",
+    "gatar",
+    "geetar",
+    "gitar",
+    "gitarre",
+    "gitfiddle",
+    "gitiar",
+    "giutar",
+    "guiatar",
+    "guiatr",
+    "guitar",
+    "guitar components",
+    "guitar history",
+    "guitar instruction",
+    "guitar lesson",
+    "guitar lessons",
+    "guitar music",
+    "guitariste",
+    "guitars",
+    "gutiar",
+    "left handed guitar",
+    "parts of the guitar",
+    "playing guitars",
+    "rock guitar",
+    "six string guitar",
+    "strap lock system",
+    "usa guitar"
+   ]
+  },
+  {
+   "id": "Q5994",
+   "name": "Piano",
+   "title": "Piano",
+   "tier": "common",
+   "accept": [
+    "classical piano",
+    "concert grand piano",
+    "fortepiano",
+    "hammer",
+    "keyboard hammer",
+    "keyboard hammers",
+    "pianino",
+    "piano",
+    "piano forte",
+    "piano hammer",
+    "piano hammers",
+    "piano playing",
+    "pianoforte",
+    "pianofortes",
+    "pianos",
+    "spinet",
+    "spinnet",
+    "vertical pianoforte"
+   ]
+  },
+  {
+   "id": "Q11404",
+   "name": "Drum",
+   "title": "Drum",
+   "tier": "common",
+   "accept": [
+    "caisse",
+    "cassa",
+    "davula",
+    "drum",
+    "drum body",
+    "drum clamp",
+    "drum instrument",
+    "drum playing",
+    "drumming",
+    "drums",
+    "kandyan drum",
+    "metal drums",
+    "sound of a drum",
+    "sri lanka drum",
+    "sri lankan drums",
+    "tamburo",
+    "thammattama",
+    "udekkia",
+    "wankara"
+   ]
+  },
+  {
+   "id": "Q8355",
+   "name": "Violin",
+   "title": "Violin",
+   "tier": "common",
+   "accept": [
+    "carnatic violin",
+    "geige",
+    "violin",
+    "violin player",
+    "violina",
+    "violino",
+    "violins",
+    "viollon",
+    "violon"
+   ]
+  },
+  {
+   "id": "Q8338",
+   "name": "Trumpet",
+   "title": "Trumpet",
+   "tier": "common",
+   "accept": [
+    "a trumpet",
+    "alto trumpet",
+    "b flat trumpet",
+    "b trumpet",
+    "bb trumpet",
+    "chromatic trumpet",
+    "jazz trumpeter",
+    "lead trumpet",
+    "natural trumpet",
+    "slide trumpet",
+    "soprano bugle",
+    "trompete",
+    "trumpet",
+    "trumpet player",
+    "trumpeter",
+    "trumpeters",
+    "trumpets",
+    "trumpit",
+    "valve trumpet"
+   ]
+  },
+  {
+   "id": "Q11405",
+   "name": "Flute",
+   "title": "Flute",
+   "tier": "common",
+   "accept": [
+    "classical flautist",
+    "edge blown aerophone",
+    "edge blown aerophones",
+    "flautist",
+    "flautista",
+    "floete",
+    "flote",
+    "floutist",
+    "flute",
+    "flute player",
+    "flute playing",
+    "flutenist",
+    "fluter",
+    "flutes",
+    "flutist",
+    "jazz flutist",
+    "transverse flute",
+    "wooden flute"
+   ]
+  },
+  {
+   "id": "Q9798",
+   "name": "Saxophone",
+   "title": "Saxophone",
+   "tier": "known",
+   "accept": [
+    "neckstrap",
+    "sassofone",
+    "sax",
+    "saxamophone",
+    "saxaphone",
+    "saxist",
+    "saxofone",
+    "saxophone",
+    "saxophone player",
+    "saxophones",
+    "saxophonist",
+    "saxphone",
+    "saxy"
+   ]
+  },
+  {
+   "id": "Q8371",
+   "name": "Cello",
+   "title": "Cello",
+   "tier": "known",
+   "accept": [
+    "acoustic cello",
+    "cellist",
+    "cello",
+    "celloist",
+    "cellos",
+    "shoulder viola",
+    "violincellist",
+    "violincello",
+    "violoncelli",
+    "violoncellist",
+    "violoncello",
+    "violoncello piccolo",
+    "violoncellos",
+    "violoncino"
+   ]
+  },
+  {
+   "id": "Q8343",
+   "name": "Clarinet",
+   "title": "Clarinet",
+   "tier": "known",
+   "accept": [
+    "a clarinet",
+    "b flat clarinet",
+    "c clarinet",
+    "clarenet",
+    "clarinet",
+    "clarinetist",
+    "clarinets",
+    "clarinette",
+    "clarinette omnitonique",
+    "clarionet",
+    "clerinet",
+    "e flat clarinets",
+    "klarino"
+   ]
+  },
+  {
+   "id": "Q47369",
+   "name": "Harp",
+   "title": "Harp",
+   "tier": "known",
+   "accept": [
+    "arch harp",
+    "bow harp",
+    "harfa",
+    "harp",
+    "harp museum",
+    "harpist",
+    "harps",
+    "open harp",
+    "pillar harp",
+    "triangular harp"
+   ]
+  },
+  {
+   "id": "Q46185",
+   "name": "Bass guitar",
+   "title": "Bass guitar",
+   "tier": "known",
+   "accept": [
+    "base guitar",
+    "bass",
+    "bass guitar",
+    "bass guitar techniques",
+    "bass guitars",
+    "bass gutiar",
+    "bass heavy",
+    "bassguitar",
+    "dean signature demonator bass",
+    "electric bass",
+    "electric bass guitar",
+    "four string bass guitar",
+    "guitar bass"
+   ]
+  },
+  {
+   "id": "Q8350",
+   "name": "Trombone",
+   "title": "Trombone",
+   "tier": "known",
+   "accept": [
+    "handslides",
+    "posaune",
+    "sacabuche",
+    "slide trombone",
+    "trombone",
+    "trombone position",
+    "trombone slide",
+    "tromboner",
+    "trombones",
+    "trombonist",
+    "zugposaune"
+   ]
+  },
+  {
+   "id": "Q187851",
+   "name": "Recorder",
+   "title": "Recorder (musical instrument)",
+   "tier": "known",
+   "accept": [
+    "basset recorder",
+    "beak flute",
+    "block flute",
+    "blockfloete",
+    "blockflote",
+    "blockflute",
+    "common flute",
+    "english flute",
+    "flauto diritto",
+    "flauto dolce",
+    "fleute a neufte trous",
+    "flutaphone",
+    "octocontrabass recorder",
+    "parts of a recorder",
+    "recorder",
+    "recorder flute",
+    "sub subcontrabass recorder",
+    "subcontra bass recorder",
+    "subcontrabass recorder",
+    "sweat flute"
+   ]
+  },
+  {
+   "id": "Q61285",
+   "name": "Ukulele",
+   "title": "Ukulele",
+   "tier": "known",
+   "accept": [
+    "banjolele",
+    "guitalele",
+    "jumping flea",
+    "taro patch fiddle",
+    "taropatch",
+    "ukalele",
+    "uke",
+    "ukelele",
+    "ukulele",
+    "ukuleles",
+    "yukelele"
+   ]
+  },
+  {
+   "id": "Q51290",
+   "name": "Harmonica",
+   "title": "Harmonica",
+   "tier": "known",
+   "accept": [
+    "aeolina",
+    "armonica a bocca",
+    "bass harmonica",
+    "blues harp",
+    "french harp",
+    "gob iron",
+    "harmonica",
+    "harmonica diatonic harmonica",
+    "harmonicas",
+    "harmonicist",
+    "harpoon",
+    "louisiana saxophone",
+    "mississippi sax",
+    "mississippi saxophone",
+    "moothie",
+    "mouth harmonica",
+    "mouth harp",
+    "mouth organ",
+    "mundharmonika",
+    "tin sandwich"
+   ]
+  },
+  {
+   "id": "Q52954",
+   "name": "Keyboard",
+   "title": "Keyboard instrument",
+   "tier": "known",
+   "accept": [
+    "clavier",
+    "keyboad instrument",
+    "keyboard",
+    "keyboard family",
+    "keyboard instrument",
+    "keyboard instruments",
+    "keyboard master",
+    "keyboard music"
+   ]
+  },
+  {
+   "id": "Q131168",
+   "name": "Tuba",
+   "title": "Tuba",
+   "tier": "known",
+   "accept": [
+    "bass tuba",
+    "bombarda",
+    "bombardon",
+    "bombardone",
+    "brass bass",
+    "cuerno bajo",
+    "e flat tuba",
+    "tuba",
+    "tuba baja",
+    "tuba cc",
+    "tuba contrabajo",
+    "tuba doble do",
+    "tuba en do",
+    "tuba en espanol o bajo",
+    "tuba en si",
+    "tuba en si bemol",
+    "tuba en si bemol doble",
+    "tuba in fa",
+    "tuba in mib"
+   ]
+  },
+  {
+   "id": "Q258896",
+   "name": "Banjo",
+   "title": "Banjo",
+   "tier": "known",
+   "accept": [
+    "banjer",
+    "banjo",
+    "banjo instrument",
+    "banjo string",
+    "banjos",
+    "benjo",
+    "bonjaw",
+    "electric banjo",
+    "fingerpicking banjo",
+    "stealth banjo"
+   ]
+  },
+  {
+   "id": "Q201735",
+   "name": "Triangle",
+   "title": "Triangle (musical instrument)",
+   "tier": "known",
+   "accept": [
+    "dinner bell",
+    "musical triangle",
+    "triangle",
+    "trigono"
+   ]
+  },
+  {
+   "id": "Q193666",
+   "name": "Tambourine",
+   "title": "Tambourine",
+   "tier": "known",
+   "accept": [
+    "la pandereta",
+    "tamberine",
+    "tamborine",
+    "tambourine",
+    "tambourines",
+    "tambourinist",
+    "tamburin",
+    "tamburino",
+    "tamburo basco"
+   ]
+  },
+  {
+   "id": "Q78987",
+   "name": "Electric guitar",
+   "title": "Electric guitar",
+   "tier": "known",
+   "accept": [
+    "e guitar",
+    "eguitar",
+    "electric guitar",
+    "electric guitars",
+    "electrical guitar",
+    "electromagnetic guitar",
+    "swedish guitar",
+    "treble guitar"
+   ]
+  },
+  {
+   "id": "Q128309",
+   "name": "Drum kit",
+   "title": "Drum kit",
+   "tier": "known",
+   "accept": [
+    "5 piece drum set",
+    "acoustic drum kit",
+    "drum kit",
+    "drum kits",
+    "drum set",
+    "drum sets",
+    "drumkit",
+    "drumset",
+    "jazz kit",
+    "kit drummer",
+    "kit drumming",
+    "trap drum",
+    "trap kit",
+    "trap set",
+    "trapkit",
+    "traps",
+    "traps kit"
+   ]
+  },
+  {
+   "id": "Q79838",
+   "name": "Accordion",
+   "title": "Accordion",
+   "tier": "uncommon",
+   "accept": [
+    "accordeon",
+    "accordian",
+    "accordion",
+    "accordionist",
+    "accordions",
+    "akkordeon",
+    "akordeon",
+    "fisarmonica",
+    "klavier harmonika",
+    "musette type"
+   ]
+  },
+  {
+   "id": "Q8377",
+   "name": "Oboe",
+   "title": "Oboe",
+   "tier": "uncommon",
+   "accept": [
+    "classic oboe",
+    "haut boy",
+    "hautbois",
+    "hoboe",
+    "hoboy",
+    "making oboe reeds",
+    "oboe",
+    "oboe reed making",
+    "oboes",
+    "standard oboe"
+   ]
+  },
+  {
+   "id": "Q80284",
+   "name": "Viola",
+   "title": "Viola",
+   "tier": "uncommon",
+   "accept": [
+    "alto viola",
+    "viola",
+    "violas",
+    "viole",
+    "violist"
+   ]
+  },
+  {
+   "id": "Q80019",
+   "name": "Double bass",
+   "title": "Double bass",
+   "tier": "uncommon",
+   "accept": [
+    "bass cello",
+    "bass fiddle",
+    "bass stringed instrument",
+    "basscello",
+    "bull fiddle",
+    "contra bass",
+    "contrabass",
+    "contrabasso",
+    "contrabbasso",
+    "doghouse bass",
+    "double bas",
+    "double base",
+    "double bass",
+    "double bass player",
+    "double basses",
+    "double bassist",
+    "double bassists",
+    "doublebass",
+    "doublebasses",
+    "doublebassist",
+    "doublebassists",
+    "great bass",
+    "jazz bass",
+    "kontrabass",
+    "stand up bass",
+    "standup bass",
+    "string bass",
+    "string basses",
+    "upright bass",
+    "upright basses",
+    "violono"
+   ]
+  },
+  {
+   "id": "Q165666",
+   "name": "Xylophone",
+   "title": "Xylophone",
+   "tier": "uncommon",
+   "accept": [
+    "akadinda",
+    "amadinda",
+    "balo",
+    "embaire",
+    "holzharmonika",
+    "hultze glechter",
+    "khylophone",
+    "shilimba",
+    "single xylophone",
+    "song bell",
+    "straw fiddle",
+    "timbela",
+    "xilophone",
+    "xylophone",
+    "xylophone family",
+    "xylophones",
+    "xylophonist",
+    "zylophone"
+   ]
+  },
+  {
+   "id": "Q8347",
+   "name": "Bagpipes",
+   "title": "Bagpipes",
+   "tier": "uncommon",
+   "accept": [
+    "bag pipe",
+    "bag pipes",
+    "bagpipe",
+    "bagpipe maintenance",
+    "bagpipes",
+    "bagpiping",
+    "biniou",
+    "cornemuse",
+    "gaita de foles",
+    "gajde",
+    "musette",
+    "pipes",
+    "schafferpfeife",
+    "set of bagpipes",
+    "stock"
+   ]
+  },
+  {
+   "id": "Q163759",
+   "name": "French horn",
+   "title": "French horn",
+   "tier": "uncommon",
+   "accept": [
+    "corno",
+    "f horn",
+    "forest horn",
+    "french horn",
+    "french hornist",
+    "french horns",
+    "german horn",
+    "hiefhorn",
+    "hifthorn",
+    "horn",
+    "horn in f",
+    "horns in f",
+    "waldhorn"
+   ]
+  },
+  {
+   "id": "Q190172",
+   "name": "Cymbal",
+   "title": "Cymbal",
+   "tier": "uncommon",
+   "accept": [
+    "b20 alloy",
+    "cymbal",
+    "cymbal alloy",
+    "cymbal alloys",
+    "cymbaleer",
+    "cymbaler",
+    "cymbales",
+    "cymbalist",
+    "cymbals",
+    "kymbos",
+    "platillos",
+    "schellbecken",
+    "tellern",
+    "tschinellen"
+   ]
+  },
+  {
+   "id": "Q302497",
+   "name": "Mandolin",
+   "title": "Mandolin",
+   "tier": "uncommon",
+   "accept": [
+    "brazilian bandolim",
+    "brescian mandolin",
+    "cremonese mandolin",
+    "flat backed mandolin",
+    "flat mandolin",
+    "florentine mandolin",
+    "genoese mandolin",
+    "lombardian mandolin",
+    "mandolin",
+    "mandoline",
+    "mandolinist",
+    "mandolino",
+    "mandolins",
+    "milanese mandolin",
+    "tuscan mandolin"
+   ]
+  },
+  {
+   "id": "Q1444",
+   "name": "Organ",
+   "title": "Organ (music)",
+   "tier": "uncommon",
+   "accept": [
+    "church organ",
+    "concert organ",
+    "music organ",
+    "musical organ",
+    "organ"
+   ]
+  },
+  {
+   "id": "Q39777",
+   "name": "Maracas",
+   "title": "Maraca",
+   "tier": "uncommon",
+   "accept": [
+    "gourd rattle",
+    "malakach",
+    "maraca",
+    "maraca player",
+    "maracas",
+    "maracca",
+    "maraccas",
+    "maraquero",
+    "marracas",
+    "morrakas",
+    "rhumba shaker",
+    "rhumba shakers",
+    "rumba shakers"
+   ]
+  },
+  {
+   "id": "Q163829",
+   "name": "Synthesizer",
+   "title": "Synthesizer",
+   "tier": "uncommon",
+   "accept": [
+    "bezier synthesis",
+    "keyboard synthesizer",
+    "music synthesis",
+    "music synthesiser",
+    "musical synthesis",
+    "musical synthesizer",
+    "sound synthesiser",
+    "sound synthesizer",
+    "synth",
+    "synthesis",
+    "synthesiser",
+    "synthesiser bass",
+    "synthesisers",
+    "synthesizer",
+    "synthesizer keyboard",
+    "synthesizer operator",
+    "synthesizer programmer",
+    "synthesizers",
+    "synthethizer",
+    "synths",
+    "synthy"
+   ]
+  },
+  {
+   "id": "Q243998",
+   "name": "Bongo drum",
+   "title": "Bongo drum",
+   "tier": "uncommon",
+   "accept": [
+    "bongo",
+    "bongo del monte",
+    "bongo drum",
+    "bongo drums",
+    "bongo music",
+    "bongocero",
+    "bongocerro",
+    "bongoes",
+    "bongos",
+    "bongosero"
+   ]
+  },
+  {
+   "id": "Q159998",
+   "name": "Bassoon",
+   "title": "Bassoon",
+   "tier": "uncommon",
+   "accept": [
+    "basoon",
+    "basoonist",
+    "basoons",
+    "bassoon",
+    "bassoonist",
+    "bassoonists",
+    "bassoons",
+    "fagot",
+    "fagott",
+    "fagotte",
+    "fagotti",
+    "fagotto",
+    "pancake key"
+   ]
+  },
+  {
+   "id": "Q483994",
+   "name": "Kazoo",
+   "title": "Kazoo",
+   "tier": "uncommon",
+   "accept": [
+    "kazoo",
+    "kazoos",
+    "kazzo",
+    "kazzoo"
+   ]
+  },
+  {
+   "id": "Q229205",
+   "name": "Sitar",
+   "title": "Sitar",
+   "tier": "uncommon",
+   "accept": [
+    "cetar",
+    "chikari",
+    "sitar",
+    "sitarist",
+    "sitars",
+    "sithar",
+    "zitare"
+   ]
+  },
+  {
+   "id": "Q83509",
+   "name": "Piccolo",
+   "title": "Piccolo",
+   "tier": "uncommon",
+   "accept": [
+    "d flat piccolo",
+    "db piccolo",
+    "piccholo",
+    "piccolo",
+    "piccolo flute",
+    "piccoloist",
+    "piccolos",
+    "picollo"
+   ]
+  },
+  {
+   "id": "Q281460",
+   "name": "Pipe organ",
+   "title": "Pipe organ",
+   "tier": "uncommon",
+   "accept": [
+    "calcant",
+    "hyperorgan",
+    "pipe organ",
+    "pipe organs",
+    "sideshow organ"
+   ]
+  },
+  {
+   "id": "Q208421",
+   "name": "Snare drum",
+   "title": "Snare drum",
+   "tier": "uncommon",
+   "accept": [
+    "batter",
+    "batter head",
+    "batter side",
+    "caisse claire",
+    "caixa",
+    "caja",
+    "kleine trommel",
+    "shallow snare drum",
+    "side drum",
+    "snare",
+    "snare drum",
+    "snare drums",
+    "snare drumsticks",
+    "snaredrum",
+    "tambour militaire",
+    "tamburo militare",
+    "tamburo piccolo",
+    "tarola",
+    "war snare"
+   ]
+  },
+  {
+   "id": "Q211028",
+   "name": "Bass drum",
+   "title": "Bass drum",
+   "tier": "uncommon",
+   "accept": [
+    "base drum",
+    "bass drum",
+    "bass drums",
+    "bassdrum",
+    "bombo",
+    "concert bass drum",
+    "gran cassa",
+    "gran tamburo",
+    "grosse caisse",
+    "kick drum",
+    "kick drums",
+    "kickdrum",
+    "kickdrums",
+    "orchestral bass drum",
+    "tamburo grande",
+    "tamburo grosso"
+   ]
+  },
+  {
+   "id": "Q101401",
+   "name": "Bell",
+   "title": "Bell",
+   "tier": "uncommon",
+   "accept": [
+    "bell",
+    "bell clapper",
+    "bell shaped",
+    "bell string",
+    "bell yoke",
+    "bells",
+    "campana",
+    "campane",
+    "hindu temple bell",
+    "korean bell",
+    "musical instrument bell"
+   ]
+  },
+  {
+   "id": "Q183932",
+   "name": "Castanets",
+   "title": "Castanets",
+   "tier": "uncommon",
+   "accept": [
+    "castagnet",
+    "castagnets",
+    "castagnette",
+    "castanet",
+    "castanets",
+    "castanholas",
+    "castenets",
+    "castinet",
+    "kastagnetten",
+    "palillos"
+   ]
+  },
+  {
+   "id": "Q208320",
+   "name": "Gong",
+   "title": "Gong",
+   "tier": "uncommon",
+   "accept": [
+    "bossed",
+    "bowl gongs",
+    "gong",
+    "gongs",
+    "luo",
+    "metal gongs",
+    "nipple gongs",
+    "pitched gong",
+    "pitched gongs",
+    "pot gong",
+    "suspended gongs"
+   ]
+  },
+  {
+   "id": "Q180733",
+   "name": "Lute",
+   "title": "Lute",
+   "tier": "rare",
+   "accept": [
+    "arcicalascione",
+    "electric lute",
+    "leuto",
+    "liuto",
+    "lutanist",
+    "lutanists",
+    "lute",
+    "lutenist",
+    "lutes",
+    "luth",
+    "lutist"
+   ]
+  },
+  {
+   "id": "Q81982",
+   "name": "Harpsichord",
+   "title": "Harpsichord",
+   "tier": "rare",
+   "accept": [
+    "arpicordo",
+    "cembalo",
+    "clavecin",
+    "clavessin",
+    "clavicembalo",
+    "clavicymbal",
+    "english virginal",
+    "hapsichord",
+    "harpischord",
+    "harpsi",
+    "harpsicall",
+    "harpsichord",
+    "harpsichord materials",
+    "harpsichords",
+    "harpsicon",
+    "harpsicord",
+    "klavecimbel",
+    "virginall",
+    "virginalls"
+   ]
+  },
+  {
+   "id": "Q189388",
+   "name": "Didgeridoo",
+   "title": "Didgeridoo",
+   "tier": "rare",
+   "accept": [
+    "didgareedo",
+    "didge",
+    "didgeeridoo",
+    "didgeradoo",
+    "didgeredoo",
+    "didgeridoo",
+    "didgeridoos",
+    "didgeridu",
+    "didgerydoo",
+    "didjareedo",
+    "didjeribone",
+    "didjerido",
+    "didjeridoo",
+    "didjeridu",
+    "didjeridus",
+    "digaridoo",
+    "digerado",
+    "digerdo",
+    "digeredoo",
+    "digereedoo",
+    "digeridoo",
+    "digeriedoo",
+    "digerydoo",
+    "diggerdo",
+    "diggeridoo",
+    "diggerydoo",
+    "digiridu",
+    "dijareedo",
+    "dijeredoo",
+    "dijeridoo",
+    "dijeridooo",
+    "dijeridu",
+    "dijiredoo",
+    "dijiri doo",
+    "dijiridoo",
+    "dijiridu",
+    "mago",
+    "mako",
+    "mandapul",
+    "slidedidge",
+    "slideridoo",
+    "spiraldidge",
+    "spiralidoo",
+    "yidaki",
+    "yirdaki"
+   ]
+  },
+  {
+   "id": "Q775570",
+   "name": "Cowbell",
+   "title": "Cowbell (instrument)",
+   "tier": "rare",
+   "accept": [
+    "cowbell",
+    "cowbellist",
+    "cowbells",
+    "musical cowbells"
+   ]
+  },
+  {
+   "id": "Q201129",
+   "name": "Lyre",
+   "title": "Lyre",
+   "tier": "rare",
+   "accept": [
+    "leier",
+    "liar",
+    "lyre",
+    "lyrist"
+   ]
+  },
+  {
+   "id": "Q202027",
+   "name": "Cornet",
+   "title": "Cornet",
+   "tier": "rare",
+   "accept": [
+    "cornet",
+    "cornetist",
+    "cornets",
+    "cornettist",
+    "kornett"
+   ]
+  },
+  {
+   "id": "Q626035",
+   "name": "Glockenspiel",
+   "title": "Glockenspiel",
+   "tier": "rare",
+   "accept": [
+    "bell lyra",
+    "bell lyre",
+    "bells orchestra",
+    "crockenspiel",
+    "electronic glockenspiel",
+    "glockenspeil",
+    "glockenspeils",
+    "glockenspiel",
+    "glockenspiels",
+    "glokenspiel",
+    "musical bells",
+    "orchestra bell",
+    "orchestra bells",
+    "orchestral bells"
+   ]
+  },
+  {
+   "id": "Q189737",
+   "name": "Timpani",
+   "title": "Timpani",
+   "tier": "rare",
+   "accept": [
+    "kettle drum",
+    "kettledrum",
+    "kettledrums",
+    "pauken",
+    "temple drum",
+    "timpan",
+    "timpani",
+    "timpanies",
+    "timpanist",
+    "timpano",
+    "timpanum",
+    "timpany",
+    "timpe",
+    "timpini",
+    "timps",
+    "tympani",
+    "tympany"
+   ]
+  },
+  {
+   "id": "Q495529",
+   "name": "Euphonium",
+   "title": "Euphonium",
+   "tier": "rare",
+   "accept": [
+    "b euphonium",
+    "b flat euphonium",
+    "baritone",
+    "baritono",
+    "eufonio",
+    "euph",
+    "euphonion",
+    "euphonist",
+    "euphonistic",
+    "euphonists",
+    "euphonium",
+    "euphonium horn",
+    "euphoniumist",
+    "euphoniumists",
+    "euphoniums",
+    "flicorno basso",
+    "saxhorn basse",
+    "sommerophone",
+    "tenorbass",
+    "tenorbasshorn"
+   ]
+  },
+  {
+   "id": "Q220971",
+   "name": "Marimba",
+   "title": "Marimba",
+   "tier": "rare",
+   "accept": [
+    "bass marimba",
+    "mahambi",
+    "marimba",
+    "marimbas",
+    "marimbist"
+   ]
+  },
+  {
+   "id": "Q1628293",
+   "name": "Bugle",
+   "title": "Bugle",
+   "tier": "rare",
+   "accept": [
+    "buggle",
+    "bugle",
+    "bugle major",
+    "bugle scale",
+    "bugler",
+    "bugleret",
+    "bugles",
+    "field trumpet",
+    "keyed bugle"
+   ]
+  },
+  {
+   "id": "Q218802",
+   "name": "Pan flute",
+   "title": "Pan flute",
+   "tier": "rare",
+   "accept": [
+    "compound syrinx",
+    "fistula panis",
+    "flauto pastorale",
+    "homemade panpipes",
+    "lu lu",
+    "lulu",
+    "pai hsiao",
+    "pai ti",
+    "paidi",
+    "paixiao",
+    "pan flute",
+    "pan pipe",
+    "pan pipes",
+    "pan ti",
+    "pandaean pipes",
+    "pandean pipes",
+    "pandi",
+    "panflote",
+    "panflute",
+    "panflutes",
+    "panpipe",
+    "panpipes",
+    "pans flute",
+    "pans pipe",
+    "pans pipes",
+    "pipes of pan",
+    "reeds of pan",
+    "sets of end blown flutes",
+    "syrinx"
+   ]
+  },
+  {
+   "id": "Q270200",
+   "name": "Conga",
+   "title": "Conga",
+   "tier": "rare",
+   "accept": [
+    "conga",
+    "conga drum",
+    "conga drums",
+    "congas",
+    "conguero",
+    "congueros",
+    "rebajador",
+    "tres golpes",
+    "tumbadora"
+   ]
+  },
+  {
+   "id": "Q213100",
+   "name": "Tabla",
+   "title": "Tabla",
+   "tier": "rare",
+   "accept": [
+    "dagga",
+    "tabla",
+    "tabla positioning",
+    "tablaa"
+   ]
+  },
+  {
+   "id": "Q206987",
+   "name": "Vibraphone",
+   "title": "Vibraphone",
+   "tier": "rare",
+   "accept": [
+    "v phone",
+    "vibes",
+    "vibist",
+    "vibraharp",
+    "vibraphone",
+    "vibraphones",
+    "vibraphonist",
+    "vibraphonists",
+    "vibrophone"
+   ]
+  },
+  {
+   "id": "Q537750",
+   "name": "Djembe",
+   "title": "Djembe",
+   "tier": "rare",
+   "accept": [
+    "dgembe",
+    "djembe",
+    "djembe drum",
+    "djembefola",
+    "djembes",
+    "djembey",
+    "djimbe",
+    "dyinbe",
+    "jem",
+    "jembe",
+    "jembey",
+    "jenbe",
+    "jimbe",
+    "sanbanyi",
+    "yembe"
+   ]
+  },
+  {
+   "id": "Q510487",
+   "name": "Fiddle",
+   "title": "Fiddle",
+   "tier": "rare",
+   "accept": [
+    "ffidil",
+    "ffythele",
+    "fiddle",
+    "fiddle family",
+    "fiddle playing",
+    "fiddler",
+    "fiddlers",
+    "fiddles",
+    "fiddling",
+    "fidle",
+    "fithele",
+    "folk violin",
+    "vihuela de arco",
+    "viula"
+   ]
+  },
+  {
+   "id": "Q207691",
+   "name": "Theremin",
+   "title": "Theremin",
+   "tier": "rare",
+   "accept": [
+    "aetherophone",
+    "aetherphone",
+    "etherophone",
+    "etherphone",
+    "teremin",
+    "termenvox",
+    "theramin",
+    "theremin",
+    "theremine",
+    "thereminist",
+    "thereminophone",
+    "thereminovox",
+    "theremins",
+    "thereminvox",
+    "therimin",
+    "thermin"
+   ]
+  },
+  {
+   "id": "Q6610630",
+   "name": "Steelpan",
+   "title": "Steelpan",
+   "tier": "rare",
+   "accept": [
+    "jamaican steel drum",
+    "pan",
+    "pan music",
+    "steel band",
+    "steel drum",
+    "steel drums",
+    "steel pan",
+    "steeldrum",
+    "steelpan",
+    "steelpan music",
+    "steelpans"
+   ]
+  },
+  {
+   "id": "Q512191",
+   "name": "Melodica",
+   "title": "Melodica",
+   "tier": "rare",
+   "accept": [
+    "blow organ",
+    "key flute",
+    "keyboard harmonica",
+    "melodica",
+    "melodicas",
+    "melodika",
+    "melodion",
+    "pianica",
+    "vibrandoneon"
+   ]
+  },
+  {
+   "id": "Q76239",
+   "name": "Zither",
+   "title": "Zither",
+   "tier": "rare",
+   "accept": [
+    "board zither",
+    "cetra da tavola",
+    "simple chordophone",
+    "zither",
+    "zitherist",
+    "zithern",
+    "zithers"
+   ]
+  },
+  {
+   "id": "Q187780",
+   "name": "Ocarina",
+   "title": "Ocarina",
+   "tier": "rare",
+   "accept": [
+    "diatonic ocarina",
+    "huaca",
+    "isoka flute",
+    "ocarina",
+    "ocarinas",
+    "okaryna",
+    "sweet potato pipe",
+    "zozulka"
+   ]
+  },
+  {
+   "id": "Q615403",
+   "name": "Tin whistle",
+   "title": "Tin whistle",
+   "tier": "rare",
+   "accept": [
+    "blechflote",
+    "blikken fluit",
+    "clarke london flageolet",
+    "english flageolet",
+    "feadog",
+    "feadog stain",
+    "irish tin whistle",
+    "irish whistle",
+    "irish whistles",
+    "penny whistle",
+    "penny whistles",
+    "pennywhistle",
+    "pennywhistles",
+    "scottish penny whistle",
+    "siren",
+    "tin flageolet",
+    "tin whistle",
+    "tin whistler",
+    "tin whistles",
+    "tinwhistle",
+    "tinwhistles"
+   ]
+  },
+  {
+   "id": "Q185041",
+   "name": "Cor anglais",
+   "title": "Cor anglais",
+   "tier": "rare",
+   "accept": [
+    "alto oboe",
+    "cor anglais",
+    "cor anglias",
+    "cors anglais",
+    "english horn",
+    "english hornist",
+    "enhn",
+    "tenor oboe"
+   ]
+  },
+  {
+   "id": "Q2617520",
+   "name": "Steel guitar",
+   "title": "Steel guitar",
+   "tier": "rare",
+   "accept": [
+    "guitar steel",
+    "lap guitar",
+    "steel guitar",
+    "steel guitarist"
+   ]
+  },
+  {
+   "id": "Q719120",
+   "name": "Classical guitar",
+   "title": "Classical guitar",
+   "tier": "rare",
+   "accept": [
+    "classic guitar",
+    "classical guitar",
+    "classical guitars",
+    "concert guitar",
+    "contemporary classical guitar",
+    "gaetano vinaccia",
+    "guitar classical",
+    "gut guitar",
+    "gut string guitar",
+    "modern classical guitar",
+    "nylon guitar",
+    "nylon string guitar",
+    "nylon strung guitar",
+    "spanish guitar",
+    "violao"
+   ]
+  },
+  {
+   "id": "Q204917",
+   "name": "Whistle",
+   "title": "Whistle",
+   "tier": "rare",
+   "accept": [
+    "clay whistle",
+    "industrial whistle",
+    "pea whistle",
+    "whistle",
+    "whistles"
+   ]
+  },
+  {
+   "id": "Q849349",
+   "name": "Tom-tom drum",
+   "title": "Tom drum",
+   "tier": "rare",
+   "accept": [
+    "concert toms",
+    "elevated tom",
+    "hanging tom",
+    "high tom",
+    "rack tom",
+    "tom",
+    "tom drum",
+    "tom drums",
+    "tom tom",
+    "tom tom drum",
+    "tom tom drums",
+    "tom toms",
+    "toms",
+    "tomtom",
+    "tomtom drum",
+    "tomtom drums",
+    "tomtoms"
+   ]
+  },
+  {
+   "id": "Q178389",
+   "name": "Balalaika",
+   "title": "Balalaika",
+   "tier": "buried",
+   "accept": [
+    "balabayka",
+    "balalaika",
+    "balalaika orchestra",
+    "balalayka",
+    "balalika",
+    "balalyka",
+    "ballalika"
+   ]
+  },
+  {
+   "id": "Q499387",
+   "name": "Sousaphone",
+   "title": "Sousaphone",
+   "tier": "buried",
+   "accept": [
+    "sousaphon",
+    "sousaphone",
+    "sousaphones",
+    "sousaphonist",
+    "susaphone"
+   ]
+  },
+  {
+   "id": "Q1467960",
+   "name": "Kalimba",
+   "title": "Mbira",
+   "tier": "buried",
+   "accept": [
+    "african hand piano",
+    "african thumb piano",
+    "akogo",
+    "board piano",
+    "board pianoes",
+    "board pianos",
+    "electric thumb piano",
+    "finger piano",
+    "hand piano",
+    "kaffir piano",
+    "kalimba",
+    "kalimbas",
+    "karimbas",
+    "likembe",
+    "likembes",
+    "lkembe",
+    "lukembe",
+    "lukeme",
+    "mbilas",
+    "mbira",
+    "mbira dzavadzimu",
+    "mbira huru",
+    "mbira hurus",
+    "mbira music",
+    "mbira njari",
+    "mbira njaris",
+    "mbira nyunga nyunga",
+    "mbira nyunga nyungas",
+    "mbiras",
+    "sansa",
+    "taireva",
+    "thumb piano",
+    "thumb pianoes",
+    "thumb pianos",
+    "zanza"
+   ]
+  },
+  {
+   "id": "Q191823",
+   "name": "Clavichord",
+   "title": "Clavichord",
+   "tier": "buried",
+   "accept": [
+    "clarichord",
+    "clavichord",
+    "clavichordist",
+    "clavichords",
+    "clavicord",
+    "clavicorde",
+    "clavicordio",
+    "clavicordium",
+    "clavicordo",
+    "klavichord",
+    "manichord",
+    "manicorde",
+    "manicordio",
+    "manicordion",
+    "manicordo",
+    "manucordio",
+    "monacordio",
+    "monacordo"
+   ]
+  },
+  {
+   "id": "Q748455",
+   "name": "Cajón",
+   "title": "Cajón",
+   "tier": "buried",
+   "accept": [
+    "box drum",
+    "cajon",
+    "cajon peruano",
+    "cajones",
+    "cuban box drums"
+   ]
+  },
+  {
+   "id": "Q322675",
+   "name": "Bouzouki",
+   "title": "Bouzouki",
+   "tier": "buried",
+   "accept": [
+    "bazooki",
+    "bazouki",
+    "bousouki",
+    "bouz",
+    "bouzoukee",
+    "bouzouki",
+    "bouzoukis",
+    "bouzuki",
+    "bozouki",
+    "buzuci",
+    "buzuki",
+    "buzuq",
+    "greek bouzouki"
+   ]
+  },
+  {
+   "id": "Q341663",
+   "name": "Dulcimer",
+   "title": "Dulcimer",
+   "tier": "buried",
+   "accept": [
+    "dolcimello",
+    "doulcemelle",
+    "dulcemer",
+    "dulcimer",
+    "dulcimerist",
+    "dulcimers"
+   ]
+  },
+  {
+   "id": "Q289037",
+   "name": "Koto",
+   "title": "Koto (instrument)",
+   "tier": "buried",
+   "accept": [
+    "gakuso",
+    "koto"
+   ]
+  },
+  {
+   "id": "Q593050",
+   "name": "Concertina",
+   "title": "Concertina",
+   "tier": "buried",
+   "accept": [
+    "concertina",
+    "concertinas",
+    "concertinist",
+    "concertinists",
+    "konzertina"
+   ]
+  },
+  {
+   "id": "Q241337",
+   "name": "Shamisen",
+   "title": "Shamisen",
+   "tier": "buried",
+   "accept": [
+    "samisen",
+    "samisens",
+    "sangen",
+    "sangens",
+    "shamisen",
+    "shamisen banjo",
+    "shamisen player",
+    "shamisens",
+    "shamizen",
+    "shimasen",
+    "syamisen"
+   ]
+  },
+  {
+   "id": "Q382616",
+   "name": "Flugelhorn",
+   "title": "Flugelhorn",
+   "tier": "buried",
+   "accept": [
+    "b soprano saxhorn",
+    "fiscorno",
+    "flicorno",
+    "flicorno soprano",
+    "fluegelhorn",
+    "flugel horn",
+    "flugelhorn",
+    "flugelhornist",
+    "flugelhorns",
+    "flugle",
+    "flugle horn",
+    "fluglehorn"
+   ]
+  },
+  {
+   "id": "Q726306",
+   "name": "Erhu",
+   "title": "Erhu",
+   "tier": "buried",
+   "accept": [
+    "chinese two stringed fiddle",
+    "chinese violin",
+    "ehru",
+    "er hu",
+    "erh hu",
+    "erhu",
+    "urheen",
+    "urhheen",
+    "urhien"
+   ]
+  },
+  {
+   "id": "Q2237198",
+   "name": "Guiro",
+   "title": "Güiro",
+   "tier": "buried",
+   "accept": [
+    "calabazo",
+    "elias del cariul",
+    "gourd scraper",
+    "guayo",
+    "guicharo",
+    "guiro",
+    "ralladera",
+    "rascador",
+    "scraper"
+   ]
+  },
+  {
+   "id": "Q207821",
+   "name": "Hurdy-gurdy",
+   "title": "Hurdy-gurdy",
+   "tier": "buried",
+   "accept": [
+    "bauernleier",
+    "clavecin vielle",
+    "draailier",
+    "ghironda",
+    "hardy gurdy",
+    "humpenscrump",
+    "hurdy gurdies",
+    "hurdy gurdy",
+    "hurdygurdy",
+    "kolyosnaya lira",
+    "lira organizzata",
+    "lyra organizzata",
+    "lyra tedesca",
+    "organistrum",
+    "radleier",
+    "rotata",
+    "symphon",
+    "tekero",
+    "tekerolant",
+    "vevlira",
+    "vieille",
+    "viella organisee",
+    "vielle a roue",
+    "wheel fiddle",
+    "wheel lyre",
+    "wheel vielle",
+    "zanfona"
+   ]
+  },
+  {
+   "id": "Q244976",
+   "name": "Bodhrán",
+   "title": "Bodhrán",
+   "tier": "buried",
+   "accept": [
+    "bhodran",
+    "bodhrain",
+    "bodhran"
+   ]
+  },
+  {
+   "id": "Q191000",
+   "name": "Oud",
+   "title": "Oud",
+   "tier": "buried",
+   "accept": [
+    "al ud",
+    "arab lute",
+    "oud",
+    "outi",
+    "uod"
+   ]
+  },
+  {
+   "id": "Q320341",
+   "name": "Celesta",
+   "title": "Celesta",
+   "tier": "buried",
+   "accept": [
+    "bell piano",
+    "celesta",
+    "celeste",
+    "celeste piano"
+   ]
+  },
+  {
+   "id": "Q83513",
+   "name": "Contrabassoon",
+   "title": "Contrabassoon",
+   "tier": "buried",
+   "accept": [
+    "contra bassoon",
+    "contrabassoon",
+    "contrafagetto",
+    "contrafagott",
+    "contrafagotto",
+    "double basoon",
+    "double bassoon",
+    "kontrafagott"
+   ]
+  },
+  {
+   "id": "Q685206",
+   "name": "Alphorn",
+   "title": "Alphorn",
+   "tier": "buried",
+   "accept": [
+    "alp horn",
+    "alpenhorn",
+    "alphorn",
+    "alphorns",
+    "alpine horn",
+    "swiss alphorn",
+    "swiss horn"
+   ]
+  },
+  {
+   "id": "Q83266",
+   "name": "Vuvuzela",
+   "title": "Vuvuzela",
+   "tier": "buried",
+   "accept": [
+    "bubusela",
+    "bubusella",
+    "bubuzela",
+    "bubuzella",
+    "fufuzela",
+    "fufuzella",
+    "grenade whistle",
+    "lepatata",
+    "lepatata mambu",
+    "soccer horn",
+    "south african horn",
+    "stadium horn",
+    "traditional african horn",
+    "vuvazela",
+    "vuvu",
+    "vuvusela",
+    "vuvuselas",
+    "vuvusella",
+    "vuvuzala",
+    "vuvuzela",
+    "vuvuzelas",
+    "vuvuzella",
+    "vuvuzuela",
+    "vuzuvulas"
+   ]
+  },
+  {
+   "id": "Q185003",
+   "name": "Jew's harp",
+   "title": "Jew's harp",
+   "tier": "buried",
+   "accept": [
+    "crembalum",
+    "drimba",
+    "drymba",
+    "galician harp",
+    "genggong",
+    "gewgaw",
+    "guimbarde",
+    "guimbardes",
+    "guimbardes jews harps",
+    "guimbardo",
+    "jaw harp",
+    "jawharp",
+    "jaws harp",
+    "jew harp",
+    "jewish harp",
+    "jews harp",
+    "jews hrp",
+    "jews trump",
+    "jewsharp",
+    "juice harp",
+    "khomus",
+    "khomuz",
+    "kubyz",
+    "marranzano pancake",
+    "marranzanu",
+    "murchunga",
+    "ozark harp",
+    "trompe",
+    "trump",
+    "vargan",
+    "xomus"
+   ]
+  },
+  {
+   "id": "Q847911",
+   "name": "Shehnai",
+   "title": "Shehnai",
+   "tier": "buried",
+   "accept": [
+    "sahnai",
+    "sanayi",
+    "sarinai",
+    "sarunai",
+    "sarune",
+    "sarunei",
+    "serunai",
+    "serune",
+    "shanai",
+    "shehnai",
+    "shenayi",
+    "shennai",
+    "shnai"
+   ]
+  },
+  {
+   "id": "Q687406",
+   "name": "Sarod",
+   "title": "Sarod",
+   "tier": "buried",
+   "accept": [
+    "sarod",
+    "sarod music",
+    "sarode",
+    "sarodiya"
+   ]
+  },
+  {
+   "id": "Q959769",
+   "name": "Veena",
+   "title": "Veena",
+   "tier": "buried",
+   "accept": [
+    "been",
+    "beena",
+    "beenkar",
+    "bina",
+    "vainika",
+    "veena",
+    "veenai",
+    "veene",
+    "vina"
+   ]
+  },
+  {
+   "id": "w:Harmonium",
+   "name": "Harmonium",
+   "title": "Pump organ",
+   "tier": "buried",
+   "accept": [
+    "harmonium"
+   ]
+  },
+  {
+   "id": "Q212483",
+   "name": "Mellotron",
+   "title": "Mellotron",
+   "tier": "buried",
+   "accept": [
+    "melletron",
+    "mellotron",
+    "mellowtron",
+    "melotrone",
+    "novatron"
+   ]
+  },
+  {
+   "id": "Q6685124",
+   "name": "Pipa",
+   "title": "Pipa",
+   "tier": "buried",
+   "accept": [
+    "chinese lute",
+    "chinese lutes",
+    "east asian necked lute",
+    "pei pa",
+    "pi pa",
+    "pipa"
+   ]
+  },
+  {
+   "id": "Q2912399",
+   "name": "Santoor",
+   "title": "Santoor",
+   "tier": "buried",
+   "accept": [
+    "santoor",
+    "santoor indian",
+    "santur"
+   ]
+  },
+  {
+   "id": "Q1207707",
+   "name": "Dhol",
+   "title": "Dhol",
+   "tier": "buried",
+   "accept": [
+    "dhol",
+    "dhola",
+    "dholi",
+    "dhols",
+    "indian dhol drumming",
+    "sandhal"
+   ]
+  },
+  {
+   "id": "Q850118",
+   "name": "Claves",
+   "title": "Claves",
+   "tier": "buried",
+   "accept": [
+    "claves",
+    "palitos"
+   ]
+  },
+  {
+   "id": "Q8345",
+   "name": "Bass clarinet",
+   "title": "Bass clarinet",
+   "tier": "buried",
+   "accept": [
+    "b bass clarinet",
+    "bass clarinet",
+    "bass clarinets",
+    "bassklarinette",
+    "bb bass clarinet",
+    "clarinetto basso",
+    "clarone"
+   ]
+  },
+  {
+   "id": "Q726303",
+   "name": "Guzheng",
+   "title": "Guzheng",
+   "tier": "buried",
+   "accept": [
+    "cheng",
+    "chinese zither",
+    "gu zheng",
+    "guzheng",
+    "zheng",
+    "zheng music"
+   ]
+  },
+  {
+   "id": "Q1112687",
+   "name": "Keytar",
+   "title": "Keytar",
+   "tier": "buried",
+   "accept": [
+    "gui board",
+    "guiboard",
+    "key tar",
+    "keyboard guitar",
+    "keytar",
+    "keytars",
+    "korg rk 100 keytar",
+    "rock keyboard",
+    "strap on keyboard",
+    "strap on synth",
+    "synthtar"
+   ]
+  },
+  {
+   "id": "Q370915",
+   "name": "Autoharp",
+   "title": "Autoharp",
+   "tier": "buried",
+   "accept": [
+    "auto harp",
+    "autoharp",
+    "chord zither"
+   ]
+  },
+  {
+   "id": "Q11084057",
+   "name": "Daf",
+   "title": "Daf",
+   "tier": "buried",
+   "accept": [
+    "daf",
+    "dafli",
+    "daiareh",
+    "daiereh",
+    "daireh",
+    "dajre",
+    "dap",
+    "dap drum",
+    "dap drums",
+    "dayareh",
+    "dayereh",
+    "dayra",
+    "def",
+    "doira",
+    "doyra",
+    "ghaval",
+    "riq",
+    "riqq",
+    "riqs"
+   ]
+  },
+  {
+   "id": "Q623509",
+   "name": "Rebab",
+   "title": "Rebab",
+   "tier": "buried",
+   "accept": [
+    "al rababa",
+    "dhrupadiya rabab",
+    "jawza",
+    "rabab",
+    "rababa",
+    "rebaab",
+    "rebab",
+    "rebaba",
+    "rebabah",
+    "rebap",
+    "rebeb"
+   ]
+  },
+  {
+   "id": "Q21607265",
+   "name": "Washboard",
+   "title": "Washboard (musical instrument)",
+   "tier": "buried",
+   "accept": [
+    "blues washboard",
+    "frottoir",
+    "rubboard",
+    "washboard",
+    "washboard as a musical instrument",
+    "washboardist"
+   ]
+  },
+  {
+   "id": "Q390110",
+   "name": "Vibraslap",
+   "title": "Vibraslap",
+   "tier": "buried",
+   "accept": [
+    "vibra slap",
+    "vibraslap"
+   ]
+  },
+  {
+   "id": "Q221769",
+   "name": "Taiko",
+   "title": "Taiko",
+   "tier": "buried",
+   "accept": [
+    "dadaiko",
+    "daiko",
+    "hachijo daiko",
+    "hachijo taiko",
+    "japanese drum",
+    "japanese drums",
+    "japanese taiko drumming",
+    "odaiko",
+    "taiko",
+    "taiko bibliography",
+    "taiko drum",
+    "taiko drummer",
+    "taiko music",
+    "wa daiko",
+    "wadaiko"
+   ]
+  },
+  {
+   "id": "Q1144761",
+   "name": "Musical saw",
+   "title": "Musical saw",
+   "tier": "buried",
+   "accept": [
+    "electric saw",
+    "lame musicale",
+    "lame sonore",
+    "musical saw",
+    "musical saws",
+    "saw",
+    "saw player",
+    "singing saw",
+    "singing saws"
+   ]
+  },
+  {
+   "id": "Q917571",
+   "name": "Glass harmonica",
+   "title": "Glass harmonica",
+   "tier": "buried",
+   "accept": [
+    "armonica",
+    "bowl organ",
+    "diatonic glass harmonic",
+    "ghost fiddle",
+    "glasharmonika",
+    "glass armonica",
+    "glass armonicas",
+    "glass diatonic harmonica",
+    "glass harmonica",
+    "glass harmonicas",
+    "glass harmonium",
+    "glassharmonica",
+    "hydrocrystalophone",
+    "hydrodaktulopsychicharmonica"
+   ]
+  },
+  {
+   "id": "Q8032384",
+   "name": "Wood block",
+   "title": "Woodblock",
+   "tier": "buried",
+   "accept": [
+    "bloc de bois",
+    "holzblock",
+    "holzblocktrommel",
+    "wood block",
+    "wood blocks",
+    "woodblock",
+    "woodblocks"
+   ]
+  },
+  {
+   "id": "Q960389",
+   "name": "Bansuri",
+   "title": "Bansuri",
+   "tier": "buried",
+   "accept": [
+    "baanhi",
+    "bansi",
+    "bansuri",
+    "bansuri flute",
+    "indian flute",
+    "murali",
+    "murali flute",
+    "nadi",
+    "tunava",
+    "vamshi",
+    "venu"
+   ]
+  },
+  {
+   "id": "Q524526",
+   "name": "Shakuhachi",
+   "title": "Shakuhachi",
+   "tier": "buried",
+   "accept": [
+    "meri",
+    "shakahuchi",
+    "shakuhachi",
+    "shakuhatchi",
+    "shukuhachi",
+    "skakuhachi",
+    "syakuhati"
+   ]
+  },
+  {
+   "id": "Q3424319",
+   "name": "Tanbur",
+   "title": "Tanbur",
+   "tier": "buried",
+   "accept": [
+    "persian tanbur",
+    "tambur",
+    "tanboor",
+    "tanbour",
+    "tanbur",
+    "tanbur family",
+    "tembur",
+    "tenbur"
+   ]
+  },
+  {
+   "id": "Q742168",
+   "name": "Serpent",
+   "title": "Serpent (instrument)",
+   "tier": "gem",
+   "accept": [
+    "schlangenrohr",
+    "serpent",
+    "serpent player",
+    "serpentone"
+   ]
+  },
+  {
+   "id": "Q808573",
+   "name": "Sackbut",
+   "title": "Sackbut",
+   "tier": "gem",
+   "accept": [
+    "great quint",
+    "renaissance trombone",
+    "sacbut",
+    "sacbutt",
+    "sackbut",
+    "sackbutist",
+    "sackbuts",
+    "sackbutt",
+    "sacqueboute",
+    "sagbut",
+    "sagbutt",
+    "saqueboute",
+    "shagbolt",
+    "shagbut",
+    "shakbush",
+    "shakbusse",
+    "shakbusshe"
+   ]
+  },
+  {
+   "id": "Q930367",
+   "name": "Crumhorn",
+   "title": "Crumhorn",
+   "tier": "gem",
+   "accept": [
+    "cornamuto torto",
+    "crum horn",
+    "crumhorn",
+    "crumhorns",
+    "crumm horn",
+    "curved horn",
+    "krumhorn",
+    "krummhorn",
+    "krummpfeife",
+    "kumbhorn",
+    "piva torta",
+    "piva torto",
+    "storto"
+   ]
+  },
+  {
+   "id": "Q862501",
+   "name": "Ondes Martenot",
+   "title": "Ondes Martenot",
+   "tier": "gem",
+   "accept": [
+    "martenot",
+    "ondea",
+    "ondes martenot",
+    "ondes musicales",
+    "ondist",
+    "ondomo"
+   ]
+  },
+  {
+   "id": "Q182718",
+   "name": "Nyckelharpa",
+   "title": "Nyckelharpa",
+   "tier": "gem",
+   "accept": [
+    "key fiddle",
+    "key harp",
+    "key harpa",
+    "keyed fiddle",
+    "keyed harp",
+    "nordic keyed fiddle",
+    "nyckelharp",
+    "nyckelharpa",
+    "nyckelharpist",
+    "nykleharpa",
+    "swedish keyed fiddle"
+   ]
+  },
+  {
+   "id": "Q737917",
+   "name": "Duduk",
+   "title": "Duduk",
+   "tier": "gem",
+   "accept": [
+    "armenian flute",
+    "doodook",
+    "doudouk",
+    "douduk",
+    "duduk",
+    "duduki",
+    "dudukist",
+    "tsiranapogh"
+   ]
+  },
+  {
+   "id": "Q677921",
+   "name": "Shawm",
+   "title": "Shawm",
+   "tier": "gem",
+   "accept": [
+    "pifari",
+    "schalmei",
+    "shalm",
+    "shawm",
+    "shawms",
+    "skalmeja",
+    "wait pipe"
+   ]
+  },
+  {
+   "id": "Q585969",
+   "name": "Kora",
+   "title": "Kora (instrument)",
+   "tier": "gem",
+   "accept": [
+    "cora",
+    "kora",
+    "kora harp",
+    "korro",
+    "mandinka kora"
+   ]
+  },
+  {
+   "id": "Q40125",
+   "name": "Viola da gamba",
+   "title": "Viol",
+   "tier": "gem",
+   "accept": [
+    "bass viol",
+    "basse de viol",
+    "basse de viole",
+    "consort of viols",
+    "da gamba",
+    "de gamba",
+    "gamba family of viols",
+    "gambist",
+    "knee fiddle",
+    "leg lyre",
+    "leg viol",
+    "viol",
+    "viol consort",
+    "viol da gamba",
+    "viol de gamba",
+    "viol de gamboys",
+    "viol family",
+    "viol player",
+    "viola da gamba",
+    "viola da gamba family of viols",
+    "viola de arco",
+    "viola de gamba",
+    "violas da gamba",
+    "viole de gambe",
+    "viols"
+   ]
+  },
+  {
+   "id": "Q468776",
+   "name": "Charango",
+   "title": "Charango",
+   "tier": "gem",
+   "accept": [
+    "charangist",
+    "charango",
+    "charanguist",
+    "charanguista",
+    "charrango",
+    "chirango",
+    "kirkinchu",
+    "mulita",
+    "ronroco",
+    "tatu"
+   ]
+  },
+  {
+   "id": "Q200823",
+   "name": "Ophicleide",
+   "title": "Ophicleide",
+   "tier": "gem",
+   "accept": [
+    "basse dharmonie",
+    "oficleide",
+    "ophecleide",
+    "opheclide",
+    "ophiclede",
+    "ophicleide",
+    "ophicleides",
+    "serpentcleide"
+   ]
+  },
+  {
+   "id": "Q194492",
+   "name": "Gamelan",
+   "title": "Gamelan",
+   "tier": "gem",
+   "accept": [
+    "gamalan",
+    "gamalon",
+    "gamelan",
+    "gamelan music",
+    "gamelan orchestra",
+    "gamelang",
+    "gamilan",
+    "karawitan",
+    "pangrawit"
+   ]
+  },
+  {
+   "id": "Q835877",
+   "name": "Hang",
+   "title": "Hang (instrument)",
+   "tier": "gem",
+   "accept": [
+    "hand pan",
+    "handpan",
+    "hang",
+    "hang drum",
+    "hanghang",
+    "hung",
+    "panart hang"
+   ]
+  },
+  {
+   "id": "Q8374",
+   "name": "Cimbalom",
+   "title": "Cimbalom",
+   "tier": "gem",
+   "accept": [
+    "cembalon",
+    "cimbalom",
+    "cimbalomist",
+    "cimbalon",
+    "cymbalo",
+    "cymbalom",
+    "cymbalon",
+    "kimbalom",
+    "sandouri",
+    "tambal",
+    "tsimbali",
+    "tsimbl"
+   ]
+  },
+  {
+   "id": "Q1044408",
+   "name": "Psaltery",
+   "title": "Psaltery",
+   "tier": "gem",
+   "accept": [
+    "psalteries",
+    "psalterion",
+    "psalterium",
+    "psaltery",
+    "psaltiri",
+    "psaltry",
+    "psaltyry",
+    "sawtry"
+   ]
+  },
+  {
+   "id": "Q1129422",
+   "name": "Morin khuur",
+   "title": "Morin khuur",
+   "tier": "gem",
+   "accept": [
+    "chuurqin",
+    "hiil",
+    "hur",
+    "huur",
+    "ikil",
+    "khil khuur",
+    "ma t ou ch in",
+    "matou qin",
+    "matouqin",
+    "mongolian horse head fiddle",
+    "moorin hoor",
+    "moriin khuur",
+    "morin huur",
+    "morin khuur",
+    "traditional music of the morin khuur",
+    "xinagan chuur"
+   ]
+  },
+  {
+   "id": "Q748187",
+   "name": "Berimbau",
+   "title": "Berimbau",
+   "tier": "gem",
+   "accept": [
+    "aunene",
+    "berimbao",
+    "berimbau",
+    "berimbau musical bow",
+    "berimbau viola",
+    "birimbau",
+    "sekitulege",
+    "urucungo"
+   ]
+  },
+  {
+   "id": "Q902984",
+   "name": "Wagner tuba",
+   "title": "Wagner tuba",
+   "tier": "gem",
+   "accept": [
+    "bayreuth tuba",
+    "wagner horn",
+    "wagner tuba",
+    "wagner tuben",
+    "wagnertuben"
+   ]
+  },
+  {
+   "id": "Q840920",
+   "name": "Theorbo",
+   "title": "Theorbo",
+   "tier": "gem",
+   "accept": [
+    "chitarrone",
+    "liuto attiorbato",
+    "teorbe",
+    "theorb",
+    "theorba",
+    "theorbe",
+    "theorbist",
+    "theorbo",
+    "theorbo lute",
+    "theorboe",
+    "theorboed lute",
+    "tiorba",
+    "tiorbe",
+    "tuorba",
+    "tuorbe"
+   ]
+  },
+  {
+   "id": "Q1093290",
+   "name": "Cittern",
+   "title": "Cittern",
+   "tier": "gem",
+   "accept": [
+    "cister",
+    "cistre",
+    "cither",
+    "cithern",
+    "citherns",
+    "cithren",
+    "cittern",
+    "citterns",
+    "quiterne",
+    "theorbized cittern",
+    "zister",
+    "zitter"
+   ]
+  },
+  {
+   "id": "Q1146067",
+   "name": "Dizi",
+   "title": "Dizi (instrument)",
+   "tier": "gem",
+   "accept": [
+    "bangdi",
+    "dadi",
+    "di zi",
+    "dizi",
+    "qudi",
+    "ti tse",
+    "ti tzu",
+    "tsi tzu"
+   ]
+  },
+  {
+   "id": "Q417305",
+   "name": "Saz",
+   "title": "Saz",
+   "tier": "gem",
+   "accept": [
+    "saz"
+   ]
+  },
+  {
+   "id": "Q1571002",
+   "name": "Heckelphone",
+   "title": "Heckelphone",
+   "tier": "gem",
+   "accept": [
+    "heckelphone",
+    "hecklephone"
+   ]
+  },
+  {
+   "id": "Q521151",
+   "name": "Baryton",
+   "title": "Baryton",
+   "tier": "gem",
+   "accept": [
+    "bariton",
+    "barydon",
+    "baryton",
+    "drone viol",
+    "lyra bastarda",
+    "paradon",
+    "paridon",
+    "pariton",
+    "viola di bardone",
+    "viola di bordone",
+    "viola di bordoni",
+    "viola paradon",
+    "viola paredon"
+   ]
+  },
+  {
+   "id": "Q723720",
+   "name": "Guqin",
+   "title": "Guqin",
+   "tier": "gem",
+   "accept": [
+    "5 string zither",
+    "7 string zither",
+    "ancient qin",
+    "cam",
+    "chi hsien chin",
+    "chin",
+    "chinese lyre",
+    "chinese psaltery",
+    "chyn",
+    "gogeum",
+    "gu chin",
+    "gu qin",
+    "gu qing",
+    "gu zung",
+    "guchin",
+    "guqin",
+    "kin",
+    "kine",
+    "kokin",
+    "ku chin",
+    "philosophers lute",
+    "qin",
+    "qin zither",
+    "qixian qin",
+    "qixianqin",
+    "scholars lute",
+    "seven stringed zither",
+    "shichigenkin"
+   ]
+  },
+  {
+   "id": "Q608650",
+   "name": "Sarangi",
+   "title": "Sarangi",
+   "tier": "gem",
+   "accept": [
+    "indian fiddle",
+    "indian violin",
+    "sarangi"
+   ]
+  },
+  {
+   "id": "Q215032",
+   "name": "Bandoneon",
+   "title": "Bandoneon",
+   "tier": "gem",
+   "accept": [
+    "bandneon",
+    "bandoneon",
+    "bandoneonist",
+    "bandoneonists",
+    "bandonion"
+   ]
+  }
+ ]
+}

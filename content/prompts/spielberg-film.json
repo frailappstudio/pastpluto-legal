@@ -1,0 +1,359 @@
+{
+ "id": "spielberg-film",
+ "prompt": "Name a film directed by Steven Spielberg",
+ "answers": [
+  {
+   "id": "w:Jurassic Park (film)",
+   "name": "Jurassic Park",
+   "title": "Jurassic Park (film)",
+   "tier": "common",
+   "accept": [
+    "jurassic park"
+   ]
+  },
+  {
+   "id": "w:Jaws (film)",
+   "name": "Jaws",
+   "title": "Jaws (film)",
+   "tier": "common",
+   "accept": [
+    "jaws"
+   ]
+  },
+  {
+   "id": "w:E.T. the Extra-Terrestrial",
+   "name": "E.T. the Extra-Terrestrial",
+   "title": "E.T. the Extra-Terrestrial",
+   "tier": "common",
+   "accept": [
+    "et",
+    "et the extra terrestrial"
+   ]
+  },
+  {
+   "id": "w:Schindler's List",
+   "name": "Schindler's List",
+   "title": "Schindler's List",
+   "tier": "common",
+   "accept": [
+    "schindlers list"
+   ]
+  },
+  {
+   "id": "w:Raiders of the Lost Ark",
+   "name": "Raiders of the Lost Ark",
+   "title": "Raiders of the Lost Ark",
+   "tier": "common",
+   "accept": [
+    "indiana jones",
+    "raiders of the lost ark"
+   ]
+  },
+  {
+   "id": "w:Saving Private Ryan",
+   "name": "Saving Private Ryan",
+   "title": "Saving Private Ryan",
+   "tier": "known",
+   "accept": [
+    "saving private ryan"
+   ]
+  },
+  {
+   "id": "w:Catch Me If You Can",
+   "name": "Catch Me If You Can",
+   "title": "Catch Me If You Can",
+   "tier": "known",
+   "accept": [
+    "catch me if you can"
+   ]
+  },
+  {
+   "id": "w:Indiana Jones and the Last Crusade",
+   "name": "Indiana Jones and the Last Crusade",
+   "title": "Indiana Jones and the Last Crusade",
+   "tier": "known",
+   "accept": [
+    "indiana jones and the last crusade",
+    "last crusade"
+   ]
+  },
+  {
+   "id": "w:Indiana Jones and the Temple of Doom",
+   "name": "Indiana Jones and the Temple of Doom",
+   "title": "Indiana Jones and the Temple of Doom",
+   "tier": "known",
+   "accept": [
+    "indiana jones and the temple of doom",
+    "temple of doom"
+   ]
+  },
+  {
+   "id": "w:Close Encounters of the Third Kind",
+   "name": "Close Encounters of the Third Kind",
+   "title": "Close Encounters of the Third Kind",
+   "tier": "known",
+   "accept": [
+    "close encounters",
+    "close encounters of the third kind"
+   ]
+  },
+  {
+   "id": "w:War of the Worlds (2005 film)",
+   "name": "War of the Worlds",
+   "title": "War of the Worlds (2005 film)",
+   "tier": "known",
+   "accept": [
+    "war of the worlds"
+   ]
+  },
+  {
+   "id": "w:Ready Player One (film)",
+   "name": "Ready Player One",
+   "title": "Ready Player One (film)",
+   "tier": "known",
+   "accept": [
+    "ready player one"
+   ]
+  },
+  {
+   "id": "w:Minority Report (film)",
+   "name": "Minority Report",
+   "title": "Minority Report (film)",
+   "tier": "known",
+   "accept": [
+    "minority report"
+   ]
+  },
+  {
+   "id": "w:Hook (film)",
+   "name": "Hook",
+   "title": "Hook (film)",
+   "tier": "uncommon",
+   "accept": [
+    "hook"
+   ]
+  },
+  {
+   "id": "w:The Lost World: Jurassic Park",
+   "name": "The Lost World: Jurassic Park",
+   "title": "The Lost World: Jurassic Park",
+   "tier": "uncommon",
+   "accept": [
+    "jurassic park 2",
+    "lost world",
+    "lost world jurassic park"
+   ]
+  },
+  {
+   "id": "w:Lincoln (film)",
+   "name": "Lincoln",
+   "title": "Lincoln (film)",
+   "tier": "uncommon",
+   "accept": [
+    "lincoln"
+   ]
+  },
+  {
+   "id": "w:War Horse (film)",
+   "name": "War Horse",
+   "title": "War Horse (film)",
+   "tier": "uncommon",
+   "accept": [
+    "war horse"
+   ]
+  },
+  {
+   "id": "w:The Terminal",
+   "name": "The Terminal",
+   "title": "The Terminal",
+   "tier": "uncommon",
+   "accept": [
+    "terminal"
+   ]
+  },
+  {
+   "id": "w:West Side Story (2021 film)",
+   "name": "West Side Story",
+   "title": "West Side Story (2021 film)",
+   "tier": "uncommon",
+   "accept": [
+    "west side story"
+   ]
+  },
+  {
+   "id": "w:Indiana Jones and the Kingdom of the Crystal Skull",
+   "name": "Indiana Jones and the Kingdom of the Crystal Skull",
+   "title": "Indiana Jones and the Kingdom of the Crystal Skull",
+   "tier": "uncommon",
+   "accept": [
+    "crystal skull",
+    "indiana jones and the kingdom of the crystal skull",
+    "kingdom of the crystal skull"
+   ]
+  },
+  {
+   "id": "w:A.I. Artificial Intelligence",
+   "name": "A.I. Artificial Intelligence",
+   "title": "A.I. Artificial Intelligence",
+   "tier": "uncommon",
+   "accept": [
+    "ai",
+    "ai artificial intelligence"
+   ]
+  },
+  {
+   "id": "w:The BFG (2016 film)",
+   "name": "The BFG",
+   "title": "The BFG (2016 film)",
+   "tier": "uncommon",
+   "accept": [
+    "bfg"
+   ]
+  },
+  {
+   "id": "w:Bridge of Spies (film)",
+   "name": "Bridge of Spies",
+   "title": "Bridge of Spies (film)",
+   "tier": "uncommon",
+   "accept": [
+    "bridge of spies"
+   ]
+  },
+  {
+   "id": "w:The Color Purple (1985 film)",
+   "name": "The Color Purple",
+   "title": "The Color Purple (1985 film)",
+   "tier": "uncommon",
+   "accept": [
+    "color purple"
+   ]
+  },
+  {
+   "id": "w:The Fabelmans",
+   "name": "The Fabelmans",
+   "title": "The Fabelmans",
+   "tier": "uncommon",
+   "accept": [
+    "fabelmans"
+   ]
+  },
+  {
+   "id": "w:The Post (film)",
+   "name": "The Post",
+   "title": "The Post (film)",
+   "tier": "rare",
+   "accept": [
+    "post"
+   ]
+  },
+  {
+   "id": "w:The Adventures of Tintin (film)",
+   "name": "The Adventures of Tintin",
+   "title": "The Adventures of Tintin (film)",
+   "tier": "rare",
+   "accept": [
+    "adventures of tintin",
+    "tintin"
+   ]
+  },
+  {
+   "id": "w:Munich (2005 film)",
+   "name": "Munich",
+   "title": "Munich (2005 film)",
+   "tier": "rare",
+   "accept": [
+    "munich"
+   ]
+  },
+  {
+   "id": "w:Empire of the Sun (film)",
+   "name": "Empire of the Sun",
+   "title": "Empire of the Sun (film)",
+   "tier": "rare",
+   "accept": [
+    "empire of the sun"
+   ]
+  },
+  {
+   "id": "w:Amistad (film)",
+   "name": "Amistad",
+   "title": "Amistad (film)",
+   "tier": "rare",
+   "accept": [
+    "amistad"
+   ]
+  },
+  {
+   "id": "w:Duel (1971 film)",
+   "name": "Duel",
+   "title": "Duel (1971 film)",
+   "tier": "rare",
+   "accept": [
+    "duel"
+   ]
+  },
+  {
+   "id": "w:Disclosure Day",
+   "name": "Disclosure Day",
+   "title": "Disclosure Day",
+   "tier": "rare",
+   "accept": [
+    "disclosure day"
+   ]
+  },
+  {
+   "id": "w:1941 (film)",
+   "name": "1941",
+   "title": "1941 (film)",
+   "tier": "buried",
+   "accept": [
+    "1941"
+   ]
+  },
+  {
+   "id": "w:Always (1989 film)",
+   "name": "Always",
+   "title": "Always (1989 film)",
+   "tier": "buried",
+   "accept": [
+    "always"
+   ]
+  },
+  {
+   "id": "w:Twilight Zone: The Movie",
+   "name": "Twilight Zone: The Movie",
+   "title": "Twilight Zone: The Movie",
+   "tier": "buried",
+   "accept": [
+    "twilight zone the movie"
+   ]
+  },
+  {
+   "id": "w:The Sugarland Express",
+   "name": "The Sugarland Express",
+   "title": "The Sugarland Express",
+   "tier": "gem",
+   "accept": [
+    "sugarland express"
+   ]
+  },
+  {
+   "id": "w:Something Evil",
+   "name": "Something Evil",
+   "title": "Something Evil",
+   "tier": "gem",
+   "accept": [
+    "something evil"
+   ]
+  },
+  {
+   "id": "w:Firelight (1964 film)",
+   "name": "Firelight",
+   "title": "Firelight (1964 film)",
+   "tier": "gem",
+   "accept": [
+    "firelight"
+   ]
+  }
+ ]
+}

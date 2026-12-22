@@ -1,0 +1,809 @@
+{
+ "id": "farm-animal",
+ "prompt": "Name a farm animal",
+ "answers": [
+  {
+   "id": "w:Cow",
+   "name": "Cow",
+   "title": "Cow",
+   "tier": "common",
+   "accept": [
+    "cattle",
+    "cow",
+    "cows"
+   ]
+  },
+  {
+   "id": "w:Pig",
+   "name": "Pig",
+   "title": "Pig",
+   "tier": "common",
+   "accept": [
+    "pig",
+    "pigs"
+   ]
+  },
+  {
+   "id": "w:Sheep",
+   "name": "Sheep",
+   "title": "Sheep",
+   "tier": "common",
+   "accept": [
+    "sheep",
+    "sheeps"
+   ]
+  },
+  {
+   "id": "w:Chicken",
+   "name": "Chicken",
+   "title": "Chicken",
+   "tier": "common",
+   "accept": [
+    "chicken",
+    "chickens"
+   ]
+  },
+  {
+   "id": "w:Horse",
+   "name": "Horse",
+   "title": "Horse",
+   "tier": "common",
+   "accept": [
+    "horse",
+    "horses"
+   ]
+  },
+  {
+   "id": "w:Goat",
+   "name": "Goat",
+   "title": "Goat",
+   "tier": "common",
+   "accept": [
+    "goat",
+    "goats"
+   ]
+  },
+  {
+   "id": "w:Duck",
+   "name": "Duck",
+   "title": "Duck",
+   "tier": "common",
+   "accept": [
+    "duck",
+    "ducks"
+   ]
+  },
+  {
+   "id": "w:Donkey",
+   "name": "Donkey",
+   "title": "Donkey",
+   "tier": "common",
+   "accept": [
+    "ass",
+    "donkey",
+    "donkeys"
+   ]
+  },
+  {
+   "id": "w:Turkey",
+   "name": "Turkey",
+   "title": "Turkey",
+   "tier": "common",
+   "accept": [
+    "turkey",
+    "turkeys"
+   ]
+  },
+  {
+   "id": "w:Goose",
+   "name": "Goose",
+   "title": "Goose",
+   "tier": "common",
+   "accept": [
+    "geese",
+    "goose"
+   ]
+  },
+  {
+   "id": "w:Rabbit",
+   "name": "Rabbit",
+   "title": "Rabbit",
+   "tier": "common",
+   "accept": [
+    "bunny",
+    "rabbit",
+    "rabbits"
+   ]
+  },
+  {
+   "id": "w:Bull",
+   "name": "Bull",
+   "title": "Bull",
+   "tier": "known",
+   "accept": [
+    "bull",
+    "bulls"
+   ]
+  },
+  {
+   "id": "w:Ox",
+   "name": "Ox",
+   "title": "Ox",
+   "tier": "known",
+   "accept": [
+    "ox"
+   ]
+  },
+  {
+   "id": "w:Lamb",
+   "name": "Lamb",
+   "title": "Lamb",
+   "tier": "known",
+   "accept": [
+    "lamb",
+    "lambs"
+   ]
+  },
+  {
+   "id": "w:Calf",
+   "name": "Calf",
+   "title": "Calf",
+   "tier": "known",
+   "accept": [
+    "calf"
+   ]
+  },
+  {
+   "id": "w:Hen",
+   "name": "Hen",
+   "title": "Hen",
+   "tier": "known",
+   "accept": [
+    "hen",
+    "hens"
+   ]
+  },
+  {
+   "id": "w:Rooster",
+   "name": "Rooster",
+   "title": "Rooster",
+   "tier": "known",
+   "accept": [
+    "cock",
+    "rooster"
+   ]
+  },
+  {
+   "id": "w:Pony",
+   "name": "Pony",
+   "title": "Pony",
+   "tier": "known",
+   "accept": [
+    "pony"
+   ]
+  },
+  {
+   "id": "w:Piglet",
+   "name": "Piglet",
+   "title": "Piglet",
+   "tier": "known",
+   "accept": [
+    "piglet"
+   ]
+  },
+  {
+   "id": "w:Foal",
+   "name": "Foal",
+   "title": "Foal",
+   "tier": "known",
+   "accept": [
+    "foal"
+   ]
+  },
+  {
+   "id": "w:Chick",
+   "name": "Chick",
+   "title": "Chick",
+   "tier": "known",
+   "accept": [
+    "chick"
+   ]
+  },
+  {
+   "id": "w:Duckling",
+   "name": "Duckling",
+   "title": "Duckling",
+   "tier": "known",
+   "accept": [
+    "duckling"
+   ]
+  },
+  {
+   "id": "w:Mule",
+   "name": "Mule",
+   "title": "Mule",
+   "tier": "known",
+   "accept": [
+    "mule"
+   ]
+  },
+  {
+   "id": "w:Llama",
+   "name": "Llama",
+   "title": "Llama",
+   "tier": "known",
+   "accept": [
+    "llama"
+   ]
+  },
+  {
+   "id": "w:Alpaca",
+   "name": "Alpaca",
+   "title": "Alpaca",
+   "tier": "known",
+   "accept": [
+    "alpaca"
+   ]
+  },
+  {
+   "id": "w:Buffalo",
+   "name": "Buffalo",
+   "title": "Buffalo",
+   "tier": "known",
+   "accept": [
+    "buffalo"
+   ]
+  },
+  {
+   "id": "w:Camel",
+   "name": "Camel",
+   "title": "Camel",
+   "tier": "known",
+   "accept": [
+    "camel"
+   ]
+  },
+  {
+   "id": "w:Guinea fowl",
+   "name": "Guinea fowl",
+   "title": "Guinea fowl",
+   "tier": "known",
+   "accept": [
+    "guinea fowl",
+    "guineafowl"
+   ]
+  },
+  {
+   "id": "w:Sow",
+   "name": "Sow",
+   "title": "Sow",
+   "tier": "known",
+   "accept": [
+    "sow"
+   ]
+  },
+  {
+   "id": "w:Boar",
+   "name": "Boar",
+   "title": "Boar",
+   "tier": "known",
+   "accept": [
+    "boar"
+   ]
+  },
+  {
+   "id": "w:Ram",
+   "name": "Ram",
+   "title": "Ram",
+   "tier": "known",
+   "accept": [
+    "ram"
+   ]
+  },
+  {
+   "id": "w:Ewe",
+   "name": "Ewe",
+   "title": "Ewe",
+   "tier": "known",
+   "accept": [
+    "ewe"
+   ]
+  },
+  {
+   "id": "w:Heifer",
+   "name": "Heifer",
+   "title": "Heifer",
+   "tier": "known",
+   "accept": [
+    "heifer"
+   ]
+  },
+  {
+   "id": "w:Mare",
+   "name": "Mare",
+   "title": "Mare",
+   "tier": "known",
+   "accept": [
+    "mare"
+   ]
+  },
+  {
+   "id": "w:Stallion",
+   "name": "Stallion",
+   "title": "Stallion",
+   "tier": "known",
+   "accept": [
+    "stallion"
+   ]
+  },
+  {
+   "id": "w:Yak",
+   "name": "Yak",
+   "title": "Yak",
+   "tier": "uncommon",
+   "accept": [
+    "yak"
+   ]
+  },
+  {
+   "id": "w:Pigeon",
+   "name": "Pigeon",
+   "title": "Pigeon",
+   "tier": "uncommon",
+   "accept": [
+    "pigeon"
+   ]
+  },
+  {
+   "id": "w:Peacock",
+   "name": "Peacock",
+   "title": "Peacock",
+   "tier": "uncommon",
+   "accept": [
+    "peacock",
+    "peafowl",
+    "peahen"
+   ]
+  },
+  {
+   "id": "w:Quail",
+   "name": "Quail",
+   "title": "Quail",
+   "tier": "uncommon",
+   "accept": [
+    "quail"
+   ]
+  },
+  {
+   "id": "w:Ostrich",
+   "name": "Ostrich",
+   "title": "Ostrich",
+   "tier": "uncommon",
+   "accept": [
+    "ostrich"
+   ]
+  },
+  {
+   "id": "w:Emu",
+   "name": "Emu",
+   "title": "Emu",
+   "tier": "uncommon",
+   "accept": [
+    "emu"
+   ]
+  },
+  {
+   "id": "w:Bee",
+   "name": "Bee",
+   "title": "Bee",
+   "tier": "uncommon",
+   "accept": [
+    "bee",
+    "bees",
+    "honey bee",
+    "honeybee"
+   ]
+  },
+  {
+   "id": "w:Reindeer",
+   "name": "Reindeer",
+   "title": "Reindeer",
+   "tier": "uncommon",
+   "accept": [
+    "reindeer"
+   ]
+  },
+  {
+   "id": "w:Bison",
+   "name": "Bison",
+   "title": "Bison",
+   "tier": "uncommon",
+   "accept": [
+    "bison"
+   ]
+  },
+  {
+   "id": "w:Steer",
+   "name": "Steer",
+   "title": "Steer",
+   "tier": "uncommon",
+   "accept": [
+    "steer"
+   ]
+  },
+  {
+   "id": "w:Billy goat",
+   "name": "Billy goat",
+   "title": "Billy goat",
+   "tier": "uncommon",
+   "accept": [
+    "billy goat"
+   ]
+  },
+  {
+   "id": "w:Hog",
+   "name": "Hog",
+   "title": "Hog",
+   "tier": "uncommon",
+   "accept": [
+    "hog"
+   ]
+  },
+  {
+   "id": "w:Gander",
+   "name": "Gander",
+   "title": "Gander",
+   "tier": "uncommon",
+   "accept": [
+    "gander"
+   ]
+  },
+  {
+   "id": "w:Gosling",
+   "name": "Gosling",
+   "title": "Gosling",
+   "tier": "uncommon",
+   "accept": [
+    "gosling"
+   ]
+  },
+  {
+   "id": "w:Kid",
+   "name": "Kid",
+   "title": "Kid",
+   "tier": "uncommon",
+   "accept": [
+    "kid"
+   ]
+  },
+  {
+   "id": "w:Cockerel",
+   "name": "Cockerel",
+   "title": "Cockerel",
+   "tier": "uncommon",
+   "accept": [
+    "cockerel",
+    "cockerels"
+   ]
+  },
+  {
+   "id": "w:Zebu",
+   "name": "Zebu",
+   "title": "Zebu",
+   "tier": "rare",
+   "accept": [
+    "zebu"
+   ]
+  },
+  {
+   "id": "w:Water buffalo",
+   "name": "Water buffalo",
+   "title": "Water buffalo",
+   "tier": "rare",
+   "accept": [
+    "water buffalo"
+   ]
+  },
+  {
+   "id": "w:Muscovy duck",
+   "name": "Muscovy duck",
+   "title": "Muscovy duck",
+   "tier": "rare",
+   "accept": [
+    "muscovy duck"
+   ]
+  },
+  {
+   "id": "w:Highland cattle",
+   "name": "Highland cattle",
+   "title": "Highland cattle",
+   "tier": "rare",
+   "accept": [
+    "highland",
+    "highland cattle",
+    "highland cow"
+   ]
+  },
+  {
+   "id": "w:Aberdeen Angus",
+   "name": "Aberdeen Angus",
+   "title": "Aberdeen Angus",
+   "tier": "rare",
+   "accept": [
+    "aberdeen angus",
+    "angus"
+   ]
+  },
+  {
+   "id": "w:Hereford cattle",
+   "name": "Hereford cattle",
+   "title": "Hereford cattle",
+   "tier": "rare",
+   "accept": [
+    "hereford",
+    "hereford cattle"
+   ]
+  },
+  {
+   "id": "w:Jersey cattle",
+   "name": "Jersey cattle",
+   "title": "Jersey cattle",
+   "tier": "rare",
+   "accept": [
+    "jersey",
+    "jersey cattle",
+    "jersey cow"
+   ]
+  },
+  {
+   "id": "w:Holstein Friesian cattle",
+   "name": "Holstein Friesian cattle",
+   "title": "Holstein Friesian cattle",
+   "tier": "rare",
+   "accept": [
+    "friesian",
+    "holstein",
+    "holstein friesian cattle"
+   ]
+  },
+  {
+   "id": "w:Texas Longhorn",
+   "name": "Texas Longhorn",
+   "title": "Texas Longhorn",
+   "tier": "rare",
+   "accept": [
+    "longhorn",
+    "texas longhorn"
+   ]
+  },
+  {
+   "id": "w:Wagyu",
+   "name": "Wagyu",
+   "title": "Wagyu",
+   "tier": "rare",
+   "accept": [
+    "wagyu"
+   ]
+  },
+  {
+   "id": "w:Merino",
+   "name": "Merino",
+   "title": "Merino",
+   "tier": "rare",
+   "accept": [
+    "merino"
+   ]
+  },
+  {
+   "id": "w:Suffolk sheep",
+   "name": "Suffolk sheep",
+   "title": "Suffolk sheep",
+   "tier": "rare",
+   "accept": [
+    "suffolk",
+    "suffolk sheep"
+   ]
+  },
+  {
+   "id": "w:Shetland pony",
+   "name": "Shetland pony",
+   "title": "Shetland pony",
+   "tier": "rare",
+   "accept": [
+    "shetland",
+    "shetland pony"
+   ]
+  },
+  {
+   "id": "w:Clydesdale horse",
+   "name": "Clydesdale horse",
+   "title": "Clydesdale horse",
+   "tier": "rare",
+   "accept": [
+    "clydesdale",
+    "clydesdale horse"
+   ]
+  },
+  {
+   "id": "w:Shire horse",
+   "name": "Shire horse",
+   "title": "Shire horse",
+   "tier": "rare",
+   "accept": [
+    "shire",
+    "shire horse"
+   ]
+  },
+  {
+   "id": "w:Leghorn chicken",
+   "name": "Leghorn chicken",
+   "title": "Leghorn chicken",
+   "tier": "buried",
+   "accept": [
+    "leghorn",
+    "leghorn chicken"
+   ]
+  },
+  {
+   "id": "w:Rhode Island Red",
+   "name": "Rhode Island Red",
+   "title": "Rhode Island Red",
+   "tier": "buried",
+   "accept": [
+    "rhode island red"
+   ]
+  },
+  {
+   "id": "w:Silkie",
+   "name": "Silkie",
+   "title": "Silkie",
+   "tier": "buried",
+   "accept": [
+    "silkie"
+   ]
+  },
+  {
+   "id": "w:Orpington chicken",
+   "name": "Orpington chicken",
+   "title": "Orpington chicken",
+   "tier": "buried",
+   "accept": [
+    "orpington",
+    "orpington chicken"
+   ]
+  },
+  {
+   "id": "w:Tamworth pig",
+   "name": "Tamworth pig",
+   "title": "Tamworth pig",
+   "tier": "buried",
+   "accept": [
+    "tamworth",
+    "tamworth pig"
+   ]
+  },
+  {
+   "id": "w:Gloucestershire Old Spots",
+   "name": "Gloucestershire Old Spots",
+   "title": "Gloucestershire Old Spots",
+   "tier": "buried",
+   "accept": [
+    "gloucester old spot",
+    "gloucestershire old spots",
+    "old spot"
+   ]
+  },
+  {
+   "id": "w:Large White pig",
+   "name": "Large White pig",
+   "title": "Large White pig",
+   "tier": "buried",
+   "accept": [
+    "large white",
+    "large white pig"
+   ]
+  },
+  {
+   "id": "w:Berkshire pig",
+   "name": "Berkshire pig",
+   "title": "Berkshire pig",
+   "tier": "buried",
+   "accept": [
+    "berkshire",
+    "berkshire pig"
+   ]
+  },
+  {
+   "id": "w:Kunekune",
+   "name": "Kunekune",
+   "title": "Kunekune",
+   "tier": "buried",
+   "accept": [
+    "kunekune"
+   ]
+  },
+  {
+   "id": "w:Guinea pig",
+   "name": "Guinea pig",
+   "title": "Guinea pig",
+   "tier": "buried",
+   "accept": [
+    "guinea pig"
+   ]
+  },
+  {
+   "id": "w:Vicuña",
+   "name": "Vicuña",
+   "title": "Vicuña",
+   "tier": "buried",
+   "accept": [
+    "vicuna"
+   ]
+  },
+  {
+   "id": "w:Guanaco",
+   "name": "Guanaco",
+   "title": "Guanaco",
+   "tier": "buried",
+   "accept": [
+    "guanaco"
+   ]
+  },
+  {
+   "id": "w:Mangalica",
+   "name": "Mangalica",
+   "title": "Mangalica",
+   "tier": "gem",
+   "accept": [
+    "mangalica"
+   ]
+  },
+  {
+   "id": "w:Iberian pig",
+   "name": "Iberian pig",
+   "title": "Iberian pig",
+   "tier": "gem",
+   "accept": [
+    "iberian pig"
+   ]
+  },
+  {
+   "id": "w:Ankole-Watusi",
+   "name": "Ankole-Watusi",
+   "title": "Ankole-Watusi",
+   "tier": "gem",
+   "accept": [
+    "ankole",
+    "ankole watusi",
+    "watusi"
+   ]
+  },
+  {
+   "id": "w:Banteng",
+   "name": "Banteng",
+   "title": "Banteng",
+   "tier": "gem",
+   "accept": [
+    "banteng"
+   ]
+  },
+  {
+   "id": "w:Gayal",
+   "name": "Gayal",
+   "title": "Gayal",
+   "tier": "gem",
+   "accept": [
+    "gayal"
+   ]
+  },
+  {
+   "id": "w:Dzo",
+   "name": "Dzo",
+   "title": "Dzo",
+   "tier": "gem",
+   "accept": [
+    "dzo"
+   ]
+  }
+ ]
+}

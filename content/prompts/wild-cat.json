@@ -1,0 +1,2572 @@
+{
+ "id": "wild-cat",
+ "prompt": "Name a kind of cat, wild or pet",
+ "answers": [
+  {
+   "id": "Q146",
+   "name": "Cat",
+   "title": "Cat",
+   "tier": "known",
+   "views": 3474253,
+   "accept": [
+    "cat",
+    "cats",
+    "common housecat",
+    "domestic",
+    "domestic cat",
+    "domestic cats",
+    "domestic feline",
+    "domestic house cat",
+    "domestic housecats",
+    "domesticated cat",
+    "f catus",
+    "f domesticus",
+    "felis cattus",
+    "felis cattus domesticus",
+    "felis catu",
+    "felis catus",
+    "felis catus domesticus",
+    "felis domesticus",
+    "felis domesticus catus",
+    "felis familiaris",
+    "felis silverstris catus",
+    "felis silvestris catus",
+    "felis silvestris domesticus",
+    "felis sylvestris catus",
+    "felis vulgaris",
+    "felix domesticus",
+    "house",
+    "house cat",
+    "house cats",
+    "housecat",
+    "housecats",
+    "kitty cat",
+    "kittycat",
+    "pet cat",
+    "puss"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q140",
+   "name": "Lion",
+   "title": "Lion",
+   "tier": "common",
+   "views": 1266391,
+   "accept": [
+    "african lion",
+    "asiatic lion",
+    "felis leo",
+    "king of the beasts",
+    "lion",
+    "lions",
+    "male lion",
+    "middle african lion",
+    "mixed lion populations",
+    "northeast congo lion",
+    "northeast congolese lion",
+    "p leo",
+    "panthera leo",
+    "panthera leo abyssinica",
+    "panthera leo leo and panthera leo melanochaita",
+    "panthera leo leo panthera leo melanochaita",
+    "panthera leo leo x panthera leo melanochaita",
+    "q140"
+   ]
+  },
+  {
+   "id": "Q19939",
+   "name": "Tiger",
+   "title": "Tiger",
+   "tier": "common",
+   "views": 1215562,
+   "accept": [
+    "f tigris",
+    "felis tigris",
+    "p tigris",
+    "panrthesa tigsis",
+    "panthera tigris",
+    "tiger",
+    "tiger populations",
+    "tigers",
+    "tigress",
+    "tigrine",
+    "tigris regalis",
+    "tigris striatus"
+   ]
+  },
+  {
+   "id": "Q35694",
+   "name": "Jaguar",
+   "title": "Jaguar",
+   "tier": "known",
+   "views": 962751,
+   "accept": [
+    "amazon jaguar",
+    "american jaguar",
+    "american leopard",
+    "brazilian jaguar",
+    "central american jaguar",
+    "cloud jaguar",
+    "clouded jaguar",
+    "felis onca",
+    "jaguar",
+    "jaguaress",
+    "jaguars",
+    "jaguars in the united states of america",
+    "leo onca",
+    "mexican jaguar",
+    "north american jaguar",
+    "northern american jaguar",
+    "northern jaguar",
+    "onca",
+    "onca pintada",
+    "oncas",
+    "otorongo",
+    "p onca",
+    "panaman jaguar",
+    "panter",
+    "panthera onca",
+    "ponca",
+    "south american jaguar",
+    "uthurunku",
+    "yaguarete",
+    "yaquaru"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q42659",
+   "name": "Maine Coon",
+   "title": "Maine Coon",
+   "tier": "known",
+   "views": 932937,
+   "accept": [
+    "american longhair",
+    "coon cat",
+    "main coon",
+    "main coons",
+    "maincoon",
+    "maincoons",
+    "maine coon",
+    "maine coon cat",
+    "maine coons",
+    "mainecoon",
+    "miane coon",
+    "miane coon cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q35255",
+   "name": "Cougar",
+   "title": "Cougar",
+   "tier": "known",
+   "views": 891521,
+   "accept": [
+    "american panther",
+    "brown tiger",
+    "catamount",
+    "catamounts",
+    "cougar",
+    "cougar cub",
+    "cougars",
+    "couger",
+    "courgar",
+    "felis concolor",
+    "kuguar",
+    "mexican lion",
+    "mountain cougar",
+    "mountain lion",
+    "mountain lions",
+    "mountain screamer",
+    "painted cat",
+    "puma",
+    "puma concolor",
+    "puma habitat",
+    "red panther",
+    "red tiger",
+    "sucuarana",
+    "wisconsin cougar"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q23907",
+   "name": "Cheetah",
+   "title": "Cheetah",
+   "tier": "common",
+   "views": 841875,
+   "accept": [
+    "acinonyx jubatus",
+    "african cheetah",
+    "cheeetah",
+    "cheetah",
+    "cheetah cub",
+    "cheetahs",
+    "cheetahs general info",
+    "cheeter",
+    "chetah",
+    "cynailurus guttatus",
+    "felis lanea",
+    "geopard",
+    "hunting leopard",
+    "spotted cheetah",
+    "white cheetah",
+    "woolly cheetah"
+   ]
+  },
+  {
+   "id": "Q34706",
+   "name": "Leopard",
+   "title": "Leopard",
+   "tier": "common",
+   "views": 724470,
+   "accept": [
+    "felis pardus",
+    "leapard",
+    "leapord",
+    "leoparad",
+    "leopard",
+    "leopard in pakistan",
+    "leopardess",
+    "leopards",
+    "leopord",
+    "lepaord",
+    "lepoard",
+    "life of leopards",
+    "panther",
+    "panthera pardus",
+    "pardine",
+    "spotted leopard"
+   ]
+  },
+  {
+   "id": "Q166794",
+   "name": "Pallas's cat",
+   "title": "Pallas's cat",
+   "tier": "uncommon",
+   "views": 679011,
+   "accept": [
+    "felis manul",
+    "manul",
+    "minaul",
+    "otocolobus",
+    "otocolobus manul",
+    "otocolobus manul ferrugineus",
+    "pallas cat",
+    "pallass",
+    "pallass cat",
+    "pallass cats",
+    "steppe cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q131907",
+   "name": "Bobcat",
+   "title": "Bobcat",
+   "tier": "known",
+   "views": 674225,
+   "accept": [
+    "bay lynx",
+    "bob cat",
+    "bob cats",
+    "bobcat",
+    "bobcats",
+    "felis rufus",
+    "lynx rufous",
+    "lynx rufus",
+    "north american wildcat",
+    "red lynx"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q30197",
+   "name": "Snow leopard",
+   "title": "Snow leopard",
+   "tier": "known",
+   "views": 652238,
+   "accept": [
+    "endangered snow leopard",
+    "leopard snow",
+    "ounce",
+    "p uncia",
+    "panthera uncia",
+    "snow leopard",
+    "snow leopards",
+    "snow lepard",
+    "snow panther",
+    "uncia",
+    "uncia uncia"
+   ]
+  },
+  {
+   "id": "Q42688",
+   "name": "Ragdoll",
+   "title": "Ragdoll",
+   "tier": "known",
+   "views": 526802,
+   "accept": [
+    "cherubim",
+    "honey bear cat",
+    "honeybear",
+    "international ragdoll cat association",
+    "ragdoll",
+    "ragdoll cat",
+    "ragdoll kitten"
+   ]
+  },
+  {
+   "id": "Q30847",
+   "name": "Caracal",
+   "title": "Caracal",
+   "tier": "uncommon",
+   "views": 485150,
+   "accept": [
+    "african caracal",
+    "african lynx",
+    "c r c l",
+    "caracal",
+    "caracal caracal",
+    "caracal lynx",
+    "caracals",
+    "caricle",
+    "carricle",
+    "carricul",
+    "felis caracal",
+    "karakle",
+    "kerikal",
+    "kerikle",
+    "kerrikal",
+    "kerrikle",
+    "lynx caracal",
+    "persian lynx",
+    "thwane"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q42583",
+   "name": "Bengal cat",
+   "title": "Bengal cat",
+   "tier": "known",
+   "views": 427693,
+   "accept": [
+    "a bengal cat",
+    "bengal",
+    "bengal cat",
+    "bengal cats",
+    "prionailurus bengalensis felis catus"
+   ]
+  },
+  {
+   "id": "Q33261",
+   "name": "Ocelot",
+   "title": "Ocelot",
+   "tier": "known",
+   "views": 394148,
+   "accept": [
+    "dwarf leopard",
+    "felis pardalis",
+    "leopardus pardalis",
+    "ocelot",
+    "ocelot fur",
+    "ocelots",
+    "oscillot",
+    "ozelot",
+    "painted leopard"
+   ]
+  },
+  {
+   "id": "Q42699",
+   "name": "Serval",
+   "title": "Serval",
+   "tier": "uncommon",
+   "views": 392581,
+   "accept": [
+    "cape serval",
+    "caracal serval",
+    "felis serval",
+    "leptailurus",
+    "leptailurus serval",
+    "serval",
+    "serval cat",
+    "servals"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q42604",
+   "name": "Siamese cat",
+   "title": "Siamese cat",
+   "tier": "common",
+   "views": 369917,
+   "accept": [
+    "blue point siamese cat",
+    "felis catus siamensis",
+    "felis silvestris siamensis",
+    "meezer",
+    "meezers",
+    "modern siamese",
+    "modern siamese cat",
+    "new style siamese",
+    "new style siamese cat",
+    "siamese",
+    "siamese cat",
+    "siamese cats",
+    "siamese kittens",
+    "vietnamese",
+    "western siamese",
+    "western siamese cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q42712",
+   "name": "Sphynx cat",
+   "title": "Sphynx cat",
+   "tier": "known",
+   "views": 369569,
+   "accept": [
+    "canadian hairless",
+    "canadian sphynx",
+    "hairless cat",
+    "sphinx",
+    "sphinx cat",
+    "sphynx",
+    "sphynx cat"
+   ]
+  },
+  {
+   "id": "Q42610",
+   "name": "Persian cat",
+   "title": "Persian cat",
+   "tier": "common",
+   "views": 357306,
+   "accept": [
+    "chinchilla cat",
+    "chinchilla longhair",
+    "chinchilla persian",
+    "iranian",
+    "iranian cat",
+    "persian",
+    "persian cat",
+    "persian cats",
+    "persian longhair",
+    "shiraz",
+    "shiraz cat",
+    "shirazi",
+    "shirazi cat",
+    "sterling",
+    "sterling cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q29273",
+   "name": "British Shorthair",
+   "title": "British Shorthair",
+   "tier": "known",
+   "views": 357051,
+   "accept": [
+    "british blue",
+    "british short hair",
+    "british shorthair",
+    "british shorthair cat",
+    "folk cat",
+    "self chocolate"
+   ]
+  },
+  {
+   "id": "Q42630",
+   "name": "Siberian cat",
+   "title": "Siberian cat",
+   "tier": "known",
+   "views": 343364,
+   "accept": [
+    "siberian",
+    "siberian cat",
+    "siberian forest cat",
+    "siberian house cat"
+   ]
+  },
+  {
+   "id": "Q43576",
+   "name": "European wildcat",
+   "title": "European wildcat",
+   "tier": "uncommon",
+   "views": 282786,
+   "accept": [
+    "european wild cat",
+    "european wildcat",
+    "f silvestris",
+    "f sylvestris",
+    "feils silvestris",
+    "felis silvestris",
+    "felis silvestris silvestris",
+    "felis sylvestris",
+    "felis sylvestris sylvestris",
+    "forest cat",
+    "scottish wild cat",
+    "wild cat",
+    "wild cats",
+    "wildcat",
+    "wildcats"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q7955",
+   "name": "Abyssinian cat",
+   "title": "Abyssinian cat",
+   "tier": "known",
+   "views": 278057,
+   "accept": [
+    "abys",
+    "abyssinian",
+    "abyssinian cat",
+    "abyssinian cats"
+   ]
+  },
+  {
+   "id": "Q47482585",
+   "name": "African wildcat",
+   "title": "African wildcat",
+   "tier": "rare",
+   "views": 272916,
+   "accept": [
+    "african wild cat",
+    "african wildcat",
+    "african wildcats",
+    "caffer cat",
+    "caffre cat",
+    "desert cat",
+    "desert wildcat",
+    "egyptian cat",
+    "egyptian wildcat",
+    "f lybica",
+    "felis libyca",
+    "felis lybica",
+    "felis lybica lybica",
+    "felis lybicus",
+    "felis silvestris libyca",
+    "felis silvestris lybica",
+    "felis silvestris ugandae",
+    "felis sylvestris lybica",
+    "fs lybica",
+    "near eastern wildcat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q42566",
+   "name": "Bombay cat",
+   "title": "Bombay cat",
+   "tier": "known",
+   "views": 272901,
+   "accept": [
+    "black burmese",
+    "black burmese cat",
+    "bombay",
+    "bombay cat"
+   ]
+  },
+  {
+   "id": "Q146457",
+   "name": "Canada lynx",
+   "title": "Canada lynx",
+   "tier": "uncommon",
+   "views": 268811,
+   "accept": [
+    "canada lynx",
+    "canadian lynx",
+    "felis canadensis",
+    "felis lynx canadensis",
+    "lynx canadensis",
+    "north american lynx"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q42670",
+   "name": "Savannah cat",
+   "title": "Savannah cat",
+   "tier": "known",
+   "views": 261548,
+   "accept": [
+    "savanna",
+    "savanna cat",
+    "savannah",
+    "savannah cat"
+   ]
+  },
+  {
+   "id": "Q42675",
+   "name": "Manx cat",
+   "title": "Manx cat",
+   "tier": "known",
+   "views": 260766,
+   "accept": [
+    "felis catus anura",
+    "felis silvestris anura",
+    "kayt cuttagh",
+    "kayt manninagh",
+    "manks",
+    "manks cat",
+    "manx",
+    "manx cat",
+    "manx cats",
+    "manx taillessness gene",
+    "rumpy",
+    "stubbin",
+    "tailless cat"
+   ]
+  },
+  {
+   "id": "Q175329",
+   "name": "Sand cat",
+   "title": "Sand cat",
+   "tier": "uncommon",
+   "views": 255648,
+   "accept": [
+    "arabian sand cats",
+    "dune cat",
+    "felis margarita",
+    "margarita cat",
+    "sand",
+    "sand cat",
+    "sand cat of the desert",
+    "sand dune cat",
+    "sandcat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q43375",
+   "name": "Eurasian lynx",
+   "title": "Eurasian lynx",
+   "tier": "known",
+   "views": 251551,
+   "accept": [
+    "eurasian linx",
+    "eurasian lynx",
+    "european lynx",
+    "felis lynx",
+    "lynx",
+    "lynx lynx",
+    "lynx uk trust"
+   ]
+  },
+  {
+   "id": "Q204814",
+   "name": "Black-footed cat",
+   "title": "Black-footed cat",
+   "tier": "rare",
+   "views": 251033,
+   "accept": [
+    "anthill tiger",
+    "black footed",
+    "black footed cat",
+    "black footed cats",
+    "felis nigripes",
+    "miershooptier",
+    "small spotted cat",
+    "small spotted cats"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q42654",
+   "name": "Russian Blue",
+   "title": "Russian Blue",
+   "tier": "uncommon",
+   "views": 242201,
+   "accept": [
+    "angel ruso",
+    "archangel cat",
+    "russian blue",
+    "russian blue cat",
+    "russian blue cats"
+   ]
+  },
+  {
+   "id": "Q182304",
+   "name": "Jaguarundi",
+   "title": "Jaguarundi",
+   "tier": "rare",
+   "views": 239142,
+   "accept": [
+    "eyra",
+    "eyra cat",
+    "felis eyra",
+    "felis yagouaroundi",
+    "felis yaguarondi",
+    "herpailurus",
+    "herpailurus yagouaroundi",
+    "herpailurus yaguarondi",
+    "herpailurus yaguarondi eyra",
+    "jagarundi",
+    "jaguarandi",
+    "jaguarondi",
+    "jaguarundi",
+    "jaguarundis",
+    "otter cat",
+    "puma yagouaroundi",
+    "puma yagouarundi",
+    "puma yaguarondi",
+    "yagouaroundi",
+    "yaguarondi",
+    "yaguarondi jaguarondi"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q42627",
+   "name": "Leopard cat",
+   "title": "Leopard cat",
+   "tier": "rare",
+   "views": 232906,
+   "accept": [
+    "asian leopard cat",
+    "blacan",
+    "felis bengalensis",
+    "leopard cat",
+    "leopard cats",
+    "prionailurus bengalensis",
+    "tsushima cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q36135",
+   "name": "Clouded leopard",
+   "title": "Clouded leopard",
+   "tier": "uncommon",
+   "views": 223512,
+   "accept": [
+    "clouded leopard",
+    "clouded leopards",
+    "indochinese clouded leopard",
+    "leopard clouded",
+    "mainland clouded leopard",
+    "n nebulosa",
+    "neofelis nebulosa",
+    "neofelis nebulosa macrosceloides",
+    "neofelis nebulosi"
+   ]
+  },
+  {
+   "id": "Q42636",
+   "name": "Scottish Fold",
+   "title": "Scottish Fold",
+   "tier": "uncommon",
+   "views": 217800,
+   "accept": [
+    "coupari",
+    "highland fold",
+    "highland straight",
+    "highland strait",
+    "longhair fold",
+    "longhair scottish strait",
+    "longhair strait",
+    "scottish fold",
+    "scottish fold cat",
+    "scottish fold longhair",
+    "scottish strait",
+    "scottish strait longhair"
+   ]
+  },
+  {
+   "id": "Q42667",
+   "name": "Norwegian Forest Cat",
+   "title": "Norwegian Forest Cat",
+   "tier": "uncommon",
+   "views": 215999,
+   "accept": [
+    "fairy cat",
+    "norsk skaukatt",
+    "norsk skogkatt",
+    "norwegian forest",
+    "norwegian forest cat",
+    "skaukatt",
+    "skogkatt",
+    "wegie"
+   ]
+  },
+  {
+   "id": "Q42720",
+   "name": "Turkish Angora",
+   "title": "Turkish Angora",
+   "tier": "uncommon",
+   "views": 173512,
+   "accept": [
+    "angora",
+    "angora cat",
+    "ankara cat",
+    "ankara kedisi",
+    "felis catus angorensis",
+    "felis silvestris angorensis",
+    "turkish angora",
+    "turkish angora cat",
+    "turkish angora cats"
+   ]
+  },
+  {
+   "id": "Q190674",
+   "name": "Fishing cat",
+   "title": "Fishing cat",
+   "tier": "rare",
+   "views": 171918,
+   "accept": [
+    "felis viverrina",
+    "felis viverrinus",
+    "fishing",
+    "fishing cat",
+    "fishing cats",
+    "handun diviya",
+    "kola diviya",
+    "prionailurus viverrinus",
+    "water cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q686698",
+   "name": "Munchkin cat",
+   "title": "Munchkin cat",
+   "tier": "uncommon",
+   "views": 164831,
+   "accept": [
+    "munchkin",
+    "munchkin cat",
+    "munchkin cats",
+    "sausage cat"
+   ]
+  },
+  {
+   "id": "Q129727",
+   "name": "Iberian lynx",
+   "title": "Iberian lynx",
+   "tier": "rare",
+   "views": 161573,
+   "accept": [
+    "iberian lynx",
+    "iberian lynxes",
+    "iberian lynxs",
+    "l pardinus",
+    "lince iberico",
+    "lynx pardinus",
+    "pardel lynx",
+    "portuguese lynx",
+    "soslynx",
+    "spanish lynx"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q42696",
+   "name": "Oriental Shorthair",
+   "title": "Oriental Shorthair",
+   "tier": "uncommon",
+   "views": 159269,
+   "accept": [
+    "oriental",
+    "oriental cat",
+    "oriental shorthair",
+    "oriental shorthair cat",
+    "orientale"
+   ]
+  },
+  {
+   "id": "Q7295",
+   "name": "Egyptian Mau",
+   "title": "Egyptian Mau",
+   "tier": "uncommon",
+   "views": 158168,
+   "accept": [
+    "egyptian mao",
+    "egyptian mau",
+    "egyptian mau cat",
+    "egyptian maus"
+   ]
+  },
+  {
+   "id": "Q42724",
+   "name": "Turkish Van",
+   "title": "Turkish Van",
+   "tier": "uncommon",
+   "views": 153616,
+   "accept": [
+    "turkish cat",
+    "turkish swimming cat",
+    "turkish van",
+    "van coat",
+    "van coat pattern",
+    "van color",
+    "van coloration",
+    "van colored",
+    "van coloring",
+    "van colors",
+    "van colour",
+    "van colouration",
+    "van coloured",
+    "van colouring",
+    "van colours",
+    "van pattern"
+   ]
+  },
+  {
+   "id": "Q309274",
+   "name": "Rusty-spotted cat",
+   "title": "Rusty-spotted cat",
+   "tier": "buried",
+   "views": 152978,
+   "accept": [
+    "felis rubiginosa",
+    "felis rubignosa",
+    "prionailurus rubiginosus",
+    "rusty spotted",
+    "rusty spotted cat",
+    "rusty spotted cats"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q7964",
+   "name": "American Wirehair",
+   "title": "American Wirehair",
+   "tier": "gem",
+   "views": 145965,
+   "accept": [
+    "american wirehair"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q7962",
+   "name": "American Shorthair",
+   "title": "American Shorthair",
+   "tier": "uncommon",
+   "views": 142812,
+   "accept": [
+    "american shorhairs",
+    "american short hair",
+    "american shorthair",
+    "american shorthair cat"
+   ]
+  },
+  {
+   "id": "Q42623",
+   "name": "Jungle cat",
+   "title": "Jungle cat",
+   "tier": "rare",
+   "views": 141530,
+   "accept": [
+    "chaus",
+    "egyptian jungle cat",
+    "felis chaus",
+    "felis chaus affinis",
+    "felis chaus chaus",
+    "felis chaus fulvidina",
+    "felis chaus furax",
+    "felis chaus kelaarti",
+    "felis chaus kutas",
+    "felis chaus maimanah",
+    "felis chaus nilotica",
+    "felis chaus oxiana",
+    "felis chaus prateri",
+    "himalayan jungle cat",
+    "jungle",
+    "jungle cat",
+    "jungle cats",
+    "middle asian jungle cat",
+    "reed cat",
+    "swamp cat",
+    "swamp lynx"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q42570",
+   "name": "Devon Rex",
+   "title": "Devon Rex",
+   "tier": "uncommon",
+   "views": 140972,
+   "accept": [
+    "devon rex",
+    "devon rex cat"
+   ]
+  },
+  {
+   "id": "Q42573",
+   "name": "Burmese cat",
+   "title": "Burmese cat",
+   "tier": "uncommon",
+   "views": 135166,
+   "accept": [
+    "burmese",
+    "burmese blue",
+    "burmese cat",
+    "burmese cats",
+    "burmese kitten",
+    "european burmese",
+    "wong mau"
+   ]
+  },
+  {
+   "id": "Q42588",
+   "name": "Chartreux",
+   "title": "Chartreux",
+   "tier": "uncommon",
+   "views": 130439,
+   "accept": [
+    "chartreaux cat",
+    "chartreux",
+    "chartreux cat",
+    "felis catus cartusenensis",
+    "felis silvestris cartusenensis"
+   ]
+  },
+  {
+   "id": "Q205948",
+   "name": "Oncilla",
+   "title": "Oncilla",
+   "tier": "buried",
+   "views": 127119,
+   "accept": [
+    "cunaguaro",
+    "felis tigrina",
+    "l tigrinus",
+    "leopardus tigrina",
+    "leopardus tigrinus",
+    "leopardus tigrinus oncilla",
+    "little spotted cat",
+    "northern oncilla",
+    "northern tiger cat",
+    "northern tigrina",
+    "oncifelis tigrinus",
+    "oncilla",
+    "oncillo",
+    "savanna oncilla",
+    "savanna tiger cat",
+    "savannah tiger cat",
+    "tiger cat",
+    "tigrillo"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q192421",
+   "name": "Margay",
+   "title": "Margay",
+   "tier": "rare",
+   "views": 120378,
+   "accept": [
+    "cat margay",
+    "felis wiedii",
+    "leopardus wiedii",
+    "margay",
+    "margay cat",
+    "tree ocelot"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q42563",
+   "name": "Birman",
+   "title": "Birman",
+   "tier": "uncommon",
+   "views": 106644,
+   "accept": [
+    "birman",
+    "birman cat",
+    "birmans",
+    "sacred birman",
+    "sacred cat of burma"
+   ]
+  },
+  {
+   "id": "Q211042",
+   "name": "Kodkod",
+   "title": "Kodkod",
+   "tier": "buried",
+   "views": 104102,
+   "accept": [
+    "codcod",
+    "felis guigna",
+    "guigna",
+    "guina",
+    "guinas",
+    "kod kod",
+    "kodkod",
+    "kodkods",
+    "leopardus guigna",
+    "oncifelis guigna"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q42647",
+   "name": "Nebelung",
+   "title": "Nebelung",
+   "tier": "uncommon",
+   "views": 101161,
+   "accept": [
+    "nebelung",
+    "nebelung cat"
+   ]
+  },
+  {
+   "id": "Q42959",
+   "name": "Himalayan cat",
+   "title": "Himalayan cat",
+   "tier": "uncommon",
+   "views": 96787,
+   "accept": [
+    "colorpoint persian",
+    "colourpoint persian",
+    "himalayan",
+    "himalayan cat",
+    "siamese persian cat",
+    "siamese persian cats"
+   ]
+  },
+  {
+   "id": "Q42673",
+   "name": "Japanese Bobtail",
+   "title": "Japanese Bobtail",
+   "tier": "uncommon",
+   "views": 93851,
+   "accept": [
+    "japanese bob tail",
+    "japanese bobtail",
+    "japanese bobtail cat",
+    "japanese bobtail cats"
+   ]
+  },
+  {
+   "id": "Q16913794",
+   "name": "Lykoi",
+   "title": "Lykoi",
+   "tier": "uncommon",
+   "views": 92830,
+   "accept": [
+    "lykoi",
+    "lykoi cat",
+    "werewolf cat",
+    "wolf cat"
+   ]
+  },
+  {
+   "id": "Q210314",
+   "name": "Pampas cat",
+   "title": "Pampas cat",
+   "tier": "buried",
+   "views": 92381,
+   "accept": [
+    "central chilean colocolo",
+    "central chilean pampas cat",
+    "chilean pampa cat",
+    "colocolo",
+    "leopardus colocola",
+    "leopardus colocolo",
+    "pampas",
+    "pampas cat",
+    "pampas cats"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q42633",
+   "name": "Snowshoe cat",
+   "title": "Snowshoe cat",
+   "tier": "uncommon",
+   "views": 88953,
+   "accept": [
+    "snowshoe",
+    "snowshoe cat",
+    "snowshoe siamese"
+   ]
+  },
+  {
+   "id": "Q192233",
+   "name": "Asian golden cat",
+   "title": "Asian golden cat",
+   "tier": "buried",
+   "views": 82342,
+   "accept": [
+    "asian golden",
+    "asian golden cat",
+    "asiatic golden cat",
+    "catopuma temminckii",
+    "felis temmincki",
+    "felis temminckii",
+    "pardofelis temminckii",
+    "profelis temmincki",
+    "temmincks cat",
+    "temmincks golden cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q204322",
+   "name": "Chinese mountain cat",
+   "title": "Chinese mountain cat",
+   "tier": "buried",
+   "views": 80351,
+   "accept": [
+    "chinese desert cat",
+    "chinese mountain",
+    "chinese mountain cat",
+    "chinese steppe cat",
+    "felis bieti",
+    "felis silvestris bieti",
+    "pale desert cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q42555",
+   "name": "Exotic Shorthair",
+   "title": "Exotic Shorthair",
+   "tier": "uncommon",
+   "views": 80338,
+   "accept": [
+    "exotic",
+    "exotic shorthair"
+   ]
+  },
+  {
+   "id": "Q42700",
+   "name": "Khao Manee",
+   "title": "Khao Manee",
+   "tier": "uncommon",
+   "views": 76785,
+   "accept": [
+    "diamond eye",
+    "khao manee"
+   ]
+  },
+  {
+   "id": "Q42559",
+   "name": "Cornish Rex",
+   "title": "Cornish Rex",
+   "tier": "rare",
+   "views": 76607,
+   "accept": [
+    "cornish rex"
+   ]
+  },
+  {
+   "id": "Q9665",
+   "name": "Balinese cat",
+   "title": "Balinese cat",
+   "tier": "rare",
+   "views": 75995,
+   "accept": [
+    "balinese",
+    "balinese cat",
+    "balinese kittens"
+   ]
+  },
+  {
+   "id": "Q42732",
+   "name": "Thai cat",
+   "title": "Thai cat",
+   "tier": "rare",
+   "views": 75618,
+   "accept": [
+    "apple head",
+    "apple head cat",
+    "apple head siamese",
+    "apple head siamese cat",
+    "applehead",
+    "applehead cat",
+    "applehead siamese",
+    "applehead siamese cat",
+    "classical siamese",
+    "natural siamese",
+    "natural siamese cat",
+    "old style siamese",
+    "old style siamese cat",
+    "thai",
+    "thai cat",
+    "thai cats",
+    "traditional siamese",
+    "traditional siamese cat",
+    "wichian maat",
+    "wichian mat",
+    "wichianmaat",
+    "wichianmat",
+    "wichien maat",
+    "wichien mat",
+    "wichienmaat"
+   ]
+  },
+  {
+   "id": "Q42726",
+   "name": "Tonkinese cat",
+   "title": "Tonkinese cat",
+   "tier": "rare",
+   "views": 74677,
+   "accept": [
+    "tonkanese",
+    "tonkinese",
+    "tonkinese cat"
+   ]
+  },
+  {
+   "id": "Q42640",
+   "name": "Ojos Azules",
+   "title": "Ojos Azules",
+   "tier": "rare",
+   "views": 73626,
+   "accept": [
+    "ojos azules",
+    "ojos azules cat"
+   ]
+  },
+  {
+   "id": "Q42642",
+   "name": "Selkirk Rex",
+   "title": "Selkirk Rex",
+   "tier": "rare",
+   "views": 72280,
+   "accept": [
+    "selkirk rex",
+    "selkirk rex cat"
+   ]
+  },
+  {
+   "id": "Q10863021",
+   "name": "Van cat",
+   "title": "Van cat",
+   "tier": "rare",
+   "views": 69632,
+   "accept": [
+    "armenian van",
+    "armenian van cat",
+    "cat of van",
+    "kurdish van",
+    "kurdish van cat",
+    "swimming cat",
+    "turkish vankedisi",
+    "van cat",
+    "van cats",
+    "van kedileri",
+    "van kedisi",
+    "vankedisi"
+   ]
+  },
+  {
+   "id": "Q274177",
+   "name": "Flat-headed cat",
+   "title": "Flat-headed cat",
+   "tier": "buried",
+   "views": 68934,
+   "accept": [
+    "felis planiceps",
+    "flat headed",
+    "flat headed cat",
+    "ictailurus planiceps",
+    "prionailurus planiceps"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q42682",
+   "name": "Geoffroy's cat",
+   "title": "Geoffroy's cat",
+   "tier": "buried",
+   "views": 65321,
+   "accept": [
+    "felis geoffroyi",
+    "geoffreys cat",
+    "geoffroyis cat",
+    "geoffroys",
+    "geoffroys cat",
+    "leopardus geoffroyi",
+    "oncifelis geoffroyi",
+    "salt cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q42599",
+   "name": "Neva Masquerade",
+   "title": "Neva Masquerade",
+   "tier": "rare",
+   "views": 62649,
+   "accept": [
+    "neva masquerade",
+    "neva masquerade cat"
+   ]
+  },
+  {
+   "id": "Q23772801",
+   "name": "Bay cat",
+   "title": "Bay cat",
+   "tier": "buried",
+   "views": 62617,
+   "accept": [
+    "badiofelis",
+    "bay cat",
+    "bornean bay cat",
+    "bornean cat",
+    "bornean marbled cat",
+    "bornean red cat",
+    "borneo bay cat",
+    "catopuma badia",
+    "pardofelis badia"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q42637",
+   "name": "Ragamuffin cat",
+   "title": "Ragamuffin cat",
+   "tier": "rare",
+   "views": 59971,
+   "accept": [
+    "ragamuffin",
+    "ragamuffin cat"
+   ]
+  },
+  {
+   "id": "Q7874",
+   "name": "American Bobtail",
+   "title": "American Bobtail",
+   "tier": "rare",
+   "views": 59327,
+   "accept": [
+    "american bobbytail",
+    "american bobtail",
+    "american bobtail cat"
+   ]
+  },
+  {
+   "id": "Q42645",
+   "name": "Havana Brown",
+   "title": "Havana Brown",
+   "tier": "rare",
+   "views": 59132,
+   "accept": [
+    "havana brown",
+    "havana brown cat",
+    "suffolk cat",
+    "swiss mountain cats"
+   ]
+  },
+  {
+   "id": "Q20793",
+   "name": "European Shorthair",
+   "title": "European Shorthair",
+   "tier": "rare",
+   "views": 58188,
+   "accept": [
+    "celtic",
+    "celtic longhair",
+    "celtic shorthair",
+    "european cat",
+    "european longhair",
+    "european shorthair",
+    "european shorthaired cat",
+    "pelo corto celta"
+   ]
+  },
+  {
+   "id": "Q25471053",
+   "name": "Highlander cat",
+   "title": "Highlander cat",
+   "tier": "rare",
+   "views": 56419,
+   "accept": [
+    "highland lynx",
+    "highlander",
+    "highlander cat"
+   ]
+  },
+  {
+   "id": "Q42685",
+   "name": "Ocicat",
+   "title": "Ocicat",
+   "tier": "rare",
+   "views": 53348,
+   "accept": [
+    "ocicat"
+   ]
+  },
+  {
+   "id": "Q42693",
+   "name": "Pixie-bob",
+   "title": "Pixie-bob",
+   "tier": "rare",
+   "views": 53024,
+   "accept": [
+    "legend cat",
+    "pixie bob",
+    "pixie bob cat",
+    "pixiebob"
+   ]
+  },
+  {
+   "id": "Q7832303",
+   "name": "Traditional Persian",
+   "title": "Traditional Persian",
+   "tier": "rare",
+   "views": 51719,
+   "accept": [
+    "old style longhair",
+    "original longhair",
+    "traditional longhair",
+    "traditional persian",
+    "traditional persian cat"
+   ]
+  },
+  {
+   "id": "Q275163",
+   "name": "Sunda clouded leopard",
+   "title": "Sunda clouded leopard",
+   "tier": "buried",
+   "views": 50107,
+   "accept": [
+    "borneo clouded leopard",
+    "diards cat",
+    "diards clouded leopard",
+    "enkuli clouded leopard",
+    "felis diardii",
+    "neofelis diardi",
+    "neofelis diardii",
+    "neofelis nebulosa diardi",
+    "sunda clouded leopard",
+    "sundaland clouded leopard"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q42691",
+   "name": "Korat",
+   "title": "Korat",
+   "tier": "rare",
+   "views": 49713,
+   "accept": [
+    "blue siamese",
+    "korat",
+    "korat cat"
+   ]
+  },
+  {
+   "id": "Q213047",
+   "name": "Andean mountain cat",
+   "title": "Andean mountain cat",
+   "tier": "buried",
+   "views": 49330,
+   "accept": [
+    "andean cat",
+    "andean mountain",
+    "andean mountain cat",
+    "gato andino",
+    "leopardus jacobita",
+    "leopardus jacobitus",
+    "oreailurus",
+    "oreailurus jacobita"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q192231",
+   "name": "African golden cat",
+   "title": "African golden cat",
+   "tier": "buried",
+   "views": 49062,
+   "accept": [
+    "african gold cat",
+    "african golden",
+    "african golden cat",
+    "caracal aurata",
+    "caracal auratus",
+    "golden african cat",
+    "mountain bear cuscus",
+    "profelis",
+    "profelis aurata"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q42679",
+   "name": "Singapura cat",
+   "title": "Singapura cat",
+   "tier": "rare",
+   "views": 47899,
+   "accept": [
+    "singapura",
+    "singapura cat"
+   ]
+  },
+  {
+   "id": "Q80191",
+   "name": "Marbled cat",
+   "title": "Marbled cat",
+   "tier": "gem",
+   "views": 47784,
+   "accept": [
+    "marbled",
+    "marbled cat",
+    "pardofelis marmorata"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q7303",
+   "name": "Donskoy cat",
+   "title": "Donskoy cat",
+   "tier": "rare",
+   "views": 47684,
+   "accept": [
+    "don hairless",
+    "don sphynx",
+    "donskoy",
+    "donskoy cat",
+    "russian hairless"
+   ]
+  },
+  {
+   "id": "Q7334",
+   "name": "Dragon Li",
+   "title": "Dragon Li",
+   "tier": "rare",
+   "views": 47532,
+   "accept": [
+    "china li hua",
+    "chinese li hua",
+    "dragon li",
+    "li hua",
+    "li hua mao",
+    "li hua mau",
+    "li mao"
+   ]
+  },
+  {
+   "id": "Q42663",
+   "name": "Peterbald",
+   "title": "Peterbald",
+   "tier": "rare",
+   "views": 46775,
+   "accept": [
+    "peterbald"
+   ]
+  },
+  {
+   "id": "Q7957",
+   "name": "Aegean cat",
+   "title": "Aegean cat",
+   "tier": "rare",
+   "views": 46317,
+   "accept": [
+    "aegaean cat",
+    "aegean",
+    "aegean cat",
+    "egean cat"
+   ]
+  },
+  {
+   "id": "Q7970",
+   "name": "Arabian Mau",
+   "title": "Arabian Mau",
+   "tier": "rare",
+   "views": 45525,
+   "accept": [
+    "arabian mau"
+   ]
+  },
+  {
+   "id": "Q7323",
+   "name": "Toyger",
+   "title": "Toyger",
+   "tier": "rare",
+   "views": 45389,
+   "accept": [
+    "toyger",
+    "toyger cat"
+   ]
+  },
+  {
+   "id": "Q7960",
+   "name": "American Curl",
+   "title": "American Curl",
+   "tier": "rare",
+   "views": 45155,
+   "accept": [
+    "american curl",
+    "american curl cat",
+    "american curl longhair"
+   ]
+  },
+  {
+   "id": "Q42546",
+   "name": "Chausie",
+   "title": "Chausie",
+   "tier": "rare",
+   "views": 44462,
+   "accept": [
+    "chausie",
+    "chaussie",
+    "felis catus f chaus"
+   ]
+  },
+  {
+   "id": "Q392693",
+   "name": "Chantilly-Tiffany",
+   "title": "Chantilly-Tiffany",
+   "tier": "rare",
+   "views": 43775,
+   "accept": [
+    "chantilly",
+    "chantilly cat",
+    "chantilly tiffany",
+    "chantilly tiffany cat",
+    "foreign longhair"
+   ]
+  },
+  {
+   "id": "Q42715",
+   "name": "Somali cat",
+   "title": "Somali cat",
+   "tier": "rare",
+   "views": 41785,
+   "accept": [
+    "somali",
+    "somali cat"
+   ]
+  },
+  {
+   "id": "Q125490258",
+   "name": "Kanaani cat",
+   "title": "Kanaani cat",
+   "tier": "rare",
+   "views": 38228,
+   "accept": [
+    "kanaani",
+    "kanaani cat"
+   ]
+  },
+  {
+   "id": "Q42578",
+   "name": "Cymric cat",
+   "title": "Cymric cat",
+   "tier": "rare",
+   "views": 35392,
+   "accept": [
+    "cymric",
+    "cymric cat",
+    "cyrmic cat",
+    "longhair manx",
+    "manx longhair"
+   ]
+  },
+  {
+   "id": "Q6965006",
+   "name": "Minuet cat",
+   "title": "Minuet cat",
+   "tier": "rare",
+   "views": 34794,
+   "accept": [
+    "minuet",
+    "minuet cat",
+    "napolean",
+    "napoleon",
+    "napoleon cat"
+   ]
+  },
+  {
+   "id": "Q139257297",
+   "name": "Cyprus cat",
+   "title": "Cyprus cat",
+   "tier": "rare",
+   "views": 33980,
+   "accept": [
+    "agios nikolaos ton gaton",
+    "aphrodite cat",
+    "aphrodites giant",
+    "aphrodites giant cat",
+    "cypriot cat",
+    "cyprus",
+    "cyprus cat",
+    "cyprus shorthair",
+    "saint helen cat",
+    "saint helens cat",
+    "saint nicholas cat",
+    "saint nicholas of the cats",
+    "st helen cat",
+    "st helens cat",
+    "st nicholas of the cats"
+   ]
+  },
+  {
+   "id": "Q42639",
+   "name": "LaPerm",
+   "title": "LaPerm",
+   "tier": "rare",
+   "views": 32336,
+   "accept": [
+    "la perm",
+    "laperm"
+   ]
+  },
+  {
+   "id": "Q30693726",
+   "name": "Sunda leopard cat",
+   "title": "Sunda leopard cat",
+   "tier": "gem",
+   "views": 30621,
+   "accept": [
+    "prionailurus javanensis",
+    "sunda leopard",
+    "sunda leopard cat"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q2099338",
+   "name": "Oriental Longhair",
+   "title": "Oriental Longhair",
+   "tier": "rare",
+   "views": 24995,
+   "accept": [
+    "british angora",
+    "british angora cat",
+    "mandarin",
+    "oriental longhair",
+    "oriental longhair cat"
+   ]
+  },
+  {
+   "id": "Q2075066",
+   "name": "Sokoke",
+   "title": "Sokoke",
+   "tier": "buried",
+   "views": 24453,
+   "accept": [
+    "african shorthair",
+    "cat of lamu",
+    "cats of lamu",
+    "khadzonzo",
+    "khadzonzos",
+    "lamu cat",
+    "lamu cats",
+    "sokoke",
+    "sokoke forest cat"
+   ]
+  },
+  {
+   "id": "Q7974",
+   "name": "Asian cat",
+   "title": "Asian cat",
+   "tier": "buried",
+   "views": 24380,
+   "accept": [
+    "asian",
+    "asian cat",
+    "malayan",
+    "malayan cat"
+   ]
+  },
+  {
+   "id": "Q7338",
+   "name": "Kurilian Bobtail",
+   "title": "Kurilian Bobtail",
+   "tier": "buried",
+   "views": 24225,
+   "accept": [
+    "kuril bob tail",
+    "kuril bobtail",
+    "kuril island bob tail",
+    "kuril island bobtail",
+    "kuril islands bob tail",
+    "kuril islands bobtail",
+    "kuril islands bobtail cat",
+    "kurile bob tail",
+    "kurile bobtail",
+    "kurile island bob tail",
+    "kurile island bobtail",
+    "kurile islands bob tail",
+    "kurile islands bobtail",
+    "kurilian bob tail",
+    "kurilian bobtail",
+    "kurilian bobtail cat"
+   ]
+  },
+  {
+   "id": "Q42661",
+   "name": "Javanese cat",
+   "title": "Javanese cat",
+   "tier": "buried",
+   "views": 24038,
+   "accept": [
+    "javanese",
+    "javanese cat",
+    "javanese cats",
+    "javanese division"
+   ]
+  },
+  {
+   "id": "Q7989",
+   "name": "Australian Mist",
+   "title": "Australian Mist",
+   "tier": "buried",
+   "views": 23158,
+   "accept": [
+    "aussie cat",
+    "australian mist",
+    "australian mist cat",
+    "spotted mist",
+    "spotted mist cat"
+   ]
+  },
+  {
+   "id": "Q4115865",
+   "name": "Colorpoint Shorthair",
+   "title": "Colorpoint Shorthair",
+   "tier": "buried",
+   "views": 22335,
+   "accept": [
+    "colorpoint shorthair",
+    "colourpoint shorthair",
+    "flame point siamese"
+   ]
+  },
+  {
+   "id": "Q7308",
+   "name": "Serengeti cat",
+   "title": "Serengeti cat",
+   "tier": "buried",
+   "views": 20564,
+   "accept": [
+    "serengeti",
+    "serengeti cat"
+   ]
+  },
+  {
+   "id": "Q2166017",
+   "name": "York Chocolate",
+   "title": "York Chocolate",
+   "tier": "buried",
+   "views": 19267,
+   "accept": [
+    "york chocolate",
+    "york chocolate cat"
+   ]
+  },
+  {
+   "id": "Q29258",
+   "name": "Burmilla",
+   "title": "Burmilla",
+   "tier": "buried",
+   "views": 18964,
+   "accept": [
+    "burmilla"
+   ]
+  },
+  {
+   "id": "Q3039052",
+   "name": "Minskin",
+   "title": "Minskin",
+   "tier": "buried",
+   "views": 16910,
+   "accept": [
+    "minskin",
+    "minskin cat"
+   ]
+  },
+  {
+   "id": "Q2642315",
+   "name": "Ukrainian Levkoy",
+   "title": "Ukrainian Levkoy",
+   "tier": "buried",
+   "views": 15395,
+   "accept": [
+    "levkoy",
+    "ukrainian levkoy"
+   ]
+  },
+  {
+   "id": "Q42551",
+   "name": "German Rex",
+   "title": "German Rex",
+   "tier": "buried",
+   "views": 13735,
+   "accept": [
+    "german rex"
+   ]
+  },
+  {
+   "id": "Q21002394",
+   "name": "Suphalak",
+   "title": "Suphalak",
+   "tier": "buried",
+   "views": 13599,
+   "accept": [
+    "suphalak"
+   ]
+  },
+  {
+   "id": "Q30595152",
+   "name": "Toybob",
+   "title": "Toybob",
+   "tier": "buried",
+   "views": 12554,
+   "accept": [
+    "toybob"
+   ]
+  },
+  {
+   "id": "Q131191857",
+   "name": "Jianzhou cat",
+   "title": "Jianzhou cat",
+   "tier": "buried",
+   "views": 12426,
+   "accept": [
+    "jianzhou",
+    "jianzhou cat"
+   ]
+  },
+  {
+   "id": "Q29280",
+   "name": "Brazilian Shorthair",
+   "title": "Brazilian Shorthair",
+   "tier": "buried",
+   "views": 12112,
+   "accept": [
+    "brazilian shorthair"
+   ]
+  },
+  {
+   "id": "Q13035968",
+   "name": "Russian White, Black, and Tabby",
+   "title": "Russian White, Black, and Tabby",
+   "tier": "buried",
+   "views": 11628,
+   "accept": [
+    "russian",
+    "russian black",
+    "russian tabby",
+    "russian white black and tabby"
+   ]
+  },
+  {
+   "id": "Q16889346",
+   "name": "Mekong Bobtail",
+   "title": "Mekong Bobtail",
+   "tier": "buried",
+   "views": 11341,
+   "accept": [
+    "mekong bobtail",
+    "thai bobtail"
+   ]
+  },
+  {
+   "id": "Q7638103",
+   "name": "Sumxu",
+   "title": "Sumxu",
+   "tier": "buried",
+   "views": 10904,
+   "accept": [
+    "sumxu"
+   ]
+  },
+  {
+   "id": "Q28401718",
+   "name": "Mexican Hairless Cat",
+   "title": "Mexican Hairless Cat",
+   "tier": "buried",
+   "views": 10625,
+   "accept": [
+    "mexican hairless",
+    "mexican hairless cat"
+   ]
+  },
+  {
+   "id": "Q17517549",
+   "name": "Raas cat",
+   "title": "Raas cat",
+   "tier": "buried",
+   "views": 10591,
+   "accept": [
+    "busok",
+    "busok raas cat",
+    "madura cat",
+    "madurese cat",
+    "raas",
+    "raas cat"
+   ]
+  },
+  {
+   "id": "Q7582359",
+   "name": "Squitten",
+   "title": "Squitten",
+   "tier": "buried",
+   "views": 10072,
+   "accept": [
+    "kangaroo cat",
+    "squitten",
+    "squittens",
+    "twisty cat",
+    "twisty cats"
+   ]
+  },
+  {
+   "id": "Q9667",
+   "name": "Bambino cat",
+   "title": "Bambino cat",
+   "tier": "buried",
+   "views": 9838,
+   "accept": [
+    "bambino",
+    "bambino cat",
+    "bambino sphynx",
+    "meo bambino"
+   ]
+  },
+  {
+   "id": "Q42556",
+   "name": "California Spangled",
+   "title": "California Spangled",
+   "tier": "buried",
+   "views": 9203,
+   "accept": [
+    "california spangled",
+    "california spangled cat"
+   ]
+  },
+  {
+   "id": "Q84963348",
+   "name": "Caracat",
+   "title": "Caracat",
+   "tier": "buried",
+   "views": 9096,
+   "accept": [
+    "caracal caracal felis catus",
+    "caracal caracal felis silvestris catus",
+    "caracat"
+   ]
+  },
+  {
+   "id": "w:Jungle Curl",
+   "name": "Jungle Curl",
+   "title": "Jungle Curl",
+   "tier": "buried",
+   "views": 8059,
+   "accept": [
+    "jungle curl"
+   ]
+  },
+  {
+   "id": "Q7986",
+   "name": "Tiffanie",
+   "title": "Tiffanie",
+   "tier": "buried",
+   "views": 7203,
+   "accept": [
+    "asian longhair",
+    "asian semi longhair",
+    "burmilla longhair",
+    "tiffanie",
+    "tiffanie cat",
+    "tiffany",
+    "tiffany cat"
+   ]
+  },
+  {
+   "id": "Q42727",
+   "name": "Foreign White",
+   "title": "Foreign White",
+   "tier": "buried",
+   "views": 5291,
+   "accept": [
+    "foreign white",
+    "white siamese"
+   ]
+  },
+  {
+   "id": "w:Kinkalow",
+   "name": "Kinkalow",
+   "title": "Kinkalow",
+   "tier": "buried",
+   "views": 4531,
+   "accept": [
+    "kinkalow"
+   ]
+  },
+  {
+   "id": "Q140332770",
+   "name": "Fitoaty",
+   "title": "Fitoaty",
+   "tier": "buried",
+   "views": 4172,
+   "accept": [
+    "fitoaty"
+   ]
+  },
+  {
+   "id": "Q140354798",
+   "name": "Malagasy forest cat",
+   "title": "Malagasy forest cat",
+   "tier": "buried",
+   "views": 3499,
+   "accept": [
+    "ampaha",
+    "malagasy forest",
+    "malagasy forest cat",
+    "piso anala",
+    "piso dia",
+    "saka kary"
+   ]
+  },
+  {
+   "id": "w:Korn Ja",
+   "name": "Korn Ja",
+   "title": "Korn Ja",
+   "tier": "buried",
+   "views": 3219,
+   "accept": [
+    "korn ja"
+   ]
+  },
+  {
+   "id": "w:Lambkin cat",
+   "name": "Lambkin cat",
+   "title": "Lambkin cat",
+   "tier": "buried",
+   "views": 2486,
+   "accept": [
+    "lambkin",
+    "lambkin cat"
+   ]
+  },
+  {
+   "id": "w:Bramble cat",
+   "name": "Bramble cat",
+   "title": "Bramble cat",
+   "tier": "buried",
+   "views": 2249,
+   "accept": [
+    "bramble",
+    "bramble cat"
+   ]
+  },
+  {
+   "id": "w:Elf cat",
+   "name": "Elf cat",
+   "title": "Elf cat",
+   "tier": "buried",
+   "views": 2188,
+   "accept": [
+    "elf cat"
+   ]
+  },
+  {
+   "id": "Q2778716",
+   "name": "Bohemian Rex",
+   "title": "Bohemian Rex",
+   "tier": "buried",
+   "views": 2046,
+   "accept": [
+    "bohemian rex"
+   ]
+  },
+  {
+   "id": "w:Genetta cat",
+   "name": "Genetta cat",
+   "title": "Genetta cat",
+   "tier": "buried",
+   "views": 1886,
+   "accept": [
+    "genetta",
+    "genetta cat"
+   ]
+  },
+  {
+   "id": "w:Oriental Bicolour",
+   "name": "Oriental Bicolour",
+   "title": "Oriental Bicolour",
+   "tier": "buried",
+   "views": 1744,
+   "accept": [
+    "oriental bicolour"
+   ]
+  },
+  {
+   "id": "w:Punjabi cat",
+   "name": "Punjabi cat",
+   "title": "Punjabi cat",
+   "tier": "buried",
+   "views": 1592,
+   "accept": [
+    "punjabi",
+    "punjabi cat"
+   ]
+  },
+  {
+   "id": "Q134503354",
+   "name": "Caucasian black cat",
+   "title": "Caucasian black cat",
+   "tier": "buried",
+   "views": 1369,
+   "accept": [
+    "caucasian black",
+    "caucasian black cat"
+   ]
+  },
+  {
+   "id": "w:Pantherette",
+   "name": "Pantherette",
+   "title": "Pantherette",
+   "tier": "buried",
+   "views": 1244,
+   "accept": [
+    "pantherette"
+   ]
+  },
+  {
+   "id": "w:Skookum cat",
+   "name": "Skookum cat",
+   "title": "Skookum cat",
+   "tier": "buried",
+   "views": 999,
+   "accept": [
+    "skookum",
+    "skookum cat"
+   ]
+  },
+  {
+   "id": "w:Mojave Spotted",
+   "name": "Mojave Spotted",
+   "title": "Mojave Spotted",
+   "tier": "buried",
+   "views": 914,
+   "accept": [
+    "mojave spotted"
+   ]
+  },
+  {
+   "id": "Q119884431",
+   "name": "Thai Lilac",
+   "title": "Thai Lilac",
+   "tier": "buried",
+   "views": 783,
+   "accept": [
+    "thai blue point",
+    "thai lilac",
+    "thai lilac point"
+   ]
+  },
+  {
+   "id": "w:Cashmere cat",
+   "name": "Cashmere cat",
+   "title": "Cashmere cat",
+   "tier": "buried",
+   "views": 508,
+   "accept": [
+    "cashmere",
+    "cashmere cat"
+   ]
+  },
+  {
+   "id": "w:Exotic Longhair",
+   "name": "Exotic Longhair",
+   "title": "Exotic Longhair",
+   "tier": "buried",
+   "views": 480,
+   "accept": [
+    "exotic longhair"
+   ]
+  },
+  {
+   "id": "w:Safari cat",
+   "name": "Safari cat",
+   "title": "Safari cat",
+   "tier": "buried",
+   "views": 473,
+   "accept": [
+    "safari",
+    "safari cat"
+   ]
+  },
+  {
+   "id": "w:Dwelf",
+   "name": "Dwelf",
+   "title": "Dwelf",
+   "tier": "buried",
+   "views": 467,
+   "accept": [
+    "dwelf"
+   ]
+  },
+  {
+   "id": "w:Alpine Lynx cat",
+   "name": "Alpine Lynx cat",
+   "title": "Alpine Lynx cat",
+   "tier": "buried",
+   "views": 466,
+   "accept": [
+    "alpine lynx",
+    "alpine lynx cat"
+   ]
+  },
+  {
+   "id": "w:American Lynx cat",
+   "name": "American Lynx cat",
+   "title": "American Lynx cat",
+   "tier": "buried",
+   "views": 452,
+   "accept": [
+    "american lynx",
+    "american lynx cat"
+   ]
+  },
+  {
+   "id": "w:Tasman Manx cat",
+   "name": "Tasman Manx cat",
+   "title": "Tasman Manx cat",
+   "tier": "buried",
+   "views": 433,
+   "accept": [
+    "tasman manx",
+    "tasman manx cat"
+   ]
+  },
+  {
+   "id": "w:Isle of Man Longhair cat",
+   "name": "Isle of Man Longhair cat",
+   "title": "Isle of Man Longhair cat",
+   "tier": "buried",
+   "views": 400,
+   "accept": [
+    "isle of man longhair",
+    "isle of man longhair cat"
+   ]
+  },
+  {
+   "id": "w:Owyhee Bob",
+   "name": "Owyhee Bob",
+   "title": "Owyhee Bob",
+   "tier": "gem",
+   "views": 347,
+   "accept": [
+    "owyhee bob"
+   ]
+  },
+  {
+   "id": "w:Desert Lynx cat",
+   "name": "Desert Lynx cat",
+   "title": "Desert Lynx cat",
+   "tier": "gem",
+   "views": 307,
+   "accept": [
+    "desert lynx",
+    "desert lynx cat"
+   ]
+  },
+  {
+   "id": "w:Isle of Man Shorthair cat",
+   "name": "Isle of Man Shorthair cat",
+   "title": "Isle of Man Shorthair cat",
+   "tier": "gem",
+   "views": 306,
+   "accept": [
+    "isle of man shorthair",
+    "isle of man shorthair cat"
+   ]
+  },
+  {
+   "id": "w:Russian Shorthair",
+   "name": "Russian Shorthair",
+   "title": "Russian Shorthair",
+   "tier": "gem",
+   "views": 124,
+   "accept": [
+    "russian shorthair"
+   ]
+  },
+  {
+   "id": "w:Classicat",
+   "name": "Classicat",
+   "title": "Classicat",
+   "tier": "gem",
+   "views": 95,
+   "accept": [
+    "classicat"
+   ]
+  },
+  {
+   "id": "w:American Polydactyl cat",
+   "name": "American Polydactyl cat",
+   "title": "American Polydactyl cat",
+   "tier": "gem",
+   "views": 78,
+   "accept": [
+    "american polydactyl",
+    "american polydactyl cat"
+   ]
+  },
+  {
+   "id": "w:Mandalay cat",
+   "name": "Mandalay cat",
+   "title": "Mandalay cat",
+   "tier": "gem",
+   "views": 71,
+   "accept": [
+    "mandalay",
+    "mandalay cat"
+   ]
+  },
+  {
+   "id": "w:Australian Tiffanie",
+   "name": "Australian Tiffanie",
+   "title": "Australian Tiffanie",
+   "tier": "gem",
+   "views": 68,
+   "accept": [
+    "australian tiffanie"
+   ]
+  }
+ ]
+}

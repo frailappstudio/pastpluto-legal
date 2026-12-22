@@ -1,0 +1,1770 @@
+{
+ "id": "dessert",
+ "prompt": "Name a dessert",
+ "answers": [
+  {
+   "id": "w:Ice cream",
+   "name": "Ice cream",
+   "title": "Ice cream",
+   "tier": "common",
+   "accept": [
+    "ice cream",
+    "icecream"
+   ]
+  },
+  {
+   "id": "w:Cake",
+   "name": "Cake",
+   "title": "Cake",
+   "tier": "common",
+   "accept": [
+    "cake"
+   ]
+  },
+  {
+   "id": "w:Chocolate cake",
+   "name": "Chocolate cake",
+   "title": "Chocolate cake",
+   "tier": "common",
+   "accept": [
+    "choc cake",
+    "chocolate cake"
+   ]
+  },
+  {
+   "id": "w:Cheesecake",
+   "name": "Cheesecake",
+   "title": "Cheesecake",
+   "tier": "common",
+   "accept": [
+    "cheese cake",
+    "cheesecake"
+   ]
+  },
+  {
+   "id": "w:Brownie",
+   "name": "Brownie",
+   "title": "Brownie",
+   "tier": "common",
+   "accept": [
+    "brownie",
+    "brownies"
+   ]
+  },
+  {
+   "id": "w:Cookie",
+   "name": "Cookie",
+   "title": "Cookie",
+   "tier": "common",
+   "accept": [
+    "biscuit",
+    "cookie",
+    "cookies"
+   ]
+  },
+  {
+   "id": "w:Pie",
+   "name": "Pie",
+   "title": "Pie",
+   "tier": "common",
+   "accept": [
+    "pie",
+    "pies"
+   ]
+  },
+  {
+   "id": "w:Apple pie",
+   "name": "Apple pie",
+   "title": "Apple pie",
+   "tier": "common",
+   "accept": [
+    "apple pie"
+   ]
+  },
+  {
+   "id": "w:Pudding",
+   "name": "Pudding",
+   "title": "Pudding",
+   "tier": "common",
+   "accept": [
+    "pudding",
+    "puddings"
+   ]
+  },
+  {
+   "id": "w:Donut",
+   "name": "Donut",
+   "title": "Donut",
+   "tier": "common",
+   "accept": [
+    "donut",
+    "donuts",
+    "doughnut",
+    "doughnuts"
+   ]
+  },
+  {
+   "id": "w:Cupcake",
+   "name": "Cupcake",
+   "title": "Cupcake",
+   "tier": "common",
+   "accept": [
+    "cup cake",
+    "cupcake",
+    "cupcakes"
+   ]
+  },
+  {
+   "id": "w:Tiramisu",
+   "name": "Tiramisu",
+   "title": "Tiramisu",
+   "tier": "common",
+   "accept": [
+    "tiramisu"
+   ]
+  },
+  {
+   "id": "w:Pancakes",
+   "name": "Pancakes",
+   "title": "Pancakes",
+   "tier": "common",
+   "accept": [
+    "pancake",
+    "pancakes"
+   ]
+  },
+  {
+   "id": "w:Jelly",
+   "name": "Jelly",
+   "title": "Jelly",
+   "tier": "common",
+   "accept": [
+    "jell o",
+    "jello",
+    "jelly"
+   ]
+  },
+  {
+   "id": "w:Sundae",
+   "name": "Sundae",
+   "title": "Sundae",
+   "tier": "common",
+   "accept": [
+    "ice cream sundae",
+    "sundae"
+   ]
+  },
+  {
+   "id": "w:Custard",
+   "name": "Custard",
+   "title": "Custard",
+   "tier": "known",
+   "accept": [
+    "custard"
+   ]
+  },
+  {
+   "id": "w:Trifle",
+   "name": "Trifle",
+   "title": "Trifle",
+   "tier": "known",
+   "accept": [
+    "trifle"
+   ]
+  },
+  {
+   "id": "w:Mousse",
+   "name": "Mousse",
+   "title": "Mousse",
+   "tier": "known",
+   "accept": [
+    "chocolate mousse",
+    "mousse"
+   ]
+  },
+  {
+   "id": "w:Panna cotta",
+   "name": "Panna cotta",
+   "title": "Panna cotta",
+   "tier": "known",
+   "accept": [
+    "panna cotta",
+    "pannacotta"
+   ]
+  },
+  {
+   "id": "w:Crème brûlée",
+   "name": "Crème brûlée",
+   "title": "Crème brûlée",
+   "tier": "known",
+   "accept": [
+    "creme brulee"
+   ]
+  },
+  {
+   "id": "w:Flan",
+   "name": "Flan",
+   "title": "Flan",
+   "tier": "known",
+   "accept": [
+    "creme caramel",
+    "flan"
+   ]
+  },
+  {
+   "id": "w:Éclair",
+   "name": "Éclair",
+   "title": "Éclair",
+   "tier": "known",
+   "accept": [
+    "eclair"
+   ]
+  },
+  {
+   "id": "w:Macaron",
+   "name": "Macaron",
+   "title": "Macaron",
+   "tier": "known",
+   "accept": [
+    "macaron",
+    "macarons",
+    "macaroon"
+   ]
+  },
+  {
+   "id": "w:Profiterole",
+   "name": "Profiterole",
+   "title": "Profiterole",
+   "tier": "known",
+   "accept": [
+    "profiterole",
+    "profiteroles"
+   ]
+  },
+  {
+   "id": "w:Cannoli",
+   "name": "Cannoli",
+   "title": "Cannoli",
+   "tier": "known",
+   "accept": [
+    "cannoli",
+    "cannolo"
+   ]
+  },
+  {
+   "id": "w:Gelato",
+   "name": "Gelato",
+   "title": "Gelato",
+   "tier": "known",
+   "accept": [
+    "gelati",
+    "gelato"
+   ]
+  },
+  {
+   "id": "w:Sorbet",
+   "name": "Sorbet",
+   "title": "Sorbet",
+   "tier": "known",
+   "accept": [
+    "sherbet",
+    "sorbet"
+   ]
+  },
+  {
+   "id": "w:Baklava",
+   "name": "Baklava",
+   "title": "Baklava",
+   "tier": "known",
+   "accept": [
+    "baclava",
+    "baklava",
+    "baklawa"
+   ]
+  },
+  {
+   "id": "w:Strawberry shortcake",
+   "name": "Strawberry shortcake",
+   "title": "Strawberry shortcake",
+   "tier": "known",
+   "accept": [
+    "strawberry shortcake"
+   ]
+  },
+  {
+   "id": "w:Banoffee pie",
+   "name": "Banoffee pie",
+   "title": "Banoffee pie",
+   "tier": "known",
+   "accept": [
+    "banoffee",
+    "banoffee pie"
+   ]
+  },
+  {
+   "id": "w:Lemon meringue pie",
+   "name": "Lemon meringue pie",
+   "title": "Lemon meringue pie",
+   "tier": "known",
+   "accept": [
+    "lemon meringue",
+    "lemon meringue pie"
+   ]
+  },
+  {
+   "id": "w:Pavlova",
+   "name": "Pavlova",
+   "title": "Pavlova",
+   "tier": "known",
+   "accept": [
+    "pavlova"
+   ]
+  },
+  {
+   "id": "w:Black Forest gateau",
+   "name": "Black Forest gateau",
+   "title": "Black Forest gateau",
+   "tier": "known",
+   "accept": [
+    "black forest",
+    "black forest cake",
+    "black forest gateau",
+    "black forest gateaux"
+   ]
+  },
+  {
+   "id": "w:Carrot cake",
+   "name": "Carrot cake",
+   "title": "Carrot cake",
+   "tier": "known",
+   "accept": [
+    "carrot cake"
+   ]
+  },
+  {
+   "id": "w:Red velvet cake",
+   "name": "Red velvet cake",
+   "title": "Red velvet cake",
+   "tier": "known",
+   "accept": [
+    "red velvet",
+    "red velvet cake"
+   ]
+  },
+  {
+   "id": "w:Sticky toffee pudding",
+   "name": "Sticky toffee pudding",
+   "title": "Sticky toffee pudding",
+   "tier": "known",
+   "accept": [
+    "sticky toffee",
+    "sticky toffee pudding"
+   ]
+  },
+  {
+   "id": "w:Bread and butter pudding",
+   "name": "Bread and butter pudding",
+   "title": "Bread and butter pudding",
+   "tier": "known",
+   "accept": [
+    "bread and butter",
+    "bread and butter pudding"
+   ]
+  },
+  {
+   "id": "w:Rice pudding",
+   "name": "Rice pudding",
+   "title": "Rice pudding",
+   "tier": "known",
+   "accept": [
+    "rice pud",
+    "rice pudding"
+   ]
+  },
+  {
+   "id": "w:Cobbler",
+   "name": "Cobbler",
+   "title": "Cobbler",
+   "tier": "known",
+   "accept": [
+    "cobbler",
+    "peach cobbler"
+   ]
+  },
+  {
+   "id": "w:Crumble",
+   "name": "Crumble",
+   "title": "Crumble",
+   "tier": "known",
+   "accept": [
+    "apple crumble",
+    "crumble"
+   ]
+  },
+  {
+   "id": "w:Waffles",
+   "name": "Waffles",
+   "title": "Waffles",
+   "tier": "known",
+   "accept": [
+    "waffle",
+    "waffles"
+   ]
+  },
+  {
+   "id": "w:Churros",
+   "name": "Churros",
+   "title": "Churros",
+   "tier": "known",
+   "accept": [
+    "churro",
+    "churros"
+   ]
+  },
+  {
+   "id": "w:Key lime pie",
+   "name": "Key lime pie",
+   "title": "Key lime pie",
+   "tier": "known",
+   "accept": [
+    "key lime",
+    "key lime pie"
+   ]
+  },
+  {
+   "id": "w:Pumpkin pie",
+   "name": "Pumpkin pie",
+   "title": "Pumpkin pie",
+   "tier": "known",
+   "accept": [
+    "pumpkin pie"
+   ]
+  },
+  {
+   "id": "w:Pecan pie",
+   "name": "Pecan pie",
+   "title": "Pecan pie",
+   "tier": "known",
+   "accept": [
+    "pecan pie"
+   ]
+  },
+  {
+   "id": "w:Banana split",
+   "name": "Banana split",
+   "title": "Banana split",
+   "tier": "known",
+   "accept": [
+    "banana split"
+   ]
+  },
+  {
+   "id": "w:Milkshake",
+   "name": "Milkshake",
+   "title": "Milkshake",
+   "tier": "known",
+   "accept": [
+    "milk shake",
+    "milkshake",
+    "shake"
+   ]
+  },
+  {
+   "id": "w:Fondue",
+   "name": "Fondue",
+   "title": "Fondue",
+   "tier": "known",
+   "accept": [
+    "chocolate fondue",
+    "fondue"
+   ]
+  },
+  {
+   "id": "w:Tart",
+   "name": "Tart",
+   "title": "Tart",
+   "tier": "known",
+   "accept": [
+    "tart",
+    "tarts"
+   ]
+  },
+  {
+   "id": "w:Tarte Tatin",
+   "name": "Tarte Tatin",
+   "title": "Tarte Tatin",
+   "tier": "known",
+   "accept": [
+    "tarte tatin"
+   ]
+  },
+  {
+   "id": "w:Fruit salad",
+   "name": "Fruit salad",
+   "title": "Fruit salad",
+   "tier": "known",
+   "accept": [
+    "fruit salad"
+   ]
+  },
+  {
+   "id": "w:Gulab jamun",
+   "name": "Gulab jamun",
+   "title": "Gulab jamun",
+   "tier": "uncommon",
+   "accept": [
+    "gulab jaman",
+    "gulab jamun",
+    "gulabjamun"
+   ]
+  },
+  {
+   "id": "w:Kheer",
+   "name": "Kheer",
+   "title": "Kheer",
+   "tier": "uncommon",
+   "accept": [
+    "kheer",
+    "rice kheer"
+   ]
+  },
+  {
+   "id": "w:Rasmalai",
+   "name": "Rasmalai",
+   "title": "Rasmalai",
+   "tier": "uncommon",
+   "accept": [
+    "ras malai",
+    "rasmalai"
+   ]
+  },
+  {
+   "id": "w:Jalebi",
+   "name": "Jalebi",
+   "title": "Jalebi",
+   "tier": "uncommon",
+   "accept": [
+    "jalebi",
+    "jilebi"
+   ]
+  },
+  {
+   "id": "w:Falooda",
+   "name": "Falooda",
+   "title": "Falooda",
+   "tier": "uncommon",
+   "accept": [
+    "falooda",
+    "faloodah",
+    "faluda"
+   ]
+  },
+  {
+   "id": "w:Kulfi",
+   "name": "Kulfi",
+   "title": "Kulfi",
+   "tier": "uncommon",
+   "accept": [
+    "kulfi"
+   ]
+  },
+  {
+   "id": "w:Gajar ka halwa",
+   "name": "Gajar ka halwa",
+   "title": "Gajar ka halwa",
+   "tier": "uncommon",
+   "accept": [
+    "carrot halwa",
+    "gajar halwa",
+    "gajar ka halwa",
+    "gajrela"
+   ]
+  },
+  {
+   "id": "w:Phirni",
+   "name": "Phirni",
+   "title": "Phirni",
+   "tier": "uncommon",
+   "accept": [
+    "firni",
+    "phirni"
+   ]
+  },
+  {
+   "id": "w:Shahi tukray",
+   "name": "Shahi tukray",
+   "title": "Shahi tukray",
+   "tier": "uncommon",
+   "accept": [
+    "double ka meetha",
+    "shahi tukda",
+    "shahi tukde",
+    "shahi tukray"
+   ]
+  },
+  {
+   "id": "w:Zarda",
+   "name": "Zarda",
+   "title": "Zarda",
+   "tier": "uncommon",
+   "accept": [
+    "meethe chawal",
+    "zarda",
+    "zarda rice"
+   ]
+  },
+  {
+   "id": "w:Sheer khurma",
+   "name": "Sheer khurma",
+   "title": "Sheer khurma",
+   "tier": "uncommon",
+   "accept": [
+    "sheer khurma",
+    "sheer korma"
+   ]
+  },
+  {
+   "id": "w:Halwa",
+   "name": "Halwa",
+   "title": "Halwa",
+   "tier": "uncommon",
+   "accept": [
+    "halva",
+    "halwa"
+   ]
+  },
+  {
+   "id": "w:Barfi",
+   "name": "Barfi",
+   "title": "Barfi",
+   "tier": "uncommon",
+   "accept": [
+    "barfi",
+    "burfi"
+   ]
+  },
+  {
+   "id": "w:Ladoo",
+   "name": "Ladoo",
+   "title": "Ladoo",
+   "tier": "uncommon",
+   "accept": [
+    "laddoo",
+    "laddu",
+    "ladoo"
+   ]
+  },
+  {
+   "id": "w:Mochi",
+   "name": "Mochi",
+   "title": "Mochi",
+   "tier": "uncommon",
+   "accept": [
+    "mochi"
+   ]
+  },
+  {
+   "id": "w:Taiyaki",
+   "name": "Taiyaki",
+   "title": "Taiyaki",
+   "tier": "uncommon",
+   "accept": [
+    "taiyaki"
+   ]
+  },
+  {
+   "id": "w:Dorayaki",
+   "name": "Dorayaki",
+   "title": "Dorayaki",
+   "tier": "uncommon",
+   "accept": [
+    "dorayaki"
+   ]
+  },
+  {
+   "id": "w:Mille-feuille",
+   "name": "Mille-feuille",
+   "title": "Mille-feuille",
+   "tier": "uncommon",
+   "accept": [
+    "mille feuille",
+    "millefeuille",
+    "napoleon"
+   ]
+  },
+  {
+   "id": "w:Opera cake",
+   "name": "Opera cake",
+   "title": "Opera cake",
+   "tier": "uncommon",
+   "accept": [
+    "gateau opera",
+    "opera",
+    "opera cake"
+   ]
+  },
+  {
+   "id": "w:Paris-Brest",
+   "name": "Paris-Brest",
+   "title": "Paris-Brest",
+   "tier": "uncommon",
+   "accept": [
+    "paris brest"
+   ]
+  },
+  {
+   "id": "w:Saint-Honoré",
+   "name": "Saint-Honoré",
+   "title": "Saint-Honoré",
+   "tier": "uncommon",
+   "accept": [
+    "saint honore",
+    "st honore"
+   ]
+  },
+  {
+   "id": "w:Clafoutis",
+   "name": "Clafoutis",
+   "title": "Clafoutis",
+   "tier": "uncommon",
+   "accept": [
+    "clafouti",
+    "clafoutis"
+   ]
+  },
+  {
+   "id": "w:Madeleine",
+   "name": "Madeleine",
+   "title": "Madeleine",
+   "tier": "uncommon",
+   "accept": [
+    "madeleine",
+    "madeleines"
+   ]
+  },
+  {
+   "id": "w:Financier",
+   "name": "Financier",
+   "title": "Financier",
+   "tier": "uncommon",
+   "accept": [
+    "financier",
+    "financiers"
+   ]
+  },
+  {
+   "id": "w:Kouign-amann",
+   "name": "Kouign-amann",
+   "title": "Kouign-amann",
+   "tier": "uncommon",
+   "accept": [
+    "kouign amann"
+   ]
+  },
+  {
+   "id": "w:Tarte au citron",
+   "name": "Tarte au citron",
+   "title": "Tarte au citron",
+   "tier": "uncommon",
+   "accept": [
+    "lemon tart",
+    "tarte au citron"
+   ]
+  },
+  {
+   "id": "w:Île flottante",
+   "name": "Île flottante",
+   "title": "Île flottante",
+   "tier": "uncommon",
+   "accept": [
+    "floating island",
+    "ile flottante"
+   ]
+  },
+  {
+   "id": "w:Soufflé",
+   "name": "Soufflé",
+   "title": "Soufflé",
+   "tier": "uncommon",
+   "accept": [
+    "souffle"
+   ]
+  },
+  {
+   "id": "w:Crêpe Suzette",
+   "name": "Crêpe Suzette",
+   "title": "Crêpe Suzette",
+   "tier": "uncommon",
+   "accept": [
+    "crepe suzette",
+    "crepes suzette"
+   ]
+  },
+  {
+   "id": "w:Zabaglione",
+   "name": "Zabaglione",
+   "title": "Zabaglione",
+   "tier": "uncommon",
+   "accept": [
+    "sabayon",
+    "zabaglione",
+    "zabaione"
+   ]
+  },
+  {
+   "id": "w:Semifreddo",
+   "name": "Semifreddo",
+   "title": "Semifreddo",
+   "tier": "uncommon",
+   "accept": [
+    "semi freddo",
+    "semifreddo"
+   ]
+  },
+  {
+   "id": "w:Affogato",
+   "name": "Affogato",
+   "title": "Affogato",
+   "tier": "uncommon",
+   "accept": [
+    "affogato",
+    "affogato al caffe"
+   ]
+  },
+  {
+   "id": "w:Sfogliatella",
+   "name": "Sfogliatella",
+   "title": "Sfogliatella",
+   "tier": "uncommon",
+   "accept": [
+    "sfogliatella",
+    "sfogliatelle"
+   ]
+  },
+  {
+   "id": "w:Zeppole",
+   "name": "Zeppole",
+   "title": "Zeppole",
+   "tier": "uncommon",
+   "accept": [
+    "zeppola",
+    "zeppole",
+    "zeppoli"
+   ]
+  },
+  {
+   "id": "w:Torta della nonna",
+   "name": "Torta della nonna",
+   "title": "Torta della nonna",
+   "tier": "uncommon",
+   "accept": [
+    "nonnas cake",
+    "torta della nonna",
+    "torta nonna"
+   ]
+  },
+  {
+   "id": "w:Cassata",
+   "name": "Cassata",
+   "title": "Cassata",
+   "tier": "uncommon",
+   "accept": [
+    "cassata",
+    "cassata siciliana"
+   ]
+  },
+  {
+   "id": "w:Panettone",
+   "name": "Panettone",
+   "title": "Panettone",
+   "tier": "uncommon",
+   "accept": [
+    "panettone"
+   ]
+  },
+  {
+   "id": "w:Pandoro",
+   "name": "Pandoro",
+   "title": "Pandoro",
+   "tier": "uncommon",
+   "accept": [
+    "pandoro"
+   ]
+  },
+  {
+   "id": "w:Knafeh",
+   "name": "Knafeh",
+   "title": "Knafeh",
+   "tier": "rare",
+   "accept": [
+    "kanafeh",
+    "knafe",
+    "knafeh",
+    "kunafa",
+    "kunafeh",
+    "kunefe"
+   ]
+  },
+  {
+   "id": "w:Lokma",
+   "name": "Lokma",
+   "title": "Lokma",
+   "tier": "rare",
+   "accept": [
+    "lokma"
+   ]
+  },
+  {
+   "id": "w:Revani",
+   "name": "Revani",
+   "title": "Revani",
+   "tier": "rare",
+   "accept": [
+    "revani"
+   ]
+  },
+  {
+   "id": "w:Sütlaç",
+   "name": "Sütlaç",
+   "title": "Sütlaç",
+   "tier": "rare",
+   "accept": [
+    "sutlac"
+   ]
+  },
+  {
+   "id": "w:Kazandibi",
+   "name": "Kazandibi",
+   "title": "Kazandibi",
+   "tier": "rare",
+   "accept": [
+    "kazandibi"
+   ]
+  },
+  {
+   "id": "w:Asure",
+   "name": "Asure",
+   "title": "Asure",
+   "tier": "rare",
+   "accept": [
+    "ashura",
+    "asure",
+    "noahs pudding"
+   ]
+  },
+  {
+   "id": "w:Muhallebi",
+   "name": "Muhallebi",
+   "title": "Muhallebi",
+   "tier": "rare",
+   "accept": [
+    "muhalabia",
+    "muhallebi"
+   ]
+  },
+  {
+   "id": "w:Umm Ali",
+   "name": "Umm Ali",
+   "title": "Umm Ali",
+   "tier": "rare",
+   "accept": [
+    "om ali",
+    "omm ali",
+    "um ali",
+    "umm ali"
+   ]
+  },
+  {
+   "id": "w:Basbousa",
+   "name": "Basbousa",
+   "title": "Basbousa",
+   "tier": "rare",
+   "accept": [
+    "basbousa",
+    "namoura"
+   ]
+  },
+  {
+   "id": "w:Qatayef",
+   "name": "Qatayef",
+   "title": "Qatayef",
+   "tier": "rare",
+   "accept": [
+    "atayef",
+    "katayef",
+    "qatayef"
+   ]
+  },
+  {
+   "id": "w:Luqaimat",
+   "name": "Luqaimat",
+   "title": "Luqaimat",
+   "tier": "rare",
+   "accept": [
+    "lugaimat",
+    "luqaimat"
+   ]
+  },
+  {
+   "id": "w:Maamoul",
+   "name": "Maamoul",
+   "title": "Maamoul",
+   "tier": "rare",
+   "accept": [
+    "maamoul",
+    "mamoul"
+   ]
+  },
+  {
+   "id": "w:Ghorayeba",
+   "name": "Ghorayeba",
+   "title": "Ghorayeba",
+   "tier": "rare",
+   "accept": [
+    "ghoraibah",
+    "ghorayeba"
+   ]
+  },
+  {
+   "id": "w:Halawet el Jibn",
+   "name": "Halawet el Jibn",
+   "title": "Halawet el Jibn",
+   "tier": "rare",
+   "accept": [
+    "halawet el jebn",
+    "halawet el jibn"
+   ]
+  },
+  {
+   "id": "w:Kataifi",
+   "name": "Kataifi",
+   "title": "Kataifi",
+   "tier": "rare",
+   "accept": [
+    "kadayif",
+    "kataifi"
+   ]
+  },
+  {
+   "id": "w:Galaktoboureko",
+   "name": "Galaktoboureko",
+   "title": "Galaktoboureko",
+   "tier": "rare",
+   "accept": [
+    "galaktoboureko"
+   ]
+  },
+  {
+   "id": "w:Loukoumades",
+   "name": "Loukoumades",
+   "title": "Loukoumades",
+   "tier": "rare",
+   "accept": [
+    "loukoumades",
+    "loukoumas"
+   ]
+  },
+  {
+   "id": "w:Melomakarono",
+   "name": "Melomakarono",
+   "title": "Melomakarono",
+   "tier": "rare",
+   "accept": [
+    "melomakarona",
+    "melomakarono"
+   ]
+  },
+  {
+   "id": "w:Kourabiedes",
+   "name": "Kourabiedes",
+   "title": "Kourabiedes",
+   "tier": "rare",
+   "accept": [
+    "kourabiedes",
+    "kourabiethes"
+   ]
+  },
+  {
+   "id": "w:Portokalopita",
+   "name": "Portokalopita",
+   "title": "Portokalopita",
+   "tier": "rare",
+   "accept": [
+    "portokalopita"
+   ]
+  },
+  {
+   "id": "w:Bougatsa",
+   "name": "Bougatsa",
+   "title": "Bougatsa",
+   "tier": "rare",
+   "accept": [
+    "bougatsa"
+   ]
+  },
+  {
+   "id": "w:Rizogalo",
+   "name": "Rizogalo",
+   "title": "Rizogalo",
+   "tier": "rare",
+   "accept": [
+    "rizogalo"
+   ]
+  },
+  {
+   "id": "w:Trileçe",
+   "name": "Trileçe",
+   "title": "Trileçe",
+   "tier": "rare",
+   "accept": [
+    "tres leches turkish",
+    "trilece"
+   ]
+  },
+  {
+   "id": "w:Tres leches cake",
+   "name": "Tres leches cake",
+   "title": "Tres leches cake",
+   "tier": "rare",
+   "accept": [
+    "pastel de tres leches",
+    "tres leches",
+    "tres leches cake"
+   ]
+  },
+  {
+   "id": "w:Flan de coco",
+   "name": "Flan de coco",
+   "title": "Flan de coco",
+   "tier": "rare",
+   "accept": [
+    "coconut flan",
+    "flan de coco"
+   ]
+  },
+  {
+   "id": "w:Arroz con leche",
+   "name": "Arroz con leche",
+   "title": "Arroz con leche",
+   "tier": "rare",
+   "accept": [
+    "arroz con leche"
+   ]
+  },
+  {
+   "id": "w:Dulce de leche",
+   "name": "Dulce de leche",
+   "title": "Dulce de leche",
+   "tier": "rare",
+   "accept": [
+    "dulce de leche"
+   ]
+  },
+  {
+   "id": "w:Alfajores",
+   "name": "Alfajores",
+   "title": "Alfajores",
+   "tier": "rare",
+   "accept": [
+    "alfajor",
+    "alfajores"
+   ]
+  },
+  {
+   "id": "w:Brigadeiro",
+   "name": "Brigadeiro",
+   "title": "Brigadeiro",
+   "tier": "rare",
+   "accept": [
+    "brigadeiro",
+    "brigadeiros"
+   ]
+  },
+  {
+   "id": "w:Quindim",
+   "name": "Quindim",
+   "title": "Quindim",
+   "tier": "rare",
+   "accept": [
+    "quindim"
+   ]
+  },
+  {
+   "id": "w:Pastel de nata",
+   "name": "Pastel de nata",
+   "title": "Pastel de nata",
+   "tier": "rare",
+   "accept": [
+    "custard tart",
+    "pasteis de nata",
+    "pastel de nata",
+    "portuguese custard tart"
+   ]
+  },
+  {
+   "id": "w:Ovos moles",
+   "name": "Ovos moles",
+   "title": "Ovos moles",
+   "tier": "rare",
+   "accept": [
+    "ovos moles"
+   ]
+  },
+  {
+   "id": "w:Leche flan",
+   "name": "Leche flan",
+   "title": "Leche flan",
+   "tier": "rare",
+   "accept": [
+    "leche flan"
+   ]
+  },
+  {
+   "id": "w:Halo-halo",
+   "name": "Halo-halo",
+   "title": "Halo-halo",
+   "tier": "rare",
+   "accept": [
+    "halo halo"
+   ]
+  },
+  {
+   "id": "w:Bibingka",
+   "name": "Bibingka",
+   "title": "Bibingka",
+   "tier": "rare",
+   "accept": [
+    "bibingka"
+   ]
+  },
+  {
+   "id": "w:Buko pie",
+   "name": "Buko pie",
+   "title": "Buko pie",
+   "tier": "rare",
+   "accept": [
+    "buko pie"
+   ]
+  },
+  {
+   "id": "w:Cendol",
+   "name": "Cendol",
+   "title": "Cendol",
+   "tier": "rare",
+   "accept": [
+    "cendol",
+    "chendol"
+   ]
+  },
+  {
+   "id": "w:Ondeh-ondeh",
+   "name": "Ondeh-ondeh",
+   "title": "Ondeh-ondeh",
+   "tier": "rare",
+   "accept": [
+    "onde onde",
+    "ondeh ondeh"
+   ]
+  },
+  {
+   "id": "w:Bubur cha cha",
+   "name": "Bubur cha cha",
+   "title": "Bubur cha cha",
+   "tier": "rare",
+   "accept": [
+    "bubur cha cha"
+   ]
+  },
+  {
+   "id": "w:Mango sticky rice",
+   "name": "Mango sticky rice",
+   "title": "Mango sticky rice",
+   "tier": "rare",
+   "accept": [
+    "khao niao mamuang",
+    "mango sticky rice"
+   ]
+  },
+  {
+   "id": "w:Tong sui",
+   "name": "Tong sui",
+   "title": "Tong sui",
+   "tier": "rare",
+   "accept": [
+    "tong shui",
+    "tong sui"
+   ]
+  },
+  {
+   "id": "w:Egg tart",
+   "name": "Egg tart",
+   "title": "Egg tart",
+   "tier": "rare",
+   "accept": [
+    "dan tat",
+    "egg tart",
+    "egg tarts"
+   ]
+  },
+  {
+   "id": "w:Mango pudding",
+   "name": "Mango pudding",
+   "title": "Mango pudding",
+   "tier": "rare",
+   "accept": [
+    "mango pudding"
+   ]
+  },
+  {
+   "id": "w:Sachertorte",
+   "name": "Sachertorte",
+   "title": "Sachertorte",
+   "tier": "buried",
+   "accept": [
+    "sacher torte",
+    "sachertorte"
+   ]
+  },
+  {
+   "id": "w:Linzer torte",
+   "name": "Linzer torte",
+   "title": "Linzer torte",
+   "tier": "buried",
+   "accept": [
+    "linzer torte",
+    "linzertorte"
+   ]
+  },
+  {
+   "id": "w:Apfelstrudel",
+   "name": "Apfelstrudel",
+   "title": "Apfelstrudel",
+   "tier": "buried",
+   "accept": [
+    "apfelstrudel",
+    "apple strudel",
+    "strudel"
+   ]
+  },
+  {
+   "id": "w:Kaiserschmarrn",
+   "name": "Kaiserschmarrn",
+   "title": "Kaiserschmarrn",
+   "tier": "buried",
+   "accept": [
+    "kaiserschmarren",
+    "kaiserschmarrn"
+   ]
+  },
+  {
+   "id": "w:Dobos torte",
+   "name": "Dobos torte",
+   "title": "Dobos torte",
+   "tier": "buried",
+   "accept": [
+    "dobos cake",
+    "dobos torta",
+    "dobos torte"
+   ]
+  },
+  {
+   "id": "w:Esterházy torte",
+   "name": "Esterházy torte",
+   "title": "Esterházy torte",
+   "tier": "buried",
+   "accept": [
+    "esterhazy torte"
+   ]
+  },
+  {
+   "id": "w:Krempita",
+   "name": "Krempita",
+   "title": "Krempita",
+   "tier": "buried",
+   "accept": [
+    "krempita"
+   ]
+  },
+  {
+   "id": "w:Baumkuchen",
+   "name": "Baumkuchen",
+   "title": "Baumkuchen",
+   "tier": "buried",
+   "accept": [
+    "baumkuchen"
+   ]
+  },
+  {
+   "id": "w:Rote Grütze",
+   "name": "Rote Grütze",
+   "title": "Rote Grütze",
+   "tier": "buried",
+   "accept": [
+    "rote grutze"
+   ]
+  },
+  {
+   "id": "w:Spekulatius",
+   "name": "Spekulatius",
+   "title": "Spekulatius",
+   "tier": "buried",
+   "accept": [
+    "speculaas",
+    "speculoos",
+    "spekulatius"
+   ]
+  },
+  {
+   "id": "w:Lebkuchen",
+   "name": "Lebkuchen",
+   "title": "Lebkuchen",
+   "tier": "buried",
+   "accept": [
+    "lebkuchen"
+   ]
+  },
+  {
+   "id": "w:Stollen",
+   "name": "Stollen",
+   "title": "Stollen",
+   "tier": "buried",
+   "accept": [
+    "christstollen",
+    "stollen"
+   ]
+  },
+  {
+   "id": "w:Pannukakku",
+   "name": "Pannukakku",
+   "title": "Pannukakku",
+   "tier": "buried",
+   "accept": [
+    "pannukakku"
+   ]
+  },
+  {
+   "id": "w:Semla",
+   "name": "Semla",
+   "title": "Semla",
+   "tier": "buried",
+   "accept": [
+    "fastelavnsbolle",
+    "semla",
+    "semlor"
+   ]
+  },
+  {
+   "id": "w:Prinsesstårta",
+   "name": "Prinsesstårta",
+   "title": "Prinsesstårta",
+   "tier": "buried",
+   "accept": [
+    "princess cake",
+    "prinsesstarta"
+   ]
+  },
+  {
+   "id": "w:Kladdkaka",
+   "name": "Kladdkaka",
+   "title": "Kladdkaka",
+   "tier": "buried",
+   "accept": [
+    "kladdkaka"
+   ]
+  },
+  {
+   "id": "w:Æbleskiver",
+   "name": "Æbleskiver",
+   "title": "Æbleskiver",
+   "tier": "buried",
+   "accept": [
+    "aebleskiver",
+    "ebelskiver"
+   ]
+  },
+  {
+   "id": "w:Rødgrød med fløde",
+   "name": "Rødgrød med fløde",
+   "title": "Rødgrød med fløde",
+   "tier": "buried",
+   "accept": [
+    "rodgrod",
+    "rodgrod med flode"
+   ]
+  },
+  {
+   "id": "w:Skolebrød",
+   "name": "Skolebrød",
+   "title": "Skolebrød",
+   "tier": "buried",
+   "accept": [
+    "skolebrod"
+   ]
+  },
+  {
+   "id": "w:Kransekake",
+   "name": "Kransekake",
+   "title": "Kransekake",
+   "tier": "buried",
+   "accept": [
+    "kransekake"
+   ]
+  },
+  {
+   "id": "w:Cranachan",
+   "name": "Cranachan",
+   "title": "Cranachan",
+   "tier": "buried",
+   "accept": [
+    "cranachan"
+   ]
+  },
+  {
+   "id": "w:Clootie dumpling",
+   "name": "Clootie dumpling",
+   "title": "Clootie dumpling",
+   "tier": "buried",
+   "accept": [
+    "clootie dumpling"
+   ]
+  },
+  {
+   "id": "w:Eton mess",
+   "name": "Eton mess",
+   "title": "Eton mess",
+   "tier": "buried",
+   "accept": [
+    "eton mess"
+   ]
+  },
+  {
+   "id": "w:Spotted dick",
+   "name": "Spotted dick",
+   "title": "Spotted dick",
+   "tier": "buried",
+   "accept": [
+    "spotted dick"
+   ]
+  },
+  {
+   "id": "w:Syllabub",
+   "name": "Syllabub",
+   "title": "Syllabub",
+   "tier": "buried",
+   "accept": [
+    "syllabub"
+   ]
+  },
+  {
+   "id": "w:Posset",
+   "name": "Posset",
+   "title": "Posset",
+   "tier": "buried",
+   "accept": [
+    "posset"
+   ]
+  },
+  {
+   "id": "w:Treacle tart",
+   "name": "Treacle tart",
+   "title": "Treacle tart",
+   "tier": "buried",
+   "accept": [
+    "treacle tart"
+   ]
+  },
+  {
+   "id": "w:Bakewell tart",
+   "name": "Bakewell tart",
+   "title": "Bakewell tart",
+   "tier": "buried",
+   "accept": [
+    "bakewell",
+    "bakewell tart"
+   ]
+  },
+  {
+   "id": "w:Knickerbocker glory",
+   "name": "Knickerbocker glory",
+   "title": "Knickerbocker glory",
+   "tier": "buried",
+   "accept": [
+    "knickerbocker glory"
+   ]
+  },
+  {
+   "id": "w:Arctic roll",
+   "name": "Arctic roll",
+   "title": "Arctic roll",
+   "tier": "buried",
+   "accept": [
+    "arctic roll"
+   ]
+  },
+  {
+   "id": "w:Angel delight",
+   "name": "Angel delight",
+   "title": "Angel delight",
+   "tier": "buried",
+   "accept": [
+    "angel delight"
+   ]
+  },
+  {
+   "id": "w:Hasty pudding",
+   "name": "Hasty pudding",
+   "title": "Hasty pudding",
+   "tier": "gem",
+   "accept": [
+    "hasty pudding"
+   ]
+  },
+  {
+   "id": "w:Indian pudding",
+   "name": "Indian pudding",
+   "title": "Indian pudding",
+   "tier": "gem",
+   "accept": [
+    "indian pudding"
+   ]
+  },
+  {
+   "id": "w:Whoopie pie",
+   "name": "Whoopie pie",
+   "title": "Whoopie pie",
+   "tier": "gem",
+   "accept": [
+    "whoopie pie"
+   ]
+  },
+  {
+   "id": "w:Moon pie",
+   "name": "Moon pie",
+   "title": "Moon pie",
+   "tier": "gem",
+   "accept": [
+    "moon pie",
+    "moonpie"
+   ]
+  },
+  {
+   "id": "w:Boston cream pie",
+   "name": "Boston cream pie",
+   "title": "Boston cream pie",
+   "tier": "gem",
+   "accept": [
+    "boston cream pie"
+   ]
+  },
+  {
+   "id": "w:Baked Alaska",
+   "name": "Baked Alaska",
+   "title": "Baked Alaska",
+   "tier": "gem",
+   "accept": [
+    "baked alaska"
+   ]
+  },
+  {
+   "id": "w:Bananas Foster",
+   "name": "Bananas Foster",
+   "title": "Bananas Foster",
+   "tier": "gem",
+   "accept": [
+    "bananas foster"
+   ]
+  },
+  {
+   "id": "w:Cherries jubilee",
+   "name": "Cherries jubilee",
+   "title": "Cherries jubilee",
+   "tier": "gem",
+   "accept": [
+    "cherries jubilee"
+   ]
+  },
+  {
+   "id": "w:Shoofly pie",
+   "name": "Shoofly pie",
+   "title": "Shoofly pie",
+   "tier": "gem",
+   "accept": [
+    "shoofly pie"
+   ]
+  },
+  {
+   "id": "w:Funnel cake",
+   "name": "Funnel cake",
+   "title": "Funnel cake",
+   "tier": "gem",
+   "accept": [
+    "funnel cake"
+   ]
+  },
+  {
+   "id": "w:Snickerdoodle",
+   "name": "Snickerdoodle",
+   "title": "Snickerdoodle",
+   "tier": "gem",
+   "accept": [
+    "snickerdoodle"
+   ]
+  },
+  {
+   "id": "w:Lamington",
+   "name": "Lamington",
+   "title": "Lamington",
+   "tier": "gem",
+   "accept": [
+    "lamington"
+   ]
+  },
+  {
+   "id": "w:Anzac biscuit",
+   "name": "Anzac biscuit",
+   "title": "Anzac biscuit",
+   "tier": "gem",
+   "accept": [
+    "anzac biscuit"
+   ]
+  },
+  {
+   "id": "w:Tim Tam",
+   "name": "Tim Tam",
+   "title": "Tim Tam",
+   "tier": "gem",
+   "accept": [
+    "tim tam",
+    "timtam"
+   ]
+  },
+  {
+   "id": "w:Peach Melba",
+   "name": "Peach Melba",
+   "title": "Peach Melba",
+   "tier": "gem",
+   "accept": [
+    "peach melba",
+    "peche melba"
+   ]
+  },
+  {
+   "id": "w:Lolly cake",
+   "name": "Lolly cake",
+   "title": "Lolly cake",
+   "tier": "gem",
+   "accept": [
+    "lolly cake"
+   ]
+  },
+  {
+   "id": "w:Hokey pokey",
+   "name": "Hokey pokey",
+   "title": "Hokey pokey",
+   "tier": "gem",
+   "accept": [
+    "hokey pokey"
+   ]
+  }
+ ]
+}

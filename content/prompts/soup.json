@@ -1,0 +1,1528 @@
+{
+ "id": "soup",
+ "prompt": "Name a soup",
+ "answers": [
+  {
+   "id": "w:Tomato soup",
+   "name": "Tomato soup",
+   "title": "Tomato soup",
+   "tier": "common",
+   "accept": [
+    "tomato",
+    "tomato soup"
+   ]
+  },
+  {
+   "id": "w:Chicken soup",
+   "name": "Chicken soup",
+   "title": "Chicken soup",
+   "tier": "common",
+   "accept": [
+    "chicken",
+    "chicken broth",
+    "chicken soup"
+   ]
+  },
+  {
+   "id": "w:Minestrone",
+   "name": "Minestrone",
+   "title": "Minestrone",
+   "tier": "common",
+   "accept": [
+    "minestrone"
+   ]
+  },
+  {
+   "id": "w:Mushroom soup",
+   "name": "Mushroom soup",
+   "title": "Mushroom soup",
+   "tier": "common",
+   "accept": [
+    "cream of mushroom",
+    "mushroom",
+    "mushroom soup"
+   ]
+  },
+  {
+   "id": "w:Pumpkin soup",
+   "name": "Pumpkin soup",
+   "title": "Pumpkin soup",
+   "tier": "common",
+   "accept": [
+    "pumpkin",
+    "pumpkin soup"
+   ]
+  },
+  {
+   "id": "w:French onion soup",
+   "name": "French onion soup",
+   "title": "French onion soup",
+   "tier": "common",
+   "accept": [
+    "french onion",
+    "french onion soup",
+    "onion soup"
+   ]
+  },
+  {
+   "id": "w:Clam chowder",
+   "name": "Clam chowder",
+   "title": "Clam chowder",
+   "tier": "common",
+   "accept": [
+    "chowder",
+    "clam chowder",
+    "new england clam chowder"
+   ]
+  },
+  {
+   "id": "w:Miso soup",
+   "name": "Miso soup",
+   "title": "Miso soup",
+   "tier": "common",
+   "accept": [
+    "miso",
+    "miso soup"
+   ]
+  },
+  {
+   "id": "w:Vegetable soup",
+   "name": "Vegetable soup",
+   "title": "Vegetable soup",
+   "tier": "known",
+   "accept": [
+    "veg soup",
+    "vegetable",
+    "vegetable soup"
+   ]
+  },
+  {
+   "id": "w:Lentil soup",
+   "name": "Lentil soup",
+   "title": "Lentil soup",
+   "tier": "known",
+   "accept": [
+    "daal soup",
+    "dal soup",
+    "lentil",
+    "lentil soup"
+   ]
+  },
+  {
+   "id": "w:Broccoli soup",
+   "name": "Broccoli soup",
+   "title": "Broccoli soup",
+   "tier": "known",
+   "accept": [
+    "broccoli soup"
+   ]
+  },
+  {
+   "id": "w:Cream of mushroom soup",
+   "name": "Cream of mushroom soup",
+   "title": "Cream of mushroom soup",
+   "tier": "known",
+   "accept": [
+    "cream of mushroom soup"
+   ]
+  },
+  {
+   "id": "w:Cream of chicken soup",
+   "name": "Cream of chicken soup",
+   "title": "Cream of chicken soup",
+   "tier": "known",
+   "accept": [
+    "cream of chicken soup"
+   ]
+  },
+  {
+   "id": "w:Beef noodle soup",
+   "name": "Beef noodle soup",
+   "title": "Beef noodle soup",
+   "tier": "known",
+   "accept": [
+    "beef noodle soup"
+   ]
+  },
+  {
+   "id": "w:Hot and sour soup",
+   "name": "Hot and sour soup",
+   "title": "Hot and sour soup",
+   "tier": "known",
+   "accept": [
+    "hot and sour",
+    "hot and sour soup"
+   ]
+  },
+  {
+   "id": "w:Wonton soup",
+   "name": "Wonton soup",
+   "title": "Wonton soup",
+   "tier": "known",
+   "accept": [
+    "wonton",
+    "wonton soup"
+   ]
+  },
+  {
+   "id": "w:Egg drop soup",
+   "name": "Egg drop soup",
+   "title": "Egg drop soup",
+   "tier": "known",
+   "accept": [
+    "egg drop",
+    "egg drop soup",
+    "egg flower soup"
+   ]
+  },
+  {
+   "id": "w:Tom yum",
+   "name": "Tom yum",
+   "title": "Tom yum",
+   "tier": "known",
+   "accept": [
+    "tom yam",
+    "tom yum",
+    "tom yum goong",
+    "tom yum soup"
+   ]
+  },
+  {
+   "id": "w:Tom kha kai",
+   "name": "Tom kha kai",
+   "title": "Tom kha kai",
+   "tier": "known",
+   "accept": [
+    "tom kha",
+    "tom kha gai",
+    "tom kha kai"
+   ]
+  },
+  {
+   "id": "w:Gazpacho",
+   "name": "Gazpacho",
+   "title": "Gazpacho",
+   "tier": "known",
+   "accept": [
+    "gaspacho",
+    "gazpacho"
+   ]
+  },
+  {
+   "id": "w:Borscht",
+   "name": "Borscht",
+   "title": "Borscht",
+   "tier": "known",
+   "accept": [
+    "borsch",
+    "borscht",
+    "borscht soup",
+    "borshch"
+   ]
+  },
+  {
+   "id": "w:Bisque (food)",
+   "name": "Bisque",
+   "title": "Bisque (food)",
+   "tier": "known",
+   "accept": [
+    "bisque",
+    "lobster bisque",
+    "tomato bisque"
+   ]
+  },
+  {
+   "id": "w:Bouillabaisse",
+   "name": "Bouillabaisse",
+   "title": "Bouillabaisse",
+   "tier": "known",
+   "accept": [
+    "bouillabaisse",
+    "bouillabaisse soup"
+   ]
+  },
+  {
+   "id": "w:Laksa",
+   "name": "Laksa",
+   "title": "Laksa",
+   "tier": "known",
+   "accept": [
+    "curry laksa",
+    "laksa"
+   ]
+  },
+  {
+   "id": "w:Mulligatawny",
+   "name": "Mulligatawny",
+   "title": "Mulligatawny",
+   "tier": "known",
+   "accept": [
+    "mulligatawny",
+    "mulligatawny soup"
+   ]
+  },
+  {
+   "id": "w:Sweetcorn soup",
+   "name": "Sweetcorn soup",
+   "title": "Sweetcorn soup",
+   "tier": "known",
+   "accept": [
+    "corn soup",
+    "sweet corn soup",
+    "sweetcorn soup"
+   ]
+  },
+  {
+   "id": "w:Chicken noodle soup",
+   "name": "Chicken noodle soup",
+   "title": "Chicken noodle soup",
+   "tier": "known",
+   "accept": [
+    "chicken noodle",
+    "chicken noodle soup"
+   ]
+  },
+  {
+   "id": "w:Potato soup",
+   "name": "Potato soup",
+   "title": "Potato soup",
+   "tier": "known",
+   "accept": [
+    "potato",
+    "potato soup"
+   ]
+  },
+  {
+   "id": "w:Leek and potato soup",
+   "name": "Leek and potato soup",
+   "title": "Leek and potato soup",
+   "tier": "known",
+   "accept": [
+    "leek and potato soup",
+    "leek soup",
+    "potato and leek soup",
+    "potato leek soup"
+   ]
+  },
+  {
+   "id": "w:Carrot soup",
+   "name": "Carrot soup",
+   "title": "Carrot soup",
+   "tier": "known",
+   "accept": [
+    "carrot soup"
+   ]
+  },
+  {
+   "id": "w:Butternut squash soup",
+   "name": "Butternut squash soup",
+   "title": "Butternut squash soup",
+   "tier": "known",
+   "accept": [
+    "butternut squash soup"
+   ]
+  },
+  {
+   "id": "w:Seafood chowder",
+   "name": "Seafood chowder",
+   "title": "Seafood chowder",
+   "tier": "known",
+   "accept": [
+    "seafood chowder"
+   ]
+  },
+  {
+   "id": "w:Corn chowder",
+   "name": "Corn chowder",
+   "title": "Corn chowder",
+   "tier": "known",
+   "accept": [
+    "corn chowder"
+   ]
+  },
+  {
+   "id": "w:Yakhni",
+   "name": "Yakhni",
+   "title": "Yakhni",
+   "tier": "known",
+   "accept": [
+    "yakhni"
+   ]
+  },
+  {
+   "id": "w:Shorba",
+   "name": "Shorba",
+   "title": "Shorba",
+   "tier": "known",
+   "accept": [
+    "shorba",
+    "shorbah",
+    "shorbat",
+    "sorba"
+   ]
+  },
+  {
+   "id": "w:Tamatar shorba",
+   "name": "Tamatar shorba",
+   "title": "Tamatar shorba",
+   "tier": "known",
+   "accept": [
+    "tamatar shorba"
+   ]
+  },
+  {
+   "id": "w:Scotch broth",
+   "name": "Scotch broth",
+   "title": "Scotch broth",
+   "tier": "uncommon",
+   "accept": [
+    "scotch broth",
+    "scottish broth"
+   ]
+  },
+  {
+   "id": "w:Cullen skink",
+   "name": "Cullen skink",
+   "title": "Cullen skink",
+   "tier": "uncommon",
+   "accept": [
+    "cullen skink",
+    "skink"
+   ]
+  },
+  {
+   "id": "w:Cock-a-leekie soup",
+   "name": "Cock-a-leekie soup",
+   "title": "Cock-a-leekie soup",
+   "tier": "uncommon",
+   "accept": [
+    "cock a leekie",
+    "cock a leekie soup",
+    "cockaleekie"
+   ]
+  },
+  {
+   "id": "w:Oxtail soup",
+   "name": "Oxtail soup",
+   "title": "Oxtail soup",
+   "tier": "uncommon",
+   "accept": [
+    "oxtail",
+    "oxtail soup"
+   ]
+  },
+  {
+   "id": "w:Mock turtle soup",
+   "name": "Mock turtle soup",
+   "title": "Mock turtle soup",
+   "tier": "uncommon",
+   "accept": [
+    "mock turtle",
+    "mock turtle soup"
+   ]
+  },
+  {
+   "id": "w:Brown Windsor soup",
+   "name": "Brown Windsor soup",
+   "title": "Brown Windsor soup",
+   "tier": "uncommon",
+   "accept": [
+    "brown windsor soup"
+   ]
+  },
+  {
+   "id": "w:Cawl",
+   "name": "Cawl",
+   "title": "Cawl",
+   "tier": "uncommon",
+   "accept": [
+    "cawl"
+   ]
+  },
+  {
+   "id": "w:Lobscouse",
+   "name": "Lobscouse",
+   "title": "Lobscouse",
+   "tier": "uncommon",
+   "accept": [
+    "lobscouse"
+   ]
+  },
+  {
+   "id": "w:Vichyssoise",
+   "name": "Vichyssoise",
+   "title": "Vichyssoise",
+   "tier": "uncommon",
+   "accept": [
+    "vichyssoise",
+    "vichyssoise soup"
+   ]
+  },
+  {
+   "id": "w:Consommé",
+   "name": "Consommé",
+   "title": "Consommé",
+   "tier": "uncommon",
+   "accept": [
+    "consomme"
+   ]
+  },
+  {
+   "id": "w:Potage",
+   "name": "Potage",
+   "title": "Potage",
+   "tier": "uncommon",
+   "accept": [
+    "potage"
+   ]
+  },
+  {
+   "id": "w:Pot-au-feu",
+   "name": "Pot-au-feu",
+   "title": "Pot-au-feu",
+   "tier": "uncommon",
+   "accept": [
+    "pot au feu"
+   ]
+  },
+  {
+   "id": "w:Garbure",
+   "name": "Garbure",
+   "title": "Garbure",
+   "tier": "uncommon",
+   "accept": [
+    "garbure"
+   ]
+  },
+  {
+   "id": "w:Pistou",
+   "name": "Pistou",
+   "title": "Pistou",
+   "tier": "uncommon",
+   "accept": [
+    "pistou",
+    "soupe au pistou"
+   ]
+  },
+  {
+   "id": "w:Ribollita",
+   "name": "Ribollita",
+   "title": "Ribollita",
+   "tier": "uncommon",
+   "accept": [
+    "ribollita",
+    "tuscan bean soup"
+   ]
+  },
+  {
+   "id": "w:Pasta e fagioli",
+   "name": "Pasta e fagioli",
+   "title": "Pasta e fagioli",
+   "tier": "uncommon",
+   "accept": [
+    "pasta e fagioli",
+    "pasta e fasul",
+    "pasta fagioli",
+    "pasta fazool"
+   ]
+  },
+  {
+   "id": "w:Stracciatella (soup)",
+   "name": "Stracciatella",
+   "title": "Stracciatella (soup)",
+   "tier": "uncommon",
+   "accept": [
+    "italian wedding soup",
+    "stracciatella"
+   ]
+  },
+  {
+   "id": "w:Zuppa Toscana",
+   "name": "Zuppa Toscana",
+   "title": "Zuppa Toscana",
+   "tier": "uncommon",
+   "accept": [
+    "tuscan soup",
+    "zuppa toscana"
+   ]
+  },
+  {
+   "id": "w:Acquacotta",
+   "name": "Acquacotta",
+   "title": "Acquacotta",
+   "tier": "uncommon",
+   "accept": [
+    "acquacotta"
+   ]
+  },
+  {
+   "id": "w:Caldo verde",
+   "name": "Caldo verde",
+   "title": "Caldo verde",
+   "tier": "uncommon",
+   "accept": [
+    "caldo verde"
+   ]
+  },
+  {
+   "id": "w:Sopa de ajo",
+   "name": "Sopa de ajo",
+   "title": "Sopa de ajo",
+   "tier": "uncommon",
+   "accept": [
+    "sopa de ajo"
+   ]
+  },
+  {
+   "id": "w:Salmorejo",
+   "name": "Salmorejo",
+   "title": "Salmorejo",
+   "tier": "uncommon",
+   "accept": [
+    "salmorejo",
+    "salmorejo cordobes"
+   ]
+  },
+  {
+   "id": "w:Ajoblanco",
+   "name": "Ajoblanco",
+   "title": "Ajoblanco",
+   "tier": "uncommon",
+   "accept": [
+    "ajoblanco"
+   ]
+  },
+  {
+   "id": "w:Fabada asturiana",
+   "name": "Fabada asturiana",
+   "title": "Fabada asturiana",
+   "tier": "uncommon",
+   "accept": [
+    "fabada asturiana"
+   ]
+  },
+  {
+   "id": "w:Cocido madrileño",
+   "name": "Cocido madrileño",
+   "title": "Cocido madrileño",
+   "tier": "uncommon",
+   "accept": [
+    "cocido madrileno"
+   ]
+  },
+  {
+   "id": "w:Puchero",
+   "name": "Puchero",
+   "title": "Puchero",
+   "tier": "uncommon",
+   "accept": [
+    "puchero"
+   ]
+  },
+  {
+   "id": "w:Sancocho",
+   "name": "Sancocho",
+   "title": "Sancocho",
+   "tier": "uncommon",
+   "accept": [
+    "sancocho"
+   ]
+  },
+  {
+   "id": "w:Ajiaco",
+   "name": "Ajiaco",
+   "title": "Ajiaco",
+   "tier": "uncommon",
+   "accept": [
+    "ajiaco"
+   ]
+  },
+  {
+   "id": "w:Pozole",
+   "name": "Pozole",
+   "title": "Pozole",
+   "tier": "uncommon",
+   "accept": [
+    "posole",
+    "pozole"
+   ]
+  },
+  {
+   "id": "w:Menudo (soup)",
+   "name": "Menudo",
+   "title": "Menudo (soup)",
+   "tier": "uncommon",
+   "accept": [
+    "menudo"
+   ]
+  },
+  {
+   "id": "w:Caldo de res",
+   "name": "Caldo de res",
+   "title": "Caldo de res",
+   "tier": "uncommon",
+   "accept": [
+    "caldo de res"
+   ]
+  },
+  {
+   "id": "w:Tortilla soup",
+   "name": "Tortilla soup",
+   "title": "Tortilla soup",
+   "tier": "uncommon",
+   "accept": [
+    "sopa azteca",
+    "tortilla soup"
+   ]
+  },
+  {
+   "id": "w:Albondigas",
+   "name": "Albondigas",
+   "title": "Albondigas",
+   "tier": "uncommon",
+   "accept": [
+    "albondigas",
+    "albondigas soup",
+    "meatball soup"
+   ]
+  },
+  {
+   "id": "w:Sopa de lima",
+   "name": "Sopa de lima",
+   "title": "Sopa de lima",
+   "tier": "uncommon",
+   "accept": [
+    "sopa de lima"
+   ]
+  },
+  {
+   "id": "w:Solyanka",
+   "name": "Solyanka",
+   "title": "Solyanka",
+   "tier": "rare",
+   "accept": [
+    "selyanka",
+    "soljanka",
+    "solyanka"
+   ]
+  },
+  {
+   "id": "w:Shchi",
+   "name": "Shchi",
+   "title": "Shchi",
+   "tier": "rare",
+   "accept": [
+    "cabbage soup",
+    "schi",
+    "shchi"
+   ]
+  },
+  {
+   "id": "w:Ukha",
+   "name": "Ukha",
+   "title": "Ukha",
+   "tier": "rare",
+   "accept": [
+    "ukha"
+   ]
+  },
+  {
+   "id": "w:Rassolnik",
+   "name": "Rassolnik",
+   "title": "Rassolnik",
+   "tier": "rare",
+   "accept": [
+    "rassolnik"
+   ]
+  },
+  {
+   "id": "w:Okroshka",
+   "name": "Okroshka",
+   "title": "Okroshka",
+   "tier": "rare",
+   "accept": [
+    "cold kvass soup",
+    "okroshka"
+   ]
+  },
+  {
+   "id": "w:Kharcho",
+   "name": "Kharcho",
+   "title": "Kharcho",
+   "tier": "rare",
+   "accept": [
+    "kharcho"
+   ]
+  },
+  {
+   "id": "w:Chikhirtma",
+   "name": "Chikhirtma",
+   "title": "Chikhirtma",
+   "tier": "rare",
+   "accept": [
+    "chikhirtma"
+   ]
+  },
+  {
+   "id": "w:Zurek",
+   "name": "Zurek",
+   "title": "Zurek",
+   "tier": "rare",
+   "accept": [
+    "zurek"
+   ]
+  },
+  {
+   "id": "w:Barszcz",
+   "name": "Barszcz",
+   "title": "Barszcz",
+   "tier": "rare",
+   "accept": [
+    "barszcz",
+    "barszcz czerwony",
+    "polish borscht"
+   ]
+  },
+  {
+   "id": "w:Rosół",
+   "name": "Rosół",
+   "title": "Rosół",
+   "tier": "rare",
+   "accept": [
+    "polish chicken soup",
+    "rosol"
+   ]
+  },
+  {
+   "id": "w:Tripe soup",
+   "name": "Tripe soup",
+   "title": "Tripe soup",
+   "tier": "rare",
+   "accept": [
+    "tripe soup"
+   ]
+  },
+  {
+   "id": "w:Flaki",
+   "name": "Flaki",
+   "title": "Flaki",
+   "tier": "rare",
+   "accept": [
+    "flaki",
+    "polish tripe soup"
+   ]
+  },
+  {
+   "id": "w:Kapustnica",
+   "name": "Kapustnica",
+   "title": "Kapustnica",
+   "tier": "rare",
+   "accept": [
+    "kapustnica"
+   ]
+  },
+  {
+   "id": "w:Kulajda",
+   "name": "Kulajda",
+   "title": "Kulajda",
+   "tier": "rare",
+   "accept": [
+    "kulajda"
+   ]
+  },
+  {
+   "id": "w:Halászlé",
+   "name": "Halászlé",
+   "title": "Halászlé",
+   "tier": "rare",
+   "accept": [
+    "halaszle"
+   ]
+  },
+  {
+   "id": "w:Jókai bableves",
+   "name": "Jókai bableves",
+   "title": "Jókai bableves",
+   "tier": "rare",
+   "accept": [
+    "jokai bableves"
+   ]
+  },
+  {
+   "id": "w:Bean soup",
+   "name": "Bean soup",
+   "title": "Bean soup",
+   "tier": "rare",
+   "accept": [
+    "bean soup"
+   ]
+  },
+  {
+   "id": "w:Ciorbă",
+   "name": "Ciorbă",
+   "title": "Ciorbă",
+   "tier": "rare",
+   "accept": [
+    "ciorba"
+   ]
+  },
+  {
+   "id": "w:Ciorbă de burtă",
+   "name": "Ciorbă de burtă",
+   "title": "Ciorbă de burtă",
+   "tier": "rare",
+   "accept": [
+    "ciorba de burta"
+   ]
+  },
+  {
+   "id": "w:Shkembe chorba",
+   "name": "Shkembe chorba",
+   "title": "Shkembe chorba",
+   "tier": "rare",
+   "accept": [
+    "shkembe chorba"
+   ]
+  },
+  {
+   "id": "w:Tarator",
+   "name": "Tarator",
+   "title": "Tarator",
+   "tier": "rare",
+   "accept": [
+    "cold cucumber soup",
+    "tarator"
+   ]
+  },
+  {
+   "id": "w:İşkembe çorbası",
+   "name": "İşkembe çorbası",
+   "title": "İşkembe çorbası",
+   "tier": "rare",
+   "accept": [
+    "iskembe corbasi"
+   ]
+  },
+  {
+   "id": "w:Mercimek çorbası",
+   "name": "Mercimek çorbası",
+   "title": "Mercimek çorbası",
+   "tier": "rare",
+   "accept": [
+    "mercimek corbasi"
+   ]
+  },
+  {
+   "id": "w:Ezogelin soup",
+   "name": "Ezogelin soup",
+   "title": "Ezogelin soup",
+   "tier": "rare",
+   "accept": [
+    "ezo gelin",
+    "ezogelin",
+    "ezogelin soup"
+   ]
+  },
+  {
+   "id": "w:Tarhana",
+   "name": "Tarhana",
+   "title": "Tarhana",
+   "tier": "rare",
+   "accept": [
+    "tarhana"
+   ]
+  },
+  {
+   "id": "w:Yayla çorbası",
+   "name": "Yayla çorbası",
+   "title": "Yayla çorbası",
+   "tier": "rare",
+   "accept": [
+    "yayla corbasi"
+   ]
+  },
+  {
+   "id": "w:Harira",
+   "name": "Harira",
+   "title": "Harira",
+   "tier": "rare",
+   "accept": [
+    "harira",
+    "harira soup"
+   ]
+  },
+  {
+   "id": "w:Chorba",
+   "name": "Chorba",
+   "title": "Chorba",
+   "tier": "rare",
+   "accept": [
+    "chorba"
+   ]
+  },
+  {
+   "id": "w:Shorbat adas",
+   "name": "Shorbat adas",
+   "title": "Shorbat adas",
+   "tier": "rare",
+   "accept": [
+    "shorbat adas"
+   ]
+  },
+  {
+   "id": "w:Mansaf",
+   "name": "Mansaf",
+   "title": "Mansaf",
+   "tier": "rare",
+   "accept": [
+    "mansaf",
+    "mansaf lamb"
+   ]
+  },
+  {
+   "id": "w:Sinigang",
+   "name": "Sinigang",
+   "title": "Sinigang",
+   "tier": "buried",
+   "accept": [
+    "sinigang",
+    "sinigang soup"
+   ]
+  },
+  {
+   "id": "w:Tinola",
+   "name": "Tinola",
+   "title": "Tinola",
+   "tier": "buried",
+   "accept": [
+    "tinola",
+    "tinolang manok"
+   ]
+  },
+  {
+   "id": "w:Bulalo",
+   "name": "Bulalo",
+   "title": "Bulalo",
+   "tier": "buried",
+   "accept": [
+    "bulalo"
+   ]
+  },
+  {
+   "id": "w:Nilaga",
+   "name": "Nilaga",
+   "title": "Nilaga",
+   "tier": "buried",
+   "accept": [
+    "nilaga"
+   ]
+  },
+  {
+   "id": "w:Canh chua",
+   "name": "Canh chua",
+   "title": "Canh chua",
+   "tier": "buried",
+   "accept": [
+    "canh chua"
+   ]
+  },
+  {
+   "id": "w:Bún bò Huế",
+   "name": "Bún bò Huế",
+   "title": "Bún bò Huế",
+   "tier": "buried",
+   "accept": [
+    "bun bo hue"
+   ]
+  },
+  {
+   "id": "w:Bún riêu",
+   "name": "Bún riêu",
+   "title": "Bún riêu",
+   "tier": "buried",
+   "accept": [
+    "bun rieu"
+   ]
+  },
+  {
+   "id": "w:Mì Quảng",
+   "name": "Mì Quảng",
+   "title": "Mì Quảng",
+   "tier": "buried",
+   "accept": [
+    "mi quang"
+   ]
+  },
+  {
+   "id": "w:Cao lầu",
+   "name": "Cao lầu",
+   "title": "Cao lầu",
+   "tier": "buried",
+   "accept": [
+    "cao lau"
+   ]
+  },
+  {
+   "id": "w:Soto ayam",
+   "name": "Soto ayam",
+   "title": "Soto ayam",
+   "tier": "buried",
+   "accept": [
+    "chicken soto",
+    "soto",
+    "soto ayam"
+   ]
+  },
+  {
+   "id": "w:Bakso",
+   "name": "Bakso",
+   "title": "Bakso",
+   "tier": "buried",
+   "accept": [
+    "bakso",
+    "baso",
+    "meatball soup indonesian"
+   ]
+  },
+  {
+   "id": "w:Rawon",
+   "name": "Rawon",
+   "title": "Rawon",
+   "tier": "buried",
+   "accept": [
+    "rawon"
+   ]
+  },
+  {
+   "id": "w:Sayur asem",
+   "name": "Sayur asem",
+   "title": "Sayur asem",
+   "tier": "buried",
+   "accept": [
+    "sayur asem"
+   ]
+  },
+  {
+   "id": "w:Sop buntut",
+   "name": "Sop buntut",
+   "title": "Sop buntut",
+   "tier": "buried",
+   "accept": [
+    "sop buntut"
+   ]
+  },
+  {
+   "id": "w:Tom saap",
+   "name": "Tom saap",
+   "title": "Tom saap",
+   "tier": "buried",
+   "accept": [
+    "tom saap"
+   ]
+  },
+  {
+   "id": "w:Gaeng som",
+   "name": "Gaeng som",
+   "title": "Gaeng som",
+   "tier": "buried",
+   "accept": [
+    "gaeng som"
+   ]
+  },
+  {
+   "id": "w:Tom zab",
+   "name": "Tom zab",
+   "title": "Tom zab",
+   "tier": "buried",
+   "accept": [
+    "tom zab"
+   ]
+  },
+  {
+   "id": "w:Khao tom",
+   "name": "Khao tom",
+   "title": "Khao tom",
+   "tier": "buried",
+   "accept": [
+    "khao tom"
+   ]
+  },
+  {
+   "id": "w:Shark fin soup",
+   "name": "Shark fin soup",
+   "title": "Shark fin soup",
+   "tier": "buried",
+   "accept": [
+    "shark fin soup",
+    "sharks fin soup"
+   ]
+  },
+  {
+   "id": "w:Bird's nest soup",
+   "name": "Bird's nest soup",
+   "title": "Bird's nest soup",
+   "tier": "buried",
+   "accept": [
+    "bird nest soup",
+    "birds nest soup"
+   ]
+  },
+  {
+   "id": "w:Bak kut teh",
+   "name": "Bak kut teh",
+   "title": "Bak kut teh",
+   "tier": "buried",
+   "accept": [
+    "bak kut teh",
+    "bkt"
+   ]
+  },
+  {
+   "id": "w:Lo mai gai",
+   "name": "Lo mai gai",
+   "title": "Lo mai gai",
+   "tier": "buried",
+   "accept": [
+    "lo mai gai"
+   ]
+  },
+  {
+   "id": "w:Seaweed soup",
+   "name": "Seaweed soup",
+   "title": "Seaweed soup",
+   "tier": "buried",
+   "accept": [
+    "seaweed soup"
+   ]
+  },
+  {
+   "id": "w:Samgyetang",
+   "name": "Samgyetang",
+   "title": "Samgyetang",
+   "tier": "buried",
+   "accept": [
+    "ginseng chicken soup",
+    "samgyetang"
+   ]
+  },
+  {
+   "id": "w:Seolleongtang",
+   "name": "Seolleongtang",
+   "title": "Seolleongtang",
+   "tier": "buried",
+   "accept": [
+    "seolleongtang"
+   ]
+  },
+  {
+   "id": "w:Gomguk",
+   "name": "Gomguk",
+   "title": "Gomguk",
+   "tier": "buried",
+   "accept": [
+    "gomguk"
+   ]
+  },
+  {
+   "id": "w:Doenjang jjigae",
+   "name": "Doenjang jjigae",
+   "title": "Doenjang jjigae",
+   "tier": "buried",
+   "accept": [
+    "doenjang jjigae",
+    "soybean paste stew"
+   ]
+  },
+  {
+   "id": "w:Kimchi jjigae",
+   "name": "Kimchi jjigae",
+   "title": "Kimchi jjigae",
+   "tier": "buried",
+   "accept": [
+    "kimchi jjigae",
+    "kimchi stew"
+   ]
+  },
+  {
+   "id": "w:Sundubu jjigae",
+   "name": "Sundubu jjigae",
+   "title": "Sundubu jjigae",
+   "tier": "buried",
+   "accept": [
+    "soft tofu stew",
+    "sundubu jjigae"
+   ]
+  },
+  {
+   "id": "w:Budae jjigae",
+   "name": "Budae jjigae",
+   "title": "Budae jjigae",
+   "tier": "buried",
+   "accept": [
+    "army base stew",
+    "army stew",
+    "budae jjigae"
+   ]
+  },
+  {
+   "id": "w:Tonjiru",
+   "name": "Tonjiru",
+   "title": "Tonjiru",
+   "tier": "buried",
+   "accept": [
+    "tonjiru"
+   ]
+  },
+  {
+   "id": "w:Zōni",
+   "name": "Zōni",
+   "title": "Zōni",
+   "tier": "buried",
+   "accept": [
+    "zoni"
+   ]
+  },
+  {
+   "id": "w:Kenchinjiru",
+   "name": "Kenchinjiru",
+   "title": "Kenchinjiru",
+   "tier": "buried",
+   "accept": [
+    "kenchinjiru"
+   ]
+  },
+  {
+   "id": "w:Chanko nabe",
+   "name": "Chanko nabe",
+   "title": "Chanko nabe",
+   "tier": "buried",
+   "accept": [
+    "chanko nabe"
+   ]
+  },
+  {
+   "id": "w:Callaloo",
+   "name": "Callaloo",
+   "title": "Callaloo",
+   "tier": "gem",
+   "accept": [
+    "callaloo",
+    "callaloo soup"
+   ]
+  },
+  {
+   "id": "w:Pepperpot",
+   "name": "Pepperpot",
+   "title": "Pepperpot",
+   "tier": "gem",
+   "accept": [
+    "pepperpot"
+   ]
+  },
+  {
+   "id": "w:Mannish water",
+   "name": "Mannish water",
+   "title": "Mannish water",
+   "tier": "gem",
+   "accept": [
+    "mannish water"
+   ]
+  },
+  {
+   "id": "w:Pepper pot soup",
+   "name": "Pepper pot soup",
+   "title": "Pepper pot soup",
+   "tier": "gem",
+   "accept": [
+    "pepper pot soup"
+   ]
+  },
+  {
+   "id": "w:Egusi soup",
+   "name": "Egusi soup",
+   "title": "Egusi soup",
+   "tier": "gem",
+   "accept": [
+    "egusi",
+    "egusi soup"
+   ]
+  },
+  {
+   "id": "w:Ogbono soup",
+   "name": "Ogbono soup",
+   "title": "Ogbono soup",
+   "tier": "gem",
+   "accept": [
+    "ogbono",
+    "ogbono soup"
+   ]
+  },
+  {
+   "id": "w:Banga soup",
+   "name": "Banga soup",
+   "title": "Banga soup",
+   "tier": "gem",
+   "accept": [
+    "banga soup"
+   ]
+  },
+  {
+   "id": "w:Efo riro",
+   "name": "Efo riro",
+   "title": "Efo riro",
+   "tier": "gem",
+   "accept": [
+    "efo riro"
+   ]
+  },
+  {
+   "id": "w:Afang soup",
+   "name": "Afang soup",
+   "title": "Afang soup",
+   "tier": "gem",
+   "accept": [
+    "afang soup"
+   ]
+  },
+  {
+   "id": "w:Edikang ikong",
+   "name": "Edikang ikong",
+   "title": "Edikang ikong",
+   "tier": "gem",
+   "accept": [
+    "edikang ikong"
+   ]
+  },
+  {
+   "id": "w:Bitterleaf soup",
+   "name": "Bitterleaf soup",
+   "title": "Bitterleaf soup",
+   "tier": "gem",
+   "accept": [
+    "bitterleaf soup"
+   ]
+  },
+  {
+   "id": "w:Groundnut soup",
+   "name": "Groundnut soup",
+   "title": "Groundnut soup",
+   "tier": "gem",
+   "accept": [
+    "groundnut soup",
+    "groundnut stew",
+    "peanut soup",
+    "peanut stew"
+   ]
+  },
+  {
+   "id": "w:Light soup",
+   "name": "Light soup",
+   "title": "Light soup",
+   "tier": "gem",
+   "accept": [
+    "light soup"
+   ]
+  },
+  {
+   "id": "w:Palm nut soup",
+   "name": "Palm nut soup",
+   "title": "Palm nut soup",
+   "tier": "gem",
+   "accept": [
+    "palm nut soup"
+   ]
+  },
+  {
+   "id": "w:Okra soup",
+   "name": "Okra soup",
+   "title": "Okra soup",
+   "tier": "gem",
+   "accept": [
+    "okra soup",
+    "okro",
+    "okro soup"
+   ]
+  },
+  {
+   "id": "w:Mafé",
+   "name": "Mafé",
+   "title": "Mafé",
+   "tier": "gem",
+   "accept": [
+    "mafe"
+   ]
+  },
+  {
+   "id": "w:Thieboudienne",
+   "name": "Thieboudienne",
+   "title": "Thieboudienne",
+   "tier": "gem",
+   "accept": [
+    "thieboudienne"
+   ]
+  },
+  {
+   "id": "w:Supakanja",
+   "name": "Supakanja",
+   "title": "Supakanja",
+   "tier": "gem",
+   "accept": [
+    "supakanja"
+   ]
+  },
+  {
+   "id": "w:Lalo",
+   "name": "Lalo",
+   "title": "Lalo",
+   "tier": "gem",
+   "accept": [
+    "lalo"
+   ]
+  },
+  {
+   "id": "w:Gombo",
+   "name": "Gombo",
+   "title": "Gombo",
+   "tier": "gem",
+   "accept": [
+    "gombo"
+   ]
+  },
+  {
+   "id": "w:Soupe joumou",
+   "name": "Soupe joumou",
+   "title": "Soupe joumou",
+   "tier": "gem",
+   "accept": [
+    "soupe joumou"
+   ]
+  },
+  {
+   "id": "w:Sopa de pata",
+   "name": "Sopa de pata",
+   "title": "Sopa de pata",
+   "tier": "gem",
+   "accept": [
+    "sopa de pata"
+   ]
+  },
+  {
+   "id": "w:Mondongo",
+   "name": "Mondongo",
+   "title": "Mondongo",
+   "tier": "gem",
+   "accept": [
+    "mondongo"
+   ]
+  },
+  {
+   "id": "w:Caldo de pollo",
+   "name": "Caldo de pollo",
+   "title": "Caldo de pollo",
+   "tier": "gem",
+   "accept": [
+    "caldo de pollo"
+   ]
+  }
+ ]
+}

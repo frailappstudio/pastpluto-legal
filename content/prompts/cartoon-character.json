@@ -1,0 +1,1274 @@
+{
+ "id": "cartoon-character",
+ "prompt": "Name a cartoon character",
+ "answers": [
+  {
+   "id": "w:Mickey Mouse",
+   "name": "Mickey Mouse",
+   "title": "Mickey Mouse",
+   "tier": "common",
+   "accept": [
+    "mickey mouse"
+   ]
+  },
+  {
+   "id": "w:Bugs Bunny",
+   "name": "Bugs Bunny",
+   "title": "Bugs Bunny",
+   "tier": "common",
+   "accept": [
+    "bugs bunny"
+   ]
+  },
+  {
+   "id": "w:Donald Duck",
+   "name": "Donald Duck",
+   "title": "Donald Duck",
+   "tier": "common",
+   "accept": [
+    "donald duck"
+   ]
+  },
+  {
+   "id": "w:Tom and Jerry",
+   "name": "Tom and Jerry",
+   "title": "Tom and Jerry",
+   "tier": "common",
+   "accept": [
+    "tom and jerry",
+    "tom jerry"
+   ]
+  },
+  {
+   "id": "w:Homer Simpson",
+   "name": "Homer Simpson",
+   "title": "Homer Simpson",
+   "tier": "common",
+   "accept": [
+    "homer",
+    "homer simpson"
+   ]
+  },
+  {
+   "id": "w:SpongeBob SquarePants",
+   "name": "SpongeBob SquarePants",
+   "title": "SpongeBob SquarePants",
+   "tier": "common",
+   "accept": [
+    "sponge bob",
+    "spongebob",
+    "spongebob squarepants"
+   ]
+  },
+  {
+   "id": "w:Scooby-Doo",
+   "name": "Scooby-Doo",
+   "title": "Scooby-Doo",
+   "tier": "common",
+   "accept": [
+    "scooby",
+    "scooby doo"
+   ]
+  },
+  {
+   "id": "w:Winnie-the-Pooh",
+   "name": "Winnie-the-Pooh",
+   "title": "Winnie-the-Pooh",
+   "tier": "common",
+   "accept": [
+    "pooh",
+    "pooh bear",
+    "winnie the pooh"
+   ]
+  },
+  {
+   "id": "w:Pikachu",
+   "name": "Pikachu",
+   "title": "Pikachu",
+   "tier": "common",
+   "accept": [
+    "pika pika",
+    "pikachu"
+   ]
+  },
+  {
+   "id": "w:Mario",
+   "name": "Mario",
+   "title": "Mario",
+   "tier": "common",
+   "accept": [
+    "mario",
+    "super mario"
+   ]
+  },
+  {
+   "id": "w:Tweety",
+   "name": "Tweety",
+   "title": "Tweety",
+   "tier": "common",
+   "accept": [
+    "tweety"
+   ]
+  },
+  {
+   "id": "w:Daffy Duck",
+   "name": "Daffy Duck",
+   "title": "Daffy Duck",
+   "tier": "common",
+   "accept": [
+    "daffy duck"
+   ]
+  },
+  {
+   "id": "w:Popeye",
+   "name": "Popeye",
+   "title": "Popeye",
+   "tier": "common",
+   "accept": [
+    "popeye"
+   ]
+  },
+  {
+   "id": "w:Pink Panther (character)",
+   "name": "Pink Panther",
+   "title": "Pink Panther (character)",
+   "tier": "common",
+   "accept": [
+    "pink panther"
+   ]
+  },
+  {
+   "id": "w:Bart Simpson",
+   "name": "Bart Simpson",
+   "title": "Bart Simpson",
+   "tier": "known",
+   "accept": [
+    "bart",
+    "bart simpson"
+   ]
+  },
+  {
+   "id": "w:Lisa Simpson",
+   "name": "Lisa Simpson",
+   "title": "Lisa Simpson",
+   "tier": "known",
+   "accept": [
+    "lisa",
+    "lisa simpson"
+   ]
+  },
+  {
+   "id": "w:Marge Simpson",
+   "name": "Marge Simpson",
+   "title": "Marge Simpson",
+   "tier": "known",
+   "accept": [
+    "marge",
+    "marge simpson"
+   ]
+  },
+  {
+   "id": "w:Patrick Star",
+   "name": "Patrick Star",
+   "title": "Patrick Star",
+   "tier": "known",
+   "accept": [
+    "patrick star"
+   ]
+  },
+  {
+   "id": "w:Mr. Krabs",
+   "name": "Mr. Krabs",
+   "title": "Mr. Krabs",
+   "tier": "known",
+   "accept": [
+    "eugene krabs",
+    "mr krabs"
+   ]
+  },
+  {
+   "id": "w:Squidward Tentacles",
+   "name": "Squidward Tentacles",
+   "title": "Squidward Tentacles",
+   "tier": "known",
+   "accept": [
+    "squidward",
+    "squidward tentacles"
+   ]
+  },
+  {
+   "id": "w:Shaggy Rogers",
+   "name": "Shaggy Rogers",
+   "title": "Shaggy Rogers",
+   "tier": "known",
+   "accept": [
+    "shaggy",
+    "shaggy rogers"
+   ]
+  },
+  {
+   "id": "w:Fred Flintstone",
+   "name": "Fred Flintstone",
+   "title": "Fred Flintstone",
+   "tier": "known",
+   "accept": [
+    "flintstone",
+    "fred",
+    "fred flintstone"
+   ]
+  },
+  {
+   "id": "w:Barney Rubble",
+   "name": "Barney Rubble",
+   "title": "Barney Rubble",
+   "tier": "known",
+   "accept": [
+    "barney",
+    "barney rubble"
+   ]
+  },
+  {
+   "id": "w:George Jetson",
+   "name": "George Jetson",
+   "title": "George Jetson",
+   "tier": "known",
+   "accept": [
+    "george jetson"
+   ]
+  },
+  {
+   "id": "w:Porky Pig",
+   "name": "Porky Pig",
+   "title": "Porky Pig",
+   "tier": "known",
+   "accept": [
+    "porky pig"
+   ]
+  },
+  {
+   "id": "w:Elmer Fudd",
+   "name": "Elmer Fudd",
+   "title": "Elmer Fudd",
+   "tier": "known",
+   "accept": [
+    "elmer fudd"
+   ]
+  },
+  {
+   "id": "w:Wile E. Coyote",
+   "name": "Wile E. Coyote",
+   "title": "Wile E. Coyote",
+   "tier": "known",
+   "accept": [
+    "coyote",
+    "wile coyote",
+    "wile e coyote"
+   ]
+  },
+  {
+   "id": "w:Road Runner",
+   "name": "Road Runner",
+   "title": "Road Runner",
+   "tier": "known",
+   "accept": [
+    "road runner",
+    "roadrunner"
+   ]
+  },
+  {
+   "id": "w:Goofy",
+   "name": "Goofy",
+   "title": "Goofy",
+   "tier": "known",
+   "accept": [
+    "goofy"
+   ]
+  },
+  {
+   "id": "w:Pluto (Disney)",
+   "name": "Pluto",
+   "title": "Pluto (Disney)",
+   "tier": "known",
+   "accept": [
+    "pluto"
+   ]
+  },
+  {
+   "id": "w:Minnie Mouse",
+   "name": "Minnie Mouse",
+   "title": "Minnie Mouse",
+   "tier": "known",
+   "accept": [
+    "minnie mouse"
+   ]
+  },
+  {
+   "id": "w:Garfield",
+   "name": "Garfield",
+   "title": "Garfield",
+   "tier": "known",
+   "accept": [
+    "garfield"
+   ]
+  },
+  {
+   "id": "w:Snoopy",
+   "name": "Snoopy",
+   "title": "Snoopy",
+   "tier": "known",
+   "accept": [
+    "snoopy"
+   ]
+  },
+  {
+   "id": "w:Charlie Brown",
+   "name": "Charlie Brown",
+   "title": "Charlie Brown",
+   "tier": "known",
+   "accept": [
+    "charlie brown"
+   ]
+  },
+  {
+   "id": "w:Peppa Pig",
+   "name": "Peppa Pig",
+   "title": "Peppa Pig",
+   "tier": "known",
+   "accept": [
+    "peppa",
+    "peppa pig"
+   ]
+  },
+  {
+   "id": "w:Dora the Explorer",
+   "name": "Dora the Explorer",
+   "title": "Dora the Explorer",
+   "tier": "known",
+   "accept": [
+    "dora",
+    "dora the explorer"
+   ]
+  },
+  {
+   "id": "w:Bluey (character)",
+   "name": "Bluey",
+   "title": "Bluey (character)",
+   "tier": "known",
+   "accept": [
+    "bluey"
+   ]
+  },
+  {
+   "id": "w:Doraemon",
+   "name": "Doraemon",
+   "title": "Doraemon",
+   "tier": "known",
+   "accept": [
+    "doraemon"
+   ]
+  },
+  {
+   "id": "w:Shin-chan",
+   "name": "Shin-chan",
+   "title": "Shin-chan",
+   "tier": "known",
+   "accept": [
+    "shin chan",
+    "shinchan"
+   ]
+  },
+  {
+   "id": "w:Naruto Uzumaki",
+   "name": "Naruto Uzumaki",
+   "title": "Naruto Uzumaki",
+   "tier": "known",
+   "accept": [
+    "naruto",
+    "naruto uzumaki"
+   ]
+  },
+  {
+   "id": "w:Goku",
+   "name": "Goku",
+   "title": "Goku",
+   "tier": "known",
+   "accept": [
+    "goku",
+    "kakarot",
+    "son goku"
+   ]
+  },
+  {
+   "id": "w:Astro Boy",
+   "name": "Astro Boy",
+   "title": "Astro Boy",
+   "tier": "known",
+   "accept": [
+    "astro boy",
+    "astroboy"
+   ]
+  },
+  {
+   "id": "w:Betty Boop",
+   "name": "Betty Boop",
+   "title": "Betty Boop",
+   "tier": "known",
+   "accept": [
+    "betty boop"
+   ]
+  },
+  {
+   "id": "w:Felix the Cat",
+   "name": "Felix the Cat",
+   "title": "Felix the Cat",
+   "tier": "known",
+   "accept": [
+    "felix the cat"
+   ]
+  },
+  {
+   "id": "w:Woody Woodpecker",
+   "name": "Woody Woodpecker",
+   "title": "Woody Woodpecker",
+   "tier": "known",
+   "accept": [
+    "woody woodpecker"
+   ]
+  },
+  {
+   "id": "w:Yogi Bear",
+   "name": "Yogi Bear",
+   "title": "Yogi Bear",
+   "tier": "known",
+   "accept": [
+    "yogi bear"
+   ]
+  },
+  {
+   "id": "w:Top Cat",
+   "name": "Top Cat",
+   "title": "Top Cat",
+   "tier": "known",
+   "accept": [
+    "top cat"
+   ]
+  },
+  {
+   "id": "w:Dexter (Dexter's Laboratory)",
+   "name": "Dexter",
+   "title": "Dexter (Dexter's Laboratory)",
+   "tier": "known",
+   "accept": [
+    "dexter"
+   ]
+  },
+  {
+   "id": "w:Johnny Bravo",
+   "name": "Johnny Bravo",
+   "title": "Johnny Bravo",
+   "tier": "known",
+   "accept": [
+    "johnny bravo"
+   ]
+  },
+  {
+   "id": "w:Peter Griffin",
+   "name": "Peter Griffin",
+   "title": "Peter Griffin",
+   "tier": "known",
+   "accept": [
+    "peter",
+    "peter griffin"
+   ]
+  },
+  {
+   "id": "w:Stewie Griffin",
+   "name": "Stewie Griffin",
+   "title": "Stewie Griffin",
+   "tier": "known",
+   "accept": [
+    "stewie",
+    "stewie griffin"
+   ]
+  },
+  {
+   "id": "w:Cartman",
+   "name": "Cartman",
+   "title": "Cartman",
+   "tier": "known",
+   "accept": [
+    "cartman",
+    "eric cartman"
+   ]
+  },
+  {
+   "id": "w:Rick Sanchez",
+   "name": "Rick Sanchez",
+   "title": "Rick Sanchez",
+   "tier": "known",
+   "accept": [
+    "rick",
+    "rick sanchez"
+   ]
+  },
+  {
+   "id": "w:Stan Marsh",
+   "name": "Stan Marsh",
+   "title": "Stan Marsh",
+   "tier": "uncommon",
+   "accept": [
+    "stan",
+    "stan marsh"
+   ]
+  },
+  {
+   "id": "w:Kyle Broflovski",
+   "name": "Kyle Broflovski",
+   "title": "Kyle Broflovski",
+   "tier": "uncommon",
+   "accept": [
+    "kyle",
+    "kyle broflovski"
+   ]
+  },
+  {
+   "id": "w:Kenny McCormick",
+   "name": "Kenny McCormick",
+   "title": "Kenny McCormick",
+   "tier": "uncommon",
+   "accept": [
+    "kenny",
+    "kenny mccormick"
+   ]
+  },
+  {
+   "id": "w:Brian Griffin",
+   "name": "Brian Griffin",
+   "title": "Brian Griffin",
+   "tier": "uncommon",
+   "accept": [
+    "brian",
+    "brian griffin"
+   ]
+  },
+  {
+   "id": "w:Meg Griffin",
+   "name": "Meg Griffin",
+   "title": "Meg Griffin",
+   "tier": "uncommon",
+   "accept": [
+    "meg griffin"
+   ]
+  },
+  {
+   "id": "w:Lois Griffin",
+   "name": "Lois Griffin",
+   "title": "Lois Griffin",
+   "tier": "uncommon",
+   "accept": [
+    "lois griffin"
+   ]
+  },
+  {
+   "id": "w:Morty Smith",
+   "name": "Morty Smith",
+   "title": "Morty Smith",
+   "tier": "uncommon",
+   "accept": [
+    "morty",
+    "morty smith"
+   ]
+  },
+  {
+   "id": "w:Finn the Human",
+   "name": "Finn the Human",
+   "title": "Finn the Human",
+   "tier": "uncommon",
+   "accept": [
+    "finn",
+    "finn the human"
+   ]
+  },
+  {
+   "id": "w:Jake the Dog",
+   "name": "Jake the Dog",
+   "title": "Jake the Dog",
+   "tier": "uncommon",
+   "accept": [
+    "jake",
+    "jake the dog"
+   ]
+  },
+  {
+   "id": "w:Princess Bubblegum",
+   "name": "Princess Bubblegum",
+   "title": "Princess Bubblegum",
+   "tier": "uncommon",
+   "accept": [
+    "bubblegum",
+    "princess bubblegum"
+   ]
+  },
+  {
+   "id": "w:Ben Tennyson",
+   "name": "Ben Tennyson",
+   "title": "Ben Tennyson",
+   "tier": "uncommon",
+   "accept": [
+    "ben",
+    "ben 10",
+    "ben tennyson"
+   ]
+  },
+  {
+   "id": "w:Ed, Edd n Eddy",
+   "name": "Ed, Edd n Eddy",
+   "title": "Ed, Edd n Eddy",
+   "tier": "uncommon",
+   "accept": [
+    "ed edd and eddy",
+    "ed edd n eddy"
+   ]
+  },
+  {
+   "id": "w:Courage the Cowardly Dog",
+   "name": "Courage the Cowardly Dog",
+   "title": "Courage the Cowardly Dog",
+   "tier": "uncommon",
+   "accept": [
+    "courage the cowardly dog"
+   ]
+  },
+  {
+   "id": "w:Samurai Jack",
+   "name": "Samurai Jack",
+   "title": "Samurai Jack",
+   "tier": "uncommon",
+   "accept": [
+    "jack",
+    "samurai jack"
+   ]
+  },
+  {
+   "id": "w:Powerpuff Girls",
+   "name": "Powerpuff Girls",
+   "title": "Powerpuff Girls",
+   "tier": "uncommon",
+   "accept": [
+    "powerpuff",
+    "powerpuff girls"
+   ]
+  },
+  {
+   "id": "w:Danny Phantom",
+   "name": "Danny Phantom",
+   "title": "Danny Phantom",
+   "tier": "uncommon",
+   "accept": [
+    "danny phantom"
+   ]
+  },
+  {
+   "id": "w:Timmy Turner",
+   "name": "Timmy Turner",
+   "title": "Timmy Turner",
+   "tier": "uncommon",
+   "accept": [
+    "timmy",
+    "timmy turner"
+   ]
+  },
+  {
+   "id": "w:Jimmy Neutron",
+   "name": "Jimmy Neutron",
+   "title": "Jimmy Neutron",
+   "tier": "uncommon",
+   "accept": [
+    "jimmy",
+    "jimmy neutron"
+   ]
+  },
+  {
+   "id": "w:Arnold (Hey Arnold!)",
+   "name": "Arnold",
+   "title": "Arnold (Hey Arnold!)",
+   "tier": "uncommon",
+   "accept": [
+    "arnold",
+    "hey arnold"
+   ]
+  },
+  {
+   "id": "w:Tommy Pickles",
+   "name": "Tommy Pickles",
+   "title": "Tommy Pickles",
+   "tier": "uncommon",
+   "accept": [
+    "tommy",
+    "tommy pickles"
+   ]
+  },
+  {
+   "id": "w:Rocko",
+   "name": "Rocko",
+   "title": "Rocko",
+   "tier": "uncommon",
+   "accept": [
+    "rocko"
+   ]
+  },
+  {
+   "id": "w:Ren and Stimpy",
+   "name": "Ren and Stimpy",
+   "title": "Ren and Stimpy",
+   "tier": "uncommon",
+   "accept": [
+    "ren and stimpy"
+   ]
+  },
+  {
+   "id": "w:Beavis and Butt-Head",
+   "name": "Beavis and Butt-Head",
+   "title": "Beavis and Butt-Head",
+   "tier": "uncommon",
+   "accept": [
+    "beavis",
+    "beavis and butt head",
+    "beavis and butthead",
+    "butt head",
+    "butthead"
+   ]
+  },
+  {
+   "id": "w:Bob Belcher",
+   "name": "Bob Belcher",
+   "title": "Bob Belcher",
+   "tier": "uncommon",
+   "accept": [
+    "bob",
+    "bob belcher"
+   ]
+  },
+  {
+   "id": "w:Hank Hill",
+   "name": "Hank Hill",
+   "title": "Hank Hill",
+   "tier": "uncommon",
+   "accept": [
+    "hank",
+    "hank hill"
+   ]
+  },
+  {
+   "id": "w:Fry (Futurama)",
+   "name": "Fry",
+   "title": "Fry (Futurama)",
+   "tier": "uncommon",
+   "accept": [
+    "fry",
+    "philip j fry"
+   ]
+  },
+  {
+   "id": "w:Bender (Futurama)",
+   "name": "Bender",
+   "title": "Bender (Futurama)",
+   "tier": "uncommon",
+   "accept": [
+    "bender"
+   ]
+  },
+  {
+   "id": "w:Leela (Futurama)",
+   "name": "Leela",
+   "title": "Leela (Futurama)",
+   "tier": "uncommon",
+   "accept": [
+    "leela"
+   ]
+  },
+  {
+   "id": "w:Phineas Flynn",
+   "name": "Phineas Flynn",
+   "title": "Phineas Flynn",
+   "tier": "uncommon",
+   "accept": [
+    "phineas",
+    "phineas flynn"
+   ]
+  },
+  {
+   "id": "w:Ferb Fletcher",
+   "name": "Ferb Fletcher",
+   "title": "Ferb Fletcher",
+   "tier": "uncommon",
+   "accept": [
+    "ferb",
+    "ferb fletcher"
+   ]
+  },
+  {
+   "id": "w:Perry the Platypus",
+   "name": "Perry the Platypus",
+   "title": "Perry the Platypus",
+   "tier": "uncommon",
+   "accept": [
+    "perry",
+    "perry the platypus"
+   ]
+  },
+  {
+   "id": "w:Gumball Watterson",
+   "name": "Gumball Watterson",
+   "title": "Gumball Watterson",
+   "tier": "uncommon",
+   "accept": [
+    "gumball",
+    "gumball watterson"
+   ]
+  },
+  {
+   "id": "w:Steven Universe",
+   "name": "Steven Universe",
+   "title": "Steven Universe",
+   "tier": "uncommon",
+   "accept": [
+    "steven universe"
+   ]
+  },
+  {
+   "id": "w:Chase (Paw Patrol)",
+   "name": "Chase",
+   "title": "Chase (Paw Patrol)",
+   "tier": "uncommon",
+   "accept": [
+    "chase"
+   ]
+  },
+  {
+   "id": "w:Thomas the Tank Engine",
+   "name": "Thomas the Tank Engine",
+   "title": "Thomas the Tank Engine",
+   "tier": "uncommon",
+   "accept": [
+    "thomas",
+    "thomas the tank engine"
+   ]
+  },
+  {
+   "id": "w:Droopy",
+   "name": "Droopy",
+   "title": "Droopy",
+   "tier": "rare",
+   "accept": [
+    "droopy"
+   ]
+  },
+  {
+   "id": "w:Speedy Gonzales",
+   "name": "Speedy Gonzales",
+   "title": "Speedy Gonzales",
+   "tier": "rare",
+   "accept": [
+    "speedy gonzales"
+   ]
+  },
+  {
+   "id": "w:Foghorn Leghorn",
+   "name": "Foghorn Leghorn",
+   "title": "Foghorn Leghorn",
+   "tier": "rare",
+   "accept": [
+    "foghorn leghorn"
+   ]
+  },
+  {
+   "id": "w:Pepé Le Pew",
+   "name": "Pepé Le Pew",
+   "title": "Pepé Le Pew",
+   "tier": "rare",
+   "accept": [
+    "pepe le pew"
+   ]
+  },
+  {
+   "id": "w:Marvin the Martian",
+   "name": "Marvin the Martian",
+   "title": "Marvin the Martian",
+   "tier": "rare",
+   "accept": [
+    "marvin the martian"
+   ]
+  },
+  {
+   "id": "w:Sylvester (Looney Tunes)",
+   "name": "Sylvester",
+   "title": "Sylvester (Looney Tunes)",
+   "tier": "rare",
+   "accept": [
+    "sylvester"
+   ]
+  },
+  {
+   "id": "w:Yosemite Sam",
+   "name": "Yosemite Sam",
+   "title": "Yosemite Sam",
+   "tier": "rare",
+   "accept": [
+    "yosemite sam"
+   ]
+  },
+  {
+   "id": "w:Tasmanian Devil (Looney Tunes)",
+   "name": "Tasmanian Devil",
+   "title": "Tasmanian Devil (Looney Tunes)",
+   "tier": "rare",
+   "accept": [
+    "tasmanian devil",
+    "taz"
+   ]
+  },
+  {
+   "id": "w:Henery Hawk",
+   "name": "Henery Hawk",
+   "title": "Henery Hawk",
+   "tier": "rare",
+   "accept": [
+    "henery hawk"
+   ]
+  },
+  {
+   "id": "w:Casper the Friendly Ghost",
+   "name": "Casper the Friendly Ghost",
+   "title": "Casper the Friendly Ghost",
+   "tier": "rare",
+   "accept": [
+    "casper the friendly ghost"
+   ]
+  },
+  {
+   "id": "w:Richie Rich",
+   "name": "Richie Rich",
+   "title": "Richie Rich",
+   "tier": "rare",
+   "accept": [
+    "richie rich"
+   ]
+  },
+  {
+   "id": "w:Mighty Mouse",
+   "name": "Mighty Mouse",
+   "title": "Mighty Mouse",
+   "tier": "rare",
+   "accept": [
+    "mighty mouse"
+   ]
+  },
+  {
+   "id": "w:Underdog (character)",
+   "name": "Underdog",
+   "title": "Underdog (character)",
+   "tier": "rare",
+   "accept": [
+    "underdog"
+   ]
+  },
+  {
+   "id": "w:Rocky and Bullwinkle",
+   "name": "Rocky and Bullwinkle",
+   "title": "Rocky and Bullwinkle",
+   "tier": "rare",
+   "accept": [
+    "bullwinkle",
+    "rocky and bullwinkle"
+   ]
+  },
+  {
+   "id": "w:Dudley Do-Right",
+   "name": "Dudley Do-Right",
+   "title": "Dudley Do-Right",
+   "tier": "rare",
+   "accept": [
+    "dudley do right"
+   ]
+  },
+  {
+   "id": "w:Hong Kong Phooey",
+   "name": "Hong Kong Phooey",
+   "title": "Hong Kong Phooey",
+   "tier": "rare",
+   "accept": [
+    "hong kong phooey"
+   ]
+  },
+  {
+   "id": "w:Captain Caveman",
+   "name": "Captain Caveman",
+   "title": "Captain Caveman",
+   "tier": "rare",
+   "accept": [
+    "captain caveman"
+   ]
+  },
+  {
+   "id": "w:Dick Dastardly",
+   "name": "Dick Dastardly",
+   "title": "Dick Dastardly",
+   "tier": "rare",
+   "accept": [
+    "dastardly",
+    "dick dastardly"
+   ]
+  },
+  {
+   "id": "w:Muttley",
+   "name": "Muttley",
+   "title": "Muttley",
+   "tier": "rare",
+   "accept": [
+    "muttley"
+   ]
+  },
+  {
+   "id": "w:Atom Ant",
+   "name": "Atom Ant",
+   "title": "Atom Ant",
+   "tier": "rare",
+   "accept": [
+    "atom ant"
+   ]
+  },
+  {
+   "id": "w:Secret Squirrel",
+   "name": "Secret Squirrel",
+   "title": "Secret Squirrel",
+   "tier": "rare",
+   "accept": [
+    "secret squirrel"
+   ]
+  },
+  {
+   "id": "w:Magilla Gorilla",
+   "name": "Magilla Gorilla",
+   "title": "Magilla Gorilla",
+   "tier": "rare",
+   "accept": [
+    "magilla gorilla"
+   ]
+  },
+  {
+   "id": "w:Snagglepuss",
+   "name": "Snagglepuss",
+   "title": "Snagglepuss",
+   "tier": "rare",
+   "accept": [
+    "snagglepuss"
+   ]
+  },
+  {
+   "id": "w:Huckleberry Hound",
+   "name": "Huckleberry Hound",
+   "title": "Huckleberry Hound",
+   "tier": "rare",
+   "accept": [
+    "huckleberry hound"
+   ]
+  },
+  {
+   "id": "w:Quick Draw McGraw",
+   "name": "Quick Draw McGraw",
+   "title": "Quick Draw McGraw",
+   "tier": "rare",
+   "accept": [
+    "quick draw mcgraw"
+   ]
+  },
+  {
+   "id": "w:Wally Gator",
+   "name": "Wally Gator",
+   "title": "Wally Gator",
+   "tier": "rare",
+   "accept": [
+    "wally gator"
+   ]
+  },
+  {
+   "id": "w:Mr. Magoo",
+   "name": "Mr. Magoo",
+   "title": "Mr. Magoo",
+   "tier": "buried",
+   "accept": [
+    "magoo",
+    "mr magoo"
+   ]
+  },
+  {
+   "id": "w:Gerald McBoing-Boing",
+   "name": "Gerald McBoing-Boing",
+   "title": "Gerald McBoing-Boing",
+   "tier": "buried",
+   "accept": [
+    "gerald mcboing boing"
+   ]
+  },
+  {
+   "id": "w:Mr. Peabody",
+   "name": "Mr. Peabody",
+   "title": "Mr. Peabody",
+   "tier": "buried",
+   "accept": [
+    "mr peabody",
+    "peabody"
+   ]
+  },
+  {
+   "id": "w:Sherman (Peabody's Improbable History)",
+   "name": "Sherman",
+   "title": "Sherman (Peabody's Improbable History)",
+   "tier": "buried",
+   "accept": [
+    "sherman"
+   ]
+  },
+  {
+   "id": "w:Rocket J. Squirrel",
+   "name": "Rocket J. Squirrel",
+   "title": "Rocket J. Squirrel",
+   "tier": "buried",
+   "accept": [
+    "rocket j squirrel",
+    "rocky"
+   ]
+  },
+  {
+   "id": "w:Boris Badenov",
+   "name": "Boris Badenov",
+   "title": "Boris Badenov",
+   "tier": "buried",
+   "accept": [
+    "boris",
+    "boris badenov"
+   ]
+  },
+  {
+   "id": "w:Natasha Fatale",
+   "name": "Natasha Fatale",
+   "title": "Natasha Fatale",
+   "tier": "buried",
+   "accept": [
+    "natasha",
+    "natasha fatale"
+   ]
+  },
+  {
+   "id": "w:Tennessee Tuxedo",
+   "name": "Tennessee Tuxedo",
+   "title": "Tennessee Tuxedo",
+   "tier": "buried",
+   "accept": [
+    "tennessee tuxedo"
+   ]
+  },
+  {
+   "id": "w:Crusader Rabbit",
+   "name": "Crusader Rabbit",
+   "title": "Crusader Rabbit",
+   "tier": "buried",
+   "accept": [
+    "crusader rabbit"
+   ]
+  },
+  {
+   "id": "w:Beany and Cecil",
+   "name": "Beany and Cecil",
+   "title": "Beany and Cecil",
+   "tier": "buried",
+   "accept": [
+    "beany and cecil"
+   ]
+  },
+  {
+   "id": "w:Ruff and Reddy",
+   "name": "Ruff and Reddy",
+   "title": "Ruff and Reddy",
+   "tier": "buried",
+   "accept": [
+    "ruff and reddy"
+   ]
+  },
+  {
+   "id": "w:Hokey Wolf",
+   "name": "Hokey Wolf",
+   "title": "Hokey Wolf",
+   "tier": "buried",
+   "accept": [
+    "hokey wolf"
+   ]
+  },
+  {
+   "id": "w:Pixie and Dixie",
+   "name": "Pixie and Dixie",
+   "title": "Pixie and Dixie",
+   "tier": "buried",
+   "accept": [
+    "dixie",
+    "pixie",
+    "pixie and dixie"
+   ]
+  },
+  {
+   "id": "w:Mr. Jinks",
+   "name": "Mr. Jinks",
+   "title": "Mr. Jinks",
+   "tier": "buried",
+   "accept": [
+    "mr jinks"
+   ]
+  },
+  {
+   "id": "w:Gumby",
+   "name": "Gumby",
+   "title": "Gumby",
+   "tier": "gem",
+   "accept": [
+    "gumby"
+   ]
+  },
+  {
+   "id": "w:Pokey (Gumby)",
+   "name": "Pokey",
+   "title": "Pokey (Gumby)",
+   "tier": "gem",
+   "accept": [
+    "pokey"
+   ]
+  },
+  {
+   "id": "w:Clutch Cargo",
+   "name": "Clutch Cargo",
+   "title": "Clutch Cargo",
+   "tier": "gem",
+   "accept": [
+    "clutch cargo"
+   ]
+  },
+  {
+   "id": "w:Colonel Bleep",
+   "name": "Colonel Bleep",
+   "title": "Colonel Bleep",
+   "tier": "gem",
+   "accept": [
+    "colonel bleep"
+   ]
+  },
+  {
+   "id": "w:Tom Terrific",
+   "name": "Tom Terrific",
+   "title": "Tom Terrific",
+   "tier": "gem",
+   "accept": [
+    "tom terrific"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,755 @@
+{
+ "id": "pizza-topping",
+ "prompt": "Name a pizza topping",
+ "answers": [
+  {
+   "id": "w:Pepperoni",
+   "name": "Pepperoni",
+   "title": "Pepperoni",
+   "tier": "common",
+   "accept": [
+    "pepperoni"
+   ]
+  },
+  {
+   "id": "w:Cheese",
+   "name": "Cheese",
+   "title": "Cheese",
+   "tier": "common",
+   "accept": [
+    "cheese"
+   ]
+  },
+  {
+   "id": "w:Mushrooms",
+   "name": "Mushrooms",
+   "title": "Mushrooms",
+   "tier": "common",
+   "accept": [
+    "mushroom",
+    "mushrooms"
+   ]
+  },
+  {
+   "id": "w:Onions",
+   "name": "Onions",
+   "title": "Onions",
+   "tier": "common",
+   "accept": [
+    "onion",
+    "onions"
+   ]
+  },
+  {
+   "id": "w:Sausage",
+   "name": "Sausage",
+   "title": "Sausage",
+   "tier": "common",
+   "accept": [
+    "sausage"
+   ]
+  },
+  {
+   "id": "w:Bacon",
+   "name": "Bacon",
+   "title": "Bacon",
+   "tier": "common",
+   "accept": [
+    "bacon"
+   ]
+  },
+  {
+   "id": "w:Olives",
+   "name": "Olives",
+   "title": "Olives",
+   "tier": "common",
+   "accept": [
+    "black olives",
+    "green olives",
+    "olive",
+    "olives"
+   ]
+  },
+  {
+   "id": "w:Pineapple",
+   "name": "Pineapple",
+   "title": "Pineapple",
+   "tier": "common",
+   "accept": [
+    "pineapple"
+   ]
+  },
+  {
+   "id": "w:Peppers",
+   "name": "Peppers",
+   "title": "Peppers",
+   "tier": "common",
+   "accept": [
+    "bell pepper",
+    "bell peppers",
+    "capsicum",
+    "pepper",
+    "peppers"
+   ]
+  },
+  {
+   "id": "w:Tomato",
+   "name": "Tomato",
+   "title": "Tomato",
+   "tier": "common",
+   "accept": [
+    "tomato",
+    "tomatoes"
+   ]
+  },
+  {
+   "id": "w:Ham",
+   "name": "Ham",
+   "title": "Ham",
+   "tier": "known",
+   "accept": [
+    "ham"
+   ]
+  },
+  {
+   "id": "w:Chicken",
+   "name": "Chicken",
+   "title": "Chicken",
+   "tier": "known",
+   "accept": [
+    "chicken"
+   ]
+  },
+  {
+   "id": "w:Beef",
+   "name": "Beef",
+   "title": "Beef",
+   "tier": "known",
+   "accept": [
+    "beef"
+   ]
+  },
+  {
+   "id": "w:Sweetcorn",
+   "name": "Sweetcorn",
+   "title": "Sweetcorn",
+   "tier": "known",
+   "accept": [
+    "corn",
+    "sweetcorn"
+   ]
+  },
+  {
+   "id": "w:Jalapeños",
+   "name": "Jalapeños",
+   "title": "Jalapeños",
+   "tier": "known",
+   "accept": [
+    "jalapeno",
+    "jalapenos"
+   ]
+  },
+  {
+   "id": "w:Spinach",
+   "name": "Spinach",
+   "title": "Spinach",
+   "tier": "known",
+   "accept": [
+    "spinach"
+   ]
+  },
+  {
+   "id": "w:Garlic",
+   "name": "Garlic",
+   "title": "Garlic",
+   "tier": "known",
+   "accept": [
+    "garlic"
+   ]
+  },
+  {
+   "id": "w:Basil",
+   "name": "Basil",
+   "title": "Basil",
+   "tier": "known",
+   "accept": [
+    "basil"
+   ]
+  },
+  {
+   "id": "w:Mozzarella",
+   "name": "Mozzarella",
+   "title": "Mozzarella",
+   "tier": "known",
+   "accept": [
+    "mozzarella"
+   ]
+  },
+  {
+   "id": "w:Anchovies",
+   "name": "Anchovies",
+   "title": "Anchovies",
+   "tier": "known",
+   "accept": [
+    "anchovies",
+    "anchovy"
+   ]
+  },
+  {
+   "id": "w:Salami",
+   "name": "Salami",
+   "title": "Salami",
+   "tier": "known",
+   "accept": [
+    "salami"
+   ]
+  },
+  {
+   "id": "w:Tuna",
+   "name": "Tuna",
+   "title": "Tuna",
+   "tier": "known",
+   "accept": [
+    "tuna"
+   ]
+  },
+  {
+   "id": "w:Chilli",
+   "name": "Chilli",
+   "title": "Chilli",
+   "tier": "known",
+   "accept": [
+    "chili",
+    "chilli",
+    "chillies"
+   ]
+  },
+  {
+   "id": "w:Egg",
+   "name": "Egg",
+   "title": "Egg",
+   "tier": "known",
+   "accept": [
+    "egg"
+   ]
+  },
+  {
+   "id": "w:Broccoli",
+   "name": "Broccoli",
+   "title": "Broccoli",
+   "tier": "known",
+   "accept": [
+    "broccoli"
+   ]
+  },
+  {
+   "id": "w:Parmesan",
+   "name": "Parmesan",
+   "title": "Parmesan",
+   "tier": "known",
+   "accept": [
+    "parmesan"
+   ]
+  },
+  {
+   "id": "w:Oregano",
+   "name": "Oregano",
+   "title": "Oregano",
+   "tier": "known",
+   "accept": [
+    "oregano"
+   ]
+  },
+  {
+   "id": "w:Bbq sauce",
+   "name": "Bbq sauce",
+   "title": "Bbq sauce",
+   "tier": "known",
+   "accept": [
+    "barbecue",
+    "barbecue sauce",
+    "bbq",
+    "bbq sauce"
+   ]
+  },
+  {
+   "id": "w:Meatballs",
+   "name": "Meatballs",
+   "title": "Meatballs",
+   "tier": "uncommon",
+   "accept": [
+    "meatball",
+    "meatballs"
+   ]
+  },
+  {
+   "id": "w:Artichoke",
+   "name": "Artichoke",
+   "title": "Artichoke",
+   "tier": "uncommon",
+   "accept": [
+    "artichoke"
+   ]
+  },
+  {
+   "id": "w:Prosciutto",
+   "name": "Prosciutto",
+   "title": "Prosciutto",
+   "tier": "uncommon",
+   "accept": [
+    "prosciutto"
+   ]
+  },
+  {
+   "id": "w:Feta",
+   "name": "Feta",
+   "title": "Feta",
+   "tier": "uncommon",
+   "accept": [
+    "feta"
+   ]
+  },
+  {
+   "id": "w:Goat cheese",
+   "name": "Goat cheese",
+   "title": "Goat cheese",
+   "tier": "uncommon",
+   "accept": [
+    "goat cheese"
+   ]
+  },
+  {
+   "id": "w:Arugula",
+   "name": "Arugula",
+   "title": "Arugula",
+   "tier": "uncommon",
+   "accept": [
+    "arugula",
+    "rocket"
+   ]
+  },
+  {
+   "id": "w:Pesto",
+   "name": "Pesto",
+   "title": "Pesto",
+   "tier": "uncommon",
+   "accept": [
+    "pesto"
+   ]
+  },
+  {
+   "id": "w:Ricotta",
+   "name": "Ricotta",
+   "title": "Ricotta",
+   "tier": "uncommon",
+   "accept": [
+    "ricotta"
+   ]
+  },
+  {
+   "id": "w:Chorizo",
+   "name": "Chorizo",
+   "title": "Chorizo",
+   "tier": "uncommon",
+   "accept": [
+    "chorizo"
+   ]
+  },
+  {
+   "id": "w:Cherry tomatoes",
+   "name": "Cherry tomatoes",
+   "title": "Cherry tomatoes",
+   "tier": "uncommon",
+   "accept": [
+    "cherry tomatoes"
+   ]
+  },
+  {
+   "id": "w:Sun-dried tomatoes",
+   "name": "Sun-dried tomatoes",
+   "title": "Sun-dried tomatoes",
+   "tier": "uncommon",
+   "accept": [
+    "sun dried tomatoes",
+    "sundried tomatoes"
+   ]
+  },
+  {
+   "id": "w:Pulled pork",
+   "name": "Pulled pork",
+   "title": "Pulled pork",
+   "tier": "uncommon",
+   "accept": [
+    "pulled pork"
+   ]
+  },
+  {
+   "id": "w:Shrimp",
+   "name": "Shrimp",
+   "title": "Shrimp",
+   "tier": "uncommon",
+   "accept": [
+    "prawn",
+    "prawns",
+    "shrimp"
+   ]
+  },
+  {
+   "id": "w:Paneer",
+   "name": "Paneer",
+   "title": "Paneer",
+   "tier": "uncommon",
+   "accept": [
+    "paneer"
+   ]
+  },
+  {
+   "id": "w:Kebab",
+   "name": "Kebab",
+   "title": "Kebab",
+   "tier": "uncommon",
+   "accept": [
+    "kebab"
+   ]
+  },
+  {
+   "id": "w:Tandoori chicken",
+   "name": "Tandoori chicken",
+   "title": "Tandoori chicken",
+   "tier": "uncommon",
+   "accept": [
+    "tandoori chicken"
+   ]
+  },
+  {
+   "id": "w:Zucchini",
+   "name": "Zucchini",
+   "title": "Zucchini",
+   "tier": "uncommon",
+   "accept": [
+    "courgette",
+    "zucchini"
+   ]
+  },
+  {
+   "id": "w:Eggplant",
+   "name": "Eggplant",
+   "title": "Eggplant",
+   "tier": "uncommon",
+   "accept": [
+    "aubergine",
+    "eggplant"
+   ]
+  },
+  {
+   "id": "w:Gorgonzola",
+   "name": "Gorgonzola",
+   "title": "Gorgonzola",
+   "tier": "rare",
+   "accept": [
+    "gorgonzola"
+   ]
+  },
+  {
+   "id": "w:Pecorino",
+   "name": "Pecorino",
+   "title": "Pecorino",
+   "tier": "rare",
+   "accept": [
+    "pecorino"
+   ]
+  },
+  {
+   "id": "w:Nduja",
+   "name": "Nduja",
+   "title": "Nduja",
+   "tier": "rare",
+   "accept": [
+    "nduja"
+   ]
+  },
+  {
+   "id": "w:Pancetta",
+   "name": "Pancetta",
+   "title": "Pancetta",
+   "tier": "rare",
+   "accept": [
+    "pancetta"
+   ]
+  },
+  {
+   "id": "w:Mortadella",
+   "name": "Mortadella",
+   "title": "Mortadella",
+   "tier": "rare",
+   "accept": [
+    "mortadella"
+   ]
+  },
+  {
+   "id": "w:Calamari",
+   "name": "Calamari",
+   "title": "Calamari",
+   "tier": "rare",
+   "accept": [
+    "calamari"
+   ]
+  },
+  {
+   "id": "w:Clams",
+   "name": "Clams",
+   "title": "Clams",
+   "tier": "rare",
+   "accept": [
+    "clams"
+   ]
+  },
+  {
+   "id": "w:Mussels",
+   "name": "Mussels",
+   "title": "Mussels",
+   "tier": "rare",
+   "accept": [
+    "mussels"
+   ]
+  },
+  {
+   "id": "w:Smoked salmon",
+   "name": "Smoked salmon",
+   "title": "Smoked salmon",
+   "tier": "rare",
+   "accept": [
+    "smoked salmon"
+   ]
+  },
+  {
+   "id": "w:Truffle",
+   "name": "Truffle",
+   "title": "Truffle",
+   "tier": "rare",
+   "accept": [
+    "truffle"
+   ]
+  },
+  {
+   "id": "w:Fig",
+   "name": "Fig",
+   "title": "Fig",
+   "tier": "rare",
+   "accept": [
+    "fig"
+   ]
+  },
+  {
+   "id": "w:Pear",
+   "name": "Pear",
+   "title": "Pear",
+   "tier": "rare",
+   "accept": [
+    "pear"
+   ]
+  },
+  {
+   "id": "w:Honey",
+   "name": "Honey",
+   "title": "Honey",
+   "tier": "rare",
+   "accept": [
+    "honey"
+   ]
+  },
+  {
+   "id": "w:Walnuts",
+   "name": "Walnuts",
+   "title": "Walnuts",
+   "tier": "rare",
+   "accept": [
+    "walnut",
+    "walnuts"
+   ]
+  },
+  {
+   "id": "w:Pine nuts",
+   "name": "Pine nuts",
+   "title": "Pine nuts",
+   "tier": "rare",
+   "accept": [
+    "pine nuts"
+   ]
+  },
+  {
+   "id": "w:Rosemary",
+   "name": "Rosemary",
+   "title": "Rosemary",
+   "tier": "rare",
+   "accept": [
+    "rosemary"
+   ]
+  },
+  {
+   "id": "w:Burrata",
+   "name": "Burrata",
+   "title": "Burrata",
+   "tier": "rare",
+   "accept": [
+    "burrata"
+   ]
+  },
+  {
+   "id": "w:Capers",
+   "name": "Capers",
+   "title": "Capers",
+   "tier": "rare",
+   "accept": [
+    "capers"
+   ]
+  },
+  {
+   "id": "w:Lamb",
+   "name": "Lamb",
+   "title": "Lamb",
+   "tier": "buried",
+   "accept": [
+    "lamb"
+   ]
+  },
+  {
+   "id": "w:Duck",
+   "name": "Duck",
+   "title": "Duck",
+   "tier": "buried",
+   "accept": [
+    "duck"
+   ]
+  },
+  {
+   "id": "w:Lobster",
+   "name": "Lobster",
+   "title": "Lobster",
+   "tier": "buried",
+   "accept": [
+    "lobster"
+   ]
+  },
+  {
+   "id": "w:Crab",
+   "name": "Crab",
+   "title": "Crab",
+   "tier": "buried",
+   "accept": [
+    "crab"
+   ]
+  },
+  {
+   "id": "w:Brie",
+   "name": "Brie",
+   "title": "Brie",
+   "tier": "buried",
+   "accept": [
+    "brie"
+   ]
+  },
+  {
+   "id": "w:Fontina",
+   "name": "Fontina",
+   "title": "Fontina",
+   "tier": "buried",
+   "accept": [
+    "fontina"
+   ]
+  },
+  {
+   "id": "w:Taleggio",
+   "name": "Taleggio",
+   "title": "Taleggio",
+   "tier": "buried",
+   "accept": [
+    "taleggio"
+   ]
+  },
+  {
+   "id": "w:Radicchio",
+   "name": "Radicchio",
+   "title": "Radicchio",
+   "tier": "buried",
+   "accept": [
+    "radicchio"
+   ]
+  },
+  {
+   "id": "w:Fennel",
+   "name": "Fennel",
+   "title": "Fennel",
+   "tier": "buried",
+   "accept": [
+    "fennel"
+   ]
+  },
+  {
+   "id": "w:Peanut butter",
+   "name": "Peanut butter",
+   "title": "Peanut butter",
+   "tier": "gem",
+   "accept": [
+    "peanut butter"
+   ]
+  },
+  {
+   "id": "w:Mac and cheese",
+   "name": "Mac and cheese",
+   "title": "Mac and cheese",
+   "tier": "gem",
+   "accept": [
+    "mac and cheese",
+    "mac n cheese"
+   ]
+  },
+  {
+   "id": "w:Hot dog",
+   "name": "Hot dog",
+   "title": "Hot dog",
+   "tier": "gem",
+   "accept": [
+    "hot dog",
+    "hot dogs",
+    "hotdog"
+   ]
+  },
+  {
+   "id": "w:Banana",
+   "name": "Banana",
+   "title": "Banana",
+   "tier": "gem",
+   "accept": [
+    "banana"
+   ]
+  },
+  {
+   "id": "w:Nutella",
+   "name": "Nutella",
+   "title": "Nutella",
+   "tier": "gem",
+   "accept": [
+    "nutella"
+   ]
+  },
+  {
+   "id": "w:Cereal",
+   "name": "Cereal",
+   "title": "Cereal",
+   "tier": "gem",
+   "accept": [
+    "cereal"
+   ]
+  },
+  {
+   "id": "w:Marshmallow",
+   "name": "Marshmallow",
+   "title": "Marshmallow",
+   "tier": "gem",
+   "accept": [
+    "marshmallow"
+   ]
+  }
+ ]
+}

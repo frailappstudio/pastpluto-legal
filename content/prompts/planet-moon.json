@@ -1,0 +1,2829 @@
+{
+ "id": "planet-moon",
+ "prompt": "Name a moon of a planet in our solar system",
+ "answers": [
+  {
+   "id": "Q405",
+   "name": "Moon",
+   "title": "Moon",
+   "tier": "common",
+   "views": 2215092,
+   "accept": [
+    "climate of the moon",
+    "da moon",
+    "earth i",
+    "earths moon",
+    "earths natural satellite",
+    "earths satellite",
+    "luna",
+    "lunar science",
+    "mass of moon",
+    "mass of the moon",
+    "moon",
+    "moon mass",
+    "moon of earth",
+    "moon of the earth",
+    "natural earth satellite",
+    "natural satellite of earth",
+    "our moon",
+    "satellite luna",
+    "selenologist",
+    "selenology",
+    "sol 3a",
+    "sol iiia",
+    "terra i",
+    "terran moon luna",
+    "terran satellite i luna",
+    "terran satellite luna",
+    "terrestrial moon",
+    "terrestrial natural satellite"
+   ]
+  },
+  {
+   "id": "Q2565",
+   "name": "Titan",
+   "title": "Titan (moon)",
+   "tier": "common",
+   "views": 720719,
+   "accept": [
+    "moon titan",
+    "s vi titan",
+    "satellite titan",
+    "saturn vi",
+    "saturn vi titan",
+    "saturni luna",
+    "saturnian moon titan",
+    "saturnian satellite titan",
+    "saturnian satellite vi titan",
+    "titan",
+    "titan moon"
+   ]
+  },
+  {
+   "id": "Q3143",
+   "name": "Europa",
+   "title": "Europa (moon)",
+   "tier": "common",
+   "views": 476621,
+   "accept": [
+    "europa",
+    "europa moon",
+    "j ii europa",
+    "jovian moon europa",
+    "jovian satellite europa",
+    "jovian satellite ii europa",
+    "jupiter ii",
+    "jupiter ii europa",
+    "satellite europa"
+   ]
+  },
+  {
+   "id": "Q3169",
+   "name": "Ganymede",
+   "title": "Ganymede (moon)",
+   "tier": "common",
+   "views": 455982,
+   "accept": [
+    "ganymede",
+    "ganymede moon",
+    "j iii ganymede",
+    "jovian moon ganymede",
+    "jovian satellite ganymede",
+    "jovian satellite iii ganymede",
+    "jupiter iii",
+    "jupiter iii ganymede",
+    "largest known moon",
+    "largest moon",
+    "satellite ganymede"
+   ]
+  },
+  {
+   "id": "Q3123",
+   "name": "Io",
+   "title": "Io (moon)",
+   "tier": "common",
+   "views": 414527,
+   "accept": [
+    "io",
+    "io moon",
+    "j i io",
+    "jovian moon io",
+    "jovian satellite i io",
+    "jovian satellite io",
+    "jupiter i",
+    "jupiter i io",
+    "satellite io",
+    "volcano moon"
+   ]
+  },
+  {
+   "id": "Q3359",
+   "name": "Triton",
+   "title": "Triton (moon)",
+   "tier": "known",
+   "views": 251582,
+   "accept": [
+    "andvari",
+    "n i triton",
+    "neptune i",
+    "neptune i triton",
+    "neptunian moon triton",
+    "neptunian satellite i triton",
+    "neptunian satellite triton",
+    "satellite triton",
+    "triton",
+    "triton moon"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q3303",
+   "name": "Enceladus",
+   "title": "Enceladus",
+   "tier": "known",
+   "views": 242380,
+   "accept": [
+    "enceladus",
+    "enceladus moon",
+    "enceledus",
+    "s ii enceladus",
+    "satellite enceladus",
+    "saturn ii",
+    "saturn ii enceladus",
+    "saturnian satellite enceladus"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q7547",
+   "name": "Phobos",
+   "title": "Phobos (moon)",
+   "tier": "known",
+   "views": 239290,
+   "accept": [
+    "m i phobos",
+    "mars i",
+    "mars i phobos",
+    "phobos",
+    "phobos moon",
+    "satellite phobos"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q3134",
+   "name": "Callisto",
+   "title": "Callisto (moon)",
+   "tier": "known",
+   "views": 198158,
+   "accept": [
+    "callisto",
+    "callisto moon",
+    "callisto the moon",
+    "j iv callisto",
+    "jovian moon callisto",
+    "jovian satellite callisto",
+    "jovian satellite iv callisto",
+    "jupiter iv",
+    "jupiter iv callisto",
+    "satellite callisto"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q7548",
+   "name": "Deimos",
+   "title": "Deimos (moon)",
+   "tier": "known",
+   "views": 151864,
+   "accept": [
+    "deimos",
+    "deimos moon",
+    "m ii deimos",
+    "mars ii",
+    "mars ii deimos",
+    "satellite deimos"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q17958",
+   "name": "Iapetus",
+   "title": "Iapetus (moon)",
+   "tier": "uncommon",
+   "views": 117289,
+   "accept": [
+    "iapetian",
+    "iapetus",
+    "japetian",
+    "japetus",
+    "lapetus",
+    "s viii iapetus",
+    "s viii japetus",
+    "satellite iapetus",
+    "saturn viii",
+    "saturn viii iapetus",
+    "saturn viii japetus",
+    "saturnian moon iapetus",
+    "saturnian satellite iapetus",
+    "saturnian satellite viii iapetus"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q15050",
+   "name": "Rhea",
+   "title": "Rhea (moon)",
+   "tier": "uncommon",
+   "views": 89683,
+   "accept": [
+    "rhea",
+    "s v rhea",
+    "satellite rhea",
+    "saturn v",
+    "saturn v rhea",
+    "saturnian moon rhea",
+    "saturnian satellite rhea",
+    "saturnian satellite v rhea"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q3352",
+   "name": "Miranda",
+   "title": "Miranda (moon)",
+   "tier": "uncommon",
+   "views": 84112,
+   "accept": [
+    "miranda",
+    "miranda moon",
+    "satellite miranda",
+    "u v miranda",
+    "uranian satellite miranda",
+    "uranus v",
+    "uranus v miranda"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q15034",
+   "name": "Mimas",
+   "title": "Mimas",
+   "tier": "uncommon",
+   "views": 81165,
+   "accept": [
+    "death star moon",
+    "mimas",
+    "pangea chasma",
+    "s i mimas",
+    "satellite mimas",
+    "saturn i",
+    "saturn i mimas",
+    "saturnian satellite mimas"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q3322",
+   "name": "Titania",
+   "title": "Titania (moon)",
+   "tier": "uncommon",
+   "views": 79286,
+   "accept": [
+    "satellite titania",
+    "titania",
+    "u iii titania",
+    "uranian moon titania",
+    "uranian satellite iii titania",
+    "uranian satellite titania",
+    "uranus iii",
+    "uranus iii titania"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q15037",
+   "name": "Hyperion",
+   "title": "Hyperion (moon)",
+   "tier": "uncommon",
+   "views": 72764,
+   "accept": [
+    "hyperion",
+    "s vii hyperion",
+    "satellite hyperion",
+    "saturn vii",
+    "saturn vii hyperion",
+    "sponge moon"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q17975",
+   "name": "Phoebe",
+   "title": "Phoebe (moon)",
+   "tier": "uncommon",
+   "views": 71610,
+   "accept": [
+    "feba saturn",
+    "phoebe",
+    "s ix phoebe",
+    "satellite phoebe",
+    "saturn ix",
+    "saturn ix phoebe"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q3257",
+   "name": "Amalthea",
+   "title": "Amalthea (moon)",
+   "tier": "rare",
+   "views": 69098,
+   "accept": [
+    "amalthea",
+    "amalthea moon",
+    "j v amalthea",
+    "jupiter v",
+    "jupiter v amalthea",
+    "satellite amalthea"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q15047",
+   "name": "Tethys",
+   "title": "Tethys (moon)",
+   "tier": "uncommon",
+   "views": 68827,
+   "accept": [
+    "s iii tethys",
+    "satellite tethys",
+    "saturn iii",
+    "saturn iii tethys",
+    "saturnian satellite iii tethys",
+    "saturnian satellite tethys",
+    "tethys"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q17705",
+   "name": "Pan",
+   "title": "Pan (moon)",
+   "tier": "rare",
+   "views": 63473,
+   "accept": [
+    "pan",
+    "s 1981 s 13",
+    "s 1981 s13",
+    "s xviii pan",
+    "saturn xviii",
+    "saturn xviii pan"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q3332",
+   "name": "Oberon",
+   "title": "Oberon (moon)",
+   "tier": "uncommon",
+   "views": 57027,
+   "accept": [
+    "oberon",
+    "satellite oberon",
+    "u iv oberon",
+    "uranian moon oberon",
+    "uranian satellite iv oberon",
+    "uranian satellite oberon",
+    "uranus iv",
+    "uranus iv oberon"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q15040",
+   "name": "Dione",
+   "title": "Dione (moon)",
+   "tier": "uncommon",
+   "views": 56170,
+   "accept": [
+    "dione",
+    "s iv dione",
+    "satellite dione",
+    "saturn iv",
+    "saturn iv dione",
+    "saturnian satellite dione",
+    "saturnian satellite iv dione"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q3343",
+   "name": "Ariel",
+   "title": "Ariel (moon)",
+   "tier": "uncommon",
+   "views": 49527,
+   "accept": [
+    "ariel",
+    "ariel moon",
+    "satellite ariel",
+    "u i ariel",
+    "uranian satellite ariel",
+    "uranian satellite i ariel",
+    "uranus i",
+    "uranus i ariel"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q16755",
+   "name": "Metis",
+   "title": "Metis (moon)",
+   "tier": "rare",
+   "views": 45860,
+   "accept": [
+    "j xvi metis",
+    "jupiter xvi",
+    "jupiter xvi metis",
+    "metis",
+    "s 1979 j 3",
+    "s 1979 j2",
+    "s 1979 j3"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q3338",
+   "name": "Umbriel",
+   "title": "Umbriel",
+   "tier": "rare",
+   "views": 42682,
+   "accept": [
+    "satellite umbriel",
+    "u ii umbriel",
+    "umbriel",
+    "umbriel moon",
+    "uranian satellite ii umbriel",
+    "uranian satellite umbriel",
+    "uranus ii",
+    "uranus ii umbriel"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q15662",
+   "name": "Puck",
+   "title": "Puck (moon)",
+   "tier": "rare",
+   "views": 39963,
+   "accept": [
+    "1985 u1",
+    "1985u1",
+    "puck",
+    "s 1985 u 1",
+    "u xv puck",
+    "uranus xv",
+    "uranus xv puck"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q16081",
+   "name": "Proteus",
+   "title": "Proteus (moon)",
+   "tier": "rare",
+   "views": 39093,
+   "accept": [
+    "1989 n1",
+    "1989n1",
+    "n viii proteus",
+    "neptune viii",
+    "neptune viii proteus",
+    "neptunian satellite proteus",
+    "proteus",
+    "s 1989 n 1",
+    "satellite proteus"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q16076",
+   "name": "Nereid",
+   "title": "Nereid (moon)",
+   "tier": "rare",
+   "views": 38280,
+   "accept": [
+    "n ii nereid",
+    "neptune ii",
+    "neptune ii nereid",
+    "neptunian satellite nereid",
+    "nereid",
+    "satellite nereid"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q17706",
+   "name": "Daphnis",
+   "title": "Daphnis (moon)",
+   "tier": "rare",
+   "views": 38149,
+   "accept": [
+    "daphnis",
+    "s 2005 s 1",
+    "s 2005 s1",
+    "s xxxv daphnis",
+    "saturn xxxv",
+    "saturn xxxv daphnis"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q17754",
+   "name": "Janus",
+   "title": "Janus (moon)",
+   "tier": "rare",
+   "views": 35212,
+   "accept": [
+    "1980s1",
+    "janus",
+    "s 1966 s 2",
+    "s 1966 s2",
+    "s 1979 s 2",
+    "s 1980 s 1",
+    "s 1980 s 2",
+    "s x janus",
+    "satellite janus",
+    "saturn x",
+    "saturn x janus"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q16757",
+   "name": "Adrastea",
+   "title": "Adrastea (moon)",
+   "tier": "rare",
+   "views": 32287,
+   "accept": [
+    "adrastea",
+    "j xv adrastea",
+    "jupiter xv",
+    "jupiter xv adrastea",
+    "s 1979 j 1",
+    "s 1979 j1"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q16765",
+   "name": "Thebe",
+   "title": "Thebe (moon)",
+   "tier": "rare",
+   "views": 31338,
+   "accept": [
+    "j xiv thebe",
+    "jupiter xiv",
+    "jupiter xiv thebe",
+    "s 1979 j 2",
+    "satellite thebe",
+    "thebe"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17746",
+   "name": "Pandora",
+   "title": "Pandora (moon)",
+   "tier": "rare",
+   "views": 24733,
+   "accept": [
+    "1980s26",
+    "exploration of pandora",
+    "pandora",
+    "s 1980 s 26",
+    "s 1980 s26",
+    "s xvii pandora",
+    "satellite pandora",
+    "saturn xvii",
+    "saturn xvii pandora"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17751",
+   "name": "Epimetheus",
+   "title": "Epimetheus (moon)",
+   "tier": "rare",
+   "views": 23303,
+   "accept": [
+    "1980s3",
+    "epimetheus",
+    "s 1979 s 1",
+    "s 1980 s 3",
+    "s xi epimetheus",
+    "satellite epimetheus",
+    "saturn xi",
+    "saturn xi epimetheus"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17707",
+   "name": "Atlas",
+   "title": "Atlas (moon)",
+   "tier": "rare",
+   "views": 22350,
+   "accept": [
+    "1980s28",
+    "atlas",
+    "atlas the moon",
+    "exploration of atlas",
+    "s 1980 s 28",
+    "s 1980 s28",
+    "s xv atlas",
+    "saturn xv",
+    "saturn xv atlas"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q16865",
+   "name": "Elara",
+   "title": "Elara (moon)",
+   "tier": "buried",
+   "views": 21612,
+   "accept": [
+    "elara",
+    "hera",
+    "j vii elara",
+    "jupiter vii",
+    "jupiter vii elara"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q19574",
+   "name": "Neso",
+   "title": "Neso (moon)",
+   "tier": "buried",
+   "views": 21496,
+   "accept": [
+    "n xiii neso",
+    "neptune xiii",
+    "neptune xiii neso",
+    "neso",
+    "s 2002 n 4",
+    "s 2002 n4"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17739",
+   "name": "Prometheus",
+   "title": "Prometheus (moon)",
+   "tier": "rare",
+   "views": 21249,
+   "accept": [
+    "1980s27",
+    "exploration of prometheus",
+    "prometheus",
+    "prometheus moon",
+    "s 1980 s 27",
+    "s 1980 s27",
+    "s xvi prometheus",
+    "saturn xvi",
+    "saturn xvi prometheus"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q18496",
+   "name": "Margaret",
+   "title": "Margaret (moon)",
+   "tier": "buried",
+   "views": 20273,
+   "accept": [
+    "margaret",
+    "s 2003 u 3",
+    "s 2003 u3",
+    "u xxiii margaret",
+    "uranus xxiii",
+    "uranus xxiii margaret"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q16841",
+   "name": "Himalia",
+   "title": "Himalia (moon)",
+   "tier": "buried",
+   "views": 20180,
+   "accept": [
+    "hestia",
+    "himalia",
+    "j vi himalia",
+    "jupiter vi",
+    "jupiter vi himalia",
+    "satellite himalia"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17782",
+   "name": "Methone",
+   "title": "Methone (moon)",
+   "tier": "buried",
+   "views": 18601,
+   "accept": [
+    "exploration of methone",
+    "methone",
+    "s 2004 s 1",
+    "s 2004 s1",
+    "s xxxii methone",
+    "saturn xxxii",
+    "saturn xxxii methone"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17869",
+   "name": "Calypso",
+   "title": "Calypso (moon)",
+   "tier": "rare",
+   "views": 16442,
+   "accept": [
+    "1980s25",
+    "calypso",
+    "calypso moon",
+    "exploration of calypso",
+    "s 1980 s 25",
+    "s 1980 s 29",
+    "s 1980 s 30",
+    "s 1980 s 32",
+    "s 1980 s25",
+    "s 1981 s 2",
+    "s xiv calypso",
+    "saturn xiv",
+    "saturn xiv calypso",
+    "tethys c"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q16062",
+   "name": "Naiad",
+   "title": "Naiad (moon)",
+   "tier": "buried",
+   "views": 15048,
+   "accept": [
+    "1989 n6",
+    "n iii naiad",
+    "naiad",
+    "neptune iii",
+    "neptune iii naiad",
+    "s 1989 n 6"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q19471",
+   "name": "Larissa",
+   "title": "Larissa (moon)",
+   "tier": "buried",
+   "views": 14814,
+   "accept": [
+    "1989 n2",
+    "1989n2",
+    "larissa",
+    "n vii larissa",
+    "neptune vii",
+    "neptune vii larissa",
+    "s 1981 n 1",
+    "s 1981 n1",
+    "s 1989 n 2"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q19464",
+   "name": "Galatea",
+   "title": "Galatea (moon)",
+   "tier": "buried",
+   "views": 13874,
+   "accept": [
+    "1989 n4",
+    "1989n4",
+    "galatea",
+    "n vi galatea",
+    "neptune vi",
+    "neptune vi galatea",
+    "s 1989 n 4",
+    "satellite galatea"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17762",
+   "name": "Aegaeon",
+   "title": "Aegaeon (moon)",
+   "tier": "buried",
+   "views": 13487,
+   "accept": [
+    "aegaeon",
+    "s 2008 s 1",
+    "s 2008 s1",
+    "s liii aegaeon",
+    "saturn liii",
+    "saturn liii aegaeon"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q16829",
+   "name": "Themisto",
+   "title": "Themisto (moon)",
+   "tier": "buried",
+   "views": 13335,
+   "accept": [
+    "j xviii themisto",
+    "jupiter xviii",
+    "jupiter xviii themisto",
+    "s 1975 j 1",
+    "s 1975 j1",
+    "s 2000 j 1",
+    "s 2000 j1",
+    "themisto",
+    "thermisto"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q13938622",
+   "name": "Hippocamp",
+   "title": "Hippocamp (moon)",
+   "tier": "buried",
+   "views": 13215,
+   "accept": [
+    "hippocamp",
+    "n xiv hippocamp",
+    "neptune xiv",
+    "neptune xiv hippocamp",
+    "s 2004 n 1",
+    "s 2004 n1"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17857",
+   "name": "Telesto",
+   "title": "Telesto (moon)",
+   "tier": "buried",
+   "views": 12296,
+   "accept": [
+    "1980s13",
+    "s 1980 s 13",
+    "s 1980 s 24",
+    "s 1980 s 33",
+    "s 1980 s13",
+    "s 1981 s 1",
+    "s xiii telesto",
+    "saturn xiii",
+    "saturn xiii telesto",
+    "telesto",
+    "tethys b"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17875",
+   "name": "Helene",
+   "title": "Helene (moon)",
+   "tier": "buried",
+   "views": 12060,
+   "accept": [
+    "1980s6",
+    "dione b",
+    "helene",
+    "s 1980 s 6",
+    "s 1980 s6",
+    "s xii helene",
+    "saturn xii",
+    "saturn xii helene"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q19454",
+   "name": "Despina",
+   "title": "Despina (moon)",
+   "tier": "buried",
+   "views": 11089,
+   "accept": [
+    "1989 n3",
+    "1989n3",
+    "despina",
+    "n v despina",
+    "neptune v",
+    "neptune v despina",
+    "s 1989 n 3"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q19447",
+   "name": "Thalassa",
+   "title": "Thalassa (moon)",
+   "tier": "buried",
+   "views": 10655,
+   "accept": [
+    "1989 n5",
+    "n iv thalassa",
+    "neptune iv",
+    "neptune iv thalassa",
+    "s 1989 n 5",
+    "thalassa"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q15613",
+   "name": "Cordelia",
+   "title": "Cordelia (moon)",
+   "tier": "buried",
+   "views": 10149,
+   "accept": [
+    "1986u7",
+    "cordelia",
+    "s 1986 u 7",
+    "u vi cordelia",
+    "uranus vi",
+    "uranus vi cordelia"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17850",
+   "name": "Pallene",
+   "title": "Pallene (moon)",
+   "tier": "buried",
+   "views": 9981,
+   "accept": [
+    "pallene",
+    "s 1981 s 14",
+    "s 1981 s14",
+    "s 2004 s 2",
+    "s 2004 s2",
+    "s xxxiii pallene",
+    "saturn xxxiii",
+    "saturn xxxiii pallene"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17882",
+   "name": "Polydeuces",
+   "title": "Polydeuces (moon)",
+   "tier": "buried",
+   "views": 9765,
+   "accept": [
+    "dione c",
+    "polydeuces",
+    "s 2004 s 5",
+    "s 2004 s5",
+    "s xxxiv polydeuces",
+    "saturn xxxiv",
+    "saturn xxxiv polydeuces"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q55594346",
+   "name": "Valetudo",
+   "title": "Valetudo (moon)",
+   "tier": "buried",
+   "views": 9691,
+   "accept": [
+    "j lxii valetudo",
+    "jupiter lxii",
+    "jupiter lxii valetudo",
+    "s 2016 j 2",
+    "valetudo"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q19507",
+   "name": "Halimede",
+   "title": "Halimede (moon)",
+   "tier": "buried",
+   "views": 9002,
+   "accept": [
+    "halimede",
+    "n ix halimede",
+    "neptune ix",
+    "neptune ix halimede",
+    "s 2002 n 1",
+    "s 2002 n1"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17433",
+   "name": "Sinope",
+   "title": "Sinope (moon)",
+   "tier": "buried",
+   "views": 8913,
+   "accept": [
+    "exploration of sinope",
+    "hades",
+    "j ix sinope",
+    "jupiter ix",
+    "jupiter ix sinope",
+    "minor planet hades",
+    "sinope"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q16870",
+   "name": "Carpo",
+   "title": "Carpo (moon)",
+   "tier": "buried",
+   "views": 8519,
+   "accept": [
+    "carpo",
+    "j xlvi carpo",
+    "jupiter xlvi",
+    "jupiter xlvi carpo",
+    "s 2003 j 20",
+    "s 2003 j20"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q15616",
+   "name": "Ophelia",
+   "title": "Ophelia (moon)",
+   "tier": "buried",
+   "views": 8497,
+   "accept": [
+    "1986u8",
+    "ophelia",
+    "s 1986 u 8",
+    "u vii ophelia",
+    "uranus vii",
+    "uranus vii ophelia"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q204283",
+   "name": "Eupheme",
+   "title": "Eupheme (moon)",
+   "tier": "gem",
+   "views": 8212,
+   "accept": [
+    "eupheme",
+    "j lx eupheme",
+    "jupiter lx",
+    "jupiter lx eupheme",
+    "s 2003 j 3",
+    "s 2003 j3"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q16863",
+   "name": "Lysithea",
+   "title": "Lysithea (moon)",
+   "tier": "buried",
+   "views": 8117,
+   "accept": [
+    "demeter",
+    "exploration of lysithea",
+    "j x lysithea",
+    "jupiter x",
+    "jupiter x lysithea",
+    "lysithea"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17111",
+   "name": "Carme",
+   "title": "Carme (moon)",
+   "tier": "buried",
+   "views": 7901,
+   "accept": [
+    "carme",
+    "exploration of carme",
+    "j xi carme",
+    "jupiter xi",
+    "jupiter xi carme"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q18495",
+   "name": "Sycorax",
+   "title": "Sycorax (moon)",
+   "tier": "buried",
+   "views": 7829,
+   "accept": [
+    "s 1997 u 2",
+    "sycorax",
+    "u xvii sycorax",
+    "uranus xvii",
+    "uranus xvii sycorax"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17965",
+   "name": "Kiviuq",
+   "title": "Kiviuq (moon)",
+   "tier": "gem",
+   "views": 7552,
+   "accept": [
+    "kiviuq",
+    "s 2000 s 5",
+    "s 2000 s5",
+    "s xxiv kiviuq",
+    "saturn xxiv",
+    "saturn xxiv kiviuq"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17425",
+   "name": "Pasiphae",
+   "title": "Pasiphae (moon)",
+   "tier": "buried",
+   "views": 7544,
+   "accept": [
+    "1908 cj",
+    "exploration of pasiphae",
+    "j viii pasiphae",
+    "jupiter viii",
+    "jupiter viii pasiphae",
+    "pasiphae",
+    "poseidon"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17788",
+   "name": "Anthe",
+   "title": "Anthe (moon)",
+   "tier": "buried",
+   "views": 7515,
+   "accept": [
+    "anthe",
+    "exploration of anthe",
+    "s 2007 s 4",
+    "s xlix anthe",
+    "saturn xlix",
+    "saturn xlix anthe"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15655",
+   "name": "Cupid",
+   "title": "Cupid (moon)",
+   "tier": "buried",
+   "views": 7369,
+   "accept": [
+    "cupid",
+    "s 2003 u 2",
+    "s 2003 u2",
+    "u xxvii cupid",
+    "uranus xxvii",
+    "uranus xxvii cupid"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q18465",
+   "name": "Francisco",
+   "title": "Francisco (moon)",
+   "tier": "buried",
+   "views": 7249,
+   "accept": [
+    "francisco",
+    "s 2001 u 3",
+    "s 2001 u3",
+    "u xxii francisco",
+    "urano xxii",
+    "uranus xxii",
+    "uranus xxii francisco"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17446",
+   "name": "Kore",
+   "title": "Kore (moon)",
+   "tier": "gem",
+   "views": 7247,
+   "accept": [
+    "j xlix kore",
+    "jupiter xlix",
+    "jupiter xlix kore",
+    "kore",
+    "s 2003 j 14",
+    "s 2003 j14"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q16837",
+   "name": "Leda",
+   "title": "Leda (moon)",
+   "tier": "buried",
+   "views": 7213,
+   "accept": [
+    "exploration of leda",
+    "j xiii leda",
+    "jupiter xiii",
+    "jupiter xiii leda",
+    "leda"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15658",
+   "name": "Belinda",
+   "title": "Belinda (moon)",
+   "tier": "buried",
+   "views": 7197,
+   "accept": [
+    "1986u5",
+    "belinda",
+    "s 1986 u 5",
+    "u xiv belinda",
+    "uranus xiv",
+    "uranus xiv belinda"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17091",
+   "name": "Kallichore",
+   "title": "Kallichore (moon)",
+   "tier": "gem",
+   "views": 7062,
+   "accept": [
+    "j xliv kallichore",
+    "jupiter xliv",
+    "jupiter xliv kallichore",
+    "kallichore",
+    "s 2003 j 11",
+    "s 2003 j11"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15637",
+   "name": "Desdemona",
+   "title": "Desdemona (moon)",
+   "tier": "buried",
+   "views": 6880,
+   "accept": [
+    "1986u6",
+    "desdemona",
+    "s 1986 u 6",
+    "u x desdemona",
+    "uranus x",
+    "uranus x desdemona"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q16960",
+   "name": "Ananke",
+   "title": "Ananke (moon)",
+   "tier": "buried",
+   "views": 6741,
+   "accept": [
+    "ananke",
+    "exploration of ananke",
+    "j xii ananke",
+    "jupiter xii",
+    "jupiter xii ananke"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15633",
+   "name": "Cressida",
+   "title": "Cressida (moon)",
+   "tier": "buried",
+   "views": 6698,
+   "accept": [
+    "1986 u3",
+    "1986u3",
+    "cressida",
+    "s 1986 u 3",
+    "u ix cressida",
+    "uranus ix",
+    "uranus ix cressida"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15667",
+   "name": "Mab",
+   "title": "Mab (moon)",
+   "tier": "buried",
+   "views": 6436,
+   "accept": [
+    "mab",
+    "s 2003 u 1",
+    "s 2003 u1",
+    "u xxvi mab",
+    "uranus xxvi",
+    "uranus xxvi mab"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q18481",
+   "name": "Caliban",
+   "title": "Caliban (moon)",
+   "tier": "buried",
+   "views": 6253,
+   "accept": [
+    "caliban",
+    "s 1997 u 1",
+    "u xvi caliban",
+    "uranus xvi",
+    "uranus xvi caliban"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q18238",
+   "name": "Ymir",
+   "title": "Ymir (moon)",
+   "tier": "buried",
+   "views": 6239,
+   "accept": [
+    "s 2000 s 1",
+    "s xix ymir",
+    "saturn xix",
+    "saturn xix ymir",
+    "ymir"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15643",
+   "name": "Juliet",
+   "title": "Juliet (moon)",
+   "tier": "buried",
+   "views": 6215,
+   "accept": [
+    "1986u2",
+    "juliet",
+    "s 1986 u 2",
+    "u xi juliet",
+    "uranus xi",
+    "uranus xi juliet"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15629",
+   "name": "Bianca",
+   "title": "Bianca (moon)",
+   "tier": "buried",
+   "views": 6160,
+   "accept": [
+    "bianca",
+    "s 1986 u 9",
+    "u viii bianca",
+    "uranus viii",
+    "uranus viii bianca"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15644",
+   "name": "Portia",
+   "title": "Portia (moon)",
+   "tier": "buried",
+   "views": 6032,
+   "accept": [
+    "1986 u1",
+    "1986u1",
+    "portia",
+    "portia group",
+    "s 1986 u 1",
+    "u xii portia",
+    "uranus xii",
+    "uranus xii portia"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q19517",
+   "name": "Sao",
+   "title": "Sao (moon)",
+   "tier": "gem",
+   "views": 6032,
+   "accept": [
+    "n xi sao",
+    "neptune xi",
+    "neptune xi sao",
+    "s 2002 n 2",
+    "s 2002 n2",
+    "sao"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q18024",
+   "name": "Siarnaq",
+   "title": "Siarnaq",
+   "tier": "gem",
+   "views": 5872,
+   "accept": [
+    "s 2000 and 160 s and 160 3",
+    "s 2000 s 3",
+    "s 2000 s3",
+    "s xxix siarnaq",
+    "saturn xxix",
+    "saturn xxix siarnaq",
+    "siarnaq"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17396",
+   "name": "Callirrhoe",
+   "title": "Callirrhoe (moon)",
+   "tier": "gem",
+   "views": 5663,
+   "accept": [
+    "1999 ux18",
+    "callirhoe",
+    "callirrhoe",
+    "j xvii callirrhoe",
+    "jupiter xvii",
+    "jupiter xvii callirrhoe",
+    "s 1999 j 1",
+    "s 1999 j1"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q19535",
+   "name": "Psamathe",
+   "title": "Psamathe (moon)",
+   "tier": "gem",
+   "views": 5589,
+   "accept": [
+    "n x psamathe",
+    "neptune x",
+    "neptune x psamathe",
+    "psamathe",
+    "s 2003 n 1",
+    "s 2003 n1"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q190536",
+   "name": "Dia",
+   "title": "Dia (moon)",
+   "tier": "gem",
+   "views": 5290,
+   "accept": [
+    "dia",
+    "j liii dia",
+    "jupiter liii",
+    "jupiter liii dia",
+    "jupiters lost moon",
+    "s 2000 j 11",
+    "s 2000 j11"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q18501",
+   "name": "Ferdinand",
+   "title": "Ferdinand (moon)",
+   "tier": "buried",
+   "views": 5110,
+   "accept": [
+    "ferdinand",
+    "s 2001 u 2",
+    "s 2001 u2",
+    "u xxiv ferdinand",
+    "uranus xxiv",
+    "uranus xxiv ferdinand"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17420",
+   "name": "Cyllene",
+   "title": "Cyllene (moon)",
+   "tier": "gem",
+   "views": 5085,
+   "accept": [
+    "cyllene",
+    "j xlviii cyllene",
+    "jupiter xlviii",
+    "jupiter xlviii cyllene",
+    "s 2003 j 13",
+    "s 2003 j13"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15660",
+   "name": "Perdita",
+   "title": "Perdita (moon)",
+   "tier": "buried",
+   "views": 5022,
+   "accept": [
+    "perdita",
+    "s 1986 u 10",
+    "s 1986 u10",
+    "u xxv perdita",
+    "uranus xxv",
+    "uranus xxv perdita"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17982",
+   "name": "Skathi",
+   "title": "Skathi (moon)",
+   "tier": "gem",
+   "views": 4954,
+   "accept": [
+    "s 2000 s 8",
+    "s 2000 s8",
+    "s xxvii skathi",
+    "saturn xxvii",
+    "saturn xxvii skathi",
+    "skadi",
+    "skathi"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q15646",
+   "name": "Rosalind",
+   "title": "Rosalind (moon)",
+   "tier": "buried",
+   "views": 4928,
+   "accept": [
+    "1986 u4",
+    "1986u4",
+    "rosalind",
+    "s 1986 u 4",
+    "u xiii rosalind",
+    "uranus xiii",
+    "uranus xiii rosalind"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q55594492",
+   "name": "Ersa",
+   "title": "Ersa (moon)",
+   "tier": "gem",
+   "views": 4847,
+   "accept": [
+    "ersa",
+    "j lxxi ersa",
+    "jupiter lxxi",
+    "jupiter lxxi ersa",
+    "s 2018 j 1"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q19527",
+   "name": "Laomedeia",
+   "title": "Laomedeia",
+   "tier": "gem",
+   "views": 4803,
+   "accept": [
+    "laomedeia",
+    "n xii laomedeia",
+    "neptune xii",
+    "neptune xii laomedeia",
+    "s 2002 n 3",
+    "s 2002 n3"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17995",
+   "name": "Albiorix",
+   "title": "Albiorix (moon)",
+   "tier": "gem",
+   "views": 4799,
+   "accept": [
+    "albiorix",
+    "s 2000 s 11",
+    "s 2000 s11",
+    "s xxvi albiorix",
+    "saturn xxvi",
+    "saturn xxvi albiorix"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q16884",
+   "name": "Euporie",
+   "title": "Euporie (moon)",
+   "tier": "gem",
+   "views": 4554,
+   "accept": [
+    "euporie",
+    "j xxxiv euporie",
+    "jupiter xxxiv",
+    "jupiter xxxiv euporie",
+    "s 2001 j 10"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q16936",
+   "name": "Praxidike",
+   "title": "Praxidike (moon)",
+   "tier": "gem",
+   "views": 4509,
+   "accept": [
+    "j xxvii praxidike",
+    "jupiter xxvii",
+    "jupiter xxvii praxidike",
+    "praxidike",
+    "s 2000 j 7"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17979",
+   "name": "Paaliaq",
+   "title": "Paaliaq",
+   "tier": "gem",
+   "views": 4488,
+   "accept": [
+    "paaliaq",
+    "s 2000 s 2",
+    "s 2000 s2",
+    "s xx paaliaq",
+    "saturn xx",
+    "saturn xx paaliaq"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17971",
+   "name": "Ijiraq",
+   "title": "Ijiraq (moon)",
+   "tier": "gem",
+   "views": 4162,
+   "accept": [
+    "ijiraq",
+    "s 2000 s 6",
+    "s 2000 s6",
+    "s xxii ijiraq",
+    "saturn xxii",
+    "saturn xxii ijiraq"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q16968",
+   "name": "Herse",
+   "title": "Herse (moon)",
+   "tier": "gem",
+   "views": 4017,
+   "accept": [
+    "herse",
+    "j l herse",
+    "jupiter l",
+    "jupiter l herse",
+    "s 2003 j 17",
+    "s 2003 j17"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q55594494",
+   "name": "Pandia",
+   "title": "Pandia (moon)",
+   "tier": "gem",
+   "views": 3940,
+   "accept": [
+    "j lxv pandia",
+    "jupiter lxv",
+    "jupiter lxv pandia",
+    "pandia",
+    "s 2017 j 4"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q18178",
+   "name": "Jarnsaxa",
+   "title": "Jarnsaxa (moon)",
+   "tier": "gem",
+   "views": 3888,
+   "accept": [
+    "jarnsaxa",
+    "s 2006 s 6",
+    "s 2006 s6",
+    "s l jarnsaxa",
+    "saturn l",
+    "saturn l jarnsaxa"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q216770",
+   "name": "Philophrosyne",
+   "title": "Philophrosyne (moon)",
+   "tier": "gem",
+   "views": 3673,
+   "accept": [
+    "j lviii philophrosyne",
+    "jupiter lviii",
+    "jupiter lviii philophrosyne",
+    "philophrosyne",
+    "s 2003 j 15",
+    "s 2003 j15"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q17414",
+   "name": "Pasithee",
+   "title": "Pasithee (moon)",
+   "tier": "gem",
+   "views": 3665,
+   "accept": [
+    "j xxxviii pasithee",
+    "jupiter xxxviii",
+    "jupiter xxxviii pasithee",
+    "pasithee",
+    "s 2001 j 6"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q18201",
+   "name": "Aegir",
+   "title": "Aegir (moon)",
+   "tier": "gem",
+   "views": 3617,
+   "accept": [
+    "aegir",
+    "s 2004 s 10",
+    "s 2004 s10",
+    "s xxxvi aegir",
+    "saturn xxxvi",
+    "saturn xxxvi aegir"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q16913",
+   "name": "Iocaste",
+   "title": "Iocaste (moon)",
+   "tier": "gem",
+   "views": 3562,
+   "accept": [
+    "iocaste",
+    "j xxiv iocaste",
+    "jupiter xxiv",
+    "jupiter xxiv iocaste",
+    "s 2000 j 3"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q16904",
+   "name": "Orthosie",
+   "title": "Orthosie (moon)",
+   "tier": "gem",
+   "views": 3545,
+   "accept": [
+    "j xxxv orthosie",
+    "jupiter xxxv",
+    "jupiter xxxv orthosie",
+    "orthosie",
+    "s 2001 j 9"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18207",
+   "name": "Narvi",
+   "title": "Narvi (moon)",
+   "tier": "gem",
+   "views": 3537,
+   "accept": [
+    "narvi",
+    "s 2003 s 1",
+    "s 2003 s1",
+    "s xxxi narvi",
+    "saturn xxxi",
+    "saturn xxxi narvi"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17109",
+   "name": "Kalyke",
+   "title": "Kalyke",
+   "tier": "gem",
+   "views": 3521,
+   "accept": [
+    "j xxiii kalyke",
+    "jupiter xxiii",
+    "jupiter xxiii kalyke",
+    "kalyke",
+    "s 2000 j 2"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18494",
+   "name": "Trinculo",
+   "title": "Trinculo (moon)",
+   "tier": "buried",
+   "views": 3506,
+   "accept": [
+    "s 2001 u 1",
+    "s 2001 u1",
+    "trinculo",
+    "u xxi trinculo",
+    "uranus xxi",
+    "uranus xxi trinculo"
+   ]
+  },
+  {
+   "id": "Q16898",
+   "name": "Helike",
+   "title": "Helike (moon)",
+   "tier": "gem",
+   "views": 3494,
+   "accept": [
+    "helike",
+    "j xlv helike",
+    "jupiter xlv",
+    "jupiter xlv helike",
+    "s 2003 j 6",
+    "s 2003 j6"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17999",
+   "name": "Bebhionn",
+   "title": "Bebhionn (moon)",
+   "tier": "gem",
+   "views": 3491,
+   "accept": [
+    "bebhionn",
+    "s 2004 s 11",
+    "s 2004 s11",
+    "s xxxvii bebhionn",
+    "saturn xxxvii",
+    "saturn xxxvii bebhionn"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18039",
+   "name": "Tarvos",
+   "title": "Tarvos (moon)",
+   "tier": "gem",
+   "views": 3479,
+   "accept": [
+    "s 2000 s 4",
+    "s 2000 s4",
+    "s xxi tarvos",
+    "saturn xxi",
+    "saturn xxi tarvos",
+    "tarvos"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18229",
+   "name": "Fenrir",
+   "title": "Fenrir (moon)",
+   "tier": "gem",
+   "views": 3470,
+   "accept": [
+    "fenrir",
+    "s 2004 s 16",
+    "s 2004 s16",
+    "s xli fenrir",
+    "saturn xli",
+    "saturn xli fenrir"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18234",
+   "name": "Fornjot",
+   "title": "Fornjot (moon)",
+   "tier": "gem",
+   "views": 3437,
+   "accept": [
+    "fornjot",
+    "s 2004 s 8",
+    "s 2004 s8",
+    "s xlii fornjot",
+    "saturn xlii",
+    "saturn xlii fornjot"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18497",
+   "name": "Prospero",
+   "title": "Prospero (moon)",
+   "tier": "buried",
+   "views": 3413,
+   "accept": [
+    "prospero",
+    "s 1999 u 3",
+    "u xviii prospero",
+    "uranus xviii",
+    "uranus xviii prospero"
+   ]
+  },
+  {
+   "id": "Q18004",
+   "name": "Erriapus",
+   "title": "Erriapus",
+   "tier": "gem",
+   "views": 3412,
+   "accept": [
+    "erriapo",
+    "erriapus",
+    "s 2000 s 10",
+    "s 2000 s10",
+    "s xxviii erriapus",
+    "saturn xxviii",
+    "saturn xxviii erriapus"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18195",
+   "name": "Bergelmir",
+   "title": "Bergelmir (moon)",
+   "tier": "gem",
+   "views": 3409,
+   "accept": [
+    "bergelmir",
+    "s 2004 s 15",
+    "s 2004 s15",
+    "s xxxviii bergelmir",
+    "saturn xxxviii",
+    "saturn xxxviii bergelmir"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18500",
+   "name": "Setebos",
+   "title": "Setebos (moon)",
+   "tier": "buried",
+   "views": 3385,
+   "accept": [
+    "s 1999 u 1",
+    "setebos",
+    "u xix setebos",
+    "uranus xix",
+    "uranus xix setebos"
+   ]
+  },
+  {
+   "id": "Q16974",
+   "name": "Aitne",
+   "title": "Aitne (moon)",
+   "tier": "gem",
+   "views": 3375,
+   "accept": [
+    "aitne",
+    "j xxxi aitne",
+    "jupiter xxxi",
+    "jupiter xxxi aitne",
+    "s 2001 j 11"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18488",
+   "name": "Stephano",
+   "title": "Stephano (moon)",
+   "tier": "buried",
+   "views": 3371,
+   "accept": [
+    "s 1999 u 2",
+    "stephano",
+    "u xx stephano",
+    "uranus xx",
+    "uranus xx stephano"
+   ]
+  },
+  {
+   "id": "Q17077",
+   "name": "Aoede",
+   "title": "Aoede (moon)",
+   "tier": "gem",
+   "views": 3317,
+   "accept": [
+    "aoede",
+    "j xli aoede",
+    "jupiter xli",
+    "jupiter xli aoede",
+    "s 2003 j 7",
+    "s 2003 j7"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18213",
+   "name": "Bestla",
+   "title": "Bestla (moon)",
+   "tier": "gem",
+   "views": 3206,
+   "accept": [
+    "bestla",
+    "s 2004 s 18",
+    "s 2004 s18",
+    "s xxxix bestla",
+    "saturn xxxix",
+    "saturn xxxix bestla"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17429",
+   "name": "Arche",
+   "title": "Arche (moon)",
+   "tier": "gem",
+   "views": 3122,
+   "accept": [
+    "arche",
+    "j xliii arche",
+    "jupiter xliii",
+    "jupiter xliii arche",
+    "s 2002 j 1",
+    "s 2002 j1"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17002",
+   "name": "Kale",
+   "title": "Kale (moon)",
+   "tier": "gem",
+   "views": 3060,
+   "accept": [
+    "j xxxvii kale",
+    "jupiter xxxvii",
+    "jupiter xxxvii kale",
+    "kale",
+    "s 2001 j 8"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q16946",
+   "name": "Mneme",
+   "title": "Mneme (moon)",
+   "tier": "gem",
+   "views": 3054,
+   "accept": [
+    "j xl mneme",
+    "jupiter xl",
+    "jupiter xl mneme",
+    "mneme",
+    "s 2003 j 21",
+    "s 2003 j21"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18183",
+   "name": "Mundilfari",
+   "title": "Mundilfari (moon)",
+   "tier": "gem",
+   "views": 3018,
+   "accept": [
+    "mundilfari",
+    "s 2000 s 9",
+    "s 2000 s9",
+    "s xxv mundilfari",
+    "saturn xxv",
+    "saturn xxv mundilfari"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17406",
+   "name": "Eurydome",
+   "title": "Eurydome (moon)",
+   "tier": "gem",
+   "views": 3009,
+   "accept": [
+    "eurydome",
+    "j xxxii eurydome",
+    "jupiter xxxii",
+    "jupiter xxxii eurydome",
+    "s 2001 j 4"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17439",
+   "name": "Autonoe",
+   "title": "Autonoe (moon)",
+   "tier": "gem",
+   "views": 3000,
+   "accept": [
+    "autonoe",
+    "j xxviii autonoe",
+    "jupiter xxviii",
+    "jupiter xxviii autonoe",
+    "s 2001 j 1"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q214002",
+   "name": "Eirene",
+   "title": "Eirene (moon)",
+   "tier": "gem",
+   "views": 2949,
+   "accept": [
+    "eirene",
+    "j lvii eirene",
+    "jupiter lvii",
+    "jupiter lvii eirene",
+    "s 2003 j 5",
+    "s 2003 j5"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q16956",
+   "name": "Thyone",
+   "title": "Thyone (moon)",
+   "tier": "gem",
+   "views": 2894,
+   "accept": [
+    "j xxix thyone",
+    "jupiter xxix",
+    "jupiter xxix thyone",
+    "s 2001 j 2",
+    "thyone"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18235",
+   "name": "Surtur",
+   "title": "Surtur (moon)",
+   "tier": "gem",
+   "views": 2893,
+   "accept": [
+    "s 2006 s 7",
+    "s xlviii surtur",
+    "saturn xlviii",
+    "saturn xlviii surtur",
+    "surtur"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q70072812",
+   "name": "Eggther",
+   "title": "Eggther (moon)",
+   "tier": "gem",
+   "views": 2865,
+   "accept": [
+    "eggther",
+    "s 2004 s 27",
+    "saturn lix"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q16886",
+   "name": "Euanthe",
+   "title": "Euanthe (moon)",
+   "tier": "gem",
+   "views": 2862,
+   "accept": [
+    "euanthe",
+    "j xxxiii euanthe",
+    "jupiter xxxiii",
+    "jupiter xxxiii euanthe",
+    "s 2001 j 7"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18001",
+   "name": "Skoll",
+   "title": "Skoll (moon)",
+   "tier": "gem",
+   "views": 2835,
+   "accept": [
+    "s 2006 s 8",
+    "s 2006 s8",
+    "s xlvii skoll",
+    "saturn xlvii",
+    "saturn xlvii skoll",
+    "skoll"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18223",
+   "name": "Thrymr",
+   "title": "Thrymr (moon)",
+   "tier": "gem",
+   "views": 2819,
+   "accept": [
+    "s 2000 s 7",
+    "s xxx thrymr",
+    "saturn xxx",
+    "saturn xxx thrymr",
+    "thrym",
+    "thrymr"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q70072703",
+   "name": "Angrboda",
+   "title": "Angrboda (moon)",
+   "tier": "gem",
+   "views": 2802,
+   "accept": [
+    "angrboda",
+    "s 2004 s 22",
+    "saturn lv"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17432",
+   "name": "Isonoe",
+   "title": "Isonoe (moon)",
+   "tier": "gem",
+   "views": 2794,
+   "accept": [
+    "isonoe",
+    "j xxvi isonoe",
+    "jupiter xxvi",
+    "jupiter xxvi isonoe",
+    "s 2000 j 6"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q16942",
+   "name": "Harpalyke",
+   "title": "Harpalyke (moon)",
+   "tier": "gem",
+   "views": 2724,
+   "accept": [
+    "harpalyke",
+    "j xxii harpalyke",
+    "jupiter xxii",
+    "jupiter xxii harpalyke",
+    "s 2000 j 5"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18236",
+   "name": "Kari",
+   "title": "Kari (moon)",
+   "tier": "gem",
+   "views": 2696,
+   "accept": [
+    "kari",
+    "s 2006 s 2",
+    "s xlv kari",
+    "saturn xlv",
+    "saturn xlv kari"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18016",
+   "name": "Greip",
+   "title": "Greip (moon)",
+   "tier": "gem",
+   "views": 2692,
+   "accept": [
+    "greip",
+    "s 2006 s 4",
+    "s 2006 s4",
+    "s li greip",
+    "saturn li",
+    "saturn li greip"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17448",
+   "name": "Megaclite",
+   "title": "Megaclite",
+   "tier": "gem",
+   "views": 2670,
+   "accept": [
+    "j xix megaclite",
+    "jupiter xix",
+    "jupiter xix megaclite",
+    "magaclite",
+    "megaclite",
+    "s 2000 j 8"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18010",
+   "name": "Tarqeq",
+   "title": "Tarqeq",
+   "tier": "gem",
+   "views": 2610,
+   "accept": [
+    "s 2007 s 1",
+    "s 2007 s1",
+    "s lii tarqeq",
+    "saturn lii",
+    "saturn lii tarqeq",
+    "tarqeq"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18217",
+   "name": "Farbauti",
+   "title": "Farbauti (moon)",
+   "tier": "gem",
+   "views": 2568,
+   "accept": [
+    "farbauti",
+    "s 2004 s 9",
+    "s 2004 s9",
+    "s xl farbauti",
+    "saturn xl",
+    "saturn xl farbauti"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q16885",
+   "name": "Thelxinoe",
+   "title": "Thelxinoe (moon)",
+   "tier": "gem",
+   "views": 2556,
+   "accept": [
+    "j xlii thelxinoe",
+    "jupiter xlii",
+    "jupiter xlii thelxinoe",
+    "s 2003 j 22",
+    "s 2003 j22",
+    "thelxinoe"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q16949",
+   "name": "Hermippe",
+   "title": "Hermippe (moon)",
+   "tier": "gem",
+   "views": 2484,
+   "accept": [
+    "hermippe",
+    "j xxx hermippe",
+    "jupiter xxx",
+    "jupiter xxx hermippe",
+    "s 2001 j 3"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17011",
+   "name": "Taygete",
+   "title": "Taygete (moon)",
+   "tier": "gem",
+   "views": 2478,
+   "accept": [
+    "j xx taygete",
+    "jupiter xx",
+    "jupiter xx taygete",
+    "s 2000 j 9",
+    "taygete"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q17426",
+   "name": "Hegemone",
+   "title": "Hegemone (moon)",
+   "tier": "gem",
+   "views": 2400,
+   "accept": [
+    "hegemone",
+    "j xxxix hegemone",
+    "jupiter xxxix",
+    "jupiter xxxix hegemone",
+    "s 2003 j 8",
+    "s 2003 j8"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18032",
+   "name": "Hyrrokkin",
+   "title": "Hyrrokkin (moon)",
+   "tier": "gem",
+   "views": 2379,
+   "accept": [
+    "hyrokkin",
+    "hyrrokkin",
+    "s 2004 s 19",
+    "s 2004 s19",
+    "s xliv hyrrokkin",
+    "saturn xliv",
+    "saturn xliv hyrrokkin"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q70012792",
+   "name": "Gridr",
+   "title": "Gridr (moon)",
+   "tier": "gem",
+   "views": 2373,
+   "accept": [
+    "gridr",
+    "s 2004 s 20",
+    "saturn liv"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q70141904",
+   "name": "Thiazzi",
+   "title": "Thiazzi (moon)",
+   "tier": "gem",
+   "views": 2349,
+   "accept": [
+    "s 2004 s 33",
+    "saturn lxiii",
+    "thiazzi"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q70072804",
+   "name": "Skrymir",
+   "title": "Skrymir (moon)",
+   "tier": "gem",
+   "views": 2345,
+   "accept": [
+    "s 2004 s 23",
+    "saturn lvi",
+    "skrymir"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18220",
+   "name": "Hati",
+   "title": "Hati (moon)",
+   "tier": "gem",
+   "views": 2344,
+   "accept": [
+    "hati",
+    "s 2004 s 14",
+    "s 2004 s14",
+    "s xliii hati",
+    "saturn xliii",
+    "saturn xliii hati"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18239",
+   "name": "Loge",
+   "title": "Loge (moon)",
+   "tier": "gem",
+   "views": 2275,
+   "accept": [
+    "loge",
+    "s 2006 s 5",
+    "s xlvi loge",
+    "saturn xlvi",
+    "saturn xlvi loge"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q18214",
+   "name": "Suttungr",
+   "title": "Suttungr (moon)",
+   "tier": "gem",
+   "views": 2197,
+   "accept": [
+    "s 2000 s 12",
+    "s xxiii suttungr",
+    "saturn xxiii",
+    "saturn xxiii suttungr",
+    "suttung",
+    "suttungr"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q70141937",
+   "name": "Alvaldi",
+   "title": "Alvaldi (moon)",
+   "tier": "gem",
+   "views": 2157,
+   "accept": [
+    "alvaldi",
+    "s 2004 s 35",
+    "saturn lxv"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q70142016",
+   "name": "Geirrod",
+   "title": "Geirrod (moon)",
+   "tier": "gem",
+   "views": 2086,
+   "accept": [
+    "geirrod",
+    "s 2004 s 38",
+    "saturn lxvi"
+   ]
+  },
+  {
+   "id": "Q70072808",
+   "name": "Gerd",
+   "title": "Gerd (moon)",
+   "tier": "gem",
+   "views": 2034,
+   "accept": [
+    "gerd",
+    "s 2004 s 25",
+    "saturn lvii"
+   ]
+  },
+  {
+   "id": "Q17068",
+   "name": "Erinome",
+   "title": "Erinome",
+   "tier": "gem",
+   "views": 1954,
+   "accept": [
+    "erinome",
+    "j xxv erinome",
+    "jupiter xxv",
+    "jupiter xxv erinome",
+    "s 2000 j 4"
+   ]
+  },
+  {
+   "id": "Q70141886",
+   "name": "Gunnlod",
+   "title": "Gunnlod (moon)",
+   "tier": "gem",
+   "views": 1930,
+   "accept": [
+    "gunnlod",
+    "s 2004 s 32",
+    "saturn lxii"
+   ]
+  },
+  {
+   "id": "Q70072817",
+   "name": "Beli",
+   "title": "Beli (moon)",
+   "tier": "gem",
+   "views": 1924,
+   "accept": [
+    "beli",
+    "s 2004 s 30",
+    "saturn lxi"
+   ]
+  },
+  {
+   "id": "Q17035",
+   "name": "Chaldene",
+   "title": "Chaldene",
+   "tier": "gem",
+   "views": 1889,
+   "accept": [
+    "chaldene",
+    "j xxi chaldene",
+    "jupiter xxi",
+    "jupiter xxi chaldene",
+    "s 2000 j 10"
+   ]
+  },
+  {
+   "id": "Q17421",
+   "name": "Eukelade",
+   "title": "Eukelade",
+   "tier": "gem",
+   "views": 1592,
+   "accept": [
+    "eukelade",
+    "j xlvii eukelade",
+    "jupiter xlvii",
+    "jupiter xlvii eukelade",
+    "s 2003 j 1",
+    "s 2003 j1"
+   ]
+  },
+  {
+   "id": "Q17436",
+   "name": "Sponde",
+   "title": "Sponde",
+   "tier": "gem",
+   "views": 1243,
+   "accept": [
+    "j xxxvi sponde",
+    "jupiter xxxvi",
+    "jupiter xxxvi sponde",
+    "s 2001 j 5",
+    "sponde"
+   ]
+  }
+ ]
+}

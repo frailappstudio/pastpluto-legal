@@ -1,0 +1,1508 @@
+{
+ "id": "dinosaur",
+ "prompt": "Name a dinosaur",
+ "answers": [
+  {
+   "id": "w:Tyrannosaurus",
+   "name": "Tyrannosaurus",
+   "title": "Tyrannosaurus",
+   "tier": "common",
+   "accept": [
+    "t rex",
+    "trex",
+    "tyrannosaurus",
+    "tyrannosaurus rex"
+   ]
+  },
+  {
+   "id": "w:Triceratops",
+   "name": "Triceratops",
+   "title": "Triceratops",
+   "tier": "common",
+   "accept": [
+    "triceratops"
+   ]
+  },
+  {
+   "id": "w:Velociraptor",
+   "name": "Velociraptor",
+   "title": "Velociraptor",
+   "tier": "common",
+   "accept": [
+    "raptor",
+    "velociraptor"
+   ]
+  },
+  {
+   "id": "w:Stegosaurus",
+   "name": "Stegosaurus",
+   "title": "Stegosaurus",
+   "tier": "common",
+   "accept": [
+    "stegosaurus"
+   ]
+  },
+  {
+   "id": "w:Diplodocus",
+   "name": "Diplodocus",
+   "title": "Diplodocus",
+   "tier": "common",
+   "accept": [
+    "diplodocus"
+   ]
+  },
+  {
+   "id": "w:Brachiosaurus",
+   "name": "Brachiosaurus",
+   "title": "Brachiosaurus",
+   "tier": "known",
+   "accept": [
+    "brachiosaurus"
+   ]
+  },
+  {
+   "id": "w:Ankylosaurus",
+   "name": "Ankylosaurus",
+   "title": "Ankylosaurus",
+   "tier": "known",
+   "accept": [
+    "ankylosaurus"
+   ]
+  },
+  {
+   "id": "w:Spinosaurus",
+   "name": "Spinosaurus",
+   "title": "Spinosaurus",
+   "tier": "known",
+   "accept": [
+    "spinosaurus"
+   ]
+  },
+  {
+   "id": "w:Brontosaurus",
+   "name": "Brontosaurus",
+   "title": "Brontosaurus",
+   "tier": "known",
+   "accept": [
+    "brontosaurus"
+   ]
+  },
+  {
+   "id": "w:Allosaurus",
+   "name": "Allosaurus",
+   "title": "Allosaurus",
+   "tier": "known",
+   "accept": [
+    "allosaurus"
+   ]
+  },
+  {
+   "id": "w:Iguanodon",
+   "name": "Iguanodon",
+   "title": "Iguanodon",
+   "tier": "known",
+   "accept": [
+    "iguanodon"
+   ]
+  },
+  {
+   "id": "w:Dilophosaurus",
+   "name": "Dilophosaurus",
+   "title": "Dilophosaurus",
+   "tier": "known",
+   "accept": [
+    "dilophosaurus"
+   ]
+  },
+  {
+   "id": "w:Megalosaurus",
+   "name": "Megalosaurus",
+   "title": "Megalosaurus",
+   "tier": "uncommon",
+   "accept": [
+    "megalosaurus"
+   ]
+  },
+  {
+   "id": "w:Parasaurolophus",
+   "name": "Parasaurolophus",
+   "title": "Parasaurolophus",
+   "tier": "uncommon",
+   "accept": [
+    "parasaurolophus"
+   ]
+  },
+  {
+   "id": "w:Carnotaurus",
+   "name": "Carnotaurus",
+   "title": "Carnotaurus",
+   "tier": "uncommon",
+   "accept": [
+    "carnotaurus"
+   ]
+  },
+  {
+   "id": "w:Compsognathus",
+   "name": "Compsognathus",
+   "title": "Compsognathus",
+   "tier": "uncommon",
+   "accept": [
+    "compsognathus"
+   ]
+  },
+  {
+   "id": "w:Pachycephalosaurus",
+   "name": "Pachycephalosaurus",
+   "title": "Pachycephalosaurus",
+   "tier": "uncommon",
+   "accept": [
+    "pachycephalosaurus"
+   ]
+  },
+  {
+   "id": "w:Gallimimus",
+   "name": "Gallimimus",
+   "title": "Gallimimus",
+   "tier": "uncommon",
+   "accept": [
+    "gallimimus"
+   ]
+  },
+  {
+   "id": "w:Giganotosaurus",
+   "name": "Giganotosaurus",
+   "title": "Giganotosaurus",
+   "tier": "uncommon",
+   "accept": [
+    "giganotosaurus"
+   ]
+  },
+  {
+   "id": "w:Archaeopteryx",
+   "name": "Archaeopteryx",
+   "title": "Archaeopteryx",
+   "tier": "uncommon",
+   "accept": [
+    "archaeopteryx"
+   ]
+  },
+  {
+   "id": "w:Deinonychus",
+   "name": "Deinonychus",
+   "title": "Deinonychus",
+   "tier": "uncommon",
+   "accept": [
+    "deinonychus"
+   ]
+  },
+  {
+   "id": "w:Utahraptor",
+   "name": "Utahraptor",
+   "title": "Utahraptor",
+   "tier": "uncommon",
+   "accept": [
+    "utahraptor"
+   ]
+  },
+  {
+   "id": "w:Baryonyx",
+   "name": "Baryonyx",
+   "title": "Baryonyx",
+   "tier": "uncommon",
+   "accept": [
+    "baryonyx"
+   ]
+  },
+  {
+   "id": "w:Argentinosaurus",
+   "name": "Argentinosaurus",
+   "title": "Argentinosaurus",
+   "tier": "uncommon",
+   "accept": [
+    "argentinosaurus"
+   ]
+  },
+  {
+   "id": "w:Apatosaurus",
+   "name": "Apatosaurus",
+   "title": "Apatosaurus",
+   "tier": "uncommon",
+   "accept": [
+    "apatosaurus"
+   ]
+  },
+  {
+   "id": "w:Protoceratops",
+   "name": "Protoceratops",
+   "title": "Protoceratops",
+   "tier": "uncommon",
+   "accept": [
+    "protoceratops"
+   ]
+  },
+  {
+   "id": "w:Oviraptor",
+   "name": "Oviraptor",
+   "title": "Oviraptor",
+   "tier": "rare",
+   "accept": [
+    "oviraptor"
+   ]
+  },
+  {
+   "id": "w:Styracosaurus",
+   "name": "Styracosaurus",
+   "title": "Styracosaurus",
+   "tier": "rare",
+   "accept": [
+    "styracosaurus"
+   ]
+  },
+  {
+   "id": "w:Therizinosaurus",
+   "name": "Therizinosaurus",
+   "title": "Therizinosaurus",
+   "tier": "rare",
+   "accept": [
+    "therizinosaurus"
+   ]
+  },
+  {
+   "id": "w:Troodon",
+   "name": "Troodon",
+   "title": "Troodon",
+   "tier": "rare",
+   "accept": [
+    "troodon"
+   ]
+  },
+  {
+   "id": "w:Ceratosaurus",
+   "name": "Ceratosaurus",
+   "title": "Ceratosaurus",
+   "tier": "rare",
+   "accept": [
+    "ceratosaurus"
+   ]
+  },
+  {
+   "id": "w:Coelophysis",
+   "name": "Coelophysis",
+   "title": "Coelophysis",
+   "tier": "rare",
+   "accept": [
+    "coelophysis"
+   ]
+  },
+  {
+   "id": "w:Edmontosaurus",
+   "name": "Edmontosaurus",
+   "title": "Edmontosaurus",
+   "tier": "rare",
+   "accept": [
+    "edmontosaurus"
+   ]
+  },
+  {
+   "id": "w:Maiasaura",
+   "name": "Maiasaura",
+   "title": "Maiasaura",
+   "tier": "rare",
+   "accept": [
+    "maiasaura"
+   ]
+  },
+  {
+   "id": "w:Hadrosaurus",
+   "name": "Hadrosaurus",
+   "title": "Hadrosaurus",
+   "tier": "rare",
+   "accept": [
+    "hadrosaurus"
+   ]
+  },
+  {
+   "id": "w:Plateosaurus",
+   "name": "Plateosaurus",
+   "title": "Plateosaurus",
+   "tier": "rare",
+   "accept": [
+    "plateosaurus"
+   ]
+  },
+  {
+   "id": "w:Carcharodontosaurus",
+   "name": "Carcharodontosaurus",
+   "title": "Carcharodontosaurus",
+   "tier": "rare",
+   "accept": [
+    "carcharodontosaurus"
+   ]
+  },
+  {
+   "id": "w:Tarbosaurus",
+   "name": "Tarbosaurus",
+   "title": "Tarbosaurus",
+   "tier": "rare",
+   "accept": [
+    "tarbosaurus"
+   ]
+  },
+  {
+   "id": "w:Albertosaurus",
+   "name": "Albertosaurus",
+   "title": "Albertosaurus",
+   "tier": "rare",
+   "accept": [
+    "albertosaurus"
+   ]
+  },
+  {
+   "id": "w:Microraptor",
+   "name": "Microraptor",
+   "title": "Microraptor",
+   "tier": "rare",
+   "accept": [
+    "microraptor"
+   ]
+  },
+  {
+   "id": "w:Pachyrhinosaurus",
+   "name": "Pachyrhinosaurus",
+   "title": "Pachyrhinosaurus",
+   "tier": "rare",
+   "accept": [
+    "pachyrhinosaurus"
+   ]
+  },
+  {
+   "id": "w:Camarasaurus",
+   "name": "Camarasaurus",
+   "title": "Camarasaurus",
+   "tier": "rare",
+   "accept": [
+    "camarasaurus"
+   ]
+  },
+  {
+   "id": "w:Ornithomimus",
+   "name": "Ornithomimus",
+   "title": "Ornithomimus",
+   "tier": "rare",
+   "accept": [
+    "ornithomimus"
+   ]
+  },
+  {
+   "id": "w:Corythosaurus",
+   "name": "Corythosaurus",
+   "title": "Corythosaurus",
+   "tier": "rare",
+   "accept": [
+    "corythosaurus"
+   ]
+  },
+  {
+   "id": "w:Dreadnoughtus",
+   "name": "Dreadnoughtus",
+   "title": "Dreadnoughtus",
+   "tier": "rare",
+   "accept": [
+    "dreadnoughtus"
+   ]
+  },
+  {
+   "id": "w:Patagotitan",
+   "name": "Patagotitan",
+   "title": "Patagotitan",
+   "tier": "rare",
+   "accept": [
+    "patagotitan"
+   ]
+  },
+  {
+   "id": "w:Mamenchisaurus",
+   "name": "Mamenchisaurus",
+   "title": "Mamenchisaurus",
+   "tier": "rare",
+   "accept": [
+    "mamenchisaurus"
+   ]
+  },
+  {
+   "id": "w:Suchomimus",
+   "name": "Suchomimus",
+   "title": "Suchomimus",
+   "tier": "rare",
+   "accept": [
+    "suchomimus"
+   ]
+  },
+  {
+   "id": "w:Dromaeosaurus",
+   "name": "Dromaeosaurus",
+   "title": "Dromaeosaurus",
+   "tier": "rare",
+   "accept": [
+    "dromaeosaurus"
+   ]
+  },
+  {
+   "id": "w:Gorgosaurus",
+   "name": "Gorgosaurus",
+   "title": "Gorgosaurus",
+   "tier": "rare",
+   "accept": [
+    "gorgosaurus"
+   ]
+  },
+  {
+   "id": "w:Daspletosaurus",
+   "name": "Daspletosaurus",
+   "title": "Daspletosaurus",
+   "tier": "rare",
+   "accept": [
+    "daspletosaurus"
+   ]
+  },
+  {
+   "id": "w:Centrosaurus",
+   "name": "Centrosaurus",
+   "title": "Centrosaurus",
+   "tier": "rare",
+   "accept": [
+    "centrosaurus"
+   ]
+  },
+  {
+   "id": "w:Kentrosaurus",
+   "name": "Kentrosaurus",
+   "title": "Kentrosaurus",
+   "tier": "rare",
+   "accept": [
+    "kentrosaurus"
+   ]
+  },
+  {
+   "id": "w:Psittacosaurus",
+   "name": "Psittacosaurus",
+   "title": "Psittacosaurus",
+   "tier": "buried",
+   "accept": [
+    "psittacosaurus"
+   ]
+  },
+  {
+   "id": "w:Massospondylus",
+   "name": "Massospondylus",
+   "title": "Massospondylus",
+   "tier": "buried",
+   "accept": [
+    "massospondylus"
+   ]
+  },
+  {
+   "id": "w:Cetiosaurus",
+   "name": "Cetiosaurus",
+   "title": "Cetiosaurus",
+   "tier": "buried",
+   "accept": [
+    "cetiosaurus"
+   ]
+  },
+  {
+   "id": "w:Titanosaurus",
+   "name": "Titanosaurus",
+   "title": "Titanosaurus",
+   "tier": "buried",
+   "accept": [
+    "titanosaurus"
+   ]
+  },
+  {
+   "id": "w:Herrerasaurus",
+   "name": "Herrerasaurus",
+   "title": "Herrerasaurus",
+   "tier": "buried",
+   "accept": [
+    "herrerasaurus"
+   ]
+  },
+  {
+   "id": "w:Eoraptor",
+   "name": "Eoraptor",
+   "title": "Eoraptor",
+   "tier": "buried",
+   "accept": [
+    "eoraptor"
+   ]
+  },
+  {
+   "id": "w:Nodosaurus",
+   "name": "Nodosaurus",
+   "title": "Nodosaurus",
+   "tier": "buried",
+   "accept": [
+    "nodosaurus"
+   ]
+  },
+  {
+   "id": "w:Hypsilophodon",
+   "name": "Hypsilophodon",
+   "title": "Hypsilophodon",
+   "tier": "buried",
+   "accept": [
+    "hypsilophodon"
+   ]
+  },
+  {
+   "id": "w:Torosaurus",
+   "name": "Torosaurus",
+   "title": "Torosaurus",
+   "tier": "buried",
+   "accept": [
+    "torosaurus"
+   ]
+  },
+  {
+   "id": "w:Chasmosaurus",
+   "name": "Chasmosaurus",
+   "title": "Chasmosaurus",
+   "tier": "buried",
+   "accept": [
+    "chasmosaurus"
+   ]
+  },
+  {
+   "id": "w:Lambeosaurus",
+   "name": "Lambeosaurus",
+   "title": "Lambeosaurus",
+   "tier": "buried",
+   "accept": [
+    "lambeosaurus"
+   ]
+  },
+  {
+   "id": "w:Euoplocephalus",
+   "name": "Euoplocephalus",
+   "title": "Euoplocephalus",
+   "tier": "buried",
+   "accept": [
+    "euoplocephalus"
+   ]
+  },
+  {
+   "id": "w:Majungasaurus",
+   "name": "Majungasaurus",
+   "title": "Majungasaurus",
+   "tier": "buried",
+   "accept": [
+    "majungasaurus"
+   ]
+  },
+  {
+   "id": "w:Concavenator",
+   "name": "Concavenator",
+   "title": "Concavenator",
+   "tier": "buried",
+   "accept": [
+    "concavenator"
+   ]
+  },
+  {
+   "id": "w:Cryolophosaurus",
+   "name": "Cryolophosaurus",
+   "title": "Cryolophosaurus",
+   "tier": "buried",
+   "accept": [
+    "cryolophosaurus"
+   ]
+  },
+  {
+   "id": "w:Yutyrannus",
+   "name": "Yutyrannus",
+   "title": "Yutyrannus",
+   "tier": "buried",
+   "accept": [
+    "yutyrannus"
+   ]
+  },
+  {
+   "id": "w:Deinocheirus",
+   "name": "Deinocheirus",
+   "title": "Deinocheirus",
+   "tier": "buried",
+   "accept": [
+    "deinocheirus"
+   ]
+  },
+  {
+   "id": "w:Mapusaurus",
+   "name": "Mapusaurus",
+   "title": "Mapusaurus",
+   "tier": "buried",
+   "accept": [
+    "mapusaurus"
+   ]
+  },
+  {
+   "id": "w:Acrocanthosaurus",
+   "name": "Acrocanthosaurus",
+   "title": "Acrocanthosaurus",
+   "tier": "buried",
+   "accept": [
+    "acrocanthosaurus"
+   ]
+  },
+  {
+   "id": "w:Nigersaurus",
+   "name": "Nigersaurus",
+   "title": "Nigersaurus",
+   "tier": "buried",
+   "accept": [
+    "nigersaurus"
+   ]
+  },
+  {
+   "id": "w:Amargasaurus",
+   "name": "Amargasaurus",
+   "title": "Amargasaurus",
+   "tier": "buried",
+   "accept": [
+    "amargasaurus"
+   ]
+  },
+  {
+   "id": "w:Scelidosaurus",
+   "name": "Scelidosaurus",
+   "title": "Scelidosaurus",
+   "tier": "buried",
+   "accept": [
+    "scelidosaurus"
+   ]
+  },
+  {
+   "id": "w:Struthiomimus",
+   "name": "Struthiomimus",
+   "title": "Struthiomimus",
+   "tier": "buried",
+   "accept": [
+    "struthiomimus"
+   ]
+  },
+  {
+   "id": "w:Gigantoraptor",
+   "name": "Gigantoraptor",
+   "title": "Gigantoraptor",
+   "tier": "buried",
+   "accept": [
+    "gigantoraptor"
+   ]
+  },
+  {
+   "id": "w:Citipati",
+   "name": "Citipati",
+   "title": "Citipati",
+   "tier": "buried",
+   "accept": [
+    "citipati"
+   ]
+  },
+  {
+   "id": "w:Sinosauropteryx",
+   "name": "Sinosauropteryx",
+   "title": "Sinosauropteryx",
+   "tier": "buried",
+   "accept": [
+    "sinosauropteryx"
+   ]
+  },
+  {
+   "id": "w:Ouranosaurus",
+   "name": "Ouranosaurus",
+   "title": "Ouranosaurus",
+   "tier": "buried",
+   "accept": [
+    "ouranosaurus"
+   ]
+  },
+  {
+   "id": "w:Megaraptor",
+   "name": "Megaraptor",
+   "title": "Megaraptor",
+   "tier": "buried",
+   "accept": [
+    "megaraptor"
+   ]
+  },
+  {
+   "id": "w:Shunosaurus",
+   "name": "Shunosaurus",
+   "title": "Shunosaurus",
+   "tier": "buried",
+   "accept": [
+    "shunosaurus"
+   ]
+  },
+  {
+   "id": "w:Saurolophus",
+   "name": "Saurolophus",
+   "title": "Saurolophus",
+   "tier": "buried",
+   "accept": [
+    "saurolophus"
+   ]
+  },
+  {
+   "id": "w:Polacanthus",
+   "name": "Polacanthus",
+   "title": "Polacanthus",
+   "tier": "buried",
+   "accept": [
+    "polacanthus"
+   ]
+  },
+  {
+   "id": "w:Dryosaurus",
+   "name": "Dryosaurus",
+   "title": "Dryosaurus",
+   "tier": "buried",
+   "accept": [
+    "dryosaurus"
+   ]
+  },
+  {
+   "id": "w:Einiosaurus",
+   "name": "Einiosaurus",
+   "title": "Einiosaurus",
+   "tier": "buried",
+   "accept": [
+    "einiosaurus"
+   ]
+  },
+  {
+   "id": "w:Alamosaurus",
+   "name": "Alamosaurus",
+   "title": "Alamosaurus",
+   "tier": "buried",
+   "accept": [
+    "alamosaurus"
+   ]
+  },
+  {
+   "id": "w:Saltasaurus",
+   "name": "Saltasaurus",
+   "title": "Saltasaurus",
+   "tier": "buried",
+   "accept": [
+    "saltasaurus"
+   ]
+  },
+  {
+   "id": "w:Barosaurus",
+   "name": "Barosaurus",
+   "title": "Barosaurus",
+   "tier": "buried",
+   "accept": [
+    "barosaurus"
+   ]
+  },
+  {
+   "id": "w:Neovenator",
+   "name": "Neovenator",
+   "title": "Neovenator",
+   "tier": "buried",
+   "accept": [
+    "neovenator"
+   ]
+  },
+  {
+   "id": "w:Rugops",
+   "name": "Rugops",
+   "title": "Rugops",
+   "tier": "buried",
+   "accept": [
+    "rugops"
+   ]
+  },
+  {
+   "id": "w:Sinoceratops",
+   "name": "Sinoceratops",
+   "title": "Sinoceratops",
+   "tier": "buried",
+   "accept": [
+    "sinoceratops"
+   ]
+  },
+  {
+   "id": "w:Tenontosaurus",
+   "name": "Tenontosaurus",
+   "title": "Tenontosaurus",
+   "tier": "buried",
+   "accept": [
+    "tenontosaurus"
+   ]
+  },
+  {
+   "id": "w:Heterodontosaurus",
+   "name": "Heterodontosaurus",
+   "title": "Heterodontosaurus",
+   "tier": "buried",
+   "accept": [
+    "heterodontosaurus"
+   ]
+  },
+  {
+   "id": "w:Huayangosaurus",
+   "name": "Huayangosaurus",
+   "title": "Huayangosaurus",
+   "tier": "buried",
+   "accept": [
+    "huayangosaurus"
+   ]
+  },
+  {
+   "id": "w:Nasutoceratops",
+   "name": "Nasutoceratops",
+   "title": "Nasutoceratops",
+   "tier": "buried",
+   "accept": [
+    "nasutoceratops"
+   ]
+  },
+  {
+   "id": "w:Kosmoceratops",
+   "name": "Kosmoceratops",
+   "title": "Kosmoceratops",
+   "tier": "buried",
+   "accept": [
+    "kosmoceratops"
+   ]
+  },
+  {
+   "id": "w:Monolophosaurus",
+   "name": "Monolophosaurus",
+   "title": "Monolophosaurus",
+   "tier": "buried",
+   "accept": [
+    "monolophosaurus"
+   ]
+  },
+  {
+   "id": "w:Guanlong",
+   "name": "Guanlong",
+   "title": "Guanlong",
+   "tier": "buried",
+   "accept": [
+    "guanlong"
+   ]
+  },
+  {
+   "id": "w:Pyroraptor",
+   "name": "Pyroraptor",
+   "title": "Pyroraptor",
+   "tier": "buried",
+   "accept": [
+    "pyroraptor"
+   ]
+  },
+  {
+   "id": "w:Austroraptor",
+   "name": "Austroraptor",
+   "title": "Austroraptor",
+   "tier": "buried",
+   "accept": [
+    "austroraptor"
+   ]
+  },
+  {
+   "id": "w:Dakotaraptor",
+   "name": "Dakotaraptor",
+   "title": "Dakotaraptor",
+   "tier": "buried",
+   "accept": [
+    "dakotaraptor"
+   ]
+  },
+  {
+   "id": "w:Minmi (dinosaur)",
+   "name": "Minmi",
+   "title": "Minmi (dinosaur)",
+   "tier": "buried",
+   "accept": [
+    "minmi"
+   ]
+  },
+  {
+   "id": "w:Borealopelta",
+   "name": "Borealopelta",
+   "title": "Borealopelta",
+   "tier": "buried",
+   "accept": [
+    "borealopelta"
+   ]
+  },
+  {
+   "id": "w:Shantungosaurus",
+   "name": "Shantungosaurus",
+   "title": "Shantungosaurus",
+   "tier": "buried",
+   "accept": [
+    "shantungosaurus"
+   ]
+  },
+  {
+   "id": "w:Giraffatitan",
+   "name": "Giraffatitan",
+   "title": "Giraffatitan",
+   "tier": "buried",
+   "accept": [
+    "giraffatitan"
+   ]
+  },
+  {
+   "id": "w:Alioramus",
+   "name": "Alioramus",
+   "title": "Alioramus",
+   "tier": "buried",
+   "accept": [
+    "alioramus"
+   ]
+  },
+  {
+   "id": "w:Atrociraptor",
+   "name": "Atrociraptor",
+   "title": "Atrociraptor",
+   "tier": "buried",
+   "accept": [
+    "atrociraptor"
+   ]
+  },
+  {
+   "id": "w:Moros intrepidus",
+   "name": "Moros intrepidus",
+   "title": "Moros intrepidus",
+   "tier": "buried",
+   "accept": [
+    "moros",
+    "moros intrepidus"
+   ]
+  },
+  {
+   "id": "w:Muttaburrasaurus",
+   "name": "Muttaburrasaurus",
+   "title": "Muttaburrasaurus",
+   "tier": "buried",
+   "accept": [
+    "muttaburrasaurus"
+   ]
+  },
+  {
+   "id": "w:Leaellynasaura",
+   "name": "Leaellynasaura",
+   "title": "Leaellynasaura",
+   "tier": "buried",
+   "accept": [
+    "leaellynasaura"
+   ]
+  },
+  {
+   "id": "w:Mononykus",
+   "name": "Mononykus",
+   "title": "Mononykus",
+   "tier": "buried",
+   "accept": [
+    "mononykus"
+   ]
+  },
+  {
+   "id": "w:Segnosaurus",
+   "name": "Segnosaurus",
+   "title": "Segnosaurus",
+   "tier": "buried",
+   "accept": [
+    "segnosaurus"
+   ]
+  },
+  {
+   "id": "w:Ornitholestes",
+   "name": "Ornitholestes",
+   "title": "Ornitholestes",
+   "tier": "buried",
+   "accept": [
+    "ornitholestes"
+   ]
+  },
+  {
+   "id": "w:Supersaurus",
+   "name": "Supersaurus",
+   "title": "Supersaurus",
+   "tier": "buried",
+   "accept": [
+    "supersaurus"
+   ]
+  },
+  {
+   "id": "w:Nanotyrannus",
+   "name": "Nanotyrannus",
+   "title": "Nanotyrannus",
+   "tier": "buried",
+   "accept": [
+    "nanotyrannus"
+   ]
+  },
+  {
+   "id": "w:Lythronax",
+   "name": "Lythronax",
+   "title": "Lythronax",
+   "tier": "buried",
+   "accept": [
+    "lythronax"
+   ]
+  },
+  {
+   "id": "w:Sinraptor",
+   "name": "Sinraptor",
+   "title": "Sinraptor",
+   "tier": "buried",
+   "accept": [
+    "sinraptor"
+   ]
+  },
+  {
+   "id": "w:Yangchuanosaurus",
+   "name": "Yangchuanosaurus",
+   "title": "Yangchuanosaurus",
+   "tier": "buried",
+   "accept": [
+    "yangchuanosaurus"
+   ]
+  },
+  {
+   "id": "w:Afrovenator",
+   "name": "Afrovenator",
+   "title": "Afrovenator",
+   "tier": "buried",
+   "accept": [
+    "afrovenator"
+   ]
+  },
+  {
+   "id": "w:Eustreptospondylus",
+   "name": "Eustreptospondylus",
+   "title": "Eustreptospondylus",
+   "tier": "buried",
+   "accept": [
+    "eustreptospondylus"
+   ]
+  },
+  {
+   "id": "w:Camptosaurus",
+   "name": "Camptosaurus",
+   "title": "Camptosaurus",
+   "tier": "buried",
+   "accept": [
+    "camptosaurus"
+   ]
+  },
+  {
+   "id": "w:Olorotitan",
+   "name": "Olorotitan",
+   "title": "Olorotitan",
+   "tier": "buried",
+   "accept": [
+    "olorotitan"
+   ]
+  },
+  {
+   "id": "w:Tsintaosaurus",
+   "name": "Tsintaosaurus",
+   "title": "Tsintaosaurus",
+   "tier": "buried",
+   "accept": [
+    "tsintaosaurus"
+   ]
+  },
+  {
+   "id": "w:Buitreraptor",
+   "name": "Buitreraptor",
+   "title": "Buitreraptor",
+   "tier": "buried",
+   "accept": [
+    "buitreraptor"
+   ]
+  },
+  {
+   "id": "w:Caudipteryx",
+   "name": "Caudipteryx",
+   "title": "Caudipteryx",
+   "tier": "buried",
+   "accept": [
+    "caudipteryx"
+   ]
+  },
+  {
+   "id": "w:Ichthyovenator",
+   "name": "Ichthyovenator",
+   "title": "Ichthyovenator",
+   "tier": "buried",
+   "accept": [
+    "ichthyovenator"
+   ]
+  },
+  {
+   "id": "w:Irritator",
+   "name": "Irritator",
+   "title": "Irritator",
+   "tier": "gem",
+   "accept": [
+    "irritator"
+   ]
+  },
+  {
+   "id": "w:Masiakasaurus",
+   "name": "Masiakasaurus",
+   "title": "Masiakasaurus",
+   "tier": "gem",
+   "accept": [
+    "masiakasaurus"
+   ]
+  },
+  {
+   "id": "w:Incisivosaurus",
+   "name": "Incisivosaurus",
+   "title": "Incisivosaurus",
+   "tier": "gem",
+   "accept": [
+    "incisivosaurus"
+   ]
+  },
+  {
+   "id": "w:Epidexipteryx",
+   "name": "Epidexipteryx",
+   "title": "Epidexipteryx",
+   "tier": "gem",
+   "accept": [
+    "epidexipteryx"
+   ]
+  },
+  {
+   "id": "w:Anchiornis",
+   "name": "Anchiornis",
+   "title": "Anchiornis",
+   "tier": "gem",
+   "accept": [
+    "anchiornis"
+   ]
+  },
+  {
+   "id": "w:Yi (dinosaur)",
+   "name": "Yi",
+   "title": "Yi (dinosaur)",
+   "tier": "gem",
+   "accept": [
+    "yi",
+    "yi qi"
+   ]
+  },
+  {
+   "id": "w:Pelecanimimus",
+   "name": "Pelecanimimus",
+   "title": "Pelecanimimus",
+   "tier": "gem",
+   "accept": [
+    "pelecanimimus"
+   ]
+  },
+  {
+   "id": "w:Gasparinisaura",
+   "name": "Gasparinisaura",
+   "title": "Gasparinisaura",
+   "tier": "gem",
+   "accept": [
+    "gasparinisaura"
+   ]
+  },
+  {
+   "id": "w:Wuerhosaurus",
+   "name": "Wuerhosaurus",
+   "title": "Wuerhosaurus",
+   "tier": "gem",
+   "accept": [
+    "wuerhosaurus"
+   ]
+  },
+  {
+   "id": "w:Dacentrurus",
+   "name": "Dacentrurus",
+   "title": "Dacentrurus",
+   "tier": "gem",
+   "accept": [
+    "dacentrurus"
+   ]
+  },
+  {
+   "id": "w:Miragaia longicollum",
+   "name": "Miragaia longicollum",
+   "title": "Miragaia longicollum",
+   "tier": "gem",
+   "accept": [
+    "miragaia",
+    "miragaia longicollum"
+   ]
+  },
+  {
+   "id": "w:Gastonia (dinosaur)",
+   "name": "Gastonia",
+   "title": "Gastonia (dinosaur)",
+   "tier": "gem",
+   "accept": [
+    "gastonia"
+   ]
+  },
+  {
+   "id": "w:Edmontonia",
+   "name": "Edmontonia",
+   "title": "Edmontonia",
+   "tier": "gem",
+   "accept": [
+    "edmontonia"
+   ]
+  },
+  {
+   "id": "w:Sauropelta",
+   "name": "Sauropelta",
+   "title": "Sauropelta",
+   "tier": "gem",
+   "accept": [
+    "sauropelta"
+   ]
+  },
+  {
+   "id": "w:Zuniceratops",
+   "name": "Zuniceratops",
+   "title": "Zuniceratops",
+   "tier": "gem",
+   "accept": [
+    "zuniceratops"
+   ]
+  },
+  {
+   "id": "w:Vulcanodon",
+   "name": "Vulcanodon",
+   "title": "Vulcanodon",
+   "tier": "gem",
+   "accept": [
+    "vulcanodon"
+   ]
+  },
+  {
+   "id": "w:Riojasaurus",
+   "name": "Riojasaurus",
+   "title": "Riojasaurus",
+   "tier": "gem",
+   "accept": [
+    "riojasaurus"
+   ]
+  },
+  {
+   "id": "w:Mussaurus",
+   "name": "Mussaurus",
+   "title": "Mussaurus",
+   "tier": "gem",
+   "accept": [
+    "mussaurus"
+   ]
+  },
+  {
+   "id": "w:Anchisaurus",
+   "name": "Anchisaurus",
+   "title": "Anchisaurus",
+   "tier": "gem",
+   "accept": [
+    "anchisaurus"
+   ]
+  },
+  {
+   "id": "w:Staurikosaurus",
+   "name": "Staurikosaurus",
+   "title": "Staurikosaurus",
+   "tier": "gem",
+   "accept": [
+    "staurikosaurus"
+   ]
+  },
+  {
+   "id": "w:Lesothosaurus",
+   "name": "Lesothosaurus",
+   "title": "Lesothosaurus",
+   "tier": "gem",
+   "accept": [
+    "lesothosaurus"
+   ]
+  },
+  {
+   "id": "w:Mei long",
+   "name": "Mei long",
+   "title": "Mei long",
+   "tier": "gem",
+   "accept": [
+    "mei",
+    "mei long"
+   ]
+  },
+  {
+   "id": "w:Saurornitholestes",
+   "name": "Saurornitholestes",
+   "title": "Saurornitholestes",
+   "tier": "gem",
+   "accept": [
+    "saurornitholestes"
+   ]
+  },
+  {
+   "id": "w:Shuvuuia",
+   "name": "Shuvuuia",
+   "title": "Shuvuuia",
+   "tier": "gem",
+   "accept": [
+    "shuvuuia"
+   ]
+  },
+  {
+   "id": "w:Beipiaosaurus",
+   "name": "Beipiaosaurus",
+   "title": "Beipiaosaurus",
+   "tier": "gem",
+   "accept": [
+    "beipiaosaurus"
+   ]
+  },
+  {
+   "id": "w:Halszkaraptor",
+   "name": "Halszkaraptor",
+   "title": "Halszkaraptor",
+   "tier": "gem",
+   "accept": [
+    "halszkaraptor"
+   ]
+  },
+  {
+   "id": "w:Pegomastax",
+   "name": "Pegomastax",
+   "title": "Pegomastax",
+   "tier": "gem",
+   "accept": [
+    "pegomastax"
+   ]
+  },
+  {
+   "id": "w:Bajadasaurus",
+   "name": "Bajadasaurus",
+   "title": "Bajadasaurus",
+   "tier": "gem",
+   "accept": [
+    "bajadasaurus"
+   ]
+  },
+  {
+   "id": "w:Rebbachisaurus",
+   "name": "Rebbachisaurus",
+   "title": "Rebbachisaurus",
+   "tier": "gem",
+   "accept": [
+    "rebbachisaurus"
+   ]
+  },
+  {
+   "id": "w:Abelisaurus",
+   "name": "Abelisaurus",
+   "title": "Abelisaurus",
+   "tier": "gem",
+   "accept": [
+    "abelisaurus"
+   ]
+  },
+  {
+   "id": "w:Piatnitzkysaurus",
+   "name": "Piatnitzkysaurus",
+   "title": "Piatnitzkysaurus",
+   "tier": "gem",
+   "accept": [
+    "piatnitzkysaurus"
+   ]
+  },
+  {
+   "id": "w:Gargoyleosaurus",
+   "name": "Gargoyleosaurus",
+   "title": "Gargoyleosaurus",
+   "tier": "gem",
+   "accept": [
+    "gargoyleosaurus"
+   ]
+  },
+  {
+   "id": "w:Saichania",
+   "name": "Saichania",
+   "title": "Saichania",
+   "tier": "gem",
+   "accept": [
+    "saichania"
+   ]
+  },
+  {
+   "id": "w:Pinacosaurus",
+   "name": "Pinacosaurus",
+   "title": "Pinacosaurus",
+   "tier": "gem",
+   "accept": [
+    "pinacosaurus"
+   ]
+  },
+  {
+   "id": "w:Tuojiangosaurus",
+   "name": "Tuojiangosaurus",
+   "title": "Tuojiangosaurus",
+   "tier": "gem",
+   "accept": [
+    "tuojiangosaurus"
+   ]
+  },
+  {
+   "id": "w:Byronosaurus",
+   "name": "Byronosaurus",
+   "title": "Byronosaurus",
+   "tier": "gem",
+   "accept": [
+    "byronosaurus"
+   ]
+  },
+  {
+   "id": "w:Bambiraptor",
+   "name": "Bambiraptor",
+   "title": "Bambiraptor",
+   "tier": "gem",
+   "accept": [
+    "bambiraptor"
+   ]
+  },
+  {
+   "id": "w:Rhabdodon",
+   "name": "Rhabdodon",
+   "title": "Rhabdodon",
+   "tier": "gem",
+   "accept": [
+    "rhabdodon"
+   ]
+  },
+  {
+   "id": "w:Thecodontosaurus",
+   "name": "Thecodontosaurus",
+   "title": "Thecodontosaurus",
+   "tier": "gem",
+   "accept": [
+    "thecodontosaurus"
+   ]
+  }
+ ]
+}

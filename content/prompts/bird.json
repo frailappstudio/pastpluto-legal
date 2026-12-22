@@ -1,0 +1,2365 @@
+{
+ "id": "bird",
+ "prompt": "Name a bird",
+ "answers": [
+  {
+   "id": "w:Eagle",
+   "name": "Eagle",
+   "title": "Eagle",
+   "tier": "common",
+   "accept": [
+    "eagle"
+   ]
+  },
+  {
+   "id": "w:Parrot",
+   "name": "Parrot",
+   "title": "Parrot",
+   "tier": "common",
+   "accept": [
+    "parrot"
+   ]
+  },
+  {
+   "id": "w:Owl",
+   "name": "Owl",
+   "title": "Owl",
+   "tier": "common",
+   "accept": [
+    "owl"
+   ]
+  },
+  {
+   "id": "w:Penguin",
+   "name": "Penguin",
+   "title": "Penguin",
+   "tier": "common",
+   "accept": [
+    "penguin"
+   ]
+  },
+  {
+   "id": "w:Chicken",
+   "name": "Chicken",
+   "title": "Chicken",
+   "tier": "common",
+   "accept": [
+    "chicken",
+    "cockerel",
+    "hen",
+    "rooster"
+   ]
+  },
+  {
+   "id": "w:Columbidae",
+   "name": "Pigeon",
+   "title": "Columbidae",
+   "tier": "common",
+   "accept": [
+    "columbidae",
+    "dove",
+    "pigeon"
+   ]
+  },
+  {
+   "id": "w:Duck",
+   "name": "Duck",
+   "title": "Duck",
+   "tier": "common",
+   "accept": [
+    "duck"
+   ]
+  },
+  {
+   "id": "w:Crow",
+   "name": "Crow",
+   "title": "Crow",
+   "tier": "common",
+   "accept": [
+    "crow"
+   ]
+  },
+  {
+   "id": "w:European robin",
+   "name": "European robin",
+   "title": "European robin",
+   "tier": "common",
+   "accept": [
+    "european robin",
+    "robin"
+   ]
+  },
+  {
+   "id": "w:Swan",
+   "name": "Swan",
+   "title": "Swan",
+   "tier": "known",
+   "accept": [
+    "swan"
+   ]
+  },
+  {
+   "id": "w:Flamingo",
+   "name": "Flamingo",
+   "title": "Flamingo",
+   "tier": "known",
+   "accept": [
+    "flamingo"
+   ]
+  },
+  {
+   "id": "w:Ostrich",
+   "name": "Ostrich",
+   "title": "Ostrich",
+   "tier": "known",
+   "accept": [
+    "ostrich"
+   ]
+  },
+  {
+   "id": "w:Peafowl",
+   "name": "Peafowl",
+   "title": "Peafowl",
+   "tier": "known",
+   "accept": [
+    "peacock",
+    "peafowl",
+    "peahen"
+   ]
+  },
+  {
+   "id": "w:Hawk",
+   "name": "Hawk",
+   "title": "Hawk",
+   "tier": "known",
+   "accept": [
+    "hawk"
+   ]
+  },
+  {
+   "id": "w:Falcon",
+   "name": "Falcon",
+   "title": "Falcon",
+   "tier": "known",
+   "accept": [
+    "falcon"
+   ]
+  },
+  {
+   "id": "w:Sparrow",
+   "name": "Sparrow",
+   "title": "Sparrow",
+   "tier": "known",
+   "accept": [
+    "sparrow"
+   ]
+  },
+  {
+   "id": "w:Turkey (bird)",
+   "name": "Turkey",
+   "title": "Turkey (bird)",
+   "tier": "known",
+   "accept": [
+    "turkey"
+   ]
+  },
+  {
+   "id": "w:Goose",
+   "name": "Goose",
+   "title": "Goose",
+   "tier": "known",
+   "accept": [
+    "goose"
+   ]
+  },
+  {
+   "id": "w:Hummingbird",
+   "name": "Hummingbird",
+   "title": "Hummingbird",
+   "tier": "known",
+   "accept": [
+    "hummingbird"
+   ]
+  },
+  {
+   "id": "w:Vulture",
+   "name": "Vulture",
+   "title": "Vulture",
+   "tier": "known",
+   "accept": [
+    "vulture"
+   ]
+  },
+  {
+   "id": "w:Raven",
+   "name": "Raven",
+   "title": "Raven",
+   "tier": "known",
+   "accept": [
+    "raven"
+   ]
+  },
+  {
+   "id": "w:Toucan",
+   "name": "Toucan",
+   "title": "Toucan",
+   "tier": "known",
+   "accept": [
+    "toucan"
+   ]
+  },
+  {
+   "id": "w:Woodpecker",
+   "name": "Woodpecker",
+   "title": "Woodpecker",
+   "tier": "known",
+   "accept": [
+    "woodpecker"
+   ]
+  },
+  {
+   "id": "w:Canary",
+   "name": "Canary",
+   "title": "Canary",
+   "tier": "known",
+   "accept": [
+    "canary"
+   ]
+  },
+  {
+   "id": "w:Pelican",
+   "name": "Pelican",
+   "title": "Pelican",
+   "tier": "known",
+   "accept": [
+    "pelican"
+   ]
+  },
+  {
+   "id": "w:Emu",
+   "name": "Emu",
+   "title": "Emu",
+   "tier": "known",
+   "accept": [
+    "emu"
+   ]
+  },
+  {
+   "id": "w:Kingfisher",
+   "name": "Kingfisher",
+   "title": "Kingfisher",
+   "tier": "known",
+   "accept": [
+    "kingfisher"
+   ]
+  },
+  {
+   "id": "w:Gull",
+   "name": "Gull",
+   "title": "Gull",
+   "tier": "known",
+   "accept": [
+    "gull",
+    "seagull"
+   ]
+  },
+  {
+   "id": "w:Stork",
+   "name": "Stork",
+   "title": "Stork",
+   "tier": "uncommon",
+   "accept": [
+    "stork"
+   ]
+  },
+  {
+   "id": "w:Magpie",
+   "name": "Magpie",
+   "title": "Magpie",
+   "tier": "uncommon",
+   "accept": [
+    "magpie"
+   ]
+  },
+  {
+   "id": "w:Pheasant",
+   "name": "Pheasant",
+   "title": "Pheasant",
+   "tier": "uncommon",
+   "accept": [
+    "pheasant"
+   ]
+  },
+  {
+   "id": "w:Heron",
+   "name": "Heron",
+   "title": "Heron",
+   "tier": "uncommon",
+   "accept": [
+    "heron"
+   ]
+  },
+  {
+   "id": "w:Puffin",
+   "name": "Puffin",
+   "title": "Puffin",
+   "tier": "uncommon",
+   "accept": [
+    "puffin"
+   ]
+  },
+  {
+   "id": "w:Swallow",
+   "name": "Swallow",
+   "title": "Swallow",
+   "tier": "uncommon",
+   "accept": [
+    "swallow"
+   ]
+  },
+  {
+   "id": "w:Finch",
+   "name": "Finch",
+   "title": "Finch",
+   "tier": "uncommon",
+   "accept": [
+    "finch"
+   ]
+  },
+  {
+   "id": "w:Kiwi (bird)",
+   "name": "Kiwi",
+   "title": "Kiwi (bird)",
+   "tier": "uncommon",
+   "accept": [
+    "kiwi"
+   ]
+  },
+  {
+   "id": "w:Cockatoo",
+   "name": "Cockatoo",
+   "title": "Cockatoo",
+   "tier": "uncommon",
+   "accept": [
+    "cockatoo"
+   ]
+  },
+  {
+   "id": "w:Bald eagle",
+   "name": "Bald eagle",
+   "title": "Bald eagle",
+   "tier": "uncommon",
+   "accept": [
+    "bald eagle"
+   ]
+  },
+  {
+   "id": "w:Macaw",
+   "name": "Macaw",
+   "title": "Macaw",
+   "tier": "uncommon",
+   "accept": [
+    "macaw"
+   ]
+  },
+  {
+   "id": "w:Budgerigar",
+   "name": "Budgerigar",
+   "title": "Budgerigar",
+   "tier": "uncommon",
+   "accept": [
+    "budgerigar",
+    "budgie",
+    "parakeet"
+   ]
+  },
+  {
+   "id": "w:Albatross",
+   "name": "Albatross",
+   "title": "Albatross",
+   "tier": "uncommon",
+   "accept": [
+    "albatross"
+   ]
+  },
+  {
+   "id": "w:Cuckoo",
+   "name": "Cuckoo",
+   "title": "Cuckoo",
+   "tier": "uncommon",
+   "accept": [
+    "cuckoo"
+   ]
+  },
+  {
+   "id": "w:Blue jay",
+   "name": "Blue jay",
+   "title": "Blue jay",
+   "tier": "uncommon",
+   "accept": [
+    "blue jay"
+   ]
+  },
+  {
+   "id": "w:Barn owl",
+   "name": "Barn owl",
+   "title": "Barn owl",
+   "tier": "uncommon",
+   "accept": [
+    "barn owl"
+   ]
+  },
+  {
+   "id": "w:Quail",
+   "name": "Quail",
+   "title": "Quail",
+   "tier": "uncommon",
+   "accept": [
+    "quail"
+   ]
+  },
+  {
+   "id": "w:Kookaburra",
+   "name": "Kookaburra",
+   "title": "Kookaburra",
+   "tier": "uncommon",
+   "accept": [
+    "kookaburra"
+   ]
+  },
+  {
+   "id": "w:Crane (bird)",
+   "name": "Crane",
+   "title": "Crane (bird)",
+   "tier": "uncommon",
+   "accept": [
+    "crane"
+   ]
+  },
+  {
+   "id": "w:Wren",
+   "name": "Wren",
+   "title": "Wren",
+   "tier": "uncommon",
+   "accept": [
+    "wren"
+   ]
+  },
+  {
+   "id": "w:Starling",
+   "name": "Starling",
+   "title": "Starling",
+   "tier": "uncommon",
+   "accept": [
+    "starling"
+   ]
+  },
+  {
+   "id": "w:Osprey",
+   "name": "Osprey",
+   "title": "Osprey",
+   "tier": "uncommon",
+   "accept": [
+    "osprey"
+   ]
+  },
+  {
+   "id": "w:Red kite",
+   "name": "Red kite",
+   "title": "Red kite",
+   "tier": "uncommon",
+   "accept": [
+    "red kite"
+   ]
+  },
+  {
+   "id": "w:Roadrunner",
+   "name": "Roadrunner",
+   "title": "Roadrunner",
+   "tier": "uncommon",
+   "accept": [
+    "roadrunner"
+   ]
+  },
+  {
+   "id": "w:Buzzard",
+   "name": "Buzzard",
+   "title": "Buzzard",
+   "tier": "uncommon",
+   "accept": [
+    "buzzard"
+   ]
+  },
+  {
+   "id": "w:Condor",
+   "name": "Condor",
+   "title": "Condor",
+   "tier": "uncommon",
+   "accept": [
+    "condor"
+   ]
+  },
+  {
+   "id": "w:Dodo",
+   "name": "Dodo",
+   "title": "Dodo",
+   "tier": "uncommon",
+   "accept": [
+    "dodo"
+   ]
+  },
+  {
+   "id": "w:Lovebird",
+   "name": "Lovebird",
+   "title": "Lovebird",
+   "tier": "uncommon",
+   "accept": [
+    "lovebird"
+   ]
+  },
+  {
+   "id": "w:Cassowary",
+   "name": "Cassowary",
+   "title": "Cassowary",
+   "tier": "uncommon",
+   "accept": [
+    "cassowary"
+   ]
+  },
+  {
+   "id": "w:Snowy owl",
+   "name": "Snowy owl",
+   "title": "Snowy owl",
+   "tier": "uncommon",
+   "accept": [
+    "snowy owl"
+   ]
+  },
+  {
+   "id": "w:Nightingale",
+   "name": "Nightingale",
+   "title": "Nightingale",
+   "tier": "uncommon",
+   "accept": [
+    "nightingale"
+   ]
+  },
+  {
+   "id": "w:Cardinal (bird)",
+   "name": "Cardinal",
+   "title": "Cardinal (bird)",
+   "tier": "uncommon",
+   "accept": [
+    "cardinal"
+   ]
+  },
+  {
+   "id": "w:Golden eagle",
+   "name": "Golden eagle",
+   "title": "Golden eagle",
+   "tier": "uncommon",
+   "accept": [
+    "golden eagle"
+   ]
+  },
+  {
+   "id": "w:Cockatiel",
+   "name": "Cockatiel",
+   "title": "Cockatiel",
+   "tier": "uncommon",
+   "accept": [
+    "cockatiel"
+   ]
+  },
+  {
+   "id": "w:Kestrel",
+   "name": "Kestrel",
+   "title": "Kestrel",
+   "tier": "uncommon",
+   "accept": [
+    "kestrel"
+   ]
+  },
+  {
+   "id": "w:Goldfinch",
+   "name": "Goldfinch",
+   "title": "Goldfinch",
+   "tier": "uncommon",
+   "accept": [
+    "goldfinch"
+   ]
+  },
+  {
+   "id": "w:Emperor penguin",
+   "name": "Emperor penguin",
+   "title": "Emperor penguin",
+   "tier": "uncommon",
+   "accept": [
+    "emperor penguin"
+   ]
+  },
+  {
+   "id": "w:Partridge",
+   "name": "Partridge",
+   "title": "Partridge",
+   "tier": "uncommon",
+   "accept": [
+    "partridge"
+   ]
+  },
+  {
+   "id": "w:Peregrine falcon",
+   "name": "Peregrine falcon",
+   "title": "Peregrine falcon",
+   "tier": "uncommon",
+   "accept": [
+    "peregrine falcon"
+   ]
+  },
+  {
+   "id": "w:Jay",
+   "name": "Jay",
+   "title": "Jay",
+   "tier": "uncommon",
+   "accept": [
+    "jay"
+   ]
+  },
+  {
+   "id": "w:Common blackbird",
+   "name": "Common blackbird",
+   "title": "Common blackbird",
+   "tier": "uncommon",
+   "accept": [
+    "blackbird",
+    "common blackbird"
+   ]
+  },
+  {
+   "id": "w:Mallard",
+   "name": "Mallard",
+   "title": "Mallard",
+   "tier": "uncommon",
+   "accept": [
+    "mallard"
+   ]
+  },
+  {
+   "id": "w:Ibis",
+   "name": "Ibis",
+   "title": "Ibis",
+   "tier": "rare",
+   "accept": [
+    "ibis"
+   ]
+  },
+  {
+   "id": "w:Egret",
+   "name": "Egret",
+   "title": "Egret",
+   "tier": "rare",
+   "accept": [
+    "egret"
+   ]
+  },
+  {
+   "id": "w:Cormorant",
+   "name": "Cormorant",
+   "title": "Cormorant",
+   "tier": "rare",
+   "accept": [
+    "cormorant"
+   ]
+  },
+  {
+   "id": "w:Sandpiper",
+   "name": "Sandpiper",
+   "title": "Sandpiper",
+   "tier": "rare",
+   "accept": [
+    "sandpiper"
+   ]
+  },
+  {
+   "id": "w:Swift (bird)",
+   "name": "Swift",
+   "title": "Swift (bird)",
+   "tier": "rare",
+   "accept": [
+    "swift"
+   ]
+  },
+  {
+   "id": "w:Grouse",
+   "name": "Grouse",
+   "title": "Grouse",
+   "tier": "rare",
+   "accept": [
+    "grouse"
+   ]
+  },
+  {
+   "id": "w:Jackdaw",
+   "name": "Jackdaw",
+   "title": "Jackdaw",
+   "tier": "rare",
+   "accept": [
+    "jackdaw"
+   ]
+  },
+  {
+   "id": "w:Lark",
+   "name": "Lark",
+   "title": "Lark",
+   "tier": "rare",
+   "accept": [
+    "lark"
+   ]
+  },
+  {
+   "id": "w:Mockingbird",
+   "name": "Mockingbird",
+   "title": "Mockingbird",
+   "tier": "rare",
+   "accept": [
+    "mockingbird"
+   ]
+  },
+  {
+   "id": "w:Tern",
+   "name": "Tern",
+   "title": "Tern",
+   "tier": "rare",
+   "accept": [
+    "tern"
+   ]
+  },
+  {
+   "id": "w:Moorhen",
+   "name": "Moorhen",
+   "title": "Moorhen",
+   "tier": "rare",
+   "accept": [
+    "moorhen"
+   ]
+  },
+  {
+   "id": "w:Coot",
+   "name": "Coot",
+   "title": "Coot",
+   "tier": "rare",
+   "accept": [
+    "coot"
+   ]
+  },
+  {
+   "id": "w:Secretarybird",
+   "name": "Secretary bird",
+   "title": "Secretarybird",
+   "tier": "rare",
+   "accept": [
+    "secretary bird",
+    "secretarybird"
+   ]
+  },
+  {
+   "id": "w:Harpy eagle",
+   "name": "Harpy eagle",
+   "title": "Harpy eagle",
+   "tier": "rare",
+   "accept": [
+    "harpy eagle"
+   ]
+  },
+  {
+   "id": "w:Shoebill",
+   "name": "Shoebill",
+   "title": "Shoebill",
+   "tier": "rare",
+   "accept": [
+    "shoebill"
+   ]
+  },
+  {
+   "id": "w:Rook (bird)",
+   "name": "Rook",
+   "title": "Rook (bird)",
+   "tier": "rare",
+   "accept": [
+    "rook"
+   ]
+  },
+  {
+   "id": "w:Chaffinch",
+   "name": "Chaffinch",
+   "title": "Chaffinch",
+   "tier": "rare",
+   "accept": [
+    "chaffinch"
+   ]
+  },
+  {
+   "id": "w:Thrush (bird)",
+   "name": "Thrush",
+   "title": "Thrush (bird)",
+   "tier": "rare",
+   "accept": [
+    "thrush"
+   ]
+  },
+  {
+   "id": "w:Oriole",
+   "name": "Oriole",
+   "title": "Oriole",
+   "tier": "rare",
+   "accept": [
+    "oriole"
+   ]
+  },
+  {
+   "id": "w:Spoonbill",
+   "name": "Spoonbill",
+   "title": "Spoonbill",
+   "tier": "rare",
+   "accept": [
+    "spoonbill"
+   ]
+  },
+  {
+   "id": "w:Curlew",
+   "name": "Curlew",
+   "title": "Curlew",
+   "tier": "rare",
+   "accept": [
+    "curlew"
+   ]
+  },
+  {
+   "id": "w:Great tit",
+   "name": "Great tit",
+   "title": "Great tit",
+   "tier": "rare",
+   "accept": [
+    "great tit"
+   ]
+  },
+  {
+   "id": "w:Eurasian blue tit",
+   "name": "Eurasian blue tit",
+   "title": "Eurasian blue tit",
+   "tier": "rare",
+   "accept": [
+    "blue tit",
+    "eurasian blue tit"
+   ]
+  },
+  {
+   "id": "w:Hornbill",
+   "name": "Hornbill",
+   "title": "Hornbill",
+   "tier": "rare",
+   "accept": [
+    "hornbill"
+   ]
+  },
+  {
+   "id": "w:Plover",
+   "name": "Plover",
+   "title": "Plover",
+   "tier": "rare",
+   "accept": [
+    "plover"
+   ]
+  },
+  {
+   "id": "w:Lapwing",
+   "name": "Lapwing",
+   "title": "Lapwing",
+   "tier": "rare",
+   "accept": [
+    "lapwing"
+   ]
+  },
+  {
+   "id": "w:Eurasian bullfinch",
+   "name": "Eurasian bullfinch",
+   "title": "Eurasian bullfinch",
+   "tier": "rare",
+   "accept": [
+    "bullfinch",
+    "eurasian bullfinch"
+   ]
+  },
+  {
+   "id": "w:Northern gannet",
+   "name": "Northern gannet",
+   "title": "Northern gannet",
+   "tier": "rare",
+   "accept": [
+    "gannet",
+    "northern gannet"
+   ]
+  },
+  {
+   "id": "w:Frigatebird",
+   "name": "Frigatebird",
+   "title": "Frigatebird",
+   "tier": "rare",
+   "accept": [
+    "frigatebird"
+   ]
+  },
+  {
+   "id": "w:Warbler",
+   "name": "Warbler",
+   "title": "Warbler",
+   "tier": "rare",
+   "accept": [
+    "warbler"
+   ]
+  },
+  {
+   "id": "w:Guineafowl",
+   "name": "Guineafowl",
+   "title": "Guineafowl",
+   "tier": "rare",
+   "accept": [
+    "guineafowl"
+   ]
+  },
+  {
+   "id": "w:Waxwing",
+   "name": "Waxwing",
+   "title": "Waxwing",
+   "tier": "rare",
+   "accept": [
+    "waxwing"
+   ]
+  },
+  {
+   "id": "w:African grey parrot",
+   "name": "African grey parrot",
+   "title": "African grey parrot",
+   "tier": "rare",
+   "accept": [
+    "african grey",
+    "african grey parrot"
+   ]
+  },
+  {
+   "id": "w:Kea",
+   "name": "Kea",
+   "title": "Kea",
+   "tier": "rare",
+   "accept": [
+    "kea"
+   ]
+  },
+  {
+   "id": "w:Galah",
+   "name": "Galah",
+   "title": "Galah",
+   "tier": "rare",
+   "accept": [
+    "galah"
+   ]
+  },
+  {
+   "id": "w:Lyrebird",
+   "name": "Lyrebird",
+   "title": "Lyrebird",
+   "tier": "rare",
+   "accept": [
+    "lyrebird"
+   ]
+  },
+  {
+   "id": "w:Mynah",
+   "name": "Mynah",
+   "title": "Mynah",
+   "tier": "rare",
+   "accept": [
+    "myna",
+    "mynah"
+   ]
+  },
+  {
+   "id": "w:Sparrowhawk",
+   "name": "Sparrowhawk",
+   "title": "Sparrowhawk",
+   "tier": "rare",
+   "accept": [
+    "sparrowhawk"
+   ]
+  },
+  {
+   "id": "w:Skua",
+   "name": "Skua",
+   "title": "Skua",
+   "tier": "rare",
+   "accept": [
+    "skua"
+   ]
+  },
+  {
+   "id": "w:Booby",
+   "name": "Booby",
+   "title": "Booby",
+   "tier": "rare",
+   "accept": [
+    "booby"
+   ]
+  },
+  {
+   "id": "w:Loon",
+   "name": "Loon",
+   "title": "Loon",
+   "tier": "rare",
+   "accept": [
+    "loon"
+   ]
+  },
+  {
+   "id": "w:Grebe",
+   "name": "Grebe",
+   "title": "Grebe",
+   "tier": "rare",
+   "accept": [
+    "grebe"
+   ]
+  },
+  {
+   "id": "w:Lorikeet",
+   "name": "Lorikeet",
+   "title": "Lorikeet",
+   "tier": "rare",
+   "accept": [
+    "lorikeet"
+   ]
+  },
+  {
+   "id": "w:Andean condor",
+   "name": "Andean condor",
+   "title": "Andean condor",
+   "tier": "rare",
+   "accept": [
+    "andean condor"
+   ]
+  },
+  {
+   "id": "w:Oystercatcher",
+   "name": "Oystercatcher",
+   "title": "Oystercatcher",
+   "tier": "rare",
+   "accept": [
+    "oystercatcher"
+   ]
+  },
+  {
+   "id": "w:Wagtail",
+   "name": "Wagtail",
+   "title": "Wagtail",
+   "tier": "rare",
+   "accept": [
+    "wagtail"
+   ]
+  },
+  {
+   "id": "w:Weaver bird",
+   "name": "Weaver bird",
+   "title": "Weaver bird",
+   "tier": "rare",
+   "accept": [
+    "weaver bird"
+   ]
+  },
+  {
+   "id": "w:Wood duck",
+   "name": "Wood duck",
+   "title": "Wood duck",
+   "tier": "rare",
+   "accept": [
+    "wood duck"
+   ]
+  },
+  {
+   "id": "w:Tit (bird)",
+   "name": "Tit",
+   "title": "Tit (bird)",
+   "tier": "rare",
+   "accept": [
+    "tit"
+   ]
+  },
+  {
+   "id": "w:Kākāpō",
+   "name": "Kākāpō",
+   "title": "Kākāpō",
+   "tier": "rare",
+   "accept": [
+    "kakapo"
+   ]
+  },
+  {
+   "id": "w:Martin (bird)",
+   "name": "Martin",
+   "title": "Martin (bird)",
+   "tier": "rare",
+   "accept": [
+    "martin"
+   ]
+  },
+  {
+   "id": "w:Rhea (bird)",
+   "name": "Rhea",
+   "title": "Rhea (bird)",
+   "tier": "rare",
+   "accept": [
+    "rhea"
+   ]
+  },
+  {
+   "id": "w:Barn swallow",
+   "name": "Barn swallow",
+   "title": "Barn swallow",
+   "tier": "rare",
+   "accept": [
+    "barn swallow"
+   ]
+  },
+  {
+   "id": "w:Song thrush",
+   "name": "Song thrush",
+   "title": "Song thrush",
+   "tier": "rare",
+   "accept": [
+    "song thrush"
+   ]
+  },
+  {
+   "id": "w:Great horned owl",
+   "name": "Great horned owl",
+   "title": "Great horned owl",
+   "tier": "rare",
+   "accept": [
+    "great horned owl"
+   ]
+  },
+  {
+   "id": "w:Chickadee",
+   "name": "Chickadee",
+   "title": "Chickadee",
+   "tier": "rare",
+   "accept": [
+    "chickadee"
+   ]
+  },
+  {
+   "id": "w:Mandarin duck",
+   "name": "Mandarin duck",
+   "title": "Mandarin duck",
+   "tier": "rare",
+   "accept": [
+    "mandarin duck"
+   ]
+  },
+  {
+   "id": "w:Tanager",
+   "name": "Tanager",
+   "title": "Tanager",
+   "tier": "rare",
+   "accept": [
+    "tanager"
+   ]
+  },
+  {
+   "id": "w:Bee-eater",
+   "name": "Bee-eater",
+   "title": "Bee-eater",
+   "tier": "rare",
+   "accept": [
+    "bee eater"
+   ]
+  },
+  {
+   "id": "w:Zebra finch",
+   "name": "Zebra finch",
+   "title": "Zebra finch",
+   "tier": "rare",
+   "accept": [
+    "zebra finch"
+   ]
+  },
+  {
+   "id": "w:Conure",
+   "name": "Conure",
+   "title": "Conure",
+   "tier": "rare",
+   "accept": [
+    "conure"
+   ]
+  },
+  {
+   "id": "w:King penguin",
+   "name": "King penguin",
+   "title": "King penguin",
+   "tier": "rare",
+   "accept": [
+    "king penguin"
+   ]
+  },
+  {
+   "id": "w:Harrier (bird)",
+   "name": "Harrier",
+   "title": "Harrier (bird)",
+   "tier": "rare",
+   "accept": [
+    "harrier"
+   ]
+  },
+  {
+   "id": "w:Goshawk",
+   "name": "Goshawk",
+   "title": "Goshawk",
+   "tier": "rare",
+   "accept": [
+    "goshawk"
+   ]
+  },
+  {
+   "id": "w:Merlin (bird)",
+   "name": "Merlin",
+   "title": "Merlin (bird)",
+   "tier": "rare",
+   "accept": [
+    "merlin"
+   ]
+  },
+  {
+   "id": "w:Avocet",
+   "name": "Avocet",
+   "title": "Avocet",
+   "tier": "buried",
+   "accept": [
+    "avocet"
+   ]
+  },
+  {
+   "id": "w:Bittern",
+   "name": "Bittern",
+   "title": "Bittern",
+   "tier": "buried",
+   "accept": [
+    "bittern"
+   ]
+  },
+  {
+   "id": "w:Hoopoe",
+   "name": "Hoopoe",
+   "title": "Hoopoe",
+   "tier": "buried",
+   "accept": [
+    "hoopoe"
+   ]
+  },
+  {
+   "id": "w:Bunting (bird)",
+   "name": "Bunting",
+   "title": "Bunting (bird)",
+   "tier": "buried",
+   "accept": [
+    "bunting"
+   ]
+  },
+  {
+   "id": "w:Nuthatch",
+   "name": "Nuthatch",
+   "title": "Nuthatch",
+   "tier": "buried",
+   "accept": [
+    "nuthatch"
+   ]
+  },
+  {
+   "id": "w:Petrel",
+   "name": "Petrel",
+   "title": "Petrel",
+   "tier": "buried",
+   "accept": [
+    "petrel"
+   ]
+  },
+  {
+   "id": "w:Razorbill",
+   "name": "Razorbill",
+   "title": "Razorbill",
+   "tier": "buried",
+   "accept": [
+    "razorbill"
+   ]
+  },
+  {
+   "id": "w:Guillemot",
+   "name": "Guillemot",
+   "title": "Guillemot",
+   "tier": "buried",
+   "accept": [
+    "guillemot"
+   ]
+  },
+  {
+   "id": "w:Siskin",
+   "name": "Siskin",
+   "title": "Siskin",
+   "tier": "buried",
+   "accept": [
+    "siskin"
+   ]
+  },
+  {
+   "id": "w:Snipe",
+   "name": "Snipe",
+   "title": "Snipe",
+   "tier": "buried",
+   "accept": [
+    "snipe"
+   ]
+  },
+  {
+   "id": "w:Nightjar",
+   "name": "Nightjar",
+   "title": "Nightjar",
+   "tier": "buried",
+   "accept": [
+    "nightjar"
+   ]
+  },
+  {
+   "id": "w:Crossbill",
+   "name": "Crossbill",
+   "title": "Crossbill",
+   "tier": "buried",
+   "accept": [
+    "crossbill"
+   ]
+  },
+  {
+   "id": "w:Dipper",
+   "name": "Dipper",
+   "title": "Dipper",
+   "tier": "buried",
+   "accept": [
+    "dipper"
+   ]
+  },
+  {
+   "id": "w:Shrike",
+   "name": "Shrike",
+   "title": "Shrike",
+   "tier": "buried",
+   "accept": [
+    "shrike"
+   ]
+  },
+  {
+   "id": "w:Hoatzin",
+   "name": "Hoatzin",
+   "title": "Hoatzin",
+   "tier": "buried",
+   "accept": [
+    "hoatzin"
+   ]
+  },
+  {
+   "id": "w:Marabou stork",
+   "name": "Marabou stork",
+   "title": "Marabou stork",
+   "tier": "buried",
+   "accept": [
+    "marabou stork"
+   ]
+  },
+  {
+   "id": "w:Corncrake",
+   "name": "Corncrake",
+   "title": "Corncrake",
+   "tier": "buried",
+   "accept": [
+    "corncrake"
+   ]
+  },
+  {
+   "id": "w:Ptarmigan",
+   "name": "Ptarmigan",
+   "title": "Ptarmigan",
+   "tier": "buried",
+   "accept": [
+    "ptarmigan"
+   ]
+  },
+  {
+   "id": "w:Teal",
+   "name": "Teal",
+   "title": "Teal",
+   "tier": "buried",
+   "accept": [
+    "teal"
+   ]
+  },
+  {
+   "id": "w:Pipit",
+   "name": "Pipit",
+   "title": "Pipit",
+   "tier": "buried",
+   "accept": [
+    "pipit"
+   ]
+  },
+  {
+   "id": "w:Fieldfare",
+   "name": "Fieldfare",
+   "title": "Fieldfare",
+   "tier": "buried",
+   "accept": [
+    "fieldfare"
+   ]
+  },
+  {
+   "id": "w:Redwing",
+   "name": "Redwing",
+   "title": "Redwing",
+   "tier": "buried",
+   "accept": [
+    "redwing"
+   ]
+  },
+  {
+   "id": "w:Kittiwake",
+   "name": "Kittiwake",
+   "title": "Kittiwake",
+   "tier": "buried",
+   "accept": [
+    "kittiwake"
+   ]
+  },
+  {
+   "id": "w:Turaco",
+   "name": "Turaco",
+   "title": "Turaco",
+   "tier": "buried",
+   "accept": [
+    "turaco"
+   ]
+  },
+  {
+   "id": "w:Jabiru",
+   "name": "Jabiru",
+   "title": "Jabiru",
+   "tier": "buried",
+   "accept": [
+    "jabiru"
+   ]
+  },
+  {
+   "id": "w:Quetzal",
+   "name": "Quetzal",
+   "title": "Quetzal",
+   "tier": "buried",
+   "accept": [
+    "quetzal"
+   ]
+  },
+  {
+   "id": "w:Bowerbird",
+   "name": "Bowerbird",
+   "title": "Bowerbird",
+   "tier": "buried",
+   "accept": [
+    "bowerbird"
+   ]
+  },
+  {
+   "id": "w:Bird-of-paradise",
+   "name": "Bird-of-paradise",
+   "title": "Bird-of-paradise",
+   "tier": "buried",
+   "accept": [
+    "bird of paradise"
+   ]
+  },
+  {
+   "id": "w:Phalarope",
+   "name": "Phalarope",
+   "title": "Phalarope",
+   "tier": "buried",
+   "accept": [
+    "phalarope"
+   ]
+  },
+  {
+   "id": "w:Godwit",
+   "name": "Godwit",
+   "title": "Godwit",
+   "tier": "buried",
+   "accept": [
+    "godwit"
+   ]
+  },
+  {
+   "id": "w:Wigeon",
+   "name": "Wigeon",
+   "title": "Wigeon",
+   "tier": "buried",
+   "accept": [
+    "wigeon"
+   ]
+  },
+  {
+   "id": "w:Eider",
+   "name": "Eider",
+   "title": "Eider",
+   "tier": "buried",
+   "accept": [
+    "eider"
+   ]
+  },
+  {
+   "id": "w:Whip-poor-will",
+   "name": "Whip-poor-will",
+   "title": "Whip-poor-will",
+   "tier": "buried",
+   "accept": [
+    "whip poor will"
+   ]
+  },
+  {
+   "id": "w:Yellowhammer",
+   "name": "Yellowhammer",
+   "title": "Yellowhammer",
+   "tier": "buried",
+   "accept": [
+    "yellowhammer"
+   ]
+  },
+  {
+   "id": "w:Treecreeper",
+   "name": "Treecreeper",
+   "title": "Treecreeper",
+   "tier": "buried",
+   "accept": [
+    "treecreeper"
+   ]
+  },
+  {
+   "id": "w:Linnet",
+   "name": "Linnet",
+   "title": "Linnet",
+   "tier": "buried",
+   "accept": [
+    "linnet"
+   ]
+  },
+  {
+   "id": "w:Stonechat",
+   "name": "Stonechat",
+   "title": "Stonechat",
+   "tier": "buried",
+   "accept": [
+    "stonechat"
+   ]
+  },
+  {
+   "id": "w:Bluebird",
+   "name": "Bluebird",
+   "title": "Bluebird",
+   "tier": "buried",
+   "accept": [
+    "bluebird"
+   ]
+  },
+  {
+   "id": "w:Catbird",
+   "name": "Catbird",
+   "title": "Catbird",
+   "tier": "buried",
+   "accept": [
+    "catbird"
+   ]
+  },
+  {
+   "id": "w:Towhee",
+   "name": "Towhee",
+   "title": "Towhee",
+   "tier": "buried",
+   "accept": [
+    "towhee"
+   ]
+  },
+  {
+   "id": "w:Grackle",
+   "name": "Grackle",
+   "title": "Grackle",
+   "tier": "buried",
+   "accept": [
+    "grackle"
+   ]
+  },
+  {
+   "id": "w:Cowbird",
+   "name": "Cowbird",
+   "title": "Cowbird",
+   "tier": "buried",
+   "accept": [
+    "cowbird"
+   ]
+  },
+  {
+   "id": "w:Anhinga",
+   "name": "Anhinga",
+   "title": "Anhinga",
+   "tier": "buried",
+   "accept": [
+    "anhinga"
+   ]
+  },
+  {
+   "id": "w:Limpkin",
+   "name": "Limpkin",
+   "title": "Limpkin",
+   "tier": "buried",
+   "accept": [
+    "limpkin"
+   ]
+  },
+  {
+   "id": "w:Bustard",
+   "name": "Bustard",
+   "title": "Bustard",
+   "tier": "buried",
+   "accept": [
+    "bustard"
+   ]
+  },
+  {
+   "id": "w:Caracara",
+   "name": "Caracara",
+   "title": "Caracara",
+   "tier": "buried",
+   "accept": [
+    "caracara"
+   ]
+  },
+  {
+   "id": "w:Chough",
+   "name": "Chough",
+   "title": "Chough",
+   "tier": "buried",
+   "accept": [
+    "chough"
+   ]
+  },
+  {
+   "id": "w:Capercaillie",
+   "name": "Capercaillie",
+   "title": "Capercaillie",
+   "tier": "buried",
+   "accept": [
+    "capercaillie"
+   ]
+  },
+  {
+   "id": "w:Roller (bird)",
+   "name": "Roller",
+   "title": "Roller (bird)",
+   "tier": "buried",
+   "accept": [
+    "roller"
+   ]
+  },
+  {
+   "id": "w:Drongo",
+   "name": "Drongo",
+   "title": "Drongo",
+   "tier": "buried",
+   "accept": [
+    "drongo"
+   ]
+  },
+  {
+   "id": "w:Bulbul",
+   "name": "Bulbul",
+   "title": "Bulbul",
+   "tier": "buried",
+   "accept": [
+    "bulbul"
+   ]
+  },
+  {
+   "id": "w:Shearwater",
+   "name": "Shearwater",
+   "title": "Shearwater",
+   "tier": "buried",
+   "accept": [
+    "shearwater"
+   ]
+  },
+  {
+   "id": "w:Fulmar",
+   "name": "Fulmar",
+   "title": "Fulmar",
+   "tier": "buried",
+   "accept": [
+    "fulmar"
+   ]
+  },
+  {
+   "id": "w:Auk",
+   "name": "Auk",
+   "title": "Auk",
+   "tier": "buried",
+   "accept": [
+    "auk"
+   ]
+  },
+  {
+   "id": "w:Shelduck",
+   "name": "Shelduck",
+   "title": "Shelduck",
+   "tier": "buried",
+   "accept": [
+    "shelduck"
+   ]
+  },
+  {
+   "id": "w:Pochard",
+   "name": "Pochard",
+   "title": "Pochard",
+   "tier": "buried",
+   "accept": [
+    "pochard"
+   ]
+  },
+  {
+   "id": "w:Goldeneye (duck)",
+   "name": "Goldeneye",
+   "title": "Goldeneye (duck)",
+   "tier": "buried",
+   "accept": [
+    "goldeneye"
+   ]
+  },
+  {
+   "id": "w:Merganser",
+   "name": "Merganser",
+   "title": "Merganser",
+   "tier": "buried",
+   "accept": [
+    "merganser"
+   ]
+  },
+  {
+   "id": "w:Turnstone",
+   "name": "Turnstone",
+   "title": "Turnstone",
+   "tier": "buried",
+   "accept": [
+    "turnstone"
+   ]
+  },
+  {
+   "id": "w:Dunlin",
+   "name": "Dunlin",
+   "title": "Dunlin",
+   "tier": "buried",
+   "accept": [
+    "dunlin"
+   ]
+  },
+  {
+   "id": "w:Ruff (bird)",
+   "name": "Ruff",
+   "title": "Ruff (bird)",
+   "tier": "buried",
+   "accept": [
+    "ruff"
+   ]
+  },
+  {
+   "id": "w:Redshank",
+   "name": "Redshank",
+   "title": "Redshank",
+   "tier": "buried",
+   "accept": [
+    "redshank"
+   ]
+  },
+  {
+   "id": "w:Woodcock",
+   "name": "Woodcock",
+   "title": "Woodcock",
+   "tier": "buried",
+   "accept": [
+    "woodcock"
+   ]
+  },
+  {
+   "id": "w:Potoo",
+   "name": "Potoo",
+   "title": "Potoo",
+   "tier": "buried",
+   "accept": [
+    "potoo"
+   ]
+  },
+  {
+   "id": "w:Frogmouth",
+   "name": "Frogmouth",
+   "title": "Frogmouth",
+   "tier": "buried",
+   "accept": [
+    "frogmouth"
+   ]
+  },
+  {
+   "id": "w:Motmot",
+   "name": "Motmot",
+   "title": "Motmot",
+   "tier": "buried",
+   "accept": [
+    "motmot"
+   ]
+  },
+  {
+   "id": "w:Bearded vulture",
+   "name": "Bearded vulture",
+   "title": "Bearded vulture",
+   "tier": "buried",
+   "accept": [
+    "bearded vulture",
+    "lammergeier"
+   ]
+  },
+  {
+   "id": "w:Takahē",
+   "name": "Takahē",
+   "title": "Takahē",
+   "tier": "buried",
+   "accept": [
+    "takahe"
+   ]
+  },
+  {
+   "id": "w:Tūī",
+   "name": "Tūī",
+   "title": "Tūī",
+   "tier": "buried",
+   "accept": [
+    "tui"
+   ]
+  },
+  {
+   "id": "w:Weka",
+   "name": "Weka",
+   "title": "Weka",
+   "tier": "buried",
+   "accept": [
+    "weka"
+   ]
+  },
+  {
+   "id": "w:Magpie-lark",
+   "name": "Magpie-lark",
+   "title": "Magpie-lark",
+   "tier": "buried",
+   "accept": [
+    "magpie lark"
+   ]
+  },
+  {
+   "id": "w:Currawong",
+   "name": "Currawong",
+   "title": "Currawong",
+   "tier": "buried",
+   "accept": [
+    "currawong"
+   ]
+  },
+  {
+   "id": "w:Butcherbird",
+   "name": "Butcherbird",
+   "title": "Butcherbird",
+   "tier": "buried",
+   "accept": [
+    "butcherbird"
+   ]
+  },
+  {
+   "id": "w:Fairywren",
+   "name": "Fairywren",
+   "title": "Fairywren",
+   "tier": "buried",
+   "accept": [
+    "fairywren"
+   ]
+  },
+  {
+   "id": "w:Honeyeater",
+   "name": "Honeyeater",
+   "title": "Honeyeater",
+   "tier": "buried",
+   "accept": [
+    "honeyeater"
+   ]
+  },
+  {
+   "id": "w:Sunbird",
+   "name": "Sunbird",
+   "title": "Sunbird",
+   "tier": "buried",
+   "accept": [
+    "sunbird"
+   ]
+  },
+  {
+   "id": "w:Junco",
+   "name": "Junco",
+   "title": "Junco",
+   "tier": "buried",
+   "accept": [
+    "junco"
+   ]
+  },
+  {
+   "id": "w:Flycatcher",
+   "name": "Flycatcher",
+   "title": "Flycatcher",
+   "tier": "buried",
+   "accept": [
+    "flycatcher"
+   ]
+  },
+  {
+   "id": "w:Vireo",
+   "name": "Vireo",
+   "title": "Vireo",
+   "tier": "buried",
+   "accept": [
+    "vireo"
+   ]
+  },
+  {
+   "id": "w:Little owl",
+   "name": "Little owl",
+   "title": "Little owl",
+   "tier": "buried",
+   "accept": [
+    "little owl"
+   ]
+  },
+  {
+   "id": "w:Tawny owl",
+   "name": "Tawny owl",
+   "title": "Tawny owl",
+   "tier": "buried",
+   "accept": [
+    "tawny owl"
+   ]
+  },
+  {
+   "id": "w:Brambling",
+   "name": "Brambling",
+   "title": "Brambling",
+   "tier": "buried",
+   "accept": [
+    "brambling"
+   ]
+  },
+  {
+   "id": "w:Redpoll",
+   "name": "Redpoll",
+   "title": "Redpoll",
+   "tier": "buried",
+   "accept": [
+    "redpoll"
+   ]
+  },
+  {
+   "id": "w:Hobby (bird)",
+   "name": "Hobby",
+   "title": "Hobby (bird)",
+   "tier": "buried",
+   "accept": [
+    "hobby"
+   ]
+  },
+  {
+   "id": "w:Francolin",
+   "name": "Francolin",
+   "title": "Francolin",
+   "tier": "buried",
+   "accept": [
+    "francolin"
+   ]
+  },
+  {
+   "id": "w:Jacana",
+   "name": "Jacana",
+   "title": "Jacana",
+   "tier": "buried",
+   "accept": [
+    "jacana"
+   ]
+  },
+  {
+   "id": "w:Tinamou",
+   "name": "Tinamou",
+   "title": "Tinamou",
+   "tier": "buried",
+   "accept": [
+    "tinamou"
+   ]
+  },
+  {
+   "id": "w:Oropendola",
+   "name": "Oropendola",
+   "title": "Oropendola",
+   "tier": "buried",
+   "accept": [
+    "oropendola"
+   ]
+  },
+  {
+   "id": "w:Wryneck",
+   "name": "Wryneck",
+   "title": "Wryneck",
+   "tier": "gem",
+   "accept": [
+    "wryneck"
+   ]
+  },
+  {
+   "id": "w:Sunbittern",
+   "name": "Sunbittern",
+   "title": "Sunbittern",
+   "tier": "gem",
+   "accept": [
+    "sunbittern"
+   ]
+  },
+  {
+   "id": "w:Kagu",
+   "name": "Kagu",
+   "title": "Kagu",
+   "tier": "gem",
+   "accept": [
+    "kagu"
+   ]
+  },
+  {
+   "id": "w:Seriema",
+   "name": "Seriema",
+   "title": "Seriema",
+   "tier": "gem",
+   "accept": [
+    "seriema"
+   ]
+  },
+  {
+   "id": "w:Screamer (bird)",
+   "name": "Screamer",
+   "title": "Screamer (bird)",
+   "tier": "gem",
+   "accept": [
+    "screamer"
+   ]
+  },
+  {
+   "id": "w:Pratincole",
+   "name": "Pratincole",
+   "title": "Pratincole",
+   "tier": "gem",
+   "accept": [
+    "pratincole"
+   ]
+  },
+  {
+   "id": "w:Dotterel",
+   "name": "Dotterel",
+   "title": "Dotterel",
+   "tier": "gem",
+   "accept": [
+    "dotterel"
+   ]
+  },
+  {
+   "id": "w:Smew",
+   "name": "Smew",
+   "title": "Smew",
+   "tier": "gem",
+   "accept": [
+    "smew"
+   ]
+  },
+  {
+   "id": "w:Garganey",
+   "name": "Garganey",
+   "title": "Garganey",
+   "tier": "gem",
+   "accept": [
+    "garganey"
+   ]
+  },
+  {
+   "id": "w:Oilbird",
+   "name": "Oilbird",
+   "title": "Oilbird",
+   "tier": "gem",
+   "accept": [
+    "oilbird"
+   ]
+  },
+  {
+   "id": "w:Cotinga",
+   "name": "Cotinga",
+   "title": "Cotinga",
+   "tier": "gem",
+   "accept": [
+    "cotinga"
+   ]
+  },
+  {
+   "id": "w:Antpitta",
+   "name": "Antpitta",
+   "title": "Antpitta",
+   "tier": "gem",
+   "accept": [
+    "antpitta"
+   ]
+  },
+  {
+   "id": "w:Mousebird",
+   "name": "Mousebird",
+   "title": "Mousebird",
+   "tier": "gem",
+   "accept": [
+    "mousebird"
+   ]
+  },
+  {
+   "id": "w:Hammerkop",
+   "name": "Hammerkop",
+   "title": "Hammerkop",
+   "tier": "gem",
+   "accept": [
+    "hammerkop"
+   ]
+  },
+  {
+   "id": "w:Trogon",
+   "name": "Trogon",
+   "title": "Trogon",
+   "tier": "gem",
+   "accept": [
+    "trogon"
+   ]
+  },
+  {
+   "id": "w:Courser",
+   "name": "Courser",
+   "title": "Courser",
+   "tier": "gem",
+   "accept": [
+    "courser"
+   ]
+  },
+  {
+   "id": "w:Knot (bird)",
+   "name": "Knot",
+   "title": "Knot (bird)",
+   "tier": "gem",
+   "accept": [
+    "knot"
+   ]
+  },
+  {
+   "id": "w:Dikkop",
+   "name": "Dikkop",
+   "title": "Dikkop",
+   "tier": "gem",
+   "accept": [
+    "dikkop"
+   ]
+  },
+  {
+   "id": "w:Wallcreeper",
+   "name": "Wallcreeper",
+   "title": "Wallcreeper",
+   "tier": "gem",
+   "accept": [
+    "wallcreeper"
+   ]
+  },
+  {
+   "id": "w:Hawfinch",
+   "name": "Hawfinch",
+   "title": "Hawfinch",
+   "tier": "gem",
+   "accept": [
+    "hawfinch"
+   ]
+  },
+  {
+   "id": "w:Whimbrel",
+   "name": "Whimbrel",
+   "title": "Whimbrel",
+   "tier": "gem",
+   "accept": [
+    "whimbrel"
+   ]
+  },
+  {
+   "id": "w:Whinchat",
+   "name": "Whinchat",
+   "title": "Whinchat",
+   "tier": "gem",
+   "accept": [
+    "whinchat"
+   ]
+  },
+  {
+   "id": "w:Malleefowl",
+   "name": "Malleefowl",
+   "title": "Malleefowl",
+   "tier": "gem",
+   "accept": [
+    "malleefowl"
+   ]
+  },
+  {
+   "id": "w:Brolga",
+   "name": "Brolga",
+   "title": "Brolga",
+   "tier": "gem",
+   "accept": [
+    "brolga"
+   ]
+  },
+  {
+   "id": "w:Trumpeter (bird)",
+   "name": "Trumpeter",
+   "title": "Trumpeter (bird)",
+   "tier": "gem",
+   "accept": [
+    "trumpeter"
+   ]
+  },
+  {
+   "id": "w:Jacamar",
+   "name": "Jacamar",
+   "title": "Jacamar",
+   "tier": "gem",
+   "accept": [
+    "jacamar"
+   ]
+  },
+  {
+   "id": "w:Seedsnipe",
+   "name": "Seedsnipe",
+   "title": "Seedsnipe",
+   "tier": "gem",
+   "accept": [
+    "seedsnipe"
+   ]
+  },
+  {
+   "id": "w:Sheathbill",
+   "name": "Sheathbill",
+   "title": "Sheathbill",
+   "tier": "gem",
+   "accept": [
+    "sheathbill"
+   ]
+  },
+  {
+   "id": "w:Tropicbird",
+   "name": "Tropicbird",
+   "title": "Tropicbird",
+   "tier": "gem",
+   "accept": [
+    "tropicbird"
+   ]
+  },
+  {
+   "id": "w:Noddy (tern)",
+   "name": "Noddy",
+   "title": "Noddy (tern)",
+   "tier": "gem",
+   "accept": [
+    "noddy"
+   ]
+  },
+  {
+   "id": "w:Plains-wanderer",
+   "name": "Plains-wanderer",
+   "title": "Plains-wanderer",
+   "tier": "gem",
+   "accept": [
+    "plains wanderer"
+   ]
+  },
+  {
+   "id": "w:Magpie goose",
+   "name": "Magpie goose",
+   "title": "Magpie goose",
+   "tier": "gem",
+   "accept": [
+    "magpie goose"
+   ]
+  },
+  {
+   "id": "w:Wheatear",
+   "name": "Wheatear",
+   "title": "Wheatear",
+   "tier": "gem",
+   "accept": [
+    "wheatear"
+   ]
+  },
+  {
+   "id": "w:Sandgrouse",
+   "name": "Sandgrouse",
+   "title": "Sandgrouse",
+   "tier": "gem",
+   "accept": [
+    "sandgrouse"
+   ]
+  },
+  {
+   "id": "w:Ovenbird (family)",
+   "name": "Ovenbird",
+   "title": "Ovenbird (family)",
+   "tier": "gem",
+   "accept": [
+    "ovenbird"
+   ]
+  },
+  {
+   "id": "w:Cock-of-the-rock",
+   "name": "Cock-of-the-rock",
+   "title": "Cock-of-the-rock",
+   "tier": "gem",
+   "accept": [
+    "cock of the rock"
+   ]
+  },
+  {
+   "id": "w:Dunnock",
+   "name": "Dunnock",
+   "title": "Dunnock",
+   "tier": "gem",
+   "accept": [
+    "dunnock"
+   ]
+  }
+ ]
+}

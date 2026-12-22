@@ -1,0 +1,985 @@
+{
+ "id": "clothing",
+ "prompt": "Name an item of clothing",
+ "answers": [
+  {
+   "id": "w:Shirt",
+   "name": "Shirt",
+   "title": "Shirt",
+   "tier": "common",
+   "accept": [
+    "shirt",
+    "shirts"
+   ]
+  },
+  {
+   "id": "w:T-shirt",
+   "name": "T-shirt",
+   "title": "T-shirt",
+   "tier": "common",
+   "accept": [
+    "t shirt",
+    "tee",
+    "tshirt"
+   ]
+  },
+  {
+   "id": "w:Jeans",
+   "name": "Jeans",
+   "title": "Jeans",
+   "tier": "common",
+   "accept": [
+    "denim",
+    "jean",
+    "jeans"
+   ]
+  },
+  {
+   "id": "w:Dress",
+   "name": "Dress",
+   "title": "Dress",
+   "tier": "common",
+   "accept": [
+    "dress"
+   ]
+  },
+  {
+   "id": "w:Skirt",
+   "name": "Skirt",
+   "title": "Skirt",
+   "tier": "common",
+   "accept": [
+    "skirt"
+   ]
+  },
+  {
+   "id": "w:Jacket",
+   "name": "Jacket",
+   "title": "Jacket",
+   "tier": "common",
+   "accept": [
+    "jacket"
+   ]
+  },
+  {
+   "id": "w:Coat",
+   "name": "Coat",
+   "title": "Coat",
+   "tier": "common",
+   "accept": [
+    "coat"
+   ]
+  },
+  {
+   "id": "w:Socks",
+   "name": "Socks",
+   "title": "Socks",
+   "tier": "common",
+   "accept": [
+    "sock",
+    "socks"
+   ]
+  },
+  {
+   "id": "w:Hat",
+   "name": "Hat",
+   "title": "Hat",
+   "tier": "common",
+   "accept": [
+    "hat"
+   ]
+  },
+  {
+   "id": "w:Shoes",
+   "name": "Shoes",
+   "title": "Shoes",
+   "tier": "common",
+   "accept": [
+    "shoe",
+    "shoes"
+   ]
+  },
+  {
+   "id": "w:Shorts",
+   "name": "Shorts",
+   "title": "Shorts",
+   "tier": "common",
+   "accept": [
+    "short",
+    "shorts"
+   ]
+  },
+  {
+   "id": "w:Trousers",
+   "name": "Trousers",
+   "title": "Trousers",
+   "tier": "common",
+   "accept": [
+    "pants",
+    "trouser",
+    "trousers"
+   ]
+  },
+  {
+   "id": "w:Sweater",
+   "name": "Sweater",
+   "title": "Sweater",
+   "tier": "common",
+   "accept": [
+    "sweater",
+    "sweatshirt"
+   ]
+  },
+  {
+   "id": "w:Hoodie",
+   "name": "Hoodie",
+   "title": "Hoodie",
+   "tier": "common",
+   "accept": [
+    "hoodie"
+   ]
+  },
+  {
+   "id": "w:Underwear",
+   "name": "Underwear",
+   "title": "Underwear",
+   "tier": "known",
+   "accept": [
+    "boxers",
+    "briefs",
+    "knickers",
+    "underpants",
+    "underwear"
+   ]
+  },
+  {
+   "id": "w:Scarf",
+   "name": "Scarf",
+   "title": "Scarf",
+   "tier": "known",
+   "accept": [
+    "scarf"
+   ]
+  },
+  {
+   "id": "w:Gloves",
+   "name": "Gloves",
+   "title": "Gloves",
+   "tier": "known",
+   "accept": [
+    "gloves"
+   ]
+  },
+  {
+   "id": "w:Tie",
+   "name": "Tie",
+   "title": "Tie",
+   "tier": "known",
+   "accept": [
+    "tie"
+   ]
+  },
+  {
+   "id": "w:Belt",
+   "name": "Belt",
+   "title": "Belt",
+   "tier": "known",
+   "accept": [
+    "belt"
+   ]
+  },
+  {
+   "id": "w:Suit",
+   "name": "Suit",
+   "title": "Suit",
+   "tier": "known",
+   "accept": [
+    "suit"
+   ]
+  },
+  {
+   "id": "w:Blouse",
+   "name": "Blouse",
+   "title": "Blouse",
+   "tier": "known",
+   "accept": [
+    "blouse"
+   ]
+  },
+  {
+   "id": "w:Pyjamas",
+   "name": "Pyjamas",
+   "title": "Pyjamas",
+   "tier": "known",
+   "accept": [
+    "pajama",
+    "pajamas",
+    "pjs",
+    "pyjama",
+    "pyjamas"
+   ]
+  },
+  {
+   "id": "w:Boots",
+   "name": "Boots",
+   "title": "Boots",
+   "tier": "known",
+   "accept": [
+    "boots"
+   ]
+  },
+  {
+   "id": "w:Sandals",
+   "name": "Sandals",
+   "title": "Sandals",
+   "tier": "known",
+   "accept": [
+    "sandals"
+   ]
+  },
+  {
+   "id": "w:Leggings",
+   "name": "Leggings",
+   "title": "Leggings",
+   "tier": "known",
+   "accept": [
+    "leggings"
+   ]
+  },
+  {
+   "id": "w:Cardigan",
+   "name": "Cardigan",
+   "title": "Cardigan",
+   "tier": "known",
+   "accept": [
+    "cardigan"
+   ]
+  },
+  {
+   "id": "w:Vest",
+   "name": "Vest",
+   "title": "Vest",
+   "tier": "known",
+   "accept": [
+    "vest"
+   ]
+  },
+  {
+   "id": "w:Swimsuit",
+   "name": "Swimsuit",
+   "title": "Swimsuit",
+   "tier": "known",
+   "accept": [
+    "swimsuit"
+   ]
+  },
+  {
+   "id": "w:Jumper",
+   "name": "Jumper",
+   "title": "Jumper",
+   "tier": "known",
+   "accept": [
+    "jumper",
+    "pullover"
+   ]
+  },
+  {
+   "id": "w:Cap",
+   "name": "Cap",
+   "title": "Cap",
+   "tier": "known",
+   "accept": [
+    "cap"
+   ]
+  },
+  {
+   "id": "w:Bra",
+   "name": "Bra",
+   "title": "Bra",
+   "tier": "known",
+   "accept": [
+    "bra"
+   ]
+  },
+  {
+   "id": "w:Uniform",
+   "name": "Uniform",
+   "title": "Uniform",
+   "tier": "known",
+   "accept": [
+    "uniform"
+   ]
+  },
+  {
+   "id": "w:Sneakers",
+   "name": "Sneakers",
+   "title": "Sneakers",
+   "tier": "known",
+   "accept": [
+    "sneaker",
+    "sneakers",
+    "trainers"
+   ]
+  },
+  {
+   "id": "w:Tracksuit",
+   "name": "Tracksuit",
+   "title": "Tracksuit",
+   "tier": "known",
+   "accept": [
+    "tracksuit"
+   ]
+  },
+  {
+   "id": "w:Raincoat",
+   "name": "Raincoat",
+   "title": "Raincoat",
+   "tier": "known",
+   "accept": [
+    "raincoat"
+   ]
+  },
+  {
+   "id": "w:Overalls",
+   "name": "Overalls",
+   "title": "Overalls",
+   "tier": "known",
+   "accept": [
+    "overalls"
+   ]
+  },
+  {
+   "id": "w:Blazer",
+   "name": "Blazer",
+   "title": "Blazer",
+   "tier": "uncommon",
+   "accept": [
+    "blazer"
+   ]
+  },
+  {
+   "id": "w:Waistcoat",
+   "name": "Waistcoat",
+   "title": "Waistcoat",
+   "tier": "uncommon",
+   "accept": [
+    "waistcoat"
+   ]
+  },
+  {
+   "id": "w:Poncho",
+   "name": "Poncho",
+   "title": "Poncho",
+   "tier": "uncommon",
+   "accept": [
+    "poncho"
+   ]
+  },
+  {
+   "id": "w:Kimono",
+   "name": "Kimono",
+   "title": "Kimono",
+   "tier": "uncommon",
+   "accept": [
+    "kimono"
+   ]
+  },
+  {
+   "id": "w:Sari",
+   "name": "Sari",
+   "title": "Sari",
+   "tier": "uncommon",
+   "accept": [
+    "sari"
+   ]
+  },
+  {
+   "id": "w:Kilt",
+   "name": "Kilt",
+   "title": "Kilt",
+   "tier": "uncommon",
+   "accept": [
+    "kilt"
+   ]
+  },
+  {
+   "id": "w:Tuxedo",
+   "name": "Tuxedo",
+   "title": "Tuxedo",
+   "tier": "uncommon",
+   "accept": [
+    "tux",
+    "tuxedo"
+   ]
+  },
+  {
+   "id": "w:Bow tie",
+   "name": "Bow tie",
+   "title": "Bow tie",
+   "tier": "uncommon",
+   "accept": [
+    "bow tie"
+   ]
+  },
+  {
+   "id": "w:Beanie",
+   "name": "Beanie",
+   "title": "Beanie",
+   "tier": "uncommon",
+   "accept": [
+    "beanie"
+   ]
+  },
+  {
+   "id": "w:Shawl",
+   "name": "Shawl",
+   "title": "Shawl",
+   "tier": "uncommon",
+   "accept": [
+    "shawl"
+   ]
+  },
+  {
+   "id": "w:Tank top",
+   "name": "Tank top",
+   "title": "Tank top",
+   "tier": "uncommon",
+   "accept": [
+    "tank top"
+   ]
+  },
+  {
+   "id": "w:Polo shirt",
+   "name": "Polo shirt",
+   "title": "Polo shirt",
+   "tier": "uncommon",
+   "accept": [
+    "polo shirt"
+   ]
+  },
+  {
+   "id": "w:Turtleneck",
+   "name": "Turtleneck",
+   "title": "Turtleneck",
+   "tier": "uncommon",
+   "accept": [
+    "turtleneck"
+   ]
+  },
+  {
+   "id": "w:Parka",
+   "name": "Parka",
+   "title": "Parka",
+   "tier": "uncommon",
+   "accept": [
+    "parka"
+   ]
+  },
+  {
+   "id": "w:Trench coat",
+   "name": "Trench coat",
+   "title": "Trench coat",
+   "tier": "uncommon",
+   "accept": [
+    "trench coat"
+   ]
+  },
+  {
+   "id": "w:Bikini",
+   "name": "Bikini",
+   "title": "Bikini",
+   "tier": "uncommon",
+   "accept": [
+    "bikini"
+   ]
+  },
+  {
+   "id": "w:Dungarees",
+   "name": "Dungarees",
+   "title": "Dungarees",
+   "tier": "uncommon",
+   "accept": [
+    "dungarees"
+   ]
+  },
+  {
+   "id": "w:Jumpsuit",
+   "name": "Jumpsuit",
+   "title": "Jumpsuit",
+   "tier": "uncommon",
+   "accept": [
+    "jumpsuit"
+   ]
+  },
+  {
+   "id": "w:Tutu",
+   "name": "Tutu",
+   "title": "Tutu",
+   "tier": "uncommon",
+   "accept": [
+    "tutu"
+   ]
+  },
+  {
+   "id": "w:Cape",
+   "name": "Cape",
+   "title": "Cape",
+   "tier": "uncommon",
+   "accept": [
+    "cape"
+   ]
+  },
+  {
+   "id": "w:Cloak",
+   "name": "Cloak",
+   "title": "Cloak",
+   "tier": "uncommon",
+   "accept": [
+    "cloak"
+   ]
+  },
+  {
+   "id": "w:Gown",
+   "name": "Gown",
+   "title": "Gown",
+   "tier": "uncommon",
+   "accept": [
+    "gown"
+   ]
+  },
+  {
+   "id": "w:Slippers",
+   "name": "Slippers",
+   "title": "Slippers",
+   "tier": "uncommon",
+   "accept": [
+    "slippers"
+   ]
+  },
+  {
+   "id": "w:Flip-flops",
+   "name": "Flip-flops",
+   "title": "Flip-flops",
+   "tier": "uncommon",
+   "accept": [
+    "flip flops",
+    "thongs"
+   ]
+  },
+  {
+   "id": "w:Stockings",
+   "name": "Stockings",
+   "title": "Stockings",
+   "tier": "uncommon",
+   "accept": [
+    "stockings"
+   ]
+  },
+  {
+   "id": "w:Tights",
+   "name": "Tights",
+   "title": "Tights",
+   "tier": "uncommon",
+   "accept": [
+    "pantyhose",
+    "tights"
+   ]
+  },
+  {
+   "id": "w:Corset",
+   "name": "Corset",
+   "title": "Corset",
+   "tier": "uncommon",
+   "accept": [
+    "corset"
+   ]
+  },
+  {
+   "id": "w:Bandana",
+   "name": "Bandana",
+   "title": "Bandana",
+   "tier": "uncommon",
+   "accept": [
+    "bandana"
+   ]
+  },
+  {
+   "id": "w:Mittens",
+   "name": "Mittens",
+   "title": "Mittens",
+   "tier": "uncommon",
+   "accept": [
+    "mittens"
+   ]
+  },
+  {
+   "id": "w:Cummerbund",
+   "name": "Cummerbund",
+   "title": "Cummerbund",
+   "tier": "rare",
+   "accept": [
+    "cummerbund"
+   ]
+  },
+  {
+   "id": "w:Cravat",
+   "name": "Cravat",
+   "title": "Cravat",
+   "tier": "rare",
+   "accept": [
+    "cravat"
+   ]
+  },
+  {
+   "id": "w:Gilet",
+   "name": "Gilet",
+   "title": "Gilet",
+   "tier": "rare",
+   "accept": [
+    "gilet"
+   ]
+  },
+  {
+   "id": "w:Pinafore",
+   "name": "Pinafore",
+   "title": "Pinafore",
+   "tier": "rare",
+   "accept": [
+    "pinafore"
+   ]
+  },
+  {
+   "id": "w:Sarong",
+   "name": "Sarong",
+   "title": "Sarong",
+   "tier": "rare",
+   "accept": [
+    "sarong"
+   ]
+  },
+  {
+   "id": "w:Kaftan",
+   "name": "Kaftan",
+   "title": "Kaftan",
+   "tier": "rare",
+   "accept": [
+    "kaftan"
+   ]
+  },
+  {
+   "id": "w:Salwar kameez",
+   "name": "Salwar kameez",
+   "title": "Salwar kameez",
+   "tier": "rare",
+   "accept": [
+    "salwar kameez"
+   ]
+  },
+  {
+   "id": "w:Kurta",
+   "name": "Kurta",
+   "title": "Kurta",
+   "tier": "rare",
+   "accept": [
+    "kurta"
+   ]
+  },
+  {
+   "id": "w:Dhoti",
+   "name": "Dhoti",
+   "title": "Dhoti",
+   "tier": "rare",
+   "accept": [
+    "dhoti"
+   ]
+  },
+  {
+   "id": "w:Lungi",
+   "name": "Lungi",
+   "title": "Lungi",
+   "tier": "rare",
+   "accept": [
+    "lungi"
+   ]
+  },
+  {
+   "id": "w:Hanbok",
+   "name": "Hanbok",
+   "title": "Hanbok",
+   "tier": "rare",
+   "accept": [
+    "hanbok"
+   ]
+  },
+  {
+   "id": "w:Cheongsam",
+   "name": "Cheongsam",
+   "title": "Cheongsam",
+   "tier": "rare",
+   "accept": [
+    "cheongsam"
+   ]
+  },
+  {
+   "id": "w:Dirndl",
+   "name": "Dirndl",
+   "title": "Dirndl",
+   "tier": "rare",
+   "accept": [
+    "dirndl"
+   ]
+  },
+  {
+   "id": "w:Lederhosen",
+   "name": "Lederhosen",
+   "title": "Lederhosen",
+   "tier": "rare",
+   "accept": [
+    "lederhosen"
+   ]
+  },
+  {
+   "id": "w:Toga",
+   "name": "Toga",
+   "title": "Toga",
+   "tier": "rare",
+   "accept": [
+    "toga"
+   ]
+  },
+  {
+   "id": "w:Tunic",
+   "name": "Tunic",
+   "title": "Tunic",
+   "tier": "rare",
+   "accept": [
+    "tunic"
+   ]
+  },
+  {
+   "id": "w:Bolero",
+   "name": "Bolero",
+   "title": "Bolero",
+   "tier": "rare",
+   "accept": [
+    "bolero"
+   ]
+  },
+  {
+   "id": "w:Breeches",
+   "name": "Breeches",
+   "title": "Breeches",
+   "tier": "rare",
+   "accept": [
+    "breeches"
+   ]
+  },
+  {
+   "id": "w:Culottes",
+   "name": "Culottes",
+   "title": "Culottes",
+   "tier": "rare",
+   "accept": [
+    "culottes"
+   ]
+  },
+  {
+   "id": "w:Leotard",
+   "name": "Leotard",
+   "title": "Leotard",
+   "tier": "rare",
+   "accept": [
+    "leotard"
+   ]
+  },
+  {
+   "id": "w:Dupatta",
+   "name": "Dupatta",
+   "title": "Dupatta",
+   "tier": "rare",
+   "accept": [
+    "dupatta"
+   ]
+  },
+  {
+   "id": "w:Abaya",
+   "name": "Abaya",
+   "title": "Abaya",
+   "tier": "rare",
+   "accept": [
+    "abaya"
+   ]
+  },
+  {
+   "id": "w:Thobe",
+   "name": "Thobe",
+   "title": "Thobe",
+   "tier": "rare",
+   "accept": [
+    "thobe"
+   ]
+  },
+  {
+   "id": "w:Spats",
+   "name": "Spats",
+   "title": "Spats",
+   "tier": "buried",
+   "accept": [
+    "spats"
+   ]
+  },
+  {
+   "id": "w:Fedora",
+   "name": "Fedora",
+   "title": "Fedora",
+   "tier": "buried",
+   "accept": [
+    "fedora"
+   ]
+  },
+  {
+   "id": "w:Fez",
+   "name": "Fez",
+   "title": "Fez",
+   "tier": "buried",
+   "accept": [
+    "fez"
+   ]
+  },
+  {
+   "id": "w:Pashmina",
+   "name": "Pashmina",
+   "title": "Pashmina",
+   "tier": "buried",
+   "accept": [
+    "pashmina"
+   ]
+  },
+  {
+   "id": "w:Burqa",
+   "name": "Burqa",
+   "title": "Burqa",
+   "tier": "buried",
+   "accept": [
+    "burqa"
+   ]
+  },
+  {
+   "id": "w:Muumuu",
+   "name": "Muumuu",
+   "title": "Muumuu",
+   "tier": "buried",
+   "accept": [
+    "muumuu"
+   ]
+  },
+  {
+   "id": "w:Camisole",
+   "name": "Camisole",
+   "title": "Camisole",
+   "tier": "buried",
+   "accept": [
+    "camisole"
+   ]
+  },
+  {
+   "id": "w:Jodhpurs",
+   "name": "Jodhpurs",
+   "title": "Jodhpurs",
+   "tier": "buried",
+   "accept": [
+    "jodhpurs"
+   ]
+  },
+  {
+   "id": "w:Plus fours",
+   "name": "Plus fours",
+   "title": "Plus fours",
+   "tier": "buried",
+   "accept": [
+    "plus fours"
+   ]
+  },
+  {
+   "id": "w:Knickerbockers",
+   "name": "Knickerbockers",
+   "title": "Knickerbockers",
+   "tier": "buried",
+   "accept": [
+    "knickerbockers"
+   ]
+  },
+  {
+   "id": "w:Bustier",
+   "name": "Bustier",
+   "title": "Bustier",
+   "tier": "buried",
+   "accept": [
+    "bustier"
+   ]
+  },
+  {
+   "id": "w:Peignoir",
+   "name": "Peignoir",
+   "title": "Peignoir",
+   "tier": "buried",
+   "accept": [
+    "peignoir"
+   ]
+  },
+  {
+   "id": "w:Doublet",
+   "name": "Doublet",
+   "title": "Doublet",
+   "tier": "gem",
+   "accept": [
+    "doublet"
+   ]
+  },
+  {
+   "id": "w:Jerkin",
+   "name": "Jerkin",
+   "title": "Jerkin",
+   "tier": "gem",
+   "accept": [
+    "jerkin"
+   ]
+  },
+  {
+   "id": "w:Farthingale",
+   "name": "Farthingale",
+   "title": "Farthingale",
+   "tier": "gem",
+   "accept": [
+    "farthingale"
+   ]
+  },
+  {
+   "id": "w:Codpiece",
+   "name": "Codpiece",
+   "title": "Codpiece",
+   "tier": "gem",
+   "accept": [
+    "codpiece"
+   ]
+  },
+  {
+   "id": "w:Wimple",
+   "name": "Wimple",
+   "title": "Wimple",
+   "tier": "gem",
+   "accept": [
+    "wimple"
+   ]
+  },
+  {
+   "id": "w:Bustle",
+   "name": "Bustle",
+   "title": "Bustle",
+   "tier": "gem",
+   "accept": [
+    "bustle"
+   ]
+  }
+ ]
+}

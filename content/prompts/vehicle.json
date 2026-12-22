@@ -1,0 +1,1417 @@
+{
+ "id": "vehicle",
+ "prompt": "Name a type of vehicle",
+ "answers": [
+  {
+   "id": "w:Car",
+   "name": "Car",
+   "title": "Car",
+   "tier": "common",
+   "accept": [
+    "automobile",
+    "car",
+    "cars"
+   ]
+  },
+  {
+   "id": "w:Bus",
+   "name": "Bus",
+   "title": "Bus",
+   "tier": "common",
+   "accept": [
+    "bus",
+    "buses",
+    "coach"
+   ]
+  },
+  {
+   "id": "w:Truck",
+   "name": "Truck",
+   "title": "Truck",
+   "tier": "common",
+   "accept": [
+    "lorry",
+    "truck",
+    "trucks"
+   ]
+  },
+  {
+   "id": "w:Motorcycle",
+   "name": "Motorcycle",
+   "title": "Motorcycle",
+   "tier": "common",
+   "accept": [
+    "bike",
+    "motor bike",
+    "motorbike",
+    "motorcycle"
+   ]
+  },
+  {
+   "id": "w:Bicycle",
+   "name": "Bicycle",
+   "title": "Bicycle",
+   "tier": "common",
+   "accept": [
+    "bicycle",
+    "bicycles",
+    "cycle"
+   ]
+  },
+  {
+   "id": "w:Train",
+   "name": "Train",
+   "title": "Train",
+   "tier": "common",
+   "accept": [
+    "train",
+    "trains"
+   ]
+  },
+  {
+   "id": "w:Aeroplane",
+   "name": "Aeroplane",
+   "title": "Aeroplane",
+   "tier": "common",
+   "accept": [
+    "aeroplane",
+    "aeroplanes",
+    "aircraft",
+    "airplane",
+    "plane"
+   ]
+  },
+  {
+   "id": "w:Helicopter",
+   "name": "Helicopter",
+   "title": "Helicopter",
+   "tier": "common",
+   "accept": [
+    "chopper",
+    "helicopter",
+    "helicopters"
+   ]
+  },
+  {
+   "id": "w:Boat",
+   "name": "Boat",
+   "title": "Boat",
+   "tier": "common",
+   "accept": [
+    "boat",
+    "boats"
+   ]
+  },
+  {
+   "id": "w:Ship",
+   "name": "Ship",
+   "title": "Ship",
+   "tier": "common",
+   "accept": [
+    "ship",
+    "ships"
+   ]
+  },
+  {
+   "id": "w:Taxi",
+   "name": "Taxi",
+   "title": "Taxi",
+   "tier": "common",
+   "accept": [
+    "cab",
+    "taxi",
+    "taxis"
+   ]
+  },
+  {
+   "id": "w:Van",
+   "name": "Van",
+   "title": "Van",
+   "tier": "common",
+   "accept": [
+    "van",
+    "vans"
+   ]
+  },
+  {
+   "id": "w:Tractor",
+   "name": "Tractor",
+   "title": "Tractor",
+   "tier": "common",
+   "accept": [
+    "tractor",
+    "tractors"
+   ]
+  },
+  {
+   "id": "w:Ambulance",
+   "name": "Ambulance",
+   "title": "Ambulance",
+   "tier": "common",
+   "accept": [
+    "ambulance",
+    "ambulances"
+   ]
+  },
+  {
+   "id": "w:Scooter",
+   "name": "Scooter",
+   "title": "Scooter",
+   "tier": "known",
+   "accept": [
+    "scooter",
+    "scooters"
+   ]
+  },
+  {
+   "id": "w:Tram",
+   "name": "Tram",
+   "title": "Tram",
+   "tier": "known",
+   "accept": [
+    "streetcar",
+    "tram",
+    "trams"
+   ]
+  },
+  {
+   "id": "w:Submarine",
+   "name": "Submarine",
+   "title": "Submarine",
+   "tier": "known",
+   "accept": [
+    "submarine"
+   ]
+  },
+  {
+   "id": "w:Rocket",
+   "name": "Rocket",
+   "title": "Rocket",
+   "tier": "known",
+   "accept": [
+    "rocket",
+    "rockets"
+   ]
+  },
+  {
+   "id": "w:Jet ski",
+   "name": "Jet ski",
+   "title": "Jet ski",
+   "tier": "known",
+   "accept": [
+    "jet ski"
+   ]
+  },
+  {
+   "id": "w:Bulldozer",
+   "name": "Bulldozer",
+   "title": "Bulldozer",
+   "tier": "known",
+   "accept": [
+    "bulldozer",
+    "bulldozers"
+   ]
+  },
+  {
+   "id": "w:Fire engine",
+   "name": "Fire engine",
+   "title": "Fire engine",
+   "tier": "known",
+   "accept": [
+    "fire engine",
+    "fire truck",
+    "firetruck"
+   ]
+  },
+  {
+   "id": "w:Police car",
+   "name": "Police car",
+   "title": "Police car",
+   "tier": "known",
+   "accept": [
+    "cop car",
+    "police car",
+    "squad car"
+   ]
+  },
+  {
+   "id": "w:Limousine",
+   "name": "Limousine",
+   "title": "Limousine",
+   "tier": "known",
+   "accept": [
+    "limo",
+    "limousine"
+   ]
+  },
+  {
+   "id": "w:Jeep",
+   "name": "Jeep",
+   "title": "Jeep",
+   "tier": "known",
+   "accept": [
+    "4x4",
+    "jeep",
+    "jeeps"
+   ]
+  },
+  {
+   "id": "w:Pickup truck",
+   "name": "Pickup truck",
+   "title": "Pickup truck",
+   "tier": "known",
+   "accept": [
+    "pick up truck",
+    "pickup",
+    "pickup truck"
+   ]
+  },
+  {
+   "id": "w:Minibus",
+   "name": "Minibus",
+   "title": "Minibus",
+   "tier": "known",
+   "accept": [
+    "minibus"
+   ]
+  },
+  {
+   "id": "w:Caravan",
+   "name": "Caravan",
+   "title": "Caravan",
+   "tier": "known",
+   "accept": [
+    "caravan",
+    "trailer"
+   ]
+  },
+  {
+   "id": "w:Tank",
+   "name": "Tank",
+   "title": "Tank",
+   "tier": "known",
+   "accept": [
+    "tank"
+   ]
+  },
+  {
+   "id": "w:Ferry",
+   "name": "Ferry",
+   "title": "Ferry",
+   "tier": "known",
+   "accept": [
+    "ferries",
+    "ferry"
+   ]
+  },
+  {
+   "id": "w:Yacht",
+   "name": "Yacht",
+   "title": "Yacht",
+   "tier": "known",
+   "accept": [
+    "yacht"
+   ]
+  },
+  {
+   "id": "w:Canoe",
+   "name": "Canoe",
+   "title": "Canoe",
+   "tier": "known",
+   "accept": [
+    "canoe"
+   ]
+  },
+  {
+   "id": "w:Kayak",
+   "name": "Kayak",
+   "title": "Kayak",
+   "tier": "known",
+   "accept": [
+    "kayak"
+   ]
+  },
+  {
+   "id": "w:Raft",
+   "name": "Raft",
+   "title": "Raft",
+   "tier": "known",
+   "accept": [
+    "raft"
+   ]
+  },
+  {
+   "id": "w:Hot air balloon",
+   "name": "Hot air balloon",
+   "title": "Hot air balloon",
+   "tier": "known",
+   "accept": [
+    "balloon",
+    "hot air balloon"
+   ]
+  },
+  {
+   "id": "w:Skateboard",
+   "name": "Skateboard",
+   "title": "Skateboard",
+   "tier": "known",
+   "accept": [
+    "skateboard"
+   ]
+  },
+  {
+   "id": "w:Segway",
+   "name": "Segway",
+   "title": "Segway",
+   "tier": "known",
+   "accept": [
+    "segway"
+   ]
+  },
+  {
+   "id": "w:Rickshaw",
+   "name": "Rickshaw",
+   "title": "Rickshaw",
+   "tier": "known",
+   "accept": [
+    "rickshaw",
+    "rickshaws"
+   ]
+  },
+  {
+   "id": "w:Tuk-tuk",
+   "name": "Tuk-tuk",
+   "title": "Tuk-tuk",
+   "tier": "known",
+   "accept": [
+    "auto rickshaw",
+    "tuk tuk",
+    "tuktuk"
+   ]
+  },
+  {
+   "id": "w:Cable car",
+   "name": "Cable car",
+   "title": "Cable car",
+   "tier": "known",
+   "accept": [
+    "cable car",
+    "gondola lift"
+   ]
+  },
+  {
+   "id": "w:Monorail",
+   "name": "Monorail",
+   "title": "Monorail",
+   "tier": "known",
+   "accept": [
+    "monorail"
+   ]
+  },
+  {
+   "id": "w:Subway",
+   "name": "Subway",
+   "title": "Subway",
+   "tier": "known",
+   "accept": [
+    "metro",
+    "subway",
+    "tube",
+    "underground"
+   ]
+  },
+  {
+   "id": "w:Quad bike",
+   "name": "Quad bike",
+   "title": "Quad bike",
+   "tier": "known",
+   "accept": [
+    "atv",
+    "quad",
+    "quad bike"
+   ]
+  },
+  {
+   "id": "w:Go-kart",
+   "name": "Go-kart",
+   "title": "Go-kart",
+   "tier": "known",
+   "accept": [
+    "go kart",
+    "kart"
+   ]
+  },
+  {
+   "id": "w:Motorhome",
+   "name": "Motorhome",
+   "title": "Motorhome",
+   "tier": "known",
+   "accept": [
+    "camper van",
+    "campervan",
+    "motorhome",
+    "rv"
+   ]
+  },
+  {
+   "id": "w:Forklift",
+   "name": "Forklift",
+   "title": "Forklift",
+   "tier": "known",
+   "accept": [
+    "forklift"
+   ]
+  },
+  {
+   "id": "w:Crane",
+   "name": "Crane",
+   "title": "Crane",
+   "tier": "known",
+   "accept": [
+    "crane"
+   ]
+  },
+  {
+   "id": "w:Hovercraft",
+   "name": "Hovercraft",
+   "title": "Hovercraft",
+   "tier": "uncommon",
+   "accept": [
+    "hover craft",
+    "hovercraft"
+   ]
+  },
+  {
+   "id": "w:Gondola",
+   "name": "Gondola",
+   "title": "Gondola",
+   "tier": "uncommon",
+   "accept": [
+    "gondola"
+   ]
+  },
+  {
+   "id": "w:Sleigh",
+   "name": "Sleigh",
+   "title": "Sleigh",
+   "tier": "uncommon",
+   "accept": [
+    "sleigh"
+   ]
+  },
+  {
+   "id": "w:Sled",
+   "name": "Sled",
+   "title": "Sled",
+   "tier": "uncommon",
+   "accept": [
+    "sled",
+    "sledge"
+   ]
+  },
+  {
+   "id": "w:Chariot",
+   "name": "Chariot",
+   "title": "Chariot",
+   "tier": "uncommon",
+   "accept": [
+    "chariot"
+   ]
+  },
+  {
+   "id": "w:Carriage",
+   "name": "Carriage",
+   "title": "Carriage",
+   "tier": "uncommon",
+   "accept": [
+    "carriage"
+   ]
+  },
+  {
+   "id": "w:Cart",
+   "name": "Cart",
+   "title": "Cart",
+   "tier": "uncommon",
+   "accept": [
+    "cart"
+   ]
+  },
+  {
+   "id": "w:Wagon",
+   "name": "Wagon",
+   "title": "Wagon",
+   "tier": "uncommon",
+   "accept": [
+    "wagon"
+   ]
+  },
+  {
+   "id": "w:Stagecoach",
+   "name": "Stagecoach",
+   "title": "Stagecoach",
+   "tier": "uncommon",
+   "accept": [
+    "stagecoach"
+   ]
+  },
+  {
+   "id": "w:Hansom cab",
+   "name": "Hansom cab",
+   "title": "Hansom cab",
+   "tier": "uncommon",
+   "accept": [
+    "hansom cab"
+   ]
+  },
+  {
+   "id": "w:Penny-farthing",
+   "name": "Penny-farthing",
+   "title": "Penny-farthing",
+   "tier": "uncommon",
+   "accept": [
+    "penny farthing"
+   ]
+  },
+  {
+   "id": "w:Tandem",
+   "name": "Tandem",
+   "title": "Tandem",
+   "tier": "uncommon",
+   "accept": [
+    "tandem"
+   ]
+  },
+  {
+   "id": "w:Unicycle",
+   "name": "Unicycle",
+   "title": "Unicycle",
+   "tier": "uncommon",
+   "accept": [
+    "unicycle"
+   ]
+  },
+  {
+   "id": "w:Tricycle",
+   "name": "Tricycle",
+   "title": "Tricycle",
+   "tier": "uncommon",
+   "accept": [
+    "tricycle"
+   ]
+  },
+  {
+   "id": "w:Moped",
+   "name": "Moped",
+   "title": "Moped",
+   "tier": "uncommon",
+   "accept": [
+    "moped",
+    "mopeds"
+   ]
+  },
+  {
+   "id": "w:Dirt bike",
+   "name": "Dirt bike",
+   "title": "Dirt bike",
+   "tier": "uncommon",
+   "accept": [
+    "dirt bike"
+   ]
+  },
+  {
+   "id": "w:Snowmobile",
+   "name": "Snowmobile",
+   "title": "Snowmobile",
+   "tier": "uncommon",
+   "accept": [
+    "snowmobile"
+   ]
+  },
+  {
+   "id": "w:Dune buggy",
+   "name": "Dune buggy",
+   "title": "Dune buggy",
+   "tier": "uncommon",
+   "accept": [
+    "buggy",
+    "dune buggy"
+   ]
+  },
+  {
+   "id": "w:Golf cart",
+   "name": "Golf cart",
+   "title": "Golf cart",
+   "tier": "uncommon",
+   "accept": [
+    "golf cart"
+   ]
+  },
+  {
+   "id": "w:Steamroller",
+   "name": "Steamroller",
+   "title": "Steamroller",
+   "tier": "uncommon",
+   "accept": [
+    "steamroller"
+   ]
+  },
+  {
+   "id": "w:Excavator",
+   "name": "Excavator",
+   "title": "Excavator",
+   "tier": "uncommon",
+   "accept": [
+    "excavator"
+   ]
+  },
+  {
+   "id": "w:Dump truck",
+   "name": "Dump truck",
+   "title": "Dump truck",
+   "tier": "uncommon",
+   "accept": [
+    "dump truck"
+   ]
+  },
+  {
+   "id": "w:Garbage truck",
+   "name": "Garbage truck",
+   "title": "Garbage truck",
+   "tier": "uncommon",
+   "accept": [
+    "bin lorry",
+    "bin truck",
+    "garbage truck",
+    "rubbish truck"
+   ]
+  },
+  {
+   "id": "w:Tow truck",
+   "name": "Tow truck",
+   "title": "Tow truck",
+   "tier": "uncommon",
+   "accept": [
+    "tow truck"
+   ]
+  },
+  {
+   "id": "w:Cement mixer",
+   "name": "Cement mixer",
+   "title": "Cement mixer",
+   "tier": "uncommon",
+   "accept": [
+    "cement mixer",
+    "concrete mixer"
+   ]
+  },
+  {
+   "id": "w:Zeppelin",
+   "name": "Zeppelin",
+   "title": "Zeppelin",
+   "tier": "uncommon",
+   "accept": [
+    "zeppelin"
+   ]
+  },
+  {
+   "id": "w:Blimp",
+   "name": "Blimp",
+   "title": "Blimp",
+   "tier": "uncommon",
+   "accept": [
+    "blimp"
+   ]
+  },
+  {
+   "id": "w:Glider",
+   "name": "Glider",
+   "title": "Glider",
+   "tier": "uncommon",
+   "accept": [
+    "glider"
+   ]
+  },
+  {
+   "id": "w:Seaplane",
+   "name": "Seaplane",
+   "title": "Seaplane",
+   "tier": "uncommon",
+   "accept": [
+    "seaplane"
+   ]
+  },
+  {
+   "id": "w:Jumbo jet",
+   "name": "Jumbo jet",
+   "title": "Jumbo jet",
+   "tier": "uncommon",
+   "accept": [
+    "boeing 747",
+    "jumbo",
+    "jumbo jet"
+   ]
+  },
+  {
+   "id": "w:Space shuttle",
+   "name": "Space shuttle",
+   "title": "Space shuttle",
+   "tier": "uncommon",
+   "accept": [
+    "shuttle",
+    "space shuttle"
+   ]
+  },
+  {
+   "id": "w:Steam locomotive",
+   "name": "Steam locomotive",
+   "title": "Steam locomotive",
+   "tier": "uncommon",
+   "accept": [
+    "steam engine",
+    "steam locomotive",
+    "steam train"
+   ]
+  },
+  {
+   "id": "w:Bullet train",
+   "name": "Bullet train",
+   "title": "Bullet train",
+   "tier": "uncommon",
+   "accept": [
+    "bullet train",
+    "shinkansen"
+   ]
+  },
+  {
+   "id": "w:Trolleybus",
+   "name": "Trolleybus",
+   "title": "Trolleybus",
+   "tier": "uncommon",
+   "accept": [
+    "trolleybus"
+   ]
+  },
+  {
+   "id": "w:Funicular",
+   "name": "Funicular",
+   "title": "Funicular",
+   "tier": "uncommon",
+   "accept": [
+    "funicular"
+   ]
+  },
+  {
+   "id": "w:Dhow",
+   "name": "Dhow",
+   "title": "Dhow",
+   "tier": "uncommon",
+   "accept": [
+    "dhow"
+   ]
+  },
+  {
+   "id": "w:Catamaran",
+   "name": "Catamaran",
+   "title": "Catamaran",
+   "tier": "uncommon",
+   "accept": [
+    "catamaran"
+   ]
+  },
+  {
+   "id": "w:Trawler",
+   "name": "Trawler",
+   "title": "Trawler",
+   "tier": "uncommon",
+   "accept": [
+    "trawler"
+   ]
+  },
+  {
+   "id": "w:Tugboat",
+   "name": "Tugboat",
+   "title": "Tugboat",
+   "tier": "uncommon",
+   "accept": [
+    "tugboat"
+   ]
+  },
+  {
+   "id": "w:Lifeboat",
+   "name": "Lifeboat",
+   "title": "Lifeboat",
+   "tier": "uncommon",
+   "accept": [
+    "lifeboat"
+   ]
+  },
+  {
+   "id": "w:Aircraft carrier",
+   "name": "Aircraft carrier",
+   "title": "Aircraft carrier",
+   "tier": "uncommon",
+   "accept": [
+    "aircraft carrier"
+   ]
+  },
+  {
+   "id": "w:Destroyer",
+   "name": "Destroyer",
+   "title": "Destroyer",
+   "tier": "uncommon",
+   "accept": [
+    "destroyer"
+   ]
+  },
+  {
+   "id": "w:Galleon",
+   "name": "Galleon",
+   "title": "Galleon",
+   "tier": "uncommon",
+   "accept": [
+    "galleon"
+   ]
+  },
+  {
+   "id": "w:Rolls-Royce Phantom",
+   "name": "Rolls-Royce Phantom",
+   "title": "Rolls-Royce Phantom",
+   "tier": "rare",
+   "accept": [
+    "rolls royce",
+    "rolls royce phantom"
+   ]
+  },
+  {
+   "id": "w:Landau",
+   "name": "Landau",
+   "title": "Landau",
+   "tier": "rare",
+   "accept": [
+    "landau"
+   ]
+  },
+  {
+   "id": "w:Phaeton",
+   "name": "Phaeton",
+   "title": "Phaeton",
+   "tier": "rare",
+   "accept": [
+    "phaeton"
+   ]
+  },
+  {
+   "id": "w:Surrey (carriage)",
+   "name": "Surrey",
+   "title": "Surrey (carriage)",
+   "tier": "rare",
+   "accept": [
+    "surrey"
+   ]
+  },
+  {
+   "id": "w:Brougham",
+   "name": "Brougham",
+   "title": "Brougham",
+   "tier": "rare",
+   "accept": [
+    "brougham"
+   ]
+  },
+  {
+   "id": "w:Hackney carriage",
+   "name": "Hackney carriage",
+   "title": "Hackney carriage",
+   "tier": "rare",
+   "accept": [
+    "hackney",
+    "hackney carriage"
+   ]
+  },
+  {
+   "id": "w:Dogcart",
+   "name": "Dogcart",
+   "title": "Dogcart",
+   "tier": "rare",
+   "accept": [
+    "dogcart"
+   ]
+  },
+  {
+   "id": "w:Gig (carriage)",
+   "name": "Gig",
+   "title": "Gig (carriage)",
+   "tier": "rare",
+   "accept": [
+    "gig"
+   ]
+  },
+  {
+   "id": "w:Tilbury",
+   "name": "Tilbury",
+   "title": "Tilbury",
+   "tier": "rare",
+   "accept": [
+    "tilbury"
+   ]
+  },
+  {
+   "id": "w:Buckboard",
+   "name": "Buckboard",
+   "title": "Buckboard",
+   "tier": "rare",
+   "accept": [
+    "buckboard"
+   ]
+  },
+  {
+   "id": "w:Conestoga wagon",
+   "name": "Conestoga wagon",
+   "title": "Conestoga wagon",
+   "tier": "rare",
+   "accept": [
+    "conestoga wagon"
+   ]
+  },
+  {
+   "id": "w:Palanquin",
+   "name": "Palanquin",
+   "title": "Palanquin",
+   "tier": "rare",
+   "accept": [
+    "palanquin"
+   ]
+  },
+  {
+   "id": "w:Litter (vehicle)",
+   "name": "Litter",
+   "title": "Litter (vehicle)",
+   "tier": "rare",
+   "accept": [
+    "litter"
+   ]
+  },
+  {
+   "id": "w:Sedan chair",
+   "name": "Sedan chair",
+   "title": "Sedan chair",
+   "tier": "rare",
+   "accept": [
+    "sedan chair"
+   ]
+  },
+  {
+   "id": "w:Howdah",
+   "name": "Howdah",
+   "title": "Howdah",
+   "tier": "rare",
+   "accept": [
+    "howdah"
+   ]
+  },
+  {
+   "id": "w:Dray",
+   "name": "Dray",
+   "title": "Dray",
+   "tier": "rare",
+   "accept": [
+    "dray"
+   ]
+  },
+  {
+   "id": "w:Hearse",
+   "name": "Hearse",
+   "title": "Hearse",
+   "tier": "rare",
+   "accept": [
+    "hearse"
+   ]
+  },
+  {
+   "id": "w:Velomobile",
+   "name": "Velomobile",
+   "title": "Velomobile",
+   "tier": "rare",
+   "accept": [
+    "velomobile"
+   ]
+  },
+  {
+   "id": "w:Recumbent bicycle",
+   "name": "Recumbent bicycle",
+   "title": "Recumbent bicycle",
+   "tier": "rare",
+   "accept": [
+    "recumbent bicycle"
+   ]
+  },
+  {
+   "id": "w:Handcar",
+   "name": "Handcar",
+   "title": "Handcar",
+   "tier": "rare",
+   "accept": [
+    "handcar"
+   ]
+  },
+  {
+   "id": "w:Draisine",
+   "name": "Draisine",
+   "title": "Draisine",
+   "tier": "rare",
+   "accept": [
+    "dandy horse",
+    "draisine"
+   ]
+  },
+  {
+   "id": "w:Pedalo",
+   "name": "Pedalo",
+   "title": "Pedalo",
+   "tier": "rare",
+   "accept": [
+    "pedalo"
+   ]
+  },
+  {
+   "id": "w:Coracle",
+   "name": "Coracle",
+   "title": "Coracle",
+   "tier": "rare",
+   "accept": [
+    "coracle"
+   ]
+  },
+  {
+   "id": "w:Dugout canoe",
+   "name": "Dugout canoe",
+   "title": "Dugout canoe",
+   "tier": "rare",
+   "accept": [
+    "dugout canoe"
+   ]
+  },
+  {
+   "id": "w:Outrigger",
+   "name": "Outrigger",
+   "title": "Outrigger",
+   "tier": "rare",
+   "accept": [
+    "outrigger"
+   ]
+  },
+  {
+   "id": "w:Junk (ship)",
+   "name": "Junk",
+   "title": "Junk (ship)",
+   "tier": "rare",
+   "accept": [
+    "junk"
+   ]
+  },
+  {
+   "id": "w:Sampan",
+   "name": "Sampan",
+   "title": "Sampan",
+   "tier": "rare",
+   "accept": [
+    "sampan"
+   ]
+  },
+  {
+   "id": "w:Felucca",
+   "name": "Felucca",
+   "title": "Felucca",
+   "tier": "rare",
+   "accept": [
+    "felucca"
+   ]
+  },
+  {
+   "id": "w:Longship",
+   "name": "Longship",
+   "title": "Longship",
+   "tier": "rare",
+   "accept": [
+    "longship",
+    "viking longship",
+    "viking ship"
+   ]
+  },
+  {
+   "id": "w:Trireme",
+   "name": "Trireme",
+   "title": "Trireme",
+   "tier": "rare",
+   "accept": [
+    "trireme"
+   ]
+  },
+  {
+   "id": "w:Cog (ship)",
+   "name": "Cog",
+   "title": "Cog (ship)",
+   "tier": "rare",
+   "accept": [
+    "cog"
+   ]
+  },
+  {
+   "id": "w:Carrack",
+   "name": "Carrack",
+   "title": "Carrack",
+   "tier": "rare",
+   "accept": [
+    "carrack"
+   ]
+  },
+  {
+   "id": "w:Hydrofoil",
+   "name": "Hydrofoil",
+   "title": "Hydrofoil",
+   "tier": "buried",
+   "accept": [
+    "hydrofoil"
+   ]
+  },
+  {
+   "id": "w:Ekranoplan",
+   "name": "Ekranoplan",
+   "title": "Ekranoplan",
+   "tier": "buried",
+   "accept": [
+    "ekranoplan"
+   ]
+  },
+  {
+   "id": "w:Autogyro",
+   "name": "Autogyro",
+   "title": "Autogyro",
+   "tier": "buried",
+   "accept": [
+    "autogyro"
+   ]
+  },
+  {
+   "id": "w:Gyrocopter",
+   "name": "Gyrocopter",
+   "title": "Gyrocopter",
+   "tier": "buried",
+   "accept": [
+    "gyrocopter"
+   ]
+  },
+  {
+   "id": "w:Ornithopter",
+   "name": "Ornithopter",
+   "title": "Ornithopter",
+   "tier": "buried",
+   "accept": [
+    "ornithopter"
+   ]
+  },
+  {
+   "id": "w:Airship",
+   "name": "Airship",
+   "title": "Airship",
+   "tier": "buried",
+   "accept": [
+    "airship"
+   ]
+  },
+  {
+   "id": "w:Dirigible",
+   "name": "Dirigible",
+   "title": "Dirigible",
+   "tier": "buried",
+   "accept": [
+    "dirigible"
+   ]
+  },
+  {
+   "id": "w:Maglev",
+   "name": "Maglev",
+   "title": "Maglev",
+   "tier": "buried",
+   "accept": [
+    "maglev"
+   ]
+  },
+  {
+   "id": "w:Rack railway",
+   "name": "Rack railway",
+   "title": "Rack railway",
+   "tier": "buried",
+   "accept": [
+    "rack railway"
+   ]
+  },
+  {
+   "id": "w:Hovertrain",
+   "name": "Hovertrain",
+   "title": "Hovertrain",
+   "tier": "buried",
+   "accept": [
+    "hovertrain"
+   ]
+  },
+  {
+   "id": "w:Aerotrain",
+   "name": "Aerotrain",
+   "title": "Aerotrain",
+   "tier": "buried",
+   "accept": [
+    "aerotrain"
+   ]
+  },
+  {
+   "id": "w:Bathyscaphe",
+   "name": "Bathyscaphe",
+   "title": "Bathyscaphe",
+   "tier": "buried",
+   "accept": [
+    "bathyscaphe"
+   ]
+  },
+  {
+   "id": "w:Bathysphere",
+   "name": "Bathysphere",
+   "title": "Bathysphere",
+   "tier": "buried",
+   "accept": [
+    "bathysphere"
+   ]
+  },
+  {
+   "id": "w:Batmobile",
+   "name": "Batmobile",
+   "title": "Batmobile",
+   "tier": "buried",
+   "accept": [
+    "batmobile"
+   ]
+  },
+  {
+   "id": "w:Lunar Roving Vehicle",
+   "name": "Lunar Roving Vehicle",
+   "title": "Lunar Roving Vehicle",
+   "tier": "buried",
+   "accept": [
+    "lunar rover",
+    "lunar roving vehicle",
+    "moon buggy"
+   ]
+  },
+  {
+   "id": "w:Mars rover",
+   "name": "Mars rover",
+   "title": "Mars rover",
+   "tier": "buried",
+   "accept": [
+    "mars rover",
+    "rover"
+   ]
+  },
+  {
+   "id": "w:Tracked hovercraft",
+   "name": "Tracked hovercraft",
+   "title": "Tracked hovercraft",
+   "tier": "buried",
+   "accept": [
+    "tracked hovercraft"
+   ]
+  },
+  {
+   "id": "w:Cyclecar",
+   "name": "Cyclecar",
+   "title": "Cyclecar",
+   "tier": "gem",
+   "accept": [
+    "cyclecar"
+   ]
+  },
+  {
+   "id": "w:Quadricycle",
+   "name": "Quadricycle",
+   "title": "Quadricycle",
+   "tier": "gem",
+   "accept": [
+    "quadricycle"
+   ]
+  },
+  {
+   "id": "w:Cycle rickshaw",
+   "name": "Cycle rickshaw",
+   "title": "Cycle rickshaw",
+   "tier": "gem",
+   "accept": [
+    "cycle rickshaw"
+   ]
+  },
+  {
+   "id": "w:Pedicab",
+   "name": "Pedicab",
+   "title": "Pedicab",
+   "tier": "gem",
+   "accept": [
+    "pedi cab",
+    "pedicab"
+   ]
+  },
+  {
+   "id": "w:Velocipede",
+   "name": "Velocipede",
+   "title": "Velocipede",
+   "tier": "gem",
+   "accept": [
+    "velocipede"
+   ]
+  },
+  {
+   "id": "w:Boneshaker",
+   "name": "Boneshaker",
+   "title": "Boneshaker",
+   "tier": "gem",
+   "accept": [
+    "boneshaker"
+   ]
+  },
+  {
+   "id": "w:Hobby horse",
+   "name": "Hobby horse",
+   "title": "Hobby horse",
+   "tier": "gem",
+   "accept": [
+    "hobby horse"
+   ]
+  },
+  {
+   "id": "w:Sulky",
+   "name": "Sulky",
+   "title": "Sulky",
+   "tier": "gem",
+   "accept": [
+    "sulky"
+   ]
+  },
+  {
+   "id": "w:Dogsled",
+   "name": "Dogsled",
+   "title": "Dogsled",
+   "tier": "gem",
+   "accept": [
+    "dog sled",
+    "dogsled"
+   ]
+  },
+  {
+   "id": "w:Travois",
+   "name": "Travois",
+   "title": "Travois",
+   "tier": "gem",
+   "accept": [
+    "travois"
+   ]
+  }
+ ]
+}

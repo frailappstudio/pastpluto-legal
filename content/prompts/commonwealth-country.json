@@ -1,0 +1,522 @@
+{
+ "id": "commonwealth-country",
+ "prompt": "Name a country in the Commonwealth",
+ "answers": [
+  {
+   "id": "w:United Kingdom",
+   "name": "United Kingdom",
+   "title": "United Kingdom",
+   "tier": "common",
+   "accept": [
+    "britain",
+    "england",
+    "great britain",
+    "uk",
+    "united kingdom"
+   ]
+  },
+  {
+   "id": "w:Australia",
+   "name": "Australia",
+   "title": "Australia",
+   "tier": "common",
+   "accept": [
+    "australia"
+   ]
+  },
+  {
+   "id": "w:Canada",
+   "name": "Canada",
+   "title": "Canada",
+   "tier": "common",
+   "accept": [
+    "canada"
+   ]
+  },
+  {
+   "id": "w:India",
+   "name": "India",
+   "title": "India",
+   "tier": "common",
+   "accept": [
+    "india"
+   ]
+  },
+  {
+   "id": "w:New Zealand",
+   "name": "New Zealand",
+   "title": "New Zealand",
+   "tier": "known",
+   "accept": [
+    "new zealand"
+   ]
+  },
+  {
+   "id": "w:South Africa",
+   "name": "South Africa",
+   "title": "South Africa",
+   "tier": "known",
+   "accept": [
+    "south africa"
+   ]
+  },
+  {
+   "id": "w:Jamaica",
+   "name": "Jamaica",
+   "title": "Jamaica",
+   "tier": "known",
+   "accept": [
+    "jamaica"
+   ]
+  },
+  {
+   "id": "w:Pakistan",
+   "name": "Pakistan",
+   "title": "Pakistan",
+   "tier": "known",
+   "accept": [
+    "pakistan"
+   ]
+  },
+  {
+   "id": "w:Nigeria",
+   "name": "Nigeria",
+   "title": "Nigeria",
+   "tier": "known",
+   "accept": [
+    "nigeria"
+   ]
+  },
+  {
+   "id": "w:Kenya",
+   "name": "Kenya",
+   "title": "Kenya",
+   "tier": "known",
+   "accept": [
+    "kenya"
+   ]
+  },
+  {
+   "id": "w:Ghana",
+   "name": "Ghana",
+   "title": "Ghana",
+   "tier": "known",
+   "accept": [
+    "ghana"
+   ]
+  },
+  {
+   "id": "w:Singapore",
+   "name": "Singapore",
+   "title": "Singapore",
+   "tier": "uncommon",
+   "accept": [
+    "singapore"
+   ]
+  },
+  {
+   "id": "w:Malaysia",
+   "name": "Malaysia",
+   "title": "Malaysia",
+   "tier": "uncommon",
+   "accept": [
+    "malaysia"
+   ]
+  },
+  {
+   "id": "w:Sri Lanka",
+   "name": "Sri Lanka",
+   "title": "Sri Lanka",
+   "tier": "uncommon",
+   "accept": [
+    "sri lanka"
+   ]
+  },
+  {
+   "id": "w:Bangladesh",
+   "name": "Bangladesh",
+   "title": "Bangladesh",
+   "tier": "uncommon",
+   "accept": [
+    "bangladesh"
+   ]
+  },
+  {
+   "id": "w:Uganda",
+   "name": "Uganda",
+   "title": "Uganda",
+   "tier": "uncommon",
+   "accept": [
+    "uganda"
+   ]
+  },
+  {
+   "id": "w:Barbados",
+   "name": "Barbados",
+   "title": "Barbados",
+   "tier": "uncommon",
+   "accept": [
+    "barbados"
+   ]
+  },
+  {
+   "id": "w:The Bahamas",
+   "name": "The Bahamas",
+   "title": "The Bahamas",
+   "tier": "uncommon",
+   "accept": [
+    "bahamas"
+   ]
+  },
+  {
+   "id": "w:Cyprus",
+   "name": "Cyprus",
+   "title": "Cyprus",
+   "tier": "uncommon",
+   "accept": [
+    "cyprus"
+   ]
+  },
+  {
+   "id": "w:Malta",
+   "name": "Malta",
+   "title": "Malta",
+   "tier": "uncommon",
+   "accept": [
+    "malta"
+   ]
+  },
+  {
+   "id": "w:Trinidad and Tobago",
+   "name": "Trinidad and Tobago",
+   "title": "Trinidad and Tobago",
+   "tier": "uncommon",
+   "accept": [
+    "trinidad",
+    "trinidad and tobago"
+   ]
+  },
+  {
+   "id": "w:Fiji",
+   "name": "Fiji",
+   "title": "Fiji",
+   "tier": "uncommon",
+   "accept": [
+    "fiji"
+   ]
+  },
+  {
+   "id": "w:Zambia",
+   "name": "Zambia",
+   "title": "Zambia",
+   "tier": "rare",
+   "accept": [
+    "zambia"
+   ]
+  },
+  {
+   "id": "w:Tanzania",
+   "name": "Tanzania",
+   "title": "Tanzania",
+   "tier": "rare",
+   "accept": [
+    "tanzania"
+   ]
+  },
+  {
+   "id": "w:Botswana",
+   "name": "Botswana",
+   "title": "Botswana",
+   "tier": "rare",
+   "accept": [
+    "botswana"
+   ]
+  },
+  {
+   "id": "w:Sierra Leone",
+   "name": "Sierra Leone",
+   "title": "Sierra Leone",
+   "tier": "rare",
+   "accept": [
+    "sierra leone"
+   ]
+  },
+  {
+   "id": "w:Cameroon",
+   "name": "Cameroon",
+   "title": "Cameroon",
+   "tier": "rare",
+   "accept": [
+    "cameroon"
+   ]
+  },
+  {
+   "id": "w:Mauritius",
+   "name": "Mauritius",
+   "title": "Mauritius",
+   "tier": "rare",
+   "accept": [
+    "mauritius"
+   ]
+  },
+  {
+   "id": "w:Rwanda",
+   "name": "Rwanda",
+   "title": "Rwanda",
+   "tier": "rare",
+   "accept": [
+    "rwanda"
+   ]
+  },
+  {
+   "id": "w:Papua New Guinea",
+   "name": "Papua New Guinea",
+   "title": "Papua New Guinea",
+   "tier": "rare",
+   "accept": [
+    "papua new guinea"
+   ]
+  },
+  {
+   "id": "w:Grenada",
+   "name": "Grenada",
+   "title": "Grenada",
+   "tier": "rare",
+   "accept": [
+    "grenada"
+   ]
+  },
+  {
+   "id": "w:Saint Lucia",
+   "name": "Saint Lucia",
+   "title": "Saint Lucia",
+   "tier": "rare",
+   "accept": [
+    "saint lucia",
+    "st lucia"
+   ]
+  },
+  {
+   "id": "w:Belize",
+   "name": "Belize",
+   "title": "Belize",
+   "tier": "rare",
+   "accept": [
+    "belize"
+   ]
+  },
+  {
+   "id": "w:Seychelles",
+   "name": "Seychelles",
+   "title": "Seychelles",
+   "tier": "rare",
+   "accept": [
+    "seychelles"
+   ]
+  },
+  {
+   "id": "w:Guyana",
+   "name": "Guyana",
+   "title": "Guyana",
+   "tier": "rare",
+   "accept": [
+    "guyana"
+   ]
+  },
+  {
+   "id": "w:Maldives",
+   "name": "Maldives",
+   "title": "Maldives",
+   "tier": "rare",
+   "accept": [
+    "maldives"
+   ]
+  },
+  {
+   "id": "w:Samoa",
+   "name": "Samoa",
+   "title": "Samoa",
+   "tier": "rare",
+   "accept": [
+    "samoa"
+   ]
+  },
+  {
+   "id": "w:Tonga",
+   "name": "Tonga",
+   "title": "Tonga",
+   "tier": "rare",
+   "accept": [
+    "tonga"
+   ]
+  },
+  {
+   "id": "w:Malawi",
+   "name": "Malawi",
+   "title": "Malawi",
+   "tier": "rare",
+   "accept": [
+    "malawi"
+   ]
+  },
+  {
+   "id": "w:Namibia",
+   "name": "Namibia",
+   "title": "Namibia",
+   "tier": "buried",
+   "accept": [
+    "namibia"
+   ]
+  },
+  {
+   "id": "w:The Gambia",
+   "name": "The Gambia",
+   "title": "The Gambia",
+   "tier": "buried",
+   "accept": [
+    "gambia"
+   ]
+  },
+  {
+   "id": "w:Antigua and Barbuda",
+   "name": "Antigua and Barbuda",
+   "title": "Antigua and Barbuda",
+   "tier": "buried",
+   "accept": [
+    "antigua",
+    "antigua and barbuda"
+   ]
+  },
+  {
+   "id": "w:Dominica",
+   "name": "Dominica",
+   "title": "Dominica",
+   "tier": "buried",
+   "accept": [
+    "dominica"
+   ]
+  },
+  {
+   "id": "w:Saint Kitts and Nevis",
+   "name": "Saint Kitts and Nevis",
+   "title": "Saint Kitts and Nevis",
+   "tier": "buried",
+   "accept": [
+    "saint kitts and nevis",
+    "st kitts",
+    "st kitts and nevis"
+   ]
+  },
+  {
+   "id": "w:Saint Vincent and the Grenadines",
+   "name": "Saint Vincent and the Grenadines",
+   "title": "Saint Vincent and the Grenadines",
+   "tier": "buried",
+   "accept": [
+    "saint vincent and the grenadines",
+    "st vincent",
+    "st vincent and the grenadines"
+   ]
+  },
+  {
+   "id": "w:Solomon Islands",
+   "name": "Solomon Islands",
+   "title": "Solomon Islands",
+   "tier": "buried",
+   "accept": [
+    "solomon islands"
+   ]
+  },
+  {
+   "id": "w:Brunei",
+   "name": "Brunei",
+   "title": "Brunei",
+   "tier": "buried",
+   "accept": [
+    "brunei"
+   ]
+  },
+  {
+   "id": "w:Lesotho",
+   "name": "Lesotho",
+   "title": "Lesotho",
+   "tier": "buried",
+   "accept": [
+    "lesotho"
+   ]
+  },
+  {
+   "id": "w:Mozambique",
+   "name": "Mozambique",
+   "title": "Mozambique",
+   "tier": "buried",
+   "accept": [
+    "mozambique"
+   ]
+  },
+  {
+   "id": "w:Eswatini",
+   "name": "Eswatini",
+   "title": "Eswatini",
+   "tier": "buried",
+   "accept": [
+    "eswatini",
+    "swaziland"
+   ]
+  },
+  {
+   "id": "w:Vanuatu",
+   "name": "Vanuatu",
+   "title": "Vanuatu",
+   "tier": "buried",
+   "accept": [
+    "vanuatu"
+   ]
+  },
+  {
+   "id": "w:Kiribati",
+   "name": "Kiribati",
+   "title": "Kiribati",
+   "tier": "buried",
+   "accept": [
+    "kiribati"
+   ]
+  },
+  {
+   "id": "w:Tuvalu",
+   "name": "Tuvalu",
+   "title": "Tuvalu",
+   "tier": "buried",
+   "accept": [
+    "tuvalu"
+   ]
+  },
+  {
+   "id": "w:Nauru",
+   "name": "Nauru",
+   "title": "Nauru",
+   "tier": "gem",
+   "accept": [
+    "nauru"
+   ]
+  },
+  {
+   "id": "w:Gabon",
+   "name": "Gabon",
+   "title": "Gabon",
+   "tier": "gem",
+   "accept": [
+    "gabon"
+   ]
+  },
+  {
+   "id": "w:Togo",
+   "name": "Togo",
+   "title": "Togo",
+   "tier": "gem",
+   "accept": [
+    "togo"
+   ]
+  }
+ ]
+}

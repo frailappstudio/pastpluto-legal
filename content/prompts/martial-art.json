@@ -1,0 +1,975 @@
+{
+ "id": "martial-art",
+ "prompt": "Name a martial art or combat sport",
+ "answers": [
+  {
+   "id": "w:Karate",
+   "name": "Karate",
+   "title": "Karate",
+   "tier": "common",
+   "accept": [
+    "karate"
+   ]
+  },
+  {
+   "id": "w:Judo",
+   "name": "Judo",
+   "title": "Judo",
+   "tier": "common",
+   "accept": [
+    "judo"
+   ]
+  },
+  {
+   "id": "w:Boxing",
+   "name": "Boxing",
+   "title": "Boxing",
+   "tier": "common",
+   "accept": [
+    "boxing"
+   ]
+  },
+  {
+   "id": "w:Taekwondo",
+   "name": "Taekwondo",
+   "title": "Taekwondo",
+   "tier": "common",
+   "accept": [
+    "taekwondo"
+   ]
+  },
+  {
+   "id": "w:Kung fu",
+   "name": "Kung fu",
+   "title": "Kung fu",
+   "tier": "common",
+   "accept": [
+    "kung fu"
+   ]
+  },
+  {
+   "id": "w:Wrestling",
+   "name": "Wrestling",
+   "title": "Wrestling",
+   "tier": "common",
+   "accept": [
+    "wrestling"
+   ]
+  },
+  {
+   "id": "w:Brazilian jiu-jitsu",
+   "name": "Brazilian jiu-jitsu",
+   "title": "Brazilian jiu-jitsu",
+   "tier": "known",
+   "accept": [
+    "bjj",
+    "brazilian jiu jitsu"
+   ]
+  },
+  {
+   "id": "w:Jujutsu",
+   "name": "Jujutsu",
+   "title": "Jujutsu",
+   "tier": "known",
+   "accept": [
+    "jiu jitsu",
+    "ju jitsu",
+    "jujitsu",
+    "jujutsu"
+   ]
+  },
+  {
+   "id": "w:Kickboxing",
+   "name": "Kickboxing",
+   "title": "Kickboxing",
+   "tier": "known",
+   "accept": [
+    "kickboxing"
+   ]
+  },
+  {
+   "id": "w:Muay Thai",
+   "name": "Muay Thai",
+   "title": "Muay Thai",
+   "tier": "known",
+   "accept": [
+    "muay thai"
+   ]
+  },
+  {
+   "id": "w:Mixed martial arts",
+   "name": "Mixed martial arts",
+   "title": "Mixed martial arts",
+   "tier": "known",
+   "accept": [
+    "cage fighting",
+    "mixed martial arts",
+    "mma",
+    "ufc"
+   ]
+  },
+  {
+   "id": "w:Sumo",
+   "name": "Sumo",
+   "title": "Sumo",
+   "tier": "known",
+   "accept": [
+    "sumo"
+   ]
+  },
+  {
+   "id": "w:Krav Maga",
+   "name": "Krav Maga",
+   "title": "Krav Maga",
+   "tier": "known",
+   "accept": [
+    "krav maga"
+   ]
+  },
+  {
+   "id": "w:Fencing",
+   "name": "Fencing",
+   "title": "Fencing",
+   "tier": "known",
+   "accept": [
+    "fencing",
+    "sword fighting"
+   ]
+  },
+  {
+   "id": "w:Aikido",
+   "name": "Aikido",
+   "title": "Aikido",
+   "tier": "known",
+   "accept": [
+    "aikido"
+   ]
+  },
+  {
+   "id": "w:Tai chi",
+   "name": "Tai chi",
+   "title": "Tai chi",
+   "tier": "known",
+   "accept": [
+    "tai chi",
+    "tai chi chuan"
+   ]
+  },
+  {
+   "id": "w:Kendo",
+   "name": "Kendo",
+   "title": "Kendo",
+   "tier": "known",
+   "accept": [
+    "kendo"
+   ]
+  },
+  {
+   "id": "w:Capoeira",
+   "name": "Capoeira",
+   "title": "Capoeira",
+   "tier": "uncommon",
+   "accept": [
+    "capoeira"
+   ]
+  },
+  {
+   "id": "w:Sambo (martial art)",
+   "name": "Sambo",
+   "title": "Sambo (martial art)",
+   "tier": "uncommon",
+   "accept": [
+    "sambo"
+   ]
+  },
+  {
+   "id": "w:Ninjutsu",
+   "name": "Ninjutsu",
+   "title": "Ninjutsu",
+   "tier": "uncommon",
+   "accept": [
+    "ninjutsu"
+   ]
+  },
+  {
+   "id": "w:Wing Chun",
+   "name": "Wing Chun",
+   "title": "Wing Chun",
+   "tier": "uncommon",
+   "accept": [
+    "wing chun"
+   ]
+  },
+  {
+   "id": "w:Jeet Kune Do",
+   "name": "Jeet Kune Do",
+   "title": "Jeet Kune Do",
+   "tier": "uncommon",
+   "accept": [
+    "jeet kune do"
+   ]
+  },
+  {
+   "id": "w:Hapkido",
+   "name": "Hapkido",
+   "title": "Hapkido",
+   "tier": "uncommon",
+   "accept": [
+    "hapkido"
+   ]
+  },
+  {
+   "id": "w:Savate",
+   "name": "Savate",
+   "title": "Savate",
+   "tier": "uncommon",
+   "accept": [
+    "savate"
+   ]
+  },
+  {
+   "id": "w:Wushu (sport)",
+   "name": "Wushu",
+   "title": "Wushu (sport)",
+   "tier": "uncommon",
+   "accept": [
+    "wushu"
+   ]
+  },
+  {
+   "id": "w:Greco-Roman wrestling",
+   "name": "Greco-Roman wrestling",
+   "title": "Greco-Roman wrestling",
+   "tier": "uncommon",
+   "accept": [
+    "greco roman wrestling"
+   ]
+  },
+  {
+   "id": "w:Professional wrestling",
+   "name": "Professional wrestling",
+   "title": "Professional wrestling",
+   "tier": "uncommon",
+   "accept": [
+    "pro wrestling",
+    "professional wrestling",
+    "wwe"
+   ]
+  },
+  {
+   "id": "w:Archery",
+   "name": "Archery",
+   "title": "Archery",
+   "tier": "uncommon",
+   "accept": [
+    "archery"
+   ]
+  },
+  {
+   "id": "w:Kenpō",
+   "name": "Kenpō",
+   "title": "Kenpō",
+   "tier": "uncommon",
+   "accept": [
+    "kenpo"
+   ]
+  },
+  {
+   "id": "w:Tang Soo Do",
+   "name": "Tang Soo Do",
+   "title": "Tang Soo Do",
+   "tier": "uncommon",
+   "accept": [
+    "tang soo do"
+   ]
+  },
+  {
+   "id": "w:Freestyle wrestling",
+   "name": "Freestyle wrestling",
+   "title": "Freestyle wrestling",
+   "tier": "uncommon",
+   "accept": [
+    "freestyle wrestling"
+   ]
+  },
+  {
+   "id": "w:Iaido",
+   "name": "Iaido",
+   "title": "Iaido",
+   "tier": "rare",
+   "accept": [
+    "iaido"
+   ]
+  },
+  {
+   "id": "w:Eskrima",
+   "name": "Eskrima",
+   "title": "Eskrima",
+   "tier": "rare",
+   "accept": [
+    "arnis",
+    "eskrima",
+    "kali"
+   ]
+  },
+  {
+   "id": "w:Pankration",
+   "name": "Pankration",
+   "title": "Pankration",
+   "tier": "rare",
+   "accept": [
+    "pankration"
+   ]
+  },
+  {
+   "id": "w:Shaolin kung fu",
+   "name": "Shaolin kung fu",
+   "title": "Shaolin kung fu",
+   "tier": "rare",
+   "accept": [
+    "shaolin kung fu"
+   ]
+  },
+  {
+   "id": "w:Kenjutsu",
+   "name": "Kenjutsu",
+   "title": "Kenjutsu",
+   "tier": "rare",
+   "accept": [
+    "kenjutsu"
+   ]
+  },
+  {
+   "id": "w:Sanda (sport)",
+   "name": "Sanda",
+   "title": "Sanda (sport)",
+   "tier": "rare",
+   "accept": [
+    "sanda"
+   ]
+  },
+  {
+   "id": "w:Bare-knuckle boxing",
+   "name": "Bare-knuckle boxing",
+   "title": "Bare-knuckle boxing",
+   "tier": "rare",
+   "accept": [
+    "bare knuckle boxing"
+   ]
+  },
+  {
+   "id": "w:Silat",
+   "name": "Silat",
+   "title": "Silat",
+   "tier": "rare",
+   "accept": [
+    "silat"
+   ]
+  },
+  {
+   "id": "w:Bajiquan",
+   "name": "Bajiquan",
+   "title": "Bajiquan",
+   "tier": "rare",
+   "accept": [
+    "bajiquan"
+   ]
+  },
+  {
+   "id": "w:Lethwei",
+   "name": "Lethwei",
+   "title": "Lethwei",
+   "tier": "rare",
+   "accept": [
+    "lethwei"
+   ]
+  },
+  {
+   "id": "w:Lucha libre",
+   "name": "Lucha libre",
+   "title": "Lucha libre",
+   "tier": "rare",
+   "accept": [
+    "lucha libre"
+   ]
+  },
+  {
+   "id": "w:Baguazhang",
+   "name": "Baguazhang",
+   "title": "Baguazhang",
+   "tier": "rare",
+   "accept": [
+    "baguazhang"
+   ]
+  },
+  {
+   "id": "w:Kalaripayattu",
+   "name": "Kalaripayattu",
+   "title": "Kalaripayattu",
+   "tier": "rare",
+   "accept": [
+    "kalaripayattu"
+   ]
+  },
+  {
+   "id": "w:Catch wrestling",
+   "name": "Catch wrestling",
+   "title": "Catch wrestling",
+   "tier": "rare",
+   "accept": [
+    "catch wrestling"
+   ]
+  },
+  {
+   "id": "w:Systema",
+   "name": "Systema",
+   "title": "Systema",
+   "tier": "rare",
+   "accept": [
+    "systema"
+   ]
+  },
+  {
+   "id": "w:Dambe",
+   "name": "Dambe",
+   "title": "Dambe",
+   "tier": "rare",
+   "accept": [
+    "dambe"
+   ]
+  },
+  {
+   "id": "w:Glima",
+   "name": "Glima",
+   "title": "Glima",
+   "tier": "rare",
+   "accept": [
+    "glima"
+   ]
+  },
+  {
+   "id": "w:Kūdō",
+   "name": "Kūdō",
+   "title": "Kūdō",
+   "tier": "rare",
+   "accept": [
+    "kudo"
+   ]
+  },
+  {
+   "id": "w:Naginatajutsu",
+   "name": "Naginatajutsu",
+   "title": "Naginatajutsu",
+   "tier": "rare",
+   "accept": [
+    "naginatajutsu"
+   ]
+  },
+  {
+   "id": "w:Kyūdō",
+   "name": "Kyūdō",
+   "title": "Kyūdō",
+   "tier": "rare",
+   "accept": [
+    "kyudo"
+   ]
+  },
+  {
+   "id": "w:Shootfighting",
+   "name": "Shootfighting",
+   "title": "Shootfighting",
+   "tier": "rare",
+   "accept": [
+    "shootfighting"
+   ]
+  },
+  {
+   "id": "w:Kyokushin",
+   "name": "Kyokushin",
+   "title": "Kyokushin",
+   "tier": "rare",
+   "accept": [
+    "kyokushin"
+   ]
+  },
+  {
+   "id": "w:Bartitsu",
+   "name": "Bartitsu",
+   "title": "Bartitsu",
+   "tier": "rare",
+   "accept": [
+    "bartitsu"
+   ]
+  },
+  {
+   "id": "w:Pehlwani",
+   "name": "Pehlwani",
+   "title": "Pehlwani",
+   "tier": "rare",
+   "accept": [
+    "pehlwani"
+   ]
+  },
+  {
+   "id": "w:Drunken boxing",
+   "name": "Drunken boxing",
+   "title": "Drunken boxing",
+   "tier": "rare",
+   "accept": [
+    "drunken boxing"
+   ]
+  },
+  {
+   "id": "w:Shotokan",
+   "name": "Shotokan",
+   "title": "Shotokan",
+   "tier": "rare",
+   "accept": [
+    "shotokan"
+   ]
+  },
+  {
+   "id": "w:Pencak silat",
+   "name": "Pencak silat",
+   "title": "Pencak silat",
+   "tier": "rare",
+   "accept": [
+    "pencak silat"
+   ]
+  },
+  {
+   "id": "w:Xing Yi Quan",
+   "name": "Xing Yi Quan",
+   "title": "Xing Yi Quan",
+   "tier": "rare",
+   "accept": [
+    "xing yi quan"
+   ]
+  },
+  {
+   "id": "w:Submission wrestling",
+   "name": "Submission wrestling",
+   "title": "Submission wrestling",
+   "tier": "rare",
+   "accept": [
+    "submission wrestling"
+   ]
+  },
+  {
+   "id": "w:Hung Ga",
+   "name": "Hung Ga",
+   "title": "Hung Ga",
+   "tier": "buried",
+   "accept": [
+    "hung ga"
+   ]
+  },
+  {
+   "id": "w:Taekkyon",
+   "name": "Taekkyon",
+   "title": "Taekkyon",
+   "tier": "buried",
+   "accept": [
+    "taekkyon"
+   ]
+  },
+  {
+   "id": "w:Pradal serey",
+   "name": "Pradal serey",
+   "title": "Pradal serey",
+   "tier": "buried",
+   "accept": [
+    "pradal serey"
+   ]
+  },
+  {
+   "id": "w:Gatka",
+   "name": "Gatka",
+   "title": "Gatka",
+   "tier": "buried",
+   "accept": [
+    "gatka"
+   ]
+  },
+  {
+   "id": "w:Bokator",
+   "name": "Bokator",
+   "title": "Bokator",
+   "tier": "buried",
+   "accept": [
+    "bokator"
+   ]
+  },
+  {
+   "id": "w:Kuk Sool Won",
+   "name": "Kuk Sool Won",
+   "title": "Kuk Sool Won",
+   "tier": "buried",
+   "accept": [
+    "kuk sool won"
+   ]
+  },
+  {
+   "id": "w:Battōjutsu",
+   "name": "Battōjutsu",
+   "title": "Battōjutsu",
+   "tier": "buried",
+   "accept": [
+    "battojutsu"
+   ]
+  },
+  {
+   "id": "w:Jōdō",
+   "name": "Jōdō",
+   "title": "Jōdō",
+   "tier": "buried",
+   "accept": [
+    "jodo"
+   ]
+  },
+  {
+   "id": "w:Vovinam",
+   "name": "Vovinam",
+   "title": "Vovinam",
+   "tier": "buried",
+   "accept": [
+    "vovinam"
+   ]
+  },
+  {
+   "id": "w:Kajukenbo",
+   "name": "Kajukenbo",
+   "title": "Kajukenbo",
+   "tier": "buried",
+   "accept": [
+    "kajukenbo"
+   ]
+  },
+  {
+   "id": "w:Malla-yuddha",
+   "name": "Malla-yuddha",
+   "title": "Malla-yuddha",
+   "tier": "buried",
+   "accept": [
+    "malla yuddha"
+   ]
+  },
+  {
+   "id": "w:Kurash",
+   "name": "Kurash",
+   "title": "Kurash",
+   "tier": "buried",
+   "accept": [
+    "kurash"
+   ]
+  },
+  {
+   "id": "w:Luta Livre",
+   "name": "Luta Livre",
+   "title": "Luta Livre",
+   "tier": "buried",
+   "accept": [
+    "luta livre"
+   ]
+  },
+  {
+   "id": "w:Quarterstaff",
+   "name": "Quarterstaff",
+   "title": "Quarterstaff",
+   "tier": "buried",
+   "accept": [
+    "quarterstaff"
+   ]
+  },
+  {
+   "id": "w:Canne de combat",
+   "name": "Canne de combat",
+   "title": "Canne de combat",
+   "tier": "buried",
+   "accept": [
+    "canne de combat"
+   ]
+  },
+  {
+   "id": "w:Engolo",
+   "name": "Engolo",
+   "title": "Engolo",
+   "tier": "buried",
+   "accept": [
+    "engolo"
+   ]
+  },
+  {
+   "id": "w:Choy Li Fut",
+   "name": "Choy Li Fut",
+   "title": "Choy Li Fut",
+   "tier": "buried",
+   "accept": [
+    "choy li fut"
+   ]
+  },
+  {
+   "id": "w:Northern Praying Mantis",
+   "name": "Northern Praying Mantis",
+   "title": "Northern Praying Mantis",
+   "tier": "buried",
+   "accept": [
+    "northern praying mantis"
+   ]
+  },
+  {
+   "id": "w:Ssireum",
+   "name": "Ssireum",
+   "title": "Ssireum",
+   "tier": "buried",
+   "accept": [
+    "ssireum"
+   ]
+  },
+  {
+   "id": "w:Bando",
+   "name": "Bando",
+   "title": "Bando",
+   "tier": "buried",
+   "accept": [
+    "bando"
+   ]
+  },
+  {
+   "id": "w:Musti-yuddha",
+   "name": "Musti-yuddha",
+   "title": "Musti-yuddha",
+   "tier": "buried",
+   "accept": [
+    "musti yuddha"
+   ]
+  },
+  {
+   "id": "w:Haidong Gumdo",
+   "name": "Haidong Gumdo",
+   "title": "Haidong Gumdo",
+   "tier": "buried",
+   "accept": [
+    "haidong gumdo"
+   ]
+  },
+  {
+   "id": "w:Alysh",
+   "name": "Alysh",
+   "title": "Alysh",
+   "tier": "buried",
+   "accept": [
+    "alysh"
+   ]
+  },
+  {
+   "id": "w:Laamb",
+   "name": "Laamb",
+   "title": "Laamb",
+   "tier": "buried",
+   "accept": [
+    "laamb",
+    "senegalese wrestling"
+   ]
+  },
+  {
+   "id": "w:Shuai jiao",
+   "name": "Shuai jiao",
+   "title": "Shuai jiao",
+   "tier": "buried",
+   "accept": [
+    "shuai jiao"
+   ]
+  },
+  {
+   "id": "w:Shorinji Kempo",
+   "name": "Shorinji Kempo",
+   "title": "Shorinji Kempo",
+   "tier": "buried",
+   "accept": [
+    "shorinji kempo"
+   ]
+  },
+  {
+   "id": "w:Goju-ryu",
+   "name": "Goju-ryu",
+   "title": "Goju-ryu",
+   "tier": "buried",
+   "accept": [
+    "goju ryu"
+   ]
+  },
+  {
+   "id": "w:Wado-ryu",
+   "name": "Wado-ryu",
+   "title": "Wado-ryu",
+   "tier": "buried",
+   "accept": [
+    "wado ryu"
+   ]
+  },
+  {
+   "id": "w:Historical European martial arts",
+   "name": "Historical European martial arts",
+   "title": "Historical European martial arts",
+   "tier": "buried",
+   "accept": [
+    "hema",
+    "historical european martial arts"
+   ]
+  },
+  {
+   "id": "w:Yağlı güreş",
+   "name": "Yağlı güreş",
+   "title": "Yağlı güreş",
+   "tier": "buried",
+   "accept": [
+    "yagli gures"
+   ]
+  },
+  {
+   "id": "w:Nguni stick-fighting",
+   "name": "Nguni stick-fighting",
+   "title": "Nguni stick-fighting",
+   "tier": "buried",
+   "accept": [
+    "nguni stick fighting"
+   ]
+  },
+  {
+   "id": "w:Tahtib",
+   "name": "Tahtib",
+   "title": "Tahtib",
+   "tier": "gem",
+   "accept": [
+    "tahtib"
+   ]
+  },
+  {
+   "id": "w:Okichitaw",
+   "name": "Okichitaw",
+   "title": "Okichitaw",
+   "tier": "gem",
+   "accept": [
+    "okichitaw"
+   ]
+  },
+  {
+   "id": "w:Silambam",
+   "name": "Silambam",
+   "title": "Silambam",
+   "tier": "gem",
+   "accept": [
+    "silambam"
+   ]
+  },
+  {
+   "id": "w:Limalama",
+   "name": "Limalama",
+   "title": "Limalama",
+   "tier": "gem",
+   "accept": [
+    "limalama"
+   ]
+  },
+  {
+   "id": "w:Juego del palo",
+   "name": "Juego del palo",
+   "title": "Juego del palo",
+   "tier": "gem",
+   "accept": [
+    "juego del palo"
+   ]
+  },
+  {
+   "id": "w:Schwingen",
+   "name": "Schwingen",
+   "title": "Schwingen",
+   "tier": "gem",
+   "accept": [
+    "schwingen"
+   ]
+  },
+  {
+   "id": "w:Thang-ta",
+   "name": "Thang-ta",
+   "title": "Thang-ta",
+   "tier": "gem",
+   "accept": [
+    "thang ta"
+   ]
+  },
+  {
+   "id": "w:Coreeda",
+   "name": "Coreeda",
+   "title": "Coreeda",
+   "tier": "gem",
+   "accept": [
+    "coreeda"
+   ]
+  },
+  {
+   "id": "w:Mau rākau",
+   "name": "Mau rākau",
+   "title": "Mau rākau",
+   "tier": "gem",
+   "accept": [
+    "mau rakau"
+   ]
+  },
+  {
+   "id": "w:Pahlevani and zoorkhaneh rituals",
+   "name": "Pahlevani and zoorkhaneh rituals",
+   "title": "Pahlevani and zoorkhaneh rituals",
+   "tier": "gem",
+   "accept": [
+    "pahlevani and zoorkhaneh rituals"
+   ]
+  },
+  {
+   "id": "w:Yaw-Yan",
+   "name": "Yaw-Yan",
+   "title": "Yaw-Yan",
+   "tier": "gem",
+   "accept": [
+    "yaw yan"
+   ]
+  },
+  {
+   "id": "w:Banshay",
+   "name": "Banshay",
+   "title": "Banshay",
+   "tier": "gem",
+   "accept": [
+    "banshay"
+   ]
+  },
+  {
+   "id": "w:Varma kalai",
+   "name": "Varma kalai",
+   "title": "Varma kalai",
+   "tier": "gem",
+   "accept": [
+    "varma kalai"
+   ]
+  },
+  {
+   "id": "w:Hwa Rang Do",
+   "name": "Hwa Rang Do",
+   "title": "Hwa Rang Do",
+   "tier": "gem",
+   "accept": [
+    "hwa rang do"
+   ]
+  },
+  {
+   "id": "w:Combat Hopak",
+   "name": "Combat Hopak",
+   "title": "Combat Hopak",
+   "tier": "gem",
+   "accept": [
+    "combat hopak"
+   ]
+  }
+ ]
+}

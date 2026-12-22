@@ -1,0 +1,1378 @@
+{
+ "id": "world-cup-country",
+ "prompt": "Name a country that has played at a men’s football World Cup",
+ "answers": [
+  {
+   "id": "Q155",
+   "name": "Brazil",
+   "title": "Brazil",
+   "tier": "common",
+   "accept": [
+    "barzil",
+    "brasil",
+    "brazil",
+    "brazl",
+    "brazzil",
+    "brzil"
+   ]
+  },
+  {
+   "id": "Q414",
+   "name": "Argentina",
+   "title": "Argentina",
+   "tier": "common",
+   "accept": [
+    "argentiina",
+    "argentina",
+    "argentine",
+    "argentinie",
+    "arghantina",
+    "argintina"
+   ]
+  },
+  {
+   "id": "Q183",
+   "name": "Germany",
+   "title": "Germany",
+   "tier": "common",
+   "accept": [
+    "fr germany",
+    "geramny",
+    "german",
+    "germany",
+    "germanz",
+    "germeny",
+    "germny",
+    "jermany"
+   ]
+  },
+  {
+   "id": "Q142",
+   "name": "France",
+   "title": "France",
+   "tier": "common",
+   "accept": [
+    "fracne",
+    "france",
+    "franse",
+    "frqnce",
+    "la france",
+    "le france"
+   ]
+  },
+  {
+   "id": "Q29",
+   "name": "Spain",
+   "title": "Spain",
+   "tier": "common",
+   "accept": [
+    "spain",
+    "spein"
+   ]
+  },
+  {
+   "id": "Q21",
+   "name": "England",
+   "title": "England",
+   "tier": "common",
+   "accept": [
+    "aenglaland",
+    "aengland",
+    "angland",
+    "engalnd",
+    "engelond",
+    "engla land",
+    "englaland",
+    "england",
+    "england uk",
+    "englands",
+    "englnad",
+    "ingland"
+   ]
+  },
+  {
+   "id": "Q38",
+   "name": "Italy",
+   "title": "Italy",
+   "tier": "known",
+   "accept": [
+    "itali",
+    "italy",
+    "itlay"
+   ]
+  },
+  {
+   "id": "Q45",
+   "name": "Portugal",
+   "title": "Portugal",
+   "tier": "known",
+   "accept": [
+    "pertual",
+    "porchugal",
+    "portegal",
+    "portgual",
+    "portuga",
+    "portugal",
+    "portugall",
+    "portugaul",
+    "portugaw",
+    "portugel",
+    "portugual",
+    "portugul"
+   ]
+  },
+  {
+   "id": "Q55",
+   "name": "Netherlands",
+   "title": "Netherlands",
+   "tier": "known",
+   "accept": [
+    "holland",
+    "neatherlands",
+    "nederland",
+    "nederlands",
+    "nederlandse",
+    "nehterlands",
+    "neterlands",
+    "netheralands",
+    "netherland",
+    "netherlands",
+    "netherlands the"
+   ]
+  },
+  {
+   "id": "Q96",
+   "name": "Mexico",
+   "title": "Mexico",
+   "tier": "known",
+   "accept": [
+    "mehico",
+    "meixco",
+    "mejico",
+    "mexcio",
+    "mexic",
+    "mexicco",
+    "mexico",
+    "mexihco",
+    "mexiko",
+    "mexiqo",
+    "mexxico"
+   ]
+  },
+  {
+   "id": "Q30",
+   "name": "United States",
+   "title": "United States",
+   "tier": "known",
+   "accept": [
+    "amarica",
+    "amercia",
+    "america",
+    "americia",
+    "amurica",
+    "inited states",
+    "nited states",
+    "theunitedstates",
+    "u s",
+    "unietd states",
+    "unified states",
+    "unitd states",
+    "unite states",
+    "united satates",
+    "united sates",
+    "united staes",
+    "united state of a",
+    "united stated",
+    "united statees",
+    "united states",
+    "united states by a",
+    "united states in a",
+    "united states of a",
+    "united statez",
+    "unitedstates",
+    "unites states",
+    "untied states",
+    "us",
+    "us a",
+    "us america",
+    "usa",
+    "usamerican",
+    "vnited states"
+   ]
+  },
+  {
+   "id": "Q224",
+   "name": "Croatia",
+   "title": "Croatia",
+   "tier": "known",
+   "accept": [
+    "croacia",
+    "croatia",
+    "croazia",
+    "crotaia",
+    "kroatia"
+   ]
+  },
+  {
+   "id": "Q31",
+   "name": "Belgium",
+   "title": "Belgium",
+   "tier": "known",
+   "accept": [
+    "begium",
+    "beglium",
+    "belgique",
+    "belgiu",
+    "belgium",
+    "belguim",
+    "belgum",
+    "beligum",
+    "bellgium",
+    "blegium"
+   ]
+  },
+  {
+   "id": "Q77",
+   "name": "Uruguay",
+   "title": "Uruguay",
+   "tier": "known",
+   "accept": [
+    "ruuguay",
+    "uraguay",
+    "urguay",
+    "urguray",
+    "urugary",
+    "urugay",
+    "urugray",
+    "uruguai",
+    "uruguay",
+    "uruguayo"
+   ]
+  },
+  {
+   "id": "Q17",
+   "name": "Japan",
+   "title": "Japan",
+   "tier": "known",
+   "accept": [
+    "japan",
+    "japang",
+    "japian",
+    "jappan",
+    "jepan"
+   ]
+  },
+  {
+   "id": "Q884",
+   "name": "South Korea",
+   "title": "South Korea",
+   "tier": "known",
+   "accept": [
+    "korea",
+    "korea s",
+    "r korea",
+    "s korea",
+    "skorea",
+    "so korea",
+    "south corea",
+    "south korea",
+    "south koria",
+    "south kroea",
+    "southkorea"
+   ]
+  },
+  {
+   "id": "Q1028",
+   "name": "Morocco",
+   "title": "Morocco",
+   "tier": "uncommon",
+   "accept": [
+    "morocco",
+    "morocko",
+    "moroco",
+    "morrocco",
+    "morroco",
+    "norocco"
+   ]
+  },
+  {
+   "id": "Q739",
+   "name": "Colombia",
+   "title": "Colombia",
+   "tier": "uncommon",
+   "accept": [
+    "colombia",
+    "columbia"
+   ]
+  },
+  {
+   "id": "Q298",
+   "name": "Chile",
+   "title": "Chile",
+   "tier": "uncommon",
+   "accept": [
+    "chile"
+   ]
+  },
+  {
+   "id": "Q1033",
+   "name": "Nigeria",
+   "title": "Nigeria",
+   "tier": "uncommon",
+   "accept": [
+    "naigeria",
+    "negeria",
+    "nicheria",
+    "nigeeria",
+    "nigera",
+    "nigerea",
+    "nigeria",
+    "nigerie",
+    "nigerija",
+    "nigeriya",
+    "nijeriya",
+    "nixeria"
+   ]
+  },
+  {
+   "id": "Q117",
+   "name": "Ghana",
+   "title": "Ghana",
+   "tier": "uncommon",
+   "accept": [
+    "ghana",
+    "ghanan",
+    "ghanna"
+   ]
+  },
+  {
+   "id": "Q1009",
+   "name": "Cameroon",
+   "title": "Cameroon",
+   "tier": "uncommon",
+   "accept": [
+    "camaroon",
+    "cameroom",
+    "cameroon",
+    "cameroons",
+    "camerun",
+    "camroon"
+   ]
+  },
+  {
+   "id": "Q39",
+   "name": "Switzerland",
+   "title": "Switzerland",
+   "tier": "uncommon",
+   "accept": [
+    "schwitzerland",
+    "sitzerland",
+    "swisserland",
+    "swisterland",
+    "switserland",
+    "switzeland",
+    "switzer land",
+    "switzerland",
+    "switzerlandic",
+    "swizerland",
+    "swizterland"
+   ]
+  },
+  {
+   "id": "Q34",
+   "name": "Sweden",
+   "title": "Sweden",
+   "tier": "uncommon",
+   "accept": [
+    "schweden",
+    "sveden",
+    "sweden",
+    "swedne",
+    "zweden"
+   ]
+  },
+  {
+   "id": "Q35",
+   "name": "Denmark",
+   "title": "Denmark",
+   "tier": "uncommon",
+   "accept": [
+    "daenemark",
+    "danemark",
+    "demnark",
+    "denmakr",
+    "denmark",
+    "denmarkdk",
+    "denmarke",
+    "dennmark"
+   ]
+  },
+  {
+   "id": "Q1041",
+   "name": "Senegal",
+   "title": "Senegal",
+   "tier": "uncommon",
+   "accept": [
+    "senagal",
+    "senegaal",
+    "senegal",
+    "senegall",
+    "sengal"
+   ]
+  },
+  {
+   "id": "Q408",
+   "name": "Australia",
+   "title": "Australia",
+   "tier": "uncommon",
+   "accept": [
+    "asutralia",
+    "ausrtalia",
+    "austalia",
+    "austraila",
+    "austrailia",
+    "australa",
+    "australai",
+    "australia",
+    "australias",
+    "australiia",
+    "australlia",
+    "austraria",
+    "austraya",
+    "austrilia",
+    "austrlaia",
+    "austrlia",
+    "ostralia"
+   ]
+  },
+  {
+   "id": "Q36",
+   "name": "Poland",
+   "title": "Poland",
+   "tier": "uncommon",
+   "accept": [
+    "ploand",
+    "po land",
+    "poland",
+    "pole land",
+    "poleand",
+    "poleland",
+    "polind",
+    "polnd"
+   ]
+  },
+  {
+   "id": "Q159",
+   "name": "Russia",
+   "title": "Russia",
+   "tier": "uncommon",
+   "accept": [
+    "eussia",
+    "russia",
+    "russian",
+    "russiya",
+    "russsia"
+   ]
+  },
+  {
+   "id": "Q258",
+   "name": "South Africa",
+   "title": "South Africa",
+   "tier": "uncommon",
+   "accept": [
+    "s africa",
+    "soufrica",
+    "south africa",
+    "south africas",
+    "southafrica"
+   ]
+  },
+  {
+   "id": "Q846",
+   "name": "Qatar",
+   "title": "Qatar",
+   "tier": "uncommon",
+   "accept": [
+    "qatar",
+    "qater",
+    "qtaar",
+    "qtar",
+    "quatar"
+   ]
+  },
+  {
+   "id": "Q851",
+   "name": "Saudi Arabia",
+   "title": "Saudi Arabia",
+   "tier": "uncommon",
+   "accept": [
+    "s arabia",
+    "saoudi arabia",
+    "saudi arab",
+    "saudi arabaia",
+    "saudi arabia",
+    "saudia arabia",
+    "saudiarabia",
+    "sauri arabia",
+    "suadi arabia"
+   ]
+  },
+  {
+   "id": "Q22",
+   "name": "Scotland",
+   "title": "Scotland",
+   "tier": "uncommon",
+   "accept": [
+    "scot land",
+    "scotalnd",
+    "scotchland",
+    "scotlan",
+    "scotland",
+    "scotland uk",
+    "scotlander",
+    "scotlands",
+    "scotlnd"
+   ]
+  },
+  {
+   "id": "Q25",
+   "name": "Wales",
+   "title": "Wales",
+   "tier": "uncommon",
+   "accept": [
+    "wales",
+    "whales"
+   ]
+  },
+  {
+   "id": "Q27",
+   "name": "Republic of Ireland",
+   "title": "Republic of Ireland",
+   "tier": "uncommon",
+   "accept": [
+    "ireland",
+    "rep of ireland",
+    "republic in ireland",
+    "republic ireland",
+    "republic of ireland"
+   ]
+  },
+  {
+   "id": "Q800",
+   "name": "Costa Rica",
+   "title": "Costa Rica",
+   "tier": "rare",
+   "accept": [
+    "coasta rica",
+    "cosat rica",
+    "costa del rica",
+    "costa rica",
+    "costa rican",
+    "costarrica"
+   ]
+  },
+  {
+   "id": "Q736",
+   "name": "Ecuador",
+   "title": "Ecuador",
+   "tier": "rare",
+   "accept": [
+    "ecquador",
+    "ecuador",
+    "ekuador",
+    "equador"
+   ]
+  },
+  {
+   "id": "Q419",
+   "name": "Peru",
+   "title": "Peru",
+   "tier": "rare",
+   "accept": [
+    "perou",
+    "peru"
+   ]
+  },
+  {
+   "id": "Q794",
+   "name": "Iran",
+   "title": "Iran",
+   "tier": "rare",
+   "accept": [
+    "iran",
+    "iriran"
+   ]
+  },
+  {
+   "id": "Q79",
+   "name": "Egypt",
+   "title": "Egypt",
+   "tier": "rare",
+   "accept": [
+    "egipt",
+    "egpyt",
+    "egypt",
+    "ejypt",
+    "eygpt"
+   ]
+  },
+  {
+   "id": "Q948",
+   "name": "Tunisia",
+   "title": "Tunisia",
+   "tier": "rare",
+   "accept": [
+    "tounisiyya",
+    "tunesia",
+    "tunisa",
+    "tunisia",
+    "tunisie",
+    "tunnisia"
+   ]
+  },
+  {
+   "id": "Q262",
+   "name": "Algeria",
+   "title": "Algeria",
+   "tier": "rare",
+   "accept": [
+    "algeiria",
+    "algeria",
+    "algerie",
+    "algieria"
+   ]
+  },
+  {
+   "id": "Q1008",
+   "name": "Ivory Coast",
+   "title": "Ivory Coast",
+   "tier": "rare",
+   "accept": [
+    "ivory coast"
+   ]
+  },
+  {
+   "id": "Q43",
+   "name": "Turkey",
+   "title": "Turkey",
+   "tier": "rare",
+   "accept": [
+    "tirkiye",
+    "tuerkiye",
+    "turkei",
+    "turkey",
+    "turkie",
+    "turkiye",
+    "turkuye",
+    "turkye",
+    "turkyie"
+   ]
+  },
+  {
+   "id": "Q41",
+   "name": "Greece",
+   "title": "Greece",
+   "tier": "rare",
+   "accept": [
+    "grecce",
+    "greece",
+    "greeece",
+    "greese"
+   ]
+  },
+  {
+   "id": "Q403",
+   "name": "Serbia",
+   "title": "Serbia",
+   "tier": "rare",
+   "accept": [
+    "serbea",
+    "serbia",
+    "serbija",
+    "serbya",
+    "serpia",
+    "srbija",
+    "surbia",
+    "szerbia"
+   ]
+  },
+  {
+   "id": "Q213",
+   "name": "Czech Republic",
+   "title": "Czech Republic",
+   "tier": "rare",
+   "accept": [
+    "cech republic",
+    "cechia",
+    "cehia",
+    "chez republic",
+    "cyech republic",
+    "cyechia",
+    "czec republic",
+    "czech republci",
+    "czech republic",
+    "czech republik",
+    "czeche republic",
+    "czechia",
+    "czecho republic",
+    "czeck republic",
+    "czeckia",
+    "czek republic",
+    "czeque republic",
+    "tjech republic"
+   ]
+  },
+  {
+   "id": "Q40",
+   "name": "Austria",
+   "title": "Austria",
+   "tier": "rare",
+   "accept": [
+    "austeia",
+    "austria",
+    "avstria"
+   ]
+  },
+  {
+   "id": "Q28",
+   "name": "Hungary",
+   "title": "Hungary",
+   "tier": "rare",
+   "accept": [
+    "hngary",
+    "hubgary",
+    "humgary",
+    "hunagry",
+    "hungarry",
+    "hungary",
+    "hungray",
+    "hungry",
+    "hunguay",
+    "hungury"
+   ]
+  },
+  {
+   "id": "Q733",
+   "name": "Paraguay",
+   "title": "Paraguay",
+   "tier": "rare",
+   "accept": [
+    "paragauy",
+    "paraguai",
+    "paraguay",
+    "paraguray",
+    "parraguay",
+    "paruaguayan",
+    "paruguay"
+   ]
+  },
+  {
+   "id": "Q16",
+   "name": "Canada",
+   "title": "Canada",
+   "tier": "rare",
+   "accept": [
+    "canada",
+    "canadaa",
+    "cnada",
+    "le canada"
+   ]
+  },
+  {
+   "id": "Q212",
+   "name": "Ukraine",
+   "title": "Ukraine",
+   "tier": "rare",
+   "accept": [
+    "ucraine",
+    "ukaine",
+    "ukarine",
+    "ukraien",
+    "ukraime",
+    "ukraina",
+    "ukraine",
+    "ukrainia",
+    "ukrajina",
+    "ukrane",
+    "ukrayina",
+    "ukriane",
+    "yukrain",
+    "yukraine"
+   ]
+  },
+  {
+   "id": "Q218",
+   "name": "Romania",
+   "title": "Romania",
+   "tier": "rare",
+   "accept": [
+    "romainia",
+    "romania",
+    "roumania",
+    "rumania"
+   ]
+  },
+  {
+   "id": "Q189",
+   "name": "Iceland",
+   "title": "Iceland",
+   "tier": "rare",
+   "accept": [
+    "ice land",
+    "icealnd",
+    "icedland",
+    "iceland"
+   ]
+  },
+  {
+   "id": "Q20",
+   "name": "Norway",
+   "title": "Norway",
+   "tier": "rare",
+   "accept": [
+    "norway",
+    "norwey",
+    "nowray"
+   ]
+  },
+  {
+   "id": "Q804",
+   "name": "Panama",
+   "title": "Panama",
+   "tier": "rare",
+   "accept": [
+    "panama"
+   ]
+  },
+  {
+   "id": "Q15180",
+   "name": "Soviet Union",
+   "title": "Soviet Union",
+   "tier": "rare",
+   "accept": [
+    "soveit union",
+    "sovet union",
+    "soviet union",
+    "sovietic union",
+    "sovietunion",
+    "sovyet union",
+    "udssr",
+    "ussr"
+   ]
+  },
+  {
+   "id": "Q36704",
+   "name": "Yugoslavia",
+   "title": "Yugoslavia",
+   "tier": "rare",
+   "accept": [
+    "iugoslavia",
+    "jugo slavia",
+    "jugoslavia",
+    "jugoslavija",
+    "ugoslavia",
+    "yougoslavia",
+    "yugo slavia",
+    "yugosalvia",
+    "yugosavia",
+    "yugoslavia",
+    "yugoslavija",
+    "yugoslawia"
+   ]
+  },
+  {
+   "id": "Q26",
+   "name": "Northern Ireland",
+   "title": "Northern Ireland",
+   "tier": "rare",
+   "accept": [
+    "british northern ireland",
+    "norn ireland",
+    "north ireland",
+    "north of ireland",
+    "northern ireland",
+    "northern ireland uk",
+    "nothern ireland"
+   ]
+  },
+  {
+   "id": "Q766",
+   "name": "Jamaica",
+   "title": "Jamaica",
+   "tier": "buried",
+   "accept": [
+    "jamaca",
+    "jamacia",
+    "jamacian",
+    "jamaica",
+    "jamayca",
+    "jamiaca",
+    "jamica"
+   ]
+  },
+  {
+   "id": "Q783",
+   "name": "Honduras",
+   "title": "Honduras",
+   "tier": "buried",
+   "accept": [
+    "hondoras",
+    "honduras",
+    "hondurras"
+   ]
+  },
+  {
+   "id": "Q423",
+   "name": "North Korea",
+   "title": "North Korea",
+   "tier": "buried",
+   "accept": [
+    "north corea",
+    "north korea",
+    "north kroea",
+    "northkorea"
+   ]
+  },
+  {
+   "id": "Q664",
+   "name": "New Zealand",
+   "title": "New Zealand",
+   "tier": "buried",
+   "accept": [
+    "mew zealand",
+    "n zealand",
+    "neo zealand",
+    "new xealand",
+    "new zaeland",
+    "new zea land",
+    "new zealad",
+    "new zealand",
+    "new zealend",
+    "new zealnad",
+    "new zealnd",
+    "new zeeland",
+    "new zelanad",
+    "new zeland",
+    "newzealand"
+   ]
+  },
+  {
+   "id": "Q219",
+   "name": "Bulgaria",
+   "title": "Bulgaria",
+   "tier": "buried",
+   "accept": [
+    "b lgaria",
+    "balgaria",
+    "balgarija",
+    "balgariya",
+    "bilgaria",
+    "bulgaria",
+    "bulgarie",
+    "bulgaristan",
+    "bulgariya",
+    "bulgarria",
+    "bulgary",
+    "bullgaria",
+    "burugaria"
+   ]
+  },
+  {
+   "id": "Q214",
+   "name": "Slovakia",
+   "title": "Slovakia",
+   "tier": "buried",
+   "accept": [
+    "slovaki",
+    "slovakia",
+    "slovakkia",
+    "slovokia",
+    "slowakia",
+    "szlovakia"
+   ]
+  },
+  {
+   "id": "Q215",
+   "name": "Slovenia",
+   "title": "Slovenia",
+   "tier": "buried",
+   "accept": [
+    "slovenia",
+    "slovenie",
+    "slovenija",
+    "slowenia",
+    "szlovenia"
+   ]
+  },
+  {
+   "id": "Q750",
+   "name": "Bolivia",
+   "title": "Bolivia",
+   "tier": "buried",
+   "accept": [
+    "bolibia",
+    "boliva",
+    "bolivia",
+    "bollivia",
+    "volivia"
+   ]
+  },
+  {
+   "id": "Q225",
+   "name": "Bosnia and Herzegovina",
+   "title": "Bosnia and Herzegovina",
+   "tier": "buried",
+   "accept": [
+    "bosna i hercegovina",
+    "bosnia and hercegovina",
+    "bosnia and herzegovena",
+    "bosnia and herzegovenia",
+    "bosnia and herzegovina",
+    "bosnia and herzegovinia",
+    "bosnia and herzegovnia",
+    "bosnia and herzegowina",
+    "bosnia and herzgegovina",
+    "bosnia and herzgovina",
+    "bosnia and herzigovina",
+    "bosnia and herzogovina",
+    "bosnia hercegovina",
+    "bosnia hercegovnia",
+    "bosnia herzegovina",
+    "bosnia herzegovinia",
+    "bosnia herzegowina",
+    "bosnia herzogovina",
+    "boznia and herzegovina",
+    "state of bosnia and herzegovina"
+   ]
+  },
+  {
+   "id": "Q1011",
+   "name": "Cape Verde",
+   "title": "Cape Verde",
+   "tier": "buried",
+   "accept": [
+    "cabo verde",
+    "cap verde",
+    "cape de verde",
+    "cape verde",
+    "cape verde is",
+    "cape verdes",
+    "cape verdian",
+    "capo verde",
+    "kap verde"
+   ]
+  },
+  {
+   "id": "Q810",
+   "name": "Jordan",
+   "title": "Jordan",
+   "tier": "buried",
+   "accept": [
+    "jordan",
+    "jordanie"
+   ]
+  },
+  {
+   "id": "Q265",
+   "name": "Uzbekistan",
+   "title": "Uzbekistan",
+   "tier": "buried",
+   "accept": [
+    "oozbekistan",
+    "ouzbekistan",
+    "ozbekistan",
+    "ozbekiston",
+    "ozbekstan",
+    "usbekistan",
+    "uzbeckistan",
+    "uzbekhistan",
+    "uzbekia",
+    "uzbekistan",
+    "uzbekiston",
+    "uzbekkistan",
+    "uzbekstan",
+    "uzbeqistan"
+   ]
+  },
+  {
+   "id": "Q916",
+   "name": "Angola",
+   "title": "Angola",
+   "tier": "buried",
+   "accept": [
+    "angloa",
+    "angola",
+    "angolia",
+    "angolla"
+   ]
+  },
+  {
+   "id": "Q945",
+   "name": "Togo",
+   "title": "Togo",
+   "tier": "buried",
+   "accept": [
+    "togo"
+   ]
+  },
+  {
+   "id": "Q796",
+   "name": "Iraq",
+   "title": "Iraq",
+   "tier": "buried",
+   "accept": [
+    "iraq",
+    "iraqe",
+    "iraqu"
+   ]
+  },
+  {
+   "id": "Q754",
+   "name": "Trinidad and Tobago",
+   "title": "Trinidad and Tobago",
+   "tier": "buried",
+   "accept": [
+    "trindad and tobago",
+    "trindiad and tobago",
+    "trinidad and tabago",
+    "trinidad and tobago",
+    "trinidad and tobogo",
+    "trinidad tobago",
+    "trinidad y tobago",
+    "trinidadian and tobagonian"
+   ]
+  },
+  {
+   "id": "Q33946",
+   "name": "Czechoslovakia",
+   "title": "Czechoslovakia",
+   "tier": "buried",
+   "accept": [
+    "chechoslovakia",
+    "chekhoslovakia",
+    "chekoslovakia",
+    "czechaslavakia",
+    "czecheslovakia",
+    "czechkoslovakia",
+    "czecho slovakia",
+    "czecholslovakia",
+    "czechoslavakia",
+    "czechoslavakian",
+    "czechosloavkia",
+    "czechoslovak state",
+    "czechoslovaka",
+    "czechoslovakia",
+    "czechoslowakia",
+    "czechslovakia",
+    "czechsolvakia",
+    "czeckeslovakia",
+    "czeckoslovakia"
+   ]
+  },
+  {
+   "id": "Q713750",
+   "name": "West Germany",
+   "title": "West Germany",
+   "tier": "buried",
+   "accept": [
+    "w germany",
+    "west geramny",
+    "west german",
+    "west germans",
+    "west germany"
+   ]
+  },
+  {
+   "id": "Q790",
+   "name": "Haiti",
+   "title": "Haiti",
+   "tier": "gem",
+   "accept": [
+    "ayiti",
+    "haiti",
+    "hayti"
+   ]
+  },
+  {
+   "id": "Q25279",
+   "name": "Curaçao",
+   "title": "Curaçao",
+   "tier": "gem",
+   "accept": [
+    "cura ao",
+    "curacao",
+    "curacaoan",
+    "curacaoans",
+    "curacau",
+    "curacoa",
+    "curagao",
+    "curasao",
+    "curazao",
+    "curocao",
+    "quracao"
+   ]
+  },
+  {
+   "id": "Q792",
+   "name": "El Salvador",
+   "title": "El Salvador",
+   "tier": "gem",
+   "accept": [
+    "el salbador",
+    "el salvador",
+    "elsalbador",
+    "elsalvador"
+   ]
+  },
+  {
+   "id": "Q817",
+   "name": "Kuwait",
+   "title": "Kuwait",
+   "tier": "gem",
+   "accept": [
+    "kowait",
+    "kuait",
+    "kuwaet",
+    "kuwait",
+    "kuwayt",
+    "kuweit",
+    "kuwiat",
+    "quwait"
+   ]
+  },
+  {
+   "id": "Q878",
+   "name": "United Arab Emirates",
+   "title": "United Arab Emirates",
+   "tier": "gem",
+   "accept": [
+    "u arab emirates",
+    "uae",
+    "uaes",
+    "united arab emerates",
+    "united arab emerites",
+    "united arab emirares",
+    "united arab emirat",
+    "united arab emirate",
+    "united arab emirates",
+    "united arab emirati",
+    "united arab emirats",
+    "united arab emirites",
+    "united arabian emirates",
+    "united arabic emirates",
+    "united emirates",
+    "untied arab emirates"
+   ]
+  },
+  {
+   "id": "Q801",
+   "name": "Israel",
+   "title": "Israel",
+   "tier": "gem",
+   "accept": [
+    "isarel",
+    "israel",
+    "israil",
+    "israyl",
+    "isreael",
+    "isreal",
+    "isrel",
+    "istrael",
+    "izrael",
+    "srael",
+    "yisrael",
+    "ysrael"
+   ]
+  },
+  {
+   "id": "Q241",
+   "name": "Cuba",
+   "title": "Cuba",
+   "tier": "gem",
+   "accept": [
+    "cuba"
+   ]
+  },
+  {
+   "id": "Q974",
+   "name": "Democratic Republic of the Congo",
+   "title": "Democratic Republic of the Congo",
+   "tier": "gem",
+   "accept": [
+    "congo",
+    "congo democratic republic of the",
+    "congo k",
+    "d r congo",
+    "d republic of the congo",
+    "democractic republic of the congo",
+    "democratic rep of congo",
+    "democratic republic of congo",
+    "democratic republic of the congo",
+    "doctor congo",
+    "dr congo",
+    "dr of congo",
+    "drc",
+    "drc congo",
+    "drcongo",
+    "droc",
+    "eastern democratic republic of congo",
+    "rd congo",
+    "zaire"
+   ]
+  },
+  {
+   "id": "Q188161",
+   "name": "Dutch East Indies",
+   "title": "Dutch East Indies",
+   "tier": "gem",
+   "accept": [
+    "dutch east indies",
+    "dutch indies",
+    "indonesia"
+   ]
+  },
+  {
+   "id": "Q16957",
+   "name": "East Germany",
+   "title": "East Germany",
+   "tier": "gem",
+   "accept": [
+    "e germany",
+    "east german",
+    "east germans",
+    "east germany",
+    "eastgermany"
+   ]
+  },
+  {
+   "id": "Q148",
+   "name": "China",
+   "title": "China",
+   "tier": "gem",
+   "accept": [
+    "china",
+    "chinapr",
+    "chnia",
+    "cihna",
+    "prchina"
+   ]
+  },
+  {
+   "id": "Q37024",
+   "name": "Serbia and Montenegro",
+   "title": "Serbia and Montenegro",
+   "tier": "gem",
+   "accept": [
+    "music of serbia and montenegro",
+    "serbia and monte negro",
+    "serbia and montenegro",
+    "serbia and monternagro",
+    "serbia montenegro",
+    "serbia nad montenegro",
+    "serbian montenegrin",
+    "serbie et montenegro",
+    "union of serbia and montenegro"
+   ]
+  }
+ ]
+}

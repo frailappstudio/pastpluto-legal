@@ -1,0 +1,1277 @@
+{
+ "id": "singer",
+ "prompt": "Name a famous singer",
+ "answers": [
+  {
+   "id": "w:Michael Jackson",
+   "name": "Michael Jackson",
+   "title": "Michael Jackson",
+   "tier": "common",
+   "accept": [
+    "michael jackson",
+    "mj"
+   ]
+  },
+  {
+   "id": "w:Elvis Presley",
+   "name": "Elvis Presley",
+   "title": "Elvis Presley",
+   "tier": "common",
+   "accept": [
+    "elvis",
+    "elvis presley"
+   ]
+  },
+  {
+   "id": "w:Madonna (entertainer)",
+   "name": "Madonna",
+   "title": "Madonna (entertainer)",
+   "tier": "common",
+   "accept": [
+    "madonna"
+   ]
+  },
+  {
+   "id": "w:Beyoncé",
+   "name": "Beyoncé",
+   "title": "Beyoncé",
+   "tier": "common",
+   "accept": [
+    "beyonce"
+   ]
+  },
+  {
+   "id": "w:Taylor Swift",
+   "name": "Taylor Swift",
+   "title": "Taylor Swift",
+   "tier": "common",
+   "accept": [
+    "swift",
+    "taylor swift"
+   ]
+  },
+  {
+   "id": "w:Adele",
+   "name": "Adele",
+   "title": "Adele",
+   "tier": "common",
+   "accept": [
+    "adele"
+   ]
+  },
+  {
+   "id": "w:Rihanna",
+   "name": "Rihanna",
+   "title": "Rihanna",
+   "tier": "common",
+   "accept": [
+    "rihanna"
+   ]
+  },
+  {
+   "id": "w:Justin Bieber",
+   "name": "Justin Bieber",
+   "title": "Justin Bieber",
+   "tier": "common",
+   "accept": [
+    "justin bieber"
+   ]
+  },
+  {
+   "id": "w:Ed Sheeran",
+   "name": "Ed Sheeran",
+   "title": "Ed Sheeran",
+   "tier": "common",
+   "accept": [
+    "ed sheeran",
+    "sheeran"
+   ]
+  },
+  {
+   "id": "w:Whitney Houston",
+   "name": "Whitney Houston",
+   "title": "Whitney Houston",
+   "tier": "common",
+   "accept": [
+    "whitney houston"
+   ]
+  },
+  {
+   "id": "w:Frank Sinatra",
+   "name": "Frank Sinatra",
+   "title": "Frank Sinatra",
+   "tier": "common",
+   "accept": [
+    "frank sinatra",
+    "sinatra"
+   ]
+  },
+  {
+   "id": "w:Freddie Mercury",
+   "name": "Freddie Mercury",
+   "title": "Freddie Mercury",
+   "tier": "common",
+   "accept": [
+    "freddie mercury",
+    "mercury"
+   ]
+  },
+  {
+   "id": "w:Celine Dion",
+   "name": "Celine Dion",
+   "title": "Celine Dion",
+   "tier": "common",
+   "accept": [
+    "celine",
+    "celine dion"
+   ]
+  },
+  {
+   "id": "w:Elton John",
+   "name": "Elton John",
+   "title": "Elton John",
+   "tier": "common",
+   "accept": [
+    "elton",
+    "elton john"
+   ]
+  },
+  {
+   "id": "w:Lady Gaga",
+   "name": "Lady Gaga",
+   "title": "Lady Gaga",
+   "tier": "common",
+   "accept": [
+    "gaga",
+    "lady gaga"
+   ]
+  },
+  {
+   "id": "w:Katy Perry",
+   "name": "Katy Perry",
+   "title": "Katy Perry",
+   "tier": "common",
+   "accept": [
+    "katy perry"
+   ]
+  },
+  {
+   "id": "w:Shakira",
+   "name": "Shakira",
+   "title": "Shakira",
+   "tier": "common",
+   "accept": [
+    "shakira"
+   ]
+  },
+  {
+   "id": "w:Bruno Mars",
+   "name": "Bruno Mars",
+   "title": "Bruno Mars",
+   "tier": "common",
+   "accept": [
+    "bruno mars"
+   ]
+  },
+  {
+   "id": "w:Eminem",
+   "name": "Eminem",
+   "title": "Eminem",
+   "tier": "common",
+   "accept": [
+    "eminem"
+   ]
+  },
+  {
+   "id": "w:Billie Eilish",
+   "name": "Billie Eilish",
+   "title": "Billie Eilish",
+   "tier": "common",
+   "accept": [
+    "billie",
+    "billie eilish",
+    "eilish"
+   ]
+  },
+  {
+   "id": "w:Ariana Grande",
+   "name": "Ariana Grande",
+   "title": "Ariana Grande",
+   "tier": "common",
+   "accept": [
+    "ariana",
+    "ariana grande",
+    "grande"
+   ]
+  },
+  {
+   "id": "w:Mariah Carey",
+   "name": "Mariah Carey",
+   "title": "Mariah Carey",
+   "tier": "known",
+   "accept": [
+    "mariah carey"
+   ]
+  },
+  {
+   "id": "w:Britney Spears",
+   "name": "Britney Spears",
+   "title": "Britney Spears",
+   "tier": "known",
+   "accept": [
+    "britney spears"
+   ]
+  },
+  {
+   "id": "w:Christina Aguilera",
+   "name": "Christina Aguilera",
+   "title": "Christina Aguilera",
+   "tier": "known",
+   "accept": [
+    "christina aguilera"
+   ]
+  },
+  {
+   "id": "w:Cher",
+   "name": "Cher",
+   "title": "Cher",
+   "tier": "known",
+   "accept": [
+    "cher"
+   ]
+  },
+  {
+   "id": "w:Tina Turner",
+   "name": "Tina Turner",
+   "title": "Tina Turner",
+   "tier": "known",
+   "accept": [
+    "tina turner"
+   ]
+  },
+  {
+   "id": "w:Bob Dylan",
+   "name": "Bob Dylan",
+   "title": "Bob Dylan",
+   "tier": "known",
+   "accept": [
+    "bob dylan",
+    "dylan"
+   ]
+  },
+  {
+   "id": "w:Bob Marley",
+   "name": "Bob Marley",
+   "title": "Bob Marley",
+   "tier": "known",
+   "accept": [
+    "bob marley",
+    "marley"
+   ]
+  },
+  {
+   "id": "w:John Lennon",
+   "name": "John Lennon",
+   "title": "John Lennon",
+   "tier": "known",
+   "accept": [
+    "john lennon",
+    "lennon"
+   ]
+  },
+  {
+   "id": "w:Paul McCartney",
+   "name": "Paul McCartney",
+   "title": "Paul McCartney",
+   "tier": "known",
+   "accept": [
+    "mccartney",
+    "paul mccartney"
+   ]
+  },
+  {
+   "id": "w:Mick Jagger",
+   "name": "Mick Jagger",
+   "title": "Mick Jagger",
+   "tier": "known",
+   "accept": [
+    "jagger",
+    "mick jagger"
+   ]
+  },
+  {
+   "id": "w:David Bowie",
+   "name": "David Bowie",
+   "title": "David Bowie",
+   "tier": "known",
+   "accept": [
+    "bowie",
+    "david bowie"
+   ]
+  },
+  {
+   "id": "w:Prince (musician)",
+   "name": "Prince",
+   "title": "Prince (musician)",
+   "tier": "known",
+   "accept": [
+    "prince"
+   ]
+  },
+  {
+   "id": "w:Stevie Wonder",
+   "name": "Stevie Wonder",
+   "title": "Stevie Wonder",
+   "tier": "known",
+   "accept": [
+    "stevie wonder"
+   ]
+  },
+  {
+   "id": "w:Ray Charles",
+   "name": "Ray Charles",
+   "title": "Ray Charles",
+   "tier": "known",
+   "accept": [
+    "ray charles"
+   ]
+  },
+  {
+   "id": "w:Aretha Franklin",
+   "name": "Aretha Franklin",
+   "title": "Aretha Franklin",
+   "tier": "known",
+   "accept": [
+    "aretha franklin"
+   ]
+  },
+  {
+   "id": "w:Diana Ross",
+   "name": "Diana Ross",
+   "title": "Diana Ross",
+   "tier": "known",
+   "accept": [
+    "diana ross"
+   ]
+  },
+  {
+   "id": "w:Johnny Cash",
+   "name": "Johnny Cash",
+   "title": "Johnny Cash",
+   "tier": "known",
+   "accept": [
+    "johnny cash"
+   ]
+  },
+  {
+   "id": "w:Dolly Parton",
+   "name": "Dolly Parton",
+   "title": "Dolly Parton",
+   "tier": "known",
+   "accept": [
+    "dolly parton"
+   ]
+  },
+  {
+   "id": "w:Kanye West",
+   "name": "Kanye West",
+   "title": "Kanye West",
+   "tier": "known",
+   "accept": [
+    "kanye",
+    "kanye west",
+    "ye"
+   ]
+  },
+  {
+   "id": "w:Jay-Z",
+   "name": "Jay-Z",
+   "title": "Jay-Z",
+   "tier": "known",
+   "accept": [
+    "jay z",
+    "jayz"
+   ]
+  },
+  {
+   "id": "w:Snoop Dogg",
+   "name": "Snoop Dogg",
+   "title": "Snoop Dogg",
+   "tier": "known",
+   "accept": [
+    "snoop",
+    "snoop dogg"
+   ]
+  },
+  {
+   "id": "w:Nicki Minaj",
+   "name": "Nicki Minaj",
+   "title": "Nicki Minaj",
+   "tier": "known",
+   "accept": [
+    "nicki minaj"
+   ]
+  },
+  {
+   "id": "w:Cardi B",
+   "name": "Cardi B",
+   "title": "Cardi B",
+   "tier": "known",
+   "accept": [
+    "cardi",
+    "cardi b"
+   ]
+  },
+  {
+   "id": "w:Post Malone",
+   "name": "Post Malone",
+   "title": "Post Malone",
+   "tier": "known",
+   "accept": [
+    "post malone"
+   ]
+  },
+  {
+   "id": "w:The Weeknd",
+   "name": "The Weeknd",
+   "title": "The Weeknd",
+   "tier": "known",
+   "accept": [
+    "weekend",
+    "weeknd"
+   ]
+  },
+  {
+   "id": "w:Harry Styles",
+   "name": "Harry Styles",
+   "title": "Harry Styles",
+   "tier": "known",
+   "accept": [
+    "harry styles",
+    "styles"
+   ]
+  },
+  {
+   "id": "w:Miley Cyrus",
+   "name": "Miley Cyrus",
+   "title": "Miley Cyrus",
+   "tier": "known",
+   "accept": [
+    "miley cyrus"
+   ]
+  },
+  {
+   "id": "w:Jennifer Lopez",
+   "name": "Jennifer Lopez",
+   "title": "Jennifer Lopez",
+   "tier": "known",
+   "accept": [
+    "j lo",
+    "jennifer lopez",
+    "jlo"
+   ]
+  },
+  {
+   "id": "w:Alicia Keys",
+   "name": "Alicia Keys",
+   "title": "Alicia Keys",
+   "tier": "known",
+   "accept": [
+    "alicia keys"
+   ]
+  },
+  {
+   "id": "w:Dua Lipa",
+   "name": "Dua Lipa",
+   "title": "Dua Lipa",
+   "tier": "known",
+   "accept": [
+    "dua lipa"
+   ]
+  },
+  {
+   "id": "w:Selena Gomez",
+   "name": "Selena Gomez",
+   "title": "Selena Gomez",
+   "tier": "known",
+   "accept": [
+    "selena gomez"
+   ]
+  },
+  {
+   "id": "w:Drake (musician)",
+   "name": "Drake",
+   "title": "Drake (musician)",
+   "tier": "known",
+   "accept": [
+    "drake"
+   ]
+  },
+  {
+   "id": "w:Justin Timberlake",
+   "name": "Justin Timberlake",
+   "title": "Justin Timberlake",
+   "tier": "known",
+   "accept": [
+    "justin timberlake"
+   ]
+  },
+  {
+   "id": "w:Usher (musician)",
+   "name": "Usher",
+   "title": "Usher (musician)",
+   "tier": "known",
+   "accept": [
+    "usher"
+   ]
+  },
+  {
+   "id": "w:Nusrat Fateh Ali Khan",
+   "name": "Nusrat Fateh Ali Khan",
+   "title": "Nusrat Fateh Ali Khan",
+   "tier": "uncommon",
+   "accept": [
+    "nusrat",
+    "nusrat fateh ali khan"
+   ]
+  },
+  {
+   "id": "w:Atif Aslam",
+   "name": "Atif Aslam",
+   "title": "Atif Aslam",
+   "tier": "uncommon",
+   "accept": [
+    "atif",
+    "atif aslam"
+   ]
+  },
+  {
+   "id": "w:Rahat Fateh Ali Khan",
+   "name": "Rahat Fateh Ali Khan",
+   "title": "Rahat Fateh Ali Khan",
+   "tier": "uncommon",
+   "accept": [
+    "rahat",
+    "rahat fateh ali khan"
+   ]
+  },
+  {
+   "id": "w:Arijit Singh",
+   "name": "Arijit Singh",
+   "title": "Arijit Singh",
+   "tier": "uncommon",
+   "accept": [
+    "arijit",
+    "arijit singh"
+   ]
+  },
+  {
+   "id": "w:Lata Mangeshkar",
+   "name": "Lata Mangeshkar",
+   "title": "Lata Mangeshkar",
+   "tier": "uncommon",
+   "accept": [
+    "lata",
+    "lata mangeshkar"
+   ]
+  },
+  {
+   "id": "w:Kishore Kumar",
+   "name": "Kishore Kumar",
+   "title": "Kishore Kumar",
+   "tier": "uncommon",
+   "accept": [
+    "kishore kumar"
+   ]
+  },
+  {
+   "id": "w:Mohammed Rafi",
+   "name": "Mohammed Rafi",
+   "title": "Mohammed Rafi",
+   "tier": "uncommon",
+   "accept": [
+    "mohammad rafi",
+    "mohammed rafi",
+    "rafi"
+   ]
+  },
+  {
+   "id": "w:Asha Bhosle",
+   "name": "Asha Bhosle",
+   "title": "Asha Bhosle",
+   "tier": "uncommon",
+   "accept": [
+    "asha bhosle"
+   ]
+  },
+  {
+   "id": "w:Sonu Nigam",
+   "name": "Sonu Nigam",
+   "title": "Sonu Nigam",
+   "tier": "uncommon",
+   "accept": [
+    "sonu nigam"
+   ]
+  },
+  {
+   "id": "w:Shreya Ghoshal",
+   "name": "Shreya Ghoshal",
+   "title": "Shreya Ghoshal",
+   "tier": "uncommon",
+   "accept": [
+    "shreya ghoshal"
+   ]
+  },
+  {
+   "id": "w:A. R. Rahman",
+   "name": "A. R. Rahman",
+   "title": "A. R. Rahman",
+   "tier": "uncommon",
+   "accept": [
+    "a r rahman",
+    "ar rahman",
+    "rahman"
+   ]
+  },
+  {
+   "id": "w:Noor Jehan",
+   "name": "Noor Jehan",
+   "title": "Noor Jehan",
+   "tier": "uncommon",
+   "accept": [
+    "noor jahan",
+    "noor jehan",
+    "noorjehan"
+   ]
+  },
+  {
+   "id": "w:Mehdi Hassan",
+   "name": "Mehdi Hassan",
+   "title": "Mehdi Hassan",
+   "tier": "uncommon",
+   "accept": [
+    "mehdi",
+    "mehdi hasan",
+    "mehdi hassan"
+   ]
+  },
+  {
+   "id": "w:Abida Parveen",
+   "name": "Abida Parveen",
+   "title": "Abida Parveen",
+   "tier": "uncommon",
+   "accept": [
+    "abida parveen"
+   ]
+  },
+  {
+   "id": "w:Ali Zafar",
+   "name": "Ali Zafar",
+   "title": "Ali Zafar",
+   "tier": "uncommon",
+   "accept": [
+    "ali zafar"
+   ]
+  },
+  {
+   "id": "w:Umm Kulthum",
+   "name": "Umm Kulthum",
+   "title": "Umm Kulthum",
+   "tier": "uncommon",
+   "accept": [
+    "om kalthoum",
+    "oum kalthoum",
+    "umm kulthum"
+   ]
+  },
+  {
+   "id": "w:Fairuz",
+   "name": "Fairuz",
+   "title": "Fairuz",
+   "tier": "uncommon",
+   "accept": [
+    "fairuz",
+    "fayrouz"
+   ]
+  },
+  {
+   "id": "w:Edith Piaf",
+   "name": "Edith Piaf",
+   "title": "Edith Piaf",
+   "tier": "uncommon",
+   "accept": [
+    "edith piaf",
+    "piaf"
+   ]
+  },
+  {
+   "id": "w:Charles Aznavour",
+   "name": "Charles Aznavour",
+   "title": "Charles Aznavour",
+   "tier": "uncommon",
+   "accept": [
+    "charles aznavour"
+   ]
+  },
+  {
+   "id": "w:Andrea Bocelli",
+   "name": "Andrea Bocelli",
+   "title": "Andrea Bocelli",
+   "tier": "uncommon",
+   "accept": [
+    "andrea bocelli"
+   ]
+  },
+  {
+   "id": "w:Luciano Pavarotti",
+   "name": "Luciano Pavarotti",
+   "title": "Luciano Pavarotti",
+   "tier": "uncommon",
+   "accept": [
+    "luciano pavarotti",
+    "pavarotti"
+   ]
+  },
+  {
+   "id": "w:Maria Callas",
+   "name": "Maria Callas",
+   "title": "Maria Callas",
+   "tier": "uncommon",
+   "accept": [
+    "callas",
+    "maria callas"
+   ]
+  },
+  {
+   "id": "w:Björk",
+   "name": "Björk",
+   "title": "Björk",
+   "tier": "uncommon",
+   "accept": [
+    "bjork"
+   ]
+  },
+  {
+   "id": "w:Annie Lennox",
+   "name": "Annie Lennox",
+   "title": "Annie Lennox",
+   "tier": "uncommon",
+   "accept": [
+    "annie lennox"
+   ]
+  },
+  {
+   "id": "w:Amy Winehouse",
+   "name": "Amy Winehouse",
+   "title": "Amy Winehouse",
+   "tier": "uncommon",
+   "accept": [
+    "amy winehouse",
+    "winehouse"
+   ]
+  },
+  {
+   "id": "w:Kylie Minogue",
+   "name": "Kylie Minogue",
+   "title": "Kylie Minogue",
+   "tier": "uncommon",
+   "accept": [
+    "kylie minogue"
+   ]
+  },
+  {
+   "id": "w:Olivia Rodrigo",
+   "name": "Olivia Rodrigo",
+   "title": "Olivia Rodrigo",
+   "tier": "uncommon",
+   "accept": [
+    "olivia rodrigo"
+   ]
+  },
+  {
+   "id": "w:Billie Holiday",
+   "name": "Billie Holiday",
+   "title": "Billie Holiday",
+   "tier": "uncommon",
+   "accept": [
+    "billie holiday",
+    "lady day"
+   ]
+  },
+  {
+   "id": "w:Ella Fitzgerald",
+   "name": "Ella Fitzgerald",
+   "title": "Ella Fitzgerald",
+   "tier": "uncommon",
+   "accept": [
+    "ella",
+    "ella fitzgerald"
+   ]
+  },
+  {
+   "id": "w:Nina Simone",
+   "name": "Nina Simone",
+   "title": "Nina Simone",
+   "tier": "uncommon",
+   "accept": [
+    "nina",
+    "nina simone"
+   ]
+  },
+  {
+   "id": "w:Lana Del Rey",
+   "name": "Lana Del Rey",
+   "title": "Lana Del Rey",
+   "tier": "uncommon",
+   "accept": [
+    "lana del rey"
+   ]
+  },
+  {
+   "id": "w:Bad Bunny",
+   "name": "Bad Bunny",
+   "title": "Bad Bunny",
+   "tier": "uncommon",
+   "accept": [
+    "bad bunny"
+   ]
+  },
+  {
+   "id": "w:Ricky Martin",
+   "name": "Ricky Martin",
+   "title": "Ricky Martin",
+   "tier": "uncommon",
+   "accept": [
+    "ricky martin"
+   ]
+  },
+  {
+   "id": "w:Enrique Iglesias",
+   "name": "Enrique Iglesias",
+   "title": "Enrique Iglesias",
+   "tier": "uncommon",
+   "accept": [
+    "enrique iglesias"
+   ]
+  },
+  {
+   "id": "w:Roy Orbison",
+   "name": "Roy Orbison",
+   "title": "Roy Orbison",
+   "tier": "rare",
+   "accept": [
+    "roy orbison"
+   ]
+  },
+  {
+   "id": "w:Buddy Holly",
+   "name": "Buddy Holly",
+   "title": "Buddy Holly",
+   "tier": "rare",
+   "accept": [
+    "buddy holly"
+   ]
+  },
+  {
+   "id": "w:Chuck Berry",
+   "name": "Chuck Berry",
+   "title": "Chuck Berry",
+   "tier": "rare",
+   "accept": [
+    "chuck berry"
+   ]
+  },
+  {
+   "id": "w:Little Richard",
+   "name": "Little Richard",
+   "title": "Little Richard",
+   "tier": "rare",
+   "accept": [
+    "little richard"
+   ]
+  },
+  {
+   "id": "w:Sam Cooke",
+   "name": "Sam Cooke",
+   "title": "Sam Cooke",
+   "tier": "rare",
+   "accept": [
+    "sam cooke"
+   ]
+  },
+  {
+   "id": "w:Otis Redding",
+   "name": "Otis Redding",
+   "title": "Otis Redding",
+   "tier": "rare",
+   "accept": [
+    "otis redding"
+   ]
+  },
+  {
+   "id": "w:Marvin Gaye",
+   "name": "Marvin Gaye",
+   "title": "Marvin Gaye",
+   "tier": "rare",
+   "accept": [
+    "marvin gaye"
+   ]
+  },
+  {
+   "id": "w:Al Green",
+   "name": "Al Green",
+   "title": "Al Green",
+   "tier": "rare",
+   "accept": [
+    "al green"
+   ]
+  },
+  {
+   "id": "w:Barry White",
+   "name": "Barry White",
+   "title": "Barry White",
+   "tier": "rare",
+   "accept": [
+    "barry white"
+   ]
+  },
+  {
+   "id": "w:Luther Vandross",
+   "name": "Luther Vandross",
+   "title": "Luther Vandross",
+   "tier": "rare",
+   "accept": [
+    "luther vandross"
+   ]
+  },
+  {
+   "id": "w:Smokey Robinson",
+   "name": "Smokey Robinson",
+   "title": "Smokey Robinson",
+   "tier": "rare",
+   "accept": [
+    "smokey robinson"
+   ]
+  },
+  {
+   "id": "w:Etta James",
+   "name": "Etta James",
+   "title": "Etta James",
+   "tier": "rare",
+   "accept": [
+    "etta james"
+   ]
+  },
+  {
+   "id": "w:Joan Baez",
+   "name": "Joan Baez",
+   "title": "Joan Baez",
+   "tier": "rare",
+   "accept": [
+    "joan baez"
+   ]
+  },
+  {
+   "id": "w:Joni Mitchell",
+   "name": "Joni Mitchell",
+   "title": "Joni Mitchell",
+   "tier": "rare",
+   "accept": [
+    "joni",
+    "joni mitchell"
+   ]
+  },
+  {
+   "id": "w:Carole King",
+   "name": "Carole King",
+   "title": "Carole King",
+   "tier": "rare",
+   "accept": [
+    "carole king"
+   ]
+  },
+  {
+   "id": "w:Linda Ronstadt",
+   "name": "Linda Ronstadt",
+   "title": "Linda Ronstadt",
+   "tier": "rare",
+   "accept": [
+    "linda ronstadt"
+   ]
+  },
+  {
+   "id": "w:Stevie Nicks",
+   "name": "Stevie Nicks",
+   "title": "Stevie Nicks",
+   "tier": "rare",
+   "accept": [
+    "stevie nicks"
+   ]
+  },
+  {
+   "id": "w:Janis Joplin",
+   "name": "Janis Joplin",
+   "title": "Janis Joplin",
+   "tier": "rare",
+   "accept": [
+    "janis joplin",
+    "joplin"
+   ]
+  },
+  {
+   "id": "w:Patti Smith",
+   "name": "Patti Smith",
+   "title": "Patti Smith",
+   "tier": "rare",
+   "accept": [
+    "patti smith"
+   ]
+  },
+  {
+   "id": "w:Debbie Harry",
+   "name": "Debbie Harry",
+   "title": "Debbie Harry",
+   "tier": "rare",
+   "accept": [
+    "debbie harry"
+   ]
+  },
+  {
+   "id": "w:Tom Waits",
+   "name": "Tom Waits",
+   "title": "Tom Waits",
+   "tier": "rare",
+   "accept": [
+    "tom waits"
+   ]
+  },
+  {
+   "id": "w:Leonard Cohen",
+   "name": "Leonard Cohen",
+   "title": "Leonard Cohen",
+   "tier": "rare",
+   "accept": [
+    "cohen",
+    "leonard cohen"
+   ]
+  },
+  {
+   "id": "w:Nick Cave",
+   "name": "Nick Cave",
+   "title": "Nick Cave",
+   "tier": "rare",
+   "accept": [
+    "nick cave"
+   ]
+  },
+  {
+   "id": "w:Serge Gainsbourg",
+   "name": "Serge Gainsbourg",
+   "title": "Serge Gainsbourg",
+   "tier": "rare",
+   "accept": [
+    "serge gainsbourg"
+   ]
+  },
+  {
+   "id": "w:Jacques Brel",
+   "name": "Jacques Brel",
+   "title": "Jacques Brel",
+   "tier": "rare",
+   "accept": [
+    "jacques brel"
+   ]
+  },
+  {
+   "id": "w:Cesária Évora",
+   "name": "Cesária Évora",
+   "title": "Cesária Évora",
+   "tier": "rare",
+   "accept": [
+    "cesaria evora"
+   ]
+  },
+  {
+   "id": "w:Caetano Veloso",
+   "name": "Caetano Veloso",
+   "title": "Caetano Veloso",
+   "tier": "rare",
+   "accept": [
+    "caetano veloso"
+   ]
+  },
+  {
+   "id": "w:Sezen Aksu",
+   "name": "Sezen Aksu",
+   "title": "Sezen Aksu",
+   "tier": "rare",
+   "accept": [
+    "sezen aksu"
+   ]
+  },
+  {
+   "id": "w:Tarkan",
+   "name": "Tarkan",
+   "title": "Tarkan",
+   "tier": "rare",
+   "accept": [
+    "tarkan"
+   ]
+  },
+  {
+   "id": "w:Nana Mouskouri",
+   "name": "Nana Mouskouri",
+   "title": "Nana Mouskouri",
+   "tier": "rare",
+   "accept": [
+    "nana mouskouri"
+   ]
+  },
+  {
+   "id": "w:Ghulam Ali",
+   "name": "Ghulam Ali",
+   "title": "Ghulam Ali",
+   "tier": "buried",
+   "accept": [
+    "ghulam ali"
+   ]
+  },
+  {
+   "id": "w:Mercedes Sosa",
+   "name": "Mercedes Sosa",
+   "title": "Mercedes Sosa",
+   "tier": "buried",
+   "accept": [
+    "mercedes sosa"
+   ]
+  },
+  {
+   "id": "w:Violeta Parra",
+   "name": "Violeta Parra",
+   "title": "Violeta Parra",
+   "tier": "buried",
+   "accept": [
+    "violeta parra"
+   ]
+  },
+  {
+   "id": "w:Chavela Vargas",
+   "name": "Chavela Vargas",
+   "title": "Chavela Vargas",
+   "tier": "buried",
+   "accept": [
+    "chavela",
+    "chavela vargas"
+   ]
+  },
+  {
+   "id": "w:Amália Rodrigues",
+   "name": "Amália Rodrigues",
+   "title": "Amália Rodrigues",
+   "tier": "buried",
+   "accept": [
+    "amalia rodrigues"
+   ]
+  },
+  {
+   "id": "w:João Gilberto",
+   "name": "João Gilberto",
+   "title": "João Gilberto",
+   "tier": "buried",
+   "accept": [
+    "joao gilberto"
+   ]
+  },
+  {
+   "id": "w:Astrud Gilberto",
+   "name": "Astrud Gilberto",
+   "title": "Astrud Gilberto",
+   "tier": "buried",
+   "accept": [
+    "astrud gilberto"
+   ]
+  },
+  {
+   "id": "w:Dalida",
+   "name": "Dalida",
+   "title": "Dalida",
+   "tier": "buried",
+   "accept": [
+    "dalida"
+   ]
+  },
+  {
+   "id": "w:Demis Roussos",
+   "name": "Demis Roussos",
+   "title": "Demis Roussos",
+   "tier": "buried",
+   "accept": [
+    "demis roussos"
+   ]
+  },
+  {
+   "id": "w:Zeki Müren",
+   "name": "Zeki Müren",
+   "title": "Zeki Müren",
+   "tier": "buried",
+   "accept": [
+    "zeki muren"
+   ]
+  },
+  {
+   "id": "w:Ajda Pekkan",
+   "name": "Ajda Pekkan",
+   "title": "Ajda Pekkan",
+   "tier": "buried",
+   "accept": [
+    "ajda pekkan"
+   ]
+  },
+  {
+   "id": "w:Yma Sumac",
+   "name": "Yma Sumac",
+   "title": "Yma Sumac",
+   "tier": "buried",
+   "accept": [
+    "yma sumac"
+   ]
+  },
+  {
+   "id": "w:Klaus Nomi",
+   "name": "Klaus Nomi",
+   "title": "Klaus Nomi",
+   "tier": "buried",
+   "accept": [
+    "klaus nomi",
+    "nomi"
+   ]
+  },
+  {
+   "id": "w:Meredith Monk",
+   "name": "Meredith Monk",
+   "title": "Meredith Monk",
+   "tier": "gem",
+   "accept": [
+    "meredith monk"
+   ]
+  },
+  {
+   "id": "w:Diamanda Galás",
+   "name": "Diamanda Galás",
+   "title": "Diamanda Galás",
+   "tier": "gem",
+   "accept": [
+    "diamanda galas"
+   ]
+  },
+  {
+   "id": "w:Demetrio Stratos",
+   "name": "Demetrio Stratos",
+   "title": "Demetrio Stratos",
+   "tier": "gem",
+   "accept": [
+    "demetrio stratos"
+   ]
+  }
+ ]
+}

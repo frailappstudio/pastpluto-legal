@@ -1,0 +1,1646 @@
+{
+ "id": "mythical-creature",
+ "prompt": "Name a mythical creature",
+ "answers": [
+  {
+   "id": "w:Dragon",
+   "name": "Dragon",
+   "title": "Dragon",
+   "tier": "common",
+   "accept": [
+    "dragon"
+   ]
+  },
+  {
+   "id": "w:Unicorn",
+   "name": "Unicorn",
+   "title": "Unicorn",
+   "tier": "common",
+   "accept": [
+    "unicorn"
+   ]
+  },
+  {
+   "id": "w:Mermaid",
+   "name": "Mermaid",
+   "title": "Mermaid",
+   "tier": "common",
+   "accept": [
+    "mermaid"
+   ]
+  },
+  {
+   "id": "w:Vampire",
+   "name": "Vampire",
+   "title": "Vampire",
+   "tier": "common",
+   "accept": [
+    "vampire"
+   ]
+  },
+  {
+   "id": "w:Werewolf",
+   "name": "Werewolf",
+   "title": "Werewolf",
+   "tier": "common",
+   "accept": [
+    "werewolf"
+   ]
+  },
+  {
+   "id": "w:Phoenix (mythology)",
+   "name": "Phoenix",
+   "title": "Phoenix (mythology)",
+   "tier": "common",
+   "accept": [
+    "phoenix"
+   ]
+  },
+  {
+   "id": "w:Fairy",
+   "name": "Fairy",
+   "title": "Fairy",
+   "tier": "common",
+   "accept": [
+    "fairy"
+   ]
+  },
+  {
+   "id": "w:Bigfoot",
+   "name": "Bigfoot",
+   "title": "Bigfoot",
+   "tier": "known",
+   "accept": [
+    "bigfoot",
+    "sasquatch"
+   ]
+  },
+  {
+   "id": "w:Loch Ness Monster",
+   "name": "Loch Ness Monster",
+   "title": "Loch Ness Monster",
+   "tier": "known",
+   "accept": [
+    "loch ness monster",
+    "nessie"
+   ]
+  },
+  {
+   "id": "w:Centaur",
+   "name": "Centaur",
+   "title": "Centaur",
+   "tier": "known",
+   "accept": [
+    "centaur"
+   ]
+  },
+  {
+   "id": "w:Pegasus",
+   "name": "Pegasus",
+   "title": "Pegasus",
+   "tier": "known",
+   "accept": [
+    "pegasus"
+   ]
+  },
+  {
+   "id": "w:Minotaur",
+   "name": "Minotaur",
+   "title": "Minotaur",
+   "tier": "known",
+   "accept": [
+    "minotaur"
+   ]
+  },
+  {
+   "id": "w:Cyclops",
+   "name": "Cyclops",
+   "title": "Cyclops",
+   "tier": "known",
+   "accept": [
+    "cyclops"
+   ]
+  },
+  {
+   "id": "w:Troll",
+   "name": "Troll",
+   "title": "Troll",
+   "tier": "known",
+   "accept": [
+    "troll"
+   ]
+  },
+  {
+   "id": "w:Goblin",
+   "name": "Goblin",
+   "title": "Goblin",
+   "tier": "known",
+   "accept": [
+    "goblin"
+   ]
+  },
+  {
+   "id": "w:Griffin",
+   "name": "Griffin",
+   "title": "Griffin",
+   "tier": "known",
+   "accept": [
+    "griffin"
+   ]
+  },
+  {
+   "id": "w:Elf",
+   "name": "Elf",
+   "title": "Elf",
+   "tier": "known",
+   "accept": [
+    "elf"
+   ]
+  },
+  {
+   "id": "w:Zombie",
+   "name": "Zombie",
+   "title": "Zombie",
+   "tier": "known",
+   "accept": [
+    "zombie"
+   ]
+  },
+  {
+   "id": "w:Ogre",
+   "name": "Ogre",
+   "title": "Ogre",
+   "tier": "known",
+   "accept": [
+    "ogre"
+   ]
+  },
+  {
+   "id": "w:Giant",
+   "name": "Giant",
+   "title": "Giant",
+   "tier": "known",
+   "accept": [
+    "giant"
+   ]
+  },
+  {
+   "id": "w:Yeti",
+   "name": "Yeti",
+   "title": "Yeti",
+   "tier": "known",
+   "accept": [
+    "abominable snowman",
+    "yeti"
+   ]
+  },
+  {
+   "id": "w:Kraken",
+   "name": "Kraken",
+   "title": "Kraken",
+   "tier": "known",
+   "accept": [
+    "kraken"
+   ]
+  },
+  {
+   "id": "w:Medusa",
+   "name": "Medusa",
+   "title": "Medusa",
+   "tier": "known",
+   "accept": [
+    "medusa"
+   ]
+  },
+  {
+   "id": "w:Dwarf (folklore)",
+   "name": "Dwarf",
+   "title": "Dwarf (folklore)",
+   "tier": "known",
+   "accept": [
+    "dwarf"
+   ]
+  },
+  {
+   "id": "w:Cerberus",
+   "name": "Cerberus",
+   "title": "Cerberus",
+   "tier": "uncommon",
+   "accept": [
+    "cerberus",
+    "three headed dog"
+   ]
+  },
+  {
+   "id": "w:Lernaean Hydra",
+   "name": "Lernaean Hydra",
+   "title": "Lernaean Hydra",
+   "tier": "uncommon",
+   "accept": [
+    "hydra",
+    "lernaean hydra"
+   ]
+  },
+  {
+   "id": "w:Leprechaun",
+   "name": "Leprechaun",
+   "title": "Leprechaun",
+   "tier": "uncommon",
+   "accept": [
+    "leprechaun"
+   ]
+  },
+  {
+   "id": "w:Basilisk",
+   "name": "Basilisk",
+   "title": "Basilisk",
+   "tier": "uncommon",
+   "accept": [
+    "basilisk"
+   ]
+  },
+  {
+   "id": "w:Sphinx",
+   "name": "Sphinx",
+   "title": "Sphinx",
+   "tier": "uncommon",
+   "accept": [
+    "sphinx"
+   ]
+  },
+  {
+   "id": "w:Siren (mythology)",
+   "name": "Siren",
+   "title": "Siren (mythology)",
+   "tier": "uncommon",
+   "accept": [
+    "siren"
+   ]
+  },
+  {
+   "id": "w:Chimera (mythology)",
+   "name": "Chimera",
+   "title": "Chimera (mythology)",
+   "tier": "uncommon",
+   "accept": [
+    "chimera"
+   ]
+  },
+  {
+   "id": "w:Gnome",
+   "name": "Gnome",
+   "title": "Gnome",
+   "tier": "uncommon",
+   "accept": [
+    "gnome"
+   ]
+  },
+  {
+   "id": "w:Banshee",
+   "name": "Banshee",
+   "title": "Banshee",
+   "tier": "uncommon",
+   "accept": [
+    "banshee"
+   ]
+  },
+  {
+   "id": "w:Gorgon",
+   "name": "Gorgon",
+   "title": "Gorgon",
+   "tier": "uncommon",
+   "accept": [
+    "gorgon"
+   ]
+  },
+  {
+   "id": "w:Satyr",
+   "name": "Satyr",
+   "title": "Satyr",
+   "tier": "uncommon",
+   "accept": [
+    "satyr"
+   ]
+  },
+  {
+   "id": "w:Harpy",
+   "name": "Harpy",
+   "title": "Harpy",
+   "tier": "uncommon",
+   "accept": [
+    "harpy"
+   ]
+  },
+  {
+   "id": "w:Demon",
+   "name": "Demon",
+   "title": "Demon",
+   "tier": "uncommon",
+   "accept": [
+    "demon"
+   ]
+  },
+  {
+   "id": "w:Faun",
+   "name": "Faun",
+   "title": "Faun",
+   "tier": "uncommon",
+   "accept": [
+    "faun"
+   ]
+  },
+  {
+   "id": "w:Nymph",
+   "name": "Nymph",
+   "title": "Nymph",
+   "tier": "uncommon",
+   "accept": [
+    "nymph"
+   ]
+  },
+  {
+   "id": "w:Genie",
+   "name": "Genie",
+   "title": "Genie",
+   "tier": "uncommon",
+   "accept": [
+    "djinn",
+    "genie",
+    "jinn"
+   ]
+  },
+  {
+   "id": "w:Chupacabra",
+   "name": "Chupacabra",
+   "title": "Chupacabra",
+   "tier": "uncommon",
+   "accept": [
+    "chupacabra"
+   ]
+  },
+  {
+   "id": "w:Wyvern",
+   "name": "Wyvern",
+   "title": "Wyvern",
+   "tier": "uncommon",
+   "accept": [
+    "wyvern"
+   ]
+  },
+  {
+   "id": "w:Imp",
+   "name": "Imp",
+   "title": "Imp",
+   "tier": "uncommon",
+   "accept": [
+    "imp"
+   ]
+  },
+  {
+   "id": "w:Gargoyle",
+   "name": "Gargoyle",
+   "title": "Gargoyle",
+   "tier": "uncommon",
+   "accept": [
+    "gargoyle"
+   ]
+  },
+  {
+   "id": "w:Pixie",
+   "name": "Pixie",
+   "title": "Pixie",
+   "tier": "uncommon",
+   "accept": [
+    "pixie"
+   ]
+  },
+  {
+   "id": "w:Cockatrice",
+   "name": "Cockatrice",
+   "title": "Cockatrice",
+   "tier": "uncommon",
+   "accept": [
+    "cockatrice"
+   ]
+  },
+  {
+   "id": "w:Wendigo",
+   "name": "Wendigo",
+   "title": "Wendigo",
+   "tier": "uncommon",
+   "accept": [
+    "wendigo"
+   ]
+  },
+  {
+   "id": "w:Angel",
+   "name": "Angel",
+   "title": "Angel",
+   "tier": "uncommon",
+   "accept": [
+    "angel"
+   ]
+  },
+  {
+   "id": "w:Mothman",
+   "name": "Mothman",
+   "title": "Mothman",
+   "tier": "uncommon",
+   "accept": [
+    "mothman"
+   ]
+  },
+  {
+   "id": "w:Ghoul",
+   "name": "Ghoul",
+   "title": "Ghoul",
+   "tier": "uncommon",
+   "accept": [
+    "ghoul"
+   ]
+  },
+  {
+   "id": "w:Golem",
+   "name": "Golem",
+   "title": "Golem",
+   "tier": "uncommon",
+   "accept": [
+    "golem"
+   ]
+  },
+  {
+   "id": "w:Sea serpent",
+   "name": "Sea serpent",
+   "title": "Sea serpent",
+   "tier": "uncommon",
+   "accept": [
+    "sea serpent"
+   ]
+  },
+  {
+   "id": "w:Boogeyman",
+   "name": "Boogeyman",
+   "title": "Boogeyman",
+   "tier": "uncommon",
+   "accept": [
+    "bogeyman",
+    "boogeyman"
+   ]
+  },
+  {
+   "id": "w:Orc",
+   "name": "Orc",
+   "title": "Orc",
+   "tier": "uncommon",
+   "accept": [
+    "orc"
+   ]
+  },
+  {
+   "id": "w:Hippogriff",
+   "name": "Hippogriff",
+   "title": "Hippogriff",
+   "tier": "uncommon",
+   "accept": [
+    "hippogriff"
+   ]
+  },
+  {
+   "id": "w:Manticore",
+   "name": "Manticore",
+   "title": "Manticore",
+   "tier": "rare",
+   "accept": [
+    "manticore"
+   ]
+  },
+  {
+   "id": "w:Selkie",
+   "name": "Selkie",
+   "title": "Selkie",
+   "tier": "rare",
+   "accept": [
+    "selkie"
+   ]
+  },
+  {
+   "id": "w:Kelpie",
+   "name": "Kelpie",
+   "title": "Kelpie",
+   "tier": "rare",
+   "accept": [
+    "kelpie"
+   ]
+  },
+  {
+   "id": "w:Kitsune",
+   "name": "Kitsune",
+   "title": "Kitsune",
+   "tier": "rare",
+   "accept": [
+    "fox spirit",
+    "kitsune"
+   ]
+  },
+  {
+   "id": "w:Jackalope",
+   "name": "Jackalope",
+   "title": "Jackalope",
+   "tier": "rare",
+   "accept": [
+    "jackalope"
+   ]
+  },
+  {
+   "id": "w:Leviathan",
+   "name": "Leviathan",
+   "title": "Leviathan",
+   "tier": "rare",
+   "accept": [
+    "leviathan"
+   ]
+  },
+  {
+   "id": "w:Jörmungandr",
+   "name": "Jörmungandr",
+   "title": "Jörmungandr",
+   "tier": "rare",
+   "accept": [
+    "jormungandr"
+   ]
+  },
+  {
+   "id": "w:Fenrir",
+   "name": "Fenrir",
+   "title": "Fenrir",
+   "tier": "rare",
+   "accept": [
+    "fenrir"
+   ]
+  },
+  {
+   "id": "w:Dryad",
+   "name": "Dryad",
+   "title": "Dryad",
+   "tier": "rare",
+   "accept": [
+    "dryad"
+   ]
+  },
+  {
+   "id": "w:Nine-tailed fox",
+   "name": "Nine-tailed fox",
+   "title": "Nine-tailed fox",
+   "tier": "rare",
+   "accept": [
+    "nine tailed fox"
+   ]
+  },
+  {
+   "id": "w:Succubus",
+   "name": "Succubus",
+   "title": "Succubus",
+   "tier": "rare",
+   "accept": [
+    "succubus"
+   ]
+  },
+  {
+   "id": "w:Poltergeist",
+   "name": "Poltergeist",
+   "title": "Poltergeist",
+   "tier": "rare",
+   "accept": [
+    "poltergeist"
+   ]
+  },
+  {
+   "id": "w:Changeling",
+   "name": "Changeling",
+   "title": "Changeling",
+   "tier": "rare",
+   "accept": [
+    "changeling"
+   ]
+  },
+  {
+   "id": "w:Brownie (folklore)",
+   "name": "Brownie",
+   "title": "Brownie (folklore)",
+   "tier": "rare",
+   "accept": [
+    "brownie"
+   ]
+  },
+  {
+   "id": "w:Hobgoblin",
+   "name": "Hobgoblin",
+   "title": "Hobgoblin",
+   "tier": "rare",
+   "accept": [
+    "hobgoblin"
+   ]
+  },
+  {
+   "id": "w:Thunderbird (mythology)",
+   "name": "Thunderbird",
+   "title": "Thunderbird (mythology)",
+   "tier": "rare",
+   "accept": [
+    "thunderbird"
+   ]
+  },
+  {
+   "id": "w:Baba Yaga",
+   "name": "Baba Yaga",
+   "title": "Baba Yaga",
+   "tier": "rare",
+   "accept": [
+    "baba yaga"
+   ]
+  },
+  {
+   "id": "w:Jersey Devil",
+   "name": "Jersey Devil",
+   "title": "Jersey Devil",
+   "tier": "rare",
+   "accept": [
+    "jersey devil"
+   ]
+  },
+  {
+   "id": "w:Krampus",
+   "name": "Krampus",
+   "title": "Krampus",
+   "tier": "rare",
+   "accept": [
+    "krampus"
+   ]
+  },
+  {
+   "id": "w:Valkyrie",
+   "name": "Valkyrie",
+   "title": "Valkyrie",
+   "tier": "rare",
+   "accept": [
+    "valkyrie"
+   ]
+  },
+  {
+   "id": "w:Yōkai",
+   "name": "Yōkai",
+   "title": "Yōkai",
+   "tier": "rare",
+   "accept": [
+    "yokai"
+   ]
+  },
+  {
+   "id": "w:Tengu",
+   "name": "Tengu",
+   "title": "Tengu",
+   "tier": "rare",
+   "accept": [
+    "tengu"
+   ]
+  },
+  {
+   "id": "w:Oni",
+   "name": "Oni",
+   "title": "Oni",
+   "tier": "rare",
+   "accept": [
+    "oni"
+   ]
+  },
+  {
+   "id": "w:Kappa (folklore)",
+   "name": "Kappa",
+   "title": "Kappa (folklore)",
+   "tier": "rare",
+   "accept": [
+    "kappa"
+   ]
+  },
+  {
+   "id": "w:Wraith",
+   "name": "Wraith",
+   "title": "Wraith",
+   "tier": "rare",
+   "accept": [
+    "wraith"
+   ]
+  },
+  {
+   "id": "w:Qilin",
+   "name": "Qilin",
+   "title": "Qilin",
+   "tier": "rare",
+   "accept": [
+    "kirin",
+    "qilin"
+   ]
+  },
+  {
+   "id": "w:Lamia",
+   "name": "Lamia",
+   "title": "Lamia",
+   "tier": "rare",
+   "accept": [
+    "lamia"
+   ]
+  },
+  {
+   "id": "w:Scylla",
+   "name": "Scylla",
+   "title": "Scylla",
+   "tier": "rare",
+   "accept": [
+    "scylla"
+   ]
+  },
+  {
+   "id": "w:Charybdis",
+   "name": "Charybdis",
+   "title": "Charybdis",
+   "tier": "rare",
+   "accept": [
+    "charybdis"
+   ]
+  },
+  {
+   "id": "w:Roc (mythology)",
+   "name": "Roc",
+   "title": "Roc (mythology)",
+   "tier": "rare",
+   "accept": [
+    "roc"
+   ]
+  },
+  {
+   "id": "w:Will-o'-the-wisp",
+   "name": "Will-o'-the-wisp",
+   "title": "Will-o'-the-wisp",
+   "tier": "rare",
+   "accept": [
+    "will o the wisp"
+   ]
+  },
+  {
+   "id": "w:Draugr",
+   "name": "Draugr",
+   "title": "Draugr",
+   "tier": "rare",
+   "accept": [
+    "draugr"
+   ]
+  },
+  {
+   "id": "w:Behemoth",
+   "name": "Behemoth",
+   "title": "Behemoth",
+   "tier": "rare",
+   "accept": [
+    "behemoth"
+   ]
+  },
+  {
+   "id": "w:Incubus",
+   "name": "Incubus",
+   "title": "Incubus",
+   "tier": "rare",
+   "accept": [
+    "incubus"
+   ]
+  },
+  {
+   "id": "w:Tooth fairy",
+   "name": "Tooth fairy",
+   "title": "Tooth fairy",
+   "tier": "rare",
+   "accept": [
+    "tooth fairy"
+   ]
+  },
+  {
+   "id": "w:Hellhound",
+   "name": "Hellhound",
+   "title": "Hellhound",
+   "tier": "rare",
+   "accept": [
+    "hellhound"
+   ]
+  },
+  {
+   "id": "w:Merman",
+   "name": "Merman",
+   "title": "Merman",
+   "tier": "rare",
+   "accept": [
+    "merfolk",
+    "merman"
+   ]
+  },
+  {
+   "id": "w:Grootslang",
+   "name": "Grootslang",
+   "title": "Grootslang",
+   "tier": "rare",
+   "accept": [
+    "grootslang"
+   ]
+  },
+  {
+   "id": "w:Naga",
+   "name": "Naga",
+   "title": "Naga",
+   "tier": "rare",
+   "accept": [
+    "naga"
+   ]
+  },
+  {
+   "id": "w:Bunyip",
+   "name": "Bunyip",
+   "title": "Bunyip",
+   "tier": "rare",
+   "accept": [
+    "bunyip"
+   ]
+  },
+  {
+   "id": "w:Typhon",
+   "name": "Typhon",
+   "title": "Typhon",
+   "tier": "rare",
+   "accept": [
+    "typhon"
+   ]
+  },
+  {
+   "id": "w:Argus Panoptes",
+   "name": "Argus Panoptes",
+   "title": "Argus Panoptes",
+   "tier": "rare",
+   "accept": [
+    "argus panoptes"
+   ]
+  },
+  {
+   "id": "w:Boggart",
+   "name": "Boggart",
+   "title": "Boggart",
+   "tier": "rare",
+   "accept": [
+    "boggart"
+   ]
+  },
+  {
+   "id": "w:Garuda",
+   "name": "Garuda",
+   "title": "Garuda",
+   "tier": "rare",
+   "accept": [
+    "garuda"
+   ]
+  },
+  {
+   "id": "w:Nuckelavee",
+   "name": "Nuckelavee",
+   "title": "Nuckelavee",
+   "tier": "rare",
+   "accept": [
+    "nuckelavee"
+   ]
+  },
+  {
+   "id": "w:Chinese dragon",
+   "name": "Chinese dragon",
+   "title": "Chinese dragon",
+   "tier": "rare",
+   "accept": [
+    "chinese dragon"
+   ]
+  },
+  {
+   "id": "w:Skin-walker",
+   "name": "Skin-walker",
+   "title": "Skin-walker",
+   "tier": "rare",
+   "accept": [
+    "skin walker"
+   ]
+  },
+  {
+   "id": "w:Cipactli",
+   "name": "Cipactli",
+   "title": "Cipactli",
+   "tier": "buried",
+   "accept": [
+    "cipactli"
+   ]
+  },
+  {
+   "id": "w:Amphisbaena",
+   "name": "Amphisbaena",
+   "title": "Amphisbaena",
+   "tier": "buried",
+   "accept": [
+    "amphisbaena"
+   ]
+  },
+  {
+   "id": "w:Ammit",
+   "name": "Ammit",
+   "title": "Ammit",
+   "tier": "buried",
+   "accept": [
+    "ammit"
+   ]
+  },
+  {
+   "id": "w:Simurgh",
+   "name": "Simurgh",
+   "title": "Simurgh",
+   "tier": "buried",
+   "accept": [
+    "simurgh"
+   ]
+  },
+  {
+   "id": "w:Lamassu",
+   "name": "Lamassu",
+   "title": "Lamassu",
+   "tier": "buried",
+   "accept": [
+    "lamassu"
+   ]
+  },
+  {
+   "id": "w:Erlking",
+   "name": "Erlking",
+   "title": "Erlking",
+   "tier": "buried",
+   "accept": [
+    "erlking"
+   ]
+  },
+  {
+   "id": "w:Rusalka",
+   "name": "Rusalka",
+   "title": "Rusalka",
+   "tier": "buried",
+   "accept": [
+    "rusalka"
+   ]
+  },
+  {
+   "id": "w:Strigoi",
+   "name": "Strigoi",
+   "title": "Strigoi",
+   "tier": "buried",
+   "accept": [
+    "strigoi"
+   ]
+  },
+  {
+   "id": "w:Wolpertinger",
+   "name": "Wolpertinger",
+   "title": "Wolpertinger",
+   "tier": "buried",
+   "accept": [
+    "wolpertinger"
+   ]
+  },
+  {
+   "id": "w:Penanggalan",
+   "name": "Penanggalan",
+   "title": "Penanggalan",
+   "tier": "buried",
+   "accept": [
+    "penanggalan"
+   ]
+  },
+  {
+   "id": "w:Manananggal",
+   "name": "Manananggal",
+   "title": "Manananggal",
+   "tier": "buried",
+   "accept": [
+    "manananggal"
+   ]
+  },
+  {
+   "id": "w:Dullahan",
+   "name": "Dullahan",
+   "title": "Dullahan",
+   "tier": "buried",
+   "accept": [
+    "dullahan"
+   ]
+  },
+  {
+   "id": "w:Hippocampus (mythology)",
+   "name": "Hippocampus",
+   "title": "Hippocampus (mythology)",
+   "tier": "buried",
+   "accept": [
+    "hippocampus"
+   ]
+  },
+  {
+   "id": "w:Púca",
+   "name": "Púca",
+   "title": "Púca",
+   "tier": "buried",
+   "accept": [
+    "puca"
+   ]
+  },
+  {
+   "id": "w:Redcap",
+   "name": "Redcap",
+   "title": "Redcap",
+   "tier": "buried",
+   "accept": [
+    "redcap"
+   ]
+  },
+  {
+   "id": "w:Nixie (folklore)",
+   "name": "Nixie",
+   "title": "Nixie (folklore)",
+   "tier": "buried",
+   "accept": [
+    "nixie"
+   ]
+  },
+  {
+   "id": "w:Peryton",
+   "name": "Peryton",
+   "title": "Peryton",
+   "tier": "buried",
+   "accept": [
+    "peryton"
+   ]
+  },
+  {
+   "id": "w:Echidna (mythology)",
+   "name": "Echidna",
+   "title": "Echidna (mythology)",
+   "tier": "buried",
+   "accept": [
+    "echidna"
+   ]
+  },
+  {
+   "id": "w:Nemean lion",
+   "name": "Nemean lion",
+   "title": "Nemean lion",
+   "tier": "buried",
+   "accept": [
+    "nemean lion"
+   ]
+  },
+  {
+   "id": "w:Ceryneian Hind",
+   "name": "Ceryneian Hind",
+   "title": "Ceryneian Hind",
+   "tier": "buried",
+   "accept": [
+    "ceryneian hind"
+   ]
+  },
+  {
+   "id": "w:Tarasque",
+   "name": "Tarasque",
+   "title": "Tarasque",
+   "tier": "buried",
+   "accept": [
+    "tarasque"
+   ]
+  },
+  {
+   "id": "w:Cù-sìth",
+   "name": "Cù-sìth",
+   "title": "Cù-sìth",
+   "tier": "buried",
+   "accept": [
+    "cu sith"
+   ]
+  },
+  {
+   "id": "w:Cat-sìth",
+   "name": "Cat-sìth",
+   "title": "Cat-sìth",
+   "tier": "buried",
+   "accept": [
+    "cat sith"
+   ]
+  },
+  {
+   "id": "w:Barghest",
+   "name": "Barghest",
+   "title": "Barghest",
+   "tier": "buried",
+   "accept": [
+    "barghest"
+   ]
+  },
+  {
+   "id": "w:Vodyanoy",
+   "name": "Vodyanoy",
+   "title": "Vodyanoy",
+   "tier": "buried",
+   "accept": [
+    "vodyanoy"
+   ]
+  },
+  {
+   "id": "w:Domovoy",
+   "name": "Domovoy",
+   "title": "Domovoy",
+   "tier": "buried",
+   "accept": [
+    "domovoy"
+   ]
+  },
+  {
+   "id": "w:Leshy",
+   "name": "Leshy",
+   "title": "Leshy",
+   "tier": "buried",
+   "accept": [
+    "leshy"
+   ]
+  },
+  {
+   "id": "w:Firebird (Slavic folklore)",
+   "name": "Firebird",
+   "title": "Firebird (Slavic folklore)",
+   "tier": "buried",
+   "accept": [
+    "firebird"
+   ]
+  },
+  {
+   "id": "w:Bai Ze",
+   "name": "Bai Ze",
+   "title": "Bai Ze",
+   "tier": "buried",
+   "accept": [
+    "bai ze"
+   ]
+  },
+  {
+   "id": "w:Pixiu",
+   "name": "Pixiu",
+   "title": "Pixiu",
+   "tier": "buried",
+   "accept": [
+    "pixiu"
+   ]
+  },
+  {
+   "id": "w:Nian",
+   "name": "Nian",
+   "title": "Nian",
+   "tier": "buried",
+   "accept": [
+    "nian"
+   ]
+  },
+  {
+   "id": "w:Taniwha",
+   "name": "Taniwha",
+   "title": "Taniwha",
+   "tier": "buried",
+   "accept": [
+    "taniwha"
+   ]
+  },
+  {
+   "id": "w:Dobhar-chú",
+   "name": "Dobhar-chú",
+   "title": "Dobhar-chú",
+   "tier": "buried",
+   "accept": [
+    "dobhar chu"
+   ]
+  },
+  {
+   "id": "w:Yuki-onna",
+   "name": "Yuki-onna",
+   "title": "Yuki-onna",
+   "tier": "buried",
+   "accept": [
+    "yuki onna"
+   ]
+  },
+  {
+   "id": "w:Jorōgumo",
+   "name": "Jorōgumo",
+   "title": "Jorōgumo",
+   "tier": "buried",
+   "accept": [
+    "jorogumo"
+   ]
+  },
+  {
+   "id": "w:Nue",
+   "name": "Nue",
+   "title": "Nue",
+   "tier": "buried",
+   "accept": [
+    "nue"
+   ]
+  },
+  {
+   "id": "w:Tsuchigumo",
+   "name": "Tsuchigumo",
+   "title": "Tsuchigumo",
+   "tier": "buried",
+   "accept": [
+    "tsuchigumo"
+   ]
+  },
+  {
+   "id": "w:Dokkaebi",
+   "name": "Dokkaebi",
+   "title": "Dokkaebi",
+   "tier": "buried",
+   "accept": [
+    "dokkaebi"
+   ]
+  },
+  {
+   "id": "w:Aswang",
+   "name": "Aswang",
+   "title": "Aswang",
+   "tier": "buried",
+   "accept": [
+    "aswang"
+   ]
+  },
+  {
+   "id": "w:Tikbalang",
+   "name": "Tikbalang",
+   "title": "Tikbalang",
+   "tier": "buried",
+   "accept": [
+    "tikbalang"
+   ]
+  },
+  {
+   "id": "w:Kapre",
+   "name": "Kapre",
+   "title": "Kapre",
+   "tier": "buried",
+   "accept": [
+    "kapre"
+   ]
+  },
+  {
+   "id": "w:Zmey",
+   "name": "Zmey",
+   "title": "Zmey",
+   "tier": "buried",
+   "accept": [
+    "zmey"
+   ]
+  },
+  {
+   "id": "w:Alicanto",
+   "name": "Alicanto",
+   "title": "Alicanto",
+   "tier": "buried",
+   "accept": [
+    "alicanto"
+   ]
+  },
+  {
+   "id": "w:Encantado (mythology)",
+   "name": "Encantado",
+   "title": "Encantado (mythology)",
+   "tier": "buried",
+   "accept": [
+    "encantado"
+   ]
+  },
+  {
+   "id": "w:Kobold",
+   "name": "Kobold",
+   "title": "Kobold",
+   "tier": "buried",
+   "accept": [
+    "kobold"
+   ]
+  },
+  {
+   "id": "w:Svartálfar",
+   "name": "Svartálfar",
+   "title": "Svartálfar",
+   "tier": "buried",
+   "accept": [
+    "svartalfar"
+   ]
+  },
+  {
+   "id": "w:Duwende",
+   "name": "Duwende",
+   "title": "Duwende",
+   "tier": "buried",
+   "accept": [
+    "duwende"
+   ]
+  },
+  {
+   "id": "w:La Llorona",
+   "name": "La Llorona",
+   "title": "La Llorona",
+   "tier": "buried",
+   "accept": [
+    "la llorona"
+   ]
+  },
+  {
+   "id": "w:Haetae",
+   "name": "Haetae",
+   "title": "Haetae",
+   "tier": "buried",
+   "accept": [
+    "haetae"
+   ]
+  },
+  {
+   "id": "w:Sleipnir",
+   "name": "Sleipnir",
+   "title": "Sleipnir",
+   "tier": "buried",
+   "accept": [
+    "sleipnir"
+   ]
+  },
+  {
+   "id": "w:Lindworm",
+   "name": "Lindworm",
+   "title": "Lindworm",
+   "tier": "buried",
+   "accept": [
+    "lindworm"
+   ]
+  },
+  {
+   "id": "w:Ouroboros",
+   "name": "Ouroboros",
+   "title": "Ouroboros",
+   "tier": "buried",
+   "accept": [
+    "ouroboros"
+   ]
+  },
+  {
+   "id": "w:Knocker (folklore)",
+   "name": "Knocker",
+   "title": "Knocker (folklore)",
+   "tier": "buried",
+   "accept": [
+    "knocker"
+   ]
+  },
+  {
+   "id": "w:Yara-ma-yha-who",
+   "name": "Yara-ma-yha-who",
+   "title": "Yara-ma-yha-who",
+   "tier": "buried",
+   "accept": [
+    "yara ma yha who"
+   ]
+  },
+  {
+   "id": "w:Catoblepas",
+   "name": "Catoblepas",
+   "title": "Catoblepas",
+   "tier": "gem",
+   "accept": [
+    "catoblepas"
+   ]
+  },
+  {
+   "id": "w:Bonnacon",
+   "name": "Bonnacon",
+   "title": "Bonnacon",
+   "tier": "gem",
+   "accept": [
+    "bonnacon"
+   ]
+  },
+  {
+   "id": "w:Leucrotta",
+   "name": "Leucrotta",
+   "title": "Leucrotta",
+   "tier": "gem",
+   "accept": [
+    "leucrotta"
+   ]
+  },
+  {
+   "id": "w:Questing Beast",
+   "name": "Questing Beast",
+   "title": "Questing Beast",
+   "tier": "gem",
+   "accept": [
+    "questing beast"
+   ]
+  },
+  {
+   "id": "w:Monopod (creature)",
+   "name": "Monopod",
+   "title": "Monopod (creature)",
+   "tier": "gem",
+   "accept": [
+    "monopod"
+   ]
+  },
+  {
+   "id": "w:Yale (mythical creature)",
+   "name": "Yale",
+   "title": "Yale (mythical creature)",
+   "tier": "gem",
+   "accept": [
+    "yale"
+   ]
+  },
+  {
+   "id": "w:Mapinguari",
+   "name": "Mapinguari",
+   "title": "Mapinguari",
+   "tier": "gem",
+   "accept": [
+    "mapinguari"
+   ]
+  },
+  {
+   "id": "w:Tatzelwurm",
+   "name": "Tatzelwurm",
+   "title": "Tatzelwurm",
+   "tier": "gem",
+   "accept": [
+    "tatzelwurm"
+   ]
+  },
+  {
+   "id": "w:Squonk",
+   "name": "Squonk",
+   "title": "Squonk",
+   "tier": "gem",
+   "accept": [
+    "squonk"
+   ]
+  },
+  {
+   "id": "w:Hodag",
+   "name": "Hodag",
+   "title": "Hodag",
+   "tier": "gem",
+   "accept": [
+    "hodag"
+   ]
+  },
+  {
+   "id": "w:Wulver",
+   "name": "Wulver",
+   "title": "Wulver",
+   "tier": "gem",
+   "accept": [
+    "wulver"
+   ]
+  },
+  {
+   "id": "w:Gashadokuro",
+   "name": "Gashadokuro",
+   "title": "Gashadokuro",
+   "tier": "gem",
+   "accept": [
+    "gashadokuro"
+   ]
+  },
+  {
+   "id": "w:Baku (mythology)",
+   "name": "Baku",
+   "title": "Baku (mythology)",
+   "tier": "gem",
+   "accept": [
+    "baku"
+   ]
+  },
+  {
+   "id": "w:Myrmecoleon",
+   "name": "Myrmecoleon",
+   "title": "Myrmecoleon",
+   "tier": "gem",
+   "accept": [
+    "myrmecoleon"
+   ]
+  },
+  {
+   "id": "w:Ziz",
+   "name": "Ziz",
+   "title": "Ziz",
+   "tier": "gem",
+   "accept": [
+    "ziz"
+   ]
+  },
+  {
+   "id": "w:Huma bird",
+   "name": "Huma bird",
+   "title": "Huma bird",
+   "tier": "gem",
+   "accept": [
+    "huma bird"
+   ]
+  },
+  {
+   "id": "w:Alkonost",
+   "name": "Alkonost",
+   "title": "Alkonost",
+   "tier": "gem",
+   "accept": [
+    "alkonost"
+   ]
+  },
+  {
+   "id": "w:Sirin",
+   "name": "Sirin",
+   "title": "Sirin",
+   "tier": "gem",
+   "accept": [
+    "sirin"
+   ]
+  },
+  {
+   "id": "w:Shachihoko",
+   "name": "Shachihoko",
+   "title": "Shachihoko",
+   "tier": "gem",
+   "accept": [
+    "shachihoko"
+   ]
+  },
+  {
+   "id": "w:Buraq",
+   "name": "Buraq",
+   "title": "Buraq",
+   "tier": "gem",
+   "accept": [
+    "buraq"
+   ]
+  },
+  {
+   "id": "w:Makara",
+   "name": "Makara",
+   "title": "Makara",
+   "tier": "gem",
+   "accept": [
+    "makara"
+   ]
+  },
+  {
+   "id": "w:Ypotryll",
+   "name": "Ypotryll",
+   "title": "Ypotryll",
+   "tier": "gem",
+   "accept": [
+    "ypotryll"
+   ]
+  },
+  {
+   "id": "w:Blemmyes",
+   "name": "Blemmyes",
+   "title": "Blemmyes",
+   "tier": "gem",
+   "accept": [
+    "blemmyes"
+   ]
+  },
+  {
+   "id": "w:Vegetable Lamb of Tartary",
+   "name": "Vegetable Lamb of Tartary",
+   "title": "Vegetable Lamb of Tartary",
+   "tier": "gem",
+   "accept": [
+    "vegetable lamb of tartary"
+   ]
+  },
+  {
+   "id": "w:Caladrius",
+   "name": "Caladrius",
+   "title": "Caladrius",
+   "tier": "gem",
+   "accept": [
+    "caladrius"
+   ]
+  }
+ ]
+}

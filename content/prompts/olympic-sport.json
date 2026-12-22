@@ -1,0 +1,1019 @@
+{
+ "id": "olympic-sport",
+ "prompt": "Name a sport at the Summer or Winter Olympics",
+ "answers": [
+  {
+   "id": "w:Association football",
+   "name": "Football",
+   "title": "Association football",
+   "tier": "common",
+   "accept": [
+    "association football",
+    "football",
+    "soccer"
+   ]
+  },
+  {
+   "id": "w:Swimming (sport)",
+   "name": "Swimming",
+   "title": "Swimming (sport)",
+   "tier": "common",
+   "accept": [
+    "swimming"
+   ]
+  },
+  {
+   "id": "w:Gymnastics",
+   "name": "Gymnastics",
+   "title": "Gymnastics",
+   "tier": "common",
+   "accept": [
+    "gymnastics"
+   ]
+  },
+  {
+   "id": "w:Basketball",
+   "name": "Basketball",
+   "title": "Basketball",
+   "tier": "common",
+   "accept": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "w:Tennis",
+   "name": "Tennis",
+   "title": "Tennis",
+   "tier": "common",
+   "accept": [
+    "tennis"
+   ]
+  },
+  {
+   "id": "w:Sport of athletics",
+   "name": "Athletics",
+   "title": "Sport of athletics",
+   "tier": "common",
+   "accept": [
+    "athletics",
+    "running",
+    "sport of athletics",
+    "sprinting",
+    "track",
+    "track and field"
+   ]
+  },
+  {
+   "id": "w:Boxing",
+   "name": "Boxing",
+   "title": "Boxing",
+   "tier": "common",
+   "accept": [
+    "boxing"
+   ]
+  },
+  {
+   "id": "w:Volleyball",
+   "name": "Volleyball",
+   "title": "Volleyball",
+   "tier": "known",
+   "accept": [
+    "volleyball"
+   ]
+  },
+  {
+   "id": "w:Skiing",
+   "name": "Skiing",
+   "title": "Skiing",
+   "tier": "known",
+   "accept": [
+    "ski",
+    "skiing"
+   ]
+  },
+  {
+   "id": "w:Diving (sport)",
+   "name": "Diving",
+   "title": "Diving (sport)",
+   "tier": "known",
+   "accept": [
+    "diving"
+   ]
+  },
+  {
+   "id": "w:Table tennis",
+   "name": "Table tennis",
+   "title": "Table tennis",
+   "tier": "known",
+   "accept": [
+    "table tennis"
+   ]
+  },
+  {
+   "id": "w:Figure skating",
+   "name": "Figure skating",
+   "title": "Figure skating",
+   "tier": "known",
+   "accept": [
+    "figure skating"
+   ]
+  },
+  {
+   "id": "w:Ice hockey",
+   "name": "Ice hockey",
+   "title": "Ice hockey",
+   "tier": "known",
+   "accept": [
+    "ice hockey"
+   ]
+  },
+  {
+   "id": "w:Archery",
+   "name": "Archery",
+   "title": "Archery",
+   "tier": "known",
+   "accept": [
+    "archery"
+   ]
+  },
+  {
+   "id": "w:Fencing",
+   "name": "Fencing",
+   "title": "Fencing",
+   "tier": "known",
+   "accept": [
+    "fencing"
+   ]
+  },
+  {
+   "id": "w:Judo",
+   "name": "Judo",
+   "title": "Judo",
+   "tier": "known",
+   "accept": [
+    "judo"
+   ]
+  },
+  {
+   "id": "w:Snowboarding",
+   "name": "Snowboarding",
+   "title": "Snowboarding",
+   "tier": "known",
+   "accept": [
+    "snowboarding"
+   ]
+  },
+  {
+   "id": "w:Golf",
+   "name": "Golf",
+   "title": "Golf",
+   "tier": "known",
+   "accept": [
+    "golf"
+   ]
+  },
+  {
+   "id": "w:Skateboarding",
+   "name": "Skateboarding",
+   "title": "Skateboarding",
+   "tier": "known",
+   "accept": [
+    "skateboarding"
+   ]
+  },
+  {
+   "id": "w:Surfing",
+   "name": "Surfing",
+   "title": "Surfing",
+   "tier": "known",
+   "accept": [
+    "surfing"
+   ]
+  },
+  {
+   "id": "w:Rowing (sport)",
+   "name": "Rowing",
+   "title": "Rowing (sport)",
+   "tier": "known",
+   "accept": [
+    "rowing"
+   ]
+  },
+  {
+   "id": "w:Wrestling",
+   "name": "Wrestling",
+   "title": "Wrestling",
+   "tier": "known",
+   "accept": [
+    "wrestling"
+   ]
+  },
+  {
+   "id": "w:Badminton",
+   "name": "Badminton",
+   "title": "Badminton",
+   "tier": "known",
+   "accept": [
+    "badminton"
+   ]
+  },
+  {
+   "id": "w:Cycle sport",
+   "name": "Cycling",
+   "title": "Cycle sport",
+   "tier": "known",
+   "accept": [
+    "cycle sport",
+    "cycling"
+   ]
+  },
+  {
+   "id": "w:Rugby sevens",
+   "name": "Rugby sevens",
+   "title": "Rugby sevens",
+   "tier": "known",
+   "accept": [
+    "rugby",
+    "rugby sevens"
+   ]
+  },
+  {
+   "id": "w:Bobsleigh",
+   "name": "Bobsleigh",
+   "title": "Bobsleigh",
+   "tier": "uncommon",
+   "accept": [
+    "bobsleigh"
+   ]
+  },
+  {
+   "id": "w:Curling",
+   "name": "Curling",
+   "title": "Curling",
+   "tier": "uncommon",
+   "accept": [
+    "curling"
+   ]
+  },
+  {
+   "id": "w:Taekwondo",
+   "name": "Taekwondo",
+   "title": "Taekwondo",
+   "tier": "uncommon",
+   "accept": [
+    "taekwondo"
+   ]
+  },
+  {
+   "id": "w:Olympic weightlifting",
+   "name": "Olympic weightlifting",
+   "title": "Olympic weightlifting",
+   "tier": "uncommon",
+   "accept": [
+    "olympic weightlifting",
+    "weightlifting"
+   ]
+  },
+  {
+   "id": "w:Water polo",
+   "name": "Water polo",
+   "title": "Water polo",
+   "tier": "uncommon",
+   "accept": [
+    "water polo"
+   ]
+  },
+  {
+   "id": "w:Field hockey",
+   "name": "Field hockey",
+   "title": "Field hockey",
+   "tier": "uncommon",
+   "accept": [
+    "field hockey",
+    "hockey"
+   ]
+  },
+  {
+   "id": "w:Beach volleyball",
+   "name": "Beach volleyball",
+   "title": "Beach volleyball",
+   "tier": "uncommon",
+   "accept": [
+    "beach volleyball"
+   ]
+  },
+  {
+   "id": "w:Sailing (sport)",
+   "name": "Sailing",
+   "title": "Sailing (sport)",
+   "tier": "uncommon",
+   "accept": [
+    "sailing"
+   ]
+  },
+  {
+   "id": "w:Triathlon",
+   "name": "Triathlon",
+   "title": "Triathlon",
+   "tier": "uncommon",
+   "accept": [
+    "triathlon"
+   ]
+  },
+  {
+   "id": "w:Equestrianism",
+   "name": "Equestrianism",
+   "title": "Equestrianism",
+   "tier": "uncommon",
+   "accept": [
+    "equestrian",
+    "equestrianism",
+    "horse riding"
+   ]
+  },
+  {
+   "id": "w:Handball",
+   "name": "Handball",
+   "title": "Handball",
+   "tier": "uncommon",
+   "accept": [
+    "handball"
+   ]
+  },
+  {
+   "id": "w:Breakdancing",
+   "name": "Breakdancing",
+   "title": "Breakdancing",
+   "tier": "uncommon",
+   "accept": [
+    "break dancing",
+    "breakdancing",
+    "breaking"
+   ]
+  },
+  {
+   "id": "w:Speed skating",
+   "name": "Speed skating",
+   "title": "Speed skating",
+   "tier": "uncommon",
+   "accept": [
+    "speed skating"
+   ]
+  },
+  {
+   "id": "w:Ski jumping",
+   "name": "Ski jumping",
+   "title": "Ski jumping",
+   "tier": "uncommon",
+   "accept": [
+    "ski jumping"
+   ]
+  },
+  {
+   "id": "w:Sport climbing",
+   "name": "Sport climbing",
+   "title": "Sport climbing",
+   "tier": "uncommon",
+   "accept": [
+    "climbing",
+    "sport climbing"
+   ]
+  },
+  {
+   "id": "w:Canoeing",
+   "name": "Canoeing",
+   "title": "Canoeing",
+   "tier": "uncommon",
+   "accept": [
+    "canoe",
+    "canoeing",
+    "kayaking"
+   ]
+  },
+  {
+   "id": "w:Alpine skiing",
+   "name": "Alpine skiing",
+   "title": "Alpine skiing",
+   "tier": "uncommon",
+   "accept": [
+    "alpine skiing"
+   ]
+  },
+  {
+   "id": "w:Cross-country skiing",
+   "name": "Cross-country skiing",
+   "title": "Cross-country skiing",
+   "tier": "uncommon",
+   "accept": [
+    "cross country skiing"
+   ]
+  },
+  {
+   "id": "w:Luge",
+   "name": "Luge",
+   "title": "Luge",
+   "tier": "rare",
+   "accept": [
+    "luge"
+   ]
+  },
+  {
+   "id": "w:Biathlon",
+   "name": "Biathlon",
+   "title": "Biathlon",
+   "tier": "rare",
+   "accept": [
+    "biathlon"
+   ]
+  },
+  {
+   "id": "w:Skeleton (sport)",
+   "name": "Skeleton",
+   "title": "Skeleton (sport)",
+   "tier": "rare",
+   "accept": [
+    "skeleton"
+   ]
+  },
+  {
+   "id": "w:BMX racing",
+   "name": "BMX racing",
+   "title": "BMX racing",
+   "tier": "rare",
+   "accept": [
+    "bmx",
+    "bmx racing"
+   ]
+  },
+  {
+   "id": "w:Baseball",
+   "name": "Baseball",
+   "title": "Baseball",
+   "tier": "rare",
+   "accept": [
+    "baseball"
+   ]
+  },
+  {
+   "id": "w:Karate",
+   "name": "Karate",
+   "title": "Karate",
+   "tier": "rare",
+   "accept": [
+    "karate"
+   ]
+  },
+  {
+   "id": "w:Synchronized swimming",
+   "name": "Synchronized swimming",
+   "title": "Synchronized swimming",
+   "tier": "rare",
+   "accept": [
+    "artistic swimming",
+    "synchronized swimming"
+   ]
+  },
+  {
+   "id": "w:Modern pentathlon",
+   "name": "Modern pentathlon",
+   "title": "Modern pentathlon",
+   "tier": "rare",
+   "accept": [
+    "modern pentathlon"
+   ]
+  },
+  {
+   "id": "w:Trampolining",
+   "name": "Trampolining",
+   "title": "Trampolining",
+   "tier": "rare",
+   "accept": [
+    "trampolining"
+   ]
+  },
+  {
+   "id": "w:Mountain biking",
+   "name": "Mountain biking",
+   "title": "Mountain biking",
+   "tier": "rare",
+   "accept": [
+    "mountain biking"
+   ]
+  },
+  {
+   "id": "w:Artistic gymnastics",
+   "name": "Artistic gymnastics",
+   "title": "Artistic gymnastics",
+   "tier": "rare",
+   "accept": [
+    "artistic gymnastics"
+   ]
+  },
+  {
+   "id": "w:Rhythmic gymnastics",
+   "name": "Rhythmic gymnastics",
+   "title": "Rhythmic gymnastics",
+   "tier": "rare",
+   "accept": [
+    "rhythmic gymnastics"
+   ]
+  },
+  {
+   "id": "w:Short-track speed skating",
+   "name": "Short-track speed skating",
+   "title": "Short-track speed skating",
+   "tier": "rare",
+   "accept": [
+    "short track speed skating"
+   ]
+  },
+  {
+   "id": "w:Softball",
+   "name": "Softball",
+   "title": "Softball",
+   "tier": "rare",
+   "accept": [
+    "softball"
+   ]
+  },
+  {
+   "id": "w:Cricket",
+   "name": "Cricket",
+   "title": "Cricket",
+   "tier": "rare",
+   "accept": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "w:Squash (sport)",
+   "name": "Squash",
+   "title": "Squash (sport)",
+   "tier": "rare",
+   "accept": [
+    "squash"
+   ]
+  },
+  {
+   "id": "w:Flag football",
+   "name": "Flag football",
+   "title": "Flag football",
+   "tier": "rare",
+   "accept": [
+    "flag football"
+   ]
+  },
+  {
+   "id": "w:Shooting sports",
+   "name": "Shooting sports",
+   "title": "Shooting sports",
+   "tier": "rare",
+   "accept": [
+    "shooting",
+    "shooting sports"
+   ]
+  },
+  {
+   "id": "w:Track cycling",
+   "name": "Track cycling",
+   "title": "Track cycling",
+   "tier": "rare",
+   "accept": [
+    "track cycling"
+   ]
+  },
+  {
+   "id": "w:Freestyle skiing",
+   "name": "Freestyle skiing",
+   "title": "Freestyle skiing",
+   "tier": "rare",
+   "accept": [
+    "freestyle skiing"
+   ]
+  },
+  {
+   "id": "w:Ski mountaineering",
+   "name": "Ski mountaineering",
+   "title": "Ski mountaineering",
+   "tier": "rare",
+   "accept": [
+    "ski mountaineering",
+    "skimo"
+   ]
+  },
+  {
+   "id": "w:Dressage",
+   "name": "Dressage",
+   "title": "Dressage",
+   "tier": "rare",
+   "accept": [
+    "dressage"
+   ]
+  },
+  {
+   "id": "w:Show jumping",
+   "name": "Show jumping",
+   "title": "Show jumping",
+   "tier": "rare",
+   "accept": [
+    "show jumping"
+   ]
+  },
+  {
+   "id": "w:Canoe slalom",
+   "name": "Canoe slalom",
+   "title": "Canoe slalom",
+   "tier": "rare",
+   "accept": [
+    "canoe slalom"
+   ]
+  },
+  {
+   "id": "w:Marathon",
+   "name": "Marathon",
+   "title": "Marathon",
+   "tier": "rare",
+   "accept": [
+    "marathon"
+   ]
+  },
+  {
+   "id": "w:3x3 basketball",
+   "name": "3x3 basketball",
+   "title": "3x3 basketball",
+   "tier": "rare",
+   "accept": [
+    "3x3 basketball"
+   ]
+  },
+  {
+   "id": "w:Road bicycle racing",
+   "name": "Road bicycle racing",
+   "title": "Road bicycle racing",
+   "tier": "rare",
+   "accept": [
+    "road bicycle racing"
+   ]
+  },
+  {
+   "id": "w:Nordic combined",
+   "name": "Nordic combined",
+   "title": "Nordic combined",
+   "tier": "buried",
+   "accept": [
+    "nordic combined"
+   ]
+  },
+  {
+   "id": "w:Eventing",
+   "name": "Eventing",
+   "title": "Eventing",
+   "tier": "buried",
+   "accept": [
+    "eventing"
+   ]
+  },
+  {
+   "id": "w:Canoe sprint",
+   "name": "Canoe sprint",
+   "title": "Canoe sprint",
+   "tier": "buried",
+   "accept": [
+    "canoe sprint"
+   ]
+  },
+  {
+   "id": "w:Lacrosse",
+   "name": "Lacrosse",
+   "title": "Lacrosse",
+   "tier": "buried",
+   "accept": [
+    "lacrosse"
+   ]
+  },
+  {
+   "id": "w:Tug of war",
+   "name": "Tug of war",
+   "title": "Tug of war",
+   "tier": "buried",
+   "accept": [
+    "tug of war"
+   ]
+  },
+  {
+   "id": "w:Marathon swimming",
+   "name": "Marathon swimming",
+   "title": "Marathon swimming",
+   "tier": "buried",
+   "accept": [
+    "marathon swimming"
+   ]
+  },
+  {
+   "id": "w:Polo",
+   "name": "Polo",
+   "title": "Polo",
+   "tier": "buried",
+   "accept": [
+    "polo"
+   ]
+  },
+  {
+   "id": "w:Rugby union",
+   "name": "Rugby union",
+   "title": "Rugby union",
+   "tier": "buried",
+   "accept": [
+    "rugby union"
+   ]
+  },
+  {
+   "id": "w:Mogul skiing",
+   "name": "Mogul skiing",
+   "title": "Mogul skiing",
+   "tier": "buried",
+   "accept": [
+    "mogul skiing"
+   ]
+  },
+  {
+   "id": "w:Slopestyle",
+   "name": "Slopestyle",
+   "title": "Slopestyle",
+   "tier": "buried",
+   "accept": [
+    "slopestyle"
+   ]
+  },
+  {
+   "id": "w:Ice dancing",
+   "name": "Ice dancing",
+   "title": "Ice dancing",
+   "tier": "buried",
+   "accept": [
+    "ice dancing"
+   ]
+  },
+  {
+   "id": "w:Ski cross",
+   "name": "Ski cross",
+   "title": "Ski cross",
+   "tier": "buried",
+   "accept": [
+    "ski cross"
+   ]
+  },
+  {
+   "id": "w:BMX freestyle",
+   "name": "BMX freestyle",
+   "title": "BMX freestyle",
+   "tier": "buried",
+   "accept": [
+    "bmx freestyle"
+   ]
+  },
+  {
+   "id": "w:Snowboard cross",
+   "name": "Snowboard cross",
+   "title": "Snowboard cross",
+   "tier": "buried",
+   "accept": [
+    "snowboard cross"
+   ]
+  },
+  {
+   "id": "w:Half-pipe skiing",
+   "name": "Half-pipe skiing",
+   "title": "Half-pipe skiing",
+   "tier": "buried",
+   "accept": [
+    "half pipe skiing"
+   ]
+  },
+  {
+   "id": "w:Big air",
+   "name": "Big air",
+   "title": "Big air",
+   "tier": "buried",
+   "accept": [
+    "big air"
+   ]
+  },
+  {
+   "id": "w:Decathlon",
+   "name": "Decathlon",
+   "title": "Decathlon",
+   "tier": "buried",
+   "accept": [
+    "decathlon"
+   ]
+  },
+  {
+   "id": "w:Heptathlon",
+   "name": "Heptathlon",
+   "title": "Heptathlon",
+   "tier": "buried",
+   "accept": [
+    "heptathlon"
+   ]
+  },
+  {
+   "id": "w:Racewalking",
+   "name": "Racewalking",
+   "title": "Racewalking",
+   "tier": "buried",
+   "accept": [
+    "racewalking"
+   ]
+  },
+  {
+   "id": "w:Greco-Roman wrestling",
+   "name": "Greco-Roman wrestling",
+   "title": "Greco-Roman wrestling",
+   "tier": "buried",
+   "accept": [
+    "greco roman wrestling"
+   ]
+  },
+  {
+   "id": "w:Windsurfing",
+   "name": "Windsurfing",
+   "title": "Windsurfing",
+   "tier": "buried",
+   "accept": [
+    "windsurfing"
+   ]
+  },
+  {
+   "id": "w:Kiteboarding",
+   "name": "Kiteboarding",
+   "title": "Kiteboarding",
+   "tier": "buried",
+   "accept": [
+    "kiteboarding"
+   ]
+  },
+  {
+   "id": "w:Javelin throw",
+   "name": "Javelin throw",
+   "title": "Javelin throw",
+   "tier": "buried",
+   "accept": [
+    "javelin throw"
+   ]
+  },
+  {
+   "id": "w:Pole vault",
+   "name": "Pole vault",
+   "title": "Pole vault",
+   "tier": "buried",
+   "accept": [
+    "pole vault"
+   ]
+  },
+  {
+   "id": "w:Shot put",
+   "name": "Shot put",
+   "title": "Shot put",
+   "tier": "buried",
+   "accept": [
+    "shot put"
+   ]
+  },
+  {
+   "id": "w:Long jump",
+   "name": "Long jump",
+   "title": "Long jump",
+   "tier": "buried",
+   "accept": [
+    "long jump"
+   ]
+  },
+  {
+   "id": "w:High jump",
+   "name": "High jump",
+   "title": "High jump",
+   "tier": "buried",
+   "accept": [
+    "high jump"
+   ]
+  },
+  {
+   "id": "w:Discus throw",
+   "name": "Discus throw",
+   "title": "Discus throw",
+   "tier": "buried",
+   "accept": [
+    "discus throw"
+   ]
+  },
+  {
+   "id": "w:Hammer throw",
+   "name": "Hammer throw",
+   "title": "Hammer throw",
+   "tier": "buried",
+   "accept": [
+    "hammer throw"
+   ]
+  },
+  {
+   "id": "w:Triple jump",
+   "name": "Triple jump",
+   "title": "Triple jump",
+   "tier": "buried",
+   "accept": [
+    "triple jump"
+   ]
+  },
+  {
+   "id": "w:Hurdling",
+   "name": "Hurdling",
+   "title": "Hurdling",
+   "tier": "buried",
+   "accept": [
+    "hurdling"
+   ]
+  },
+  {
+   "id": "w:Steeplechase (athletics)",
+   "name": "Steeplechase",
+   "title": "Steeplechase (athletics)",
+   "tier": "buried",
+   "accept": [
+    "steeplechase"
+   ]
+  },
+  {
+   "id": "w:Giant slalom",
+   "name": "Giant slalom",
+   "title": "Giant slalom",
+   "tier": "buried",
+   "accept": [
+    "giant slalom"
+   ]
+  },
+  {
+   "id": "w:Freestyle wrestling",
+   "name": "Freestyle wrestling",
+   "title": "Freestyle wrestling",
+   "tier": "buried",
+   "accept": [
+    "freestyle wrestling"
+   ]
+  },
+  {
+   "id": "w:Parallel giant slalom",
+   "name": "Parallel giant slalom",
+   "title": "Parallel giant slalom",
+   "tier": "buried",
+   "accept": [
+    "parallel giant slalom"
+   ]
+  },
+  {
+   "id": "w:Croquet",
+   "name": "Croquet",
+   "title": "Croquet",
+   "tier": "gem",
+   "accept": [
+    "croquet"
+   ]
+  },
+  {
+   "id": "w:Jeu de paume",
+   "name": "Jeu de paume",
+   "title": "Jeu de paume",
+   "tier": "gem",
+   "accept": [
+    "jeu de paume"
+   ]
+  },
+  {
+   "id": "w:Basque pelota",
+   "name": "Basque pelota",
+   "title": "Basque pelota",
+   "tier": "gem",
+   "accept": [
+    "basque pelota"
+   ]
+  },
+  {
+   "id": "w:Roque",
+   "name": "Roque",
+   "title": "Roque",
+   "tier": "gem",
+   "accept": [
+    "roque"
+   ]
+  },
+  {
+   "id": "w:Rackets (sport)",
+   "name": "Rackets",
+   "title": "Rackets (sport)",
+   "tier": "gem",
+   "accept": [
+    "rackets"
+   ]
+  }
+ ]
+}

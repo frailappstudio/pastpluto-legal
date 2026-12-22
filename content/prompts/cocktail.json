@@ -1,0 +1,946 @@
+{
+ "id": "cocktail",
+ "prompt": "Name a cocktail",
+ "answers": [
+  {
+   "id": "w:Mojito",
+   "name": "Mojito",
+   "title": "Mojito",
+   "tier": "common",
+   "accept": [
+    "mohito",
+    "mojito",
+    "mojitos"
+   ]
+  },
+  {
+   "id": "w:Margarita",
+   "name": "Margarita",
+   "title": "Margarita",
+   "tier": "common",
+   "accept": [
+    "frozen margarita",
+    "margarita",
+    "margarita cocktail",
+    "margherita"
+   ]
+  },
+  {
+   "id": "w:Piña colada",
+   "name": "Piña colada",
+   "title": "Piña colada",
+   "tier": "common",
+   "accept": [
+    "pina colada",
+    "pinacolada"
+   ]
+  },
+  {
+   "id": "w:Cosmopolitan (cocktail)",
+   "name": "Cosmopolitan",
+   "title": "Cosmopolitan (cocktail)",
+   "tier": "common",
+   "accept": [
+    "cosmo",
+    "cosmopolitan"
+   ]
+  },
+  {
+   "id": "w:Old Fashioned (cocktail)",
+   "name": "Old Fashioned",
+   "title": "Old Fashioned (cocktail)",
+   "tier": "common",
+   "accept": [
+    "old fashioned",
+    "oldfashioned"
+   ]
+  },
+  {
+   "id": "w:Martini (cocktail)",
+   "name": "Martini",
+   "title": "Martini (cocktail)",
+   "tier": "common",
+   "accept": [
+    "martini"
+   ]
+  },
+  {
+   "id": "w:Daiquiri",
+   "name": "Daiquiri",
+   "title": "Daiquiri",
+   "tier": "common",
+   "accept": [
+    "daiquiri",
+    "daquiri",
+    "strawberry daiquiri"
+   ]
+  },
+  {
+   "id": "w:Bloody Mary (cocktail)",
+   "name": "Bloody Mary",
+   "title": "Bloody Mary (cocktail)",
+   "tier": "common",
+   "accept": [
+    "bloody mary"
+   ]
+  },
+  {
+   "id": "w:Mimosa (cocktail)",
+   "name": "Mimosa",
+   "title": "Mimosa (cocktail)",
+   "tier": "common",
+   "accept": [
+    "mimosa"
+   ]
+  },
+  {
+   "id": "w:Manhattan (cocktail)",
+   "name": "Manhattan",
+   "title": "Manhattan (cocktail)",
+   "tier": "common",
+   "accept": [
+    "manhattan"
+   ]
+  },
+  {
+   "id": "w:Negroni",
+   "name": "Negroni",
+   "title": "Negroni",
+   "tier": "known",
+   "accept": [
+    "negroni",
+    "negronis"
+   ]
+  },
+  {
+   "id": "w:Moscow mule",
+   "name": "Moscow mule",
+   "title": "Moscow mule",
+   "tier": "known",
+   "accept": [
+    "moscow mule",
+    "mule"
+   ]
+  },
+  {
+   "id": "w:Tequila sunrise",
+   "name": "Tequila sunrise",
+   "title": "Tequila sunrise",
+   "tier": "known",
+   "accept": [
+    "tequila sunrise"
+   ]
+  },
+  {
+   "id": "w:Long Island iced tea",
+   "name": "Long Island iced tea",
+   "title": "Long Island iced tea",
+   "tier": "known",
+   "accept": [
+    "long island iced tea"
+   ]
+  },
+  {
+   "id": "w:Sex on the Beach (cocktail)",
+   "name": "Sex on the Beach",
+   "title": "Sex on the Beach (cocktail)",
+   "tier": "known",
+   "accept": [
+    "sex on the beach"
+   ]
+  },
+  {
+   "id": "w:Mai Tai",
+   "name": "Mai Tai",
+   "title": "Mai Tai",
+   "tier": "known",
+   "accept": [
+    "mai tai",
+    "maitai"
+   ]
+  },
+  {
+   "id": "w:Whiskey sour",
+   "name": "Whiskey sour",
+   "title": "Whiskey sour",
+   "tier": "known",
+   "accept": [
+    "whiskey sour",
+    "whiskey sours",
+    "whisky sour"
+   ]
+  },
+  {
+   "id": "w:Gin and tonic",
+   "name": "Gin and tonic",
+   "title": "Gin and tonic",
+   "tier": "known",
+   "accept": [
+    "g and t",
+    "gin and tonic",
+    "gin tonic",
+    "gnt"
+   ]
+  },
+  {
+   "id": "w:Aperol spritz",
+   "name": "Aperol spritz",
+   "title": "Aperol spritz",
+   "tier": "known",
+   "accept": [
+    "aperol",
+    "aperol spritz",
+    "spritz"
+   ]
+  },
+  {
+   "id": "w:Singapore Sling",
+   "name": "Singapore Sling",
+   "title": "Singapore Sling",
+   "tier": "known",
+   "accept": [
+    "singapore sling"
+   ]
+  },
+  {
+   "id": "w:Caipirinha",
+   "name": "Caipirinha",
+   "title": "Caipirinha",
+   "tier": "known",
+   "accept": [
+    "caipirhina",
+    "caipirinha"
+   ]
+  },
+  {
+   "id": "w:Espresso martini",
+   "name": "Espresso martini",
+   "title": "Espresso martini",
+   "tier": "known",
+   "accept": [
+    "coffee martini",
+    "espresso martini",
+    "vodka espresso"
+   ]
+  },
+  {
+   "id": "w:Bellini (cocktail)",
+   "name": "Bellini",
+   "title": "Bellini (cocktail)",
+   "tier": "known",
+   "accept": [
+    "bellini"
+   ]
+  },
+  {
+   "id": "w:White Russian (cocktail)",
+   "name": "White Russian",
+   "title": "White Russian (cocktail)",
+   "tier": "known",
+   "accept": [
+    "white russian"
+   ]
+  },
+  {
+   "id": "w:Tom Collins",
+   "name": "Tom Collins",
+   "title": "Tom Collins",
+   "tier": "known",
+   "accept": [
+    "collins",
+    "john collins",
+    "tom collins"
+   ]
+  },
+  {
+   "id": "w:Sidecar (cocktail)",
+   "name": "Sidecar",
+   "title": "Sidecar (cocktail)",
+   "tier": "known",
+   "accept": [
+    "sidecar"
+   ]
+  },
+  {
+   "id": "w:Gimlet (cocktail)",
+   "name": "Gimlet",
+   "title": "Gimlet (cocktail)",
+   "tier": "known",
+   "accept": [
+    "gimlet"
+   ]
+  },
+  {
+   "id": "w:Screwdriver (cocktail)",
+   "name": "Screwdriver",
+   "title": "Screwdriver (cocktail)",
+   "tier": "known",
+   "accept": [
+    "screwdriver"
+   ]
+  },
+  {
+   "id": "w:Sangria",
+   "name": "Sangria",
+   "title": "Sangria",
+   "tier": "known",
+   "accept": [
+    "sangria"
+   ]
+  },
+  {
+   "id": "w:Dark 'n' Stormy",
+   "name": "Dark 'n' Stormy",
+   "title": "Dark 'n' Stormy",
+   "tier": "known",
+   "accept": [
+    "dark and stormy",
+    "dark n stormy"
+   ]
+  },
+  {
+   "id": "w:Blue Lagoon (cocktail)",
+   "name": "Blue Lagoon",
+   "title": "Blue Lagoon (cocktail)",
+   "tier": "known",
+   "accept": [
+    "blue lagoon"
+   ]
+  },
+  {
+   "id": "w:Zombie (cocktail)",
+   "name": "Zombie",
+   "title": "Zombie (cocktail)",
+   "tier": "known",
+   "accept": [
+    "zombie"
+   ]
+  },
+  {
+   "id": "w:Hurricane (cocktail)",
+   "name": "Hurricane",
+   "title": "Hurricane (cocktail)",
+   "tier": "known",
+   "accept": [
+    "hurricane"
+   ]
+  },
+  {
+   "id": "w:Paloma (cocktail)",
+   "name": "Paloma",
+   "title": "Paloma (cocktail)",
+   "tier": "known",
+   "accept": [
+    "paloma"
+   ]
+  },
+  {
+   "id": "w:Sazerac",
+   "name": "Sazerac",
+   "title": "Sazerac",
+   "tier": "known",
+   "accept": [
+    "sazerac",
+    "sazerac cocktail"
+   ]
+  },
+  {
+   "id": "w:Mint julep",
+   "name": "Mint julep",
+   "title": "Mint julep",
+   "tier": "known",
+   "accept": [
+    "julep",
+    "mint julep"
+   ]
+  },
+  {
+   "id": "w:Amaretto sour",
+   "name": "Amaretto sour",
+   "title": "Amaretto sour",
+   "tier": "known",
+   "accept": [
+    "amaretto sour"
+   ]
+  },
+  {
+   "id": "w:Kir (cocktail)",
+   "name": "Kir",
+   "title": "Kir (cocktail)",
+   "tier": "known",
+   "accept": [
+    "kir",
+    "kir royale"
+   ]
+  },
+  {
+   "id": "w:Black Russian",
+   "name": "Black Russian",
+   "title": "Black Russian",
+   "tier": "known",
+   "accept": [
+    "black russian"
+   ]
+  },
+  {
+   "id": "w:Harvey Wallbanger",
+   "name": "Harvey Wallbanger",
+   "title": "Harvey Wallbanger",
+   "tier": "known",
+   "accept": [
+    "harvey wall banger",
+    "harvey wallbanger"
+   ]
+  },
+  {
+   "id": "w:Bramble (cocktail)",
+   "name": "Bramble",
+   "title": "Bramble (cocktail)",
+   "tier": "known",
+   "accept": [
+    "bramble"
+   ]
+  },
+  {
+   "id": "w:French 75 (cocktail)",
+   "name": "French 75",
+   "title": "French 75 (cocktail)",
+   "tier": "known",
+   "accept": [
+    "french 75",
+    "soixante quinze"
+   ]
+  },
+  {
+   "id": "w:Pisco sour",
+   "name": "Pisco sour",
+   "title": "Pisco sour",
+   "tier": "known",
+   "accept": [
+    "pisco sour"
+   ]
+  },
+  {
+   "id": "w:Grasshopper (cocktail)",
+   "name": "Grasshopper",
+   "title": "Grasshopper (cocktail)",
+   "tier": "known",
+   "accept": [
+    "grasshopper"
+   ]
+  },
+  {
+   "id": "w:Rusty Nail",
+   "name": "Rusty Nail",
+   "title": "Rusty Nail",
+   "tier": "known",
+   "accept": [
+    "rusty nail"
+   ]
+  },
+  {
+   "id": "w:Godfather (cocktail)",
+   "name": "Godfather",
+   "title": "Godfather (cocktail)",
+   "tier": "known",
+   "accept": [
+    "godfather"
+   ]
+  },
+  {
+   "id": "w:Snowball (cocktail)",
+   "name": "Snowball",
+   "title": "Snowball (cocktail)",
+   "tier": "known",
+   "accept": [
+    "snowball"
+   ]
+  },
+  {
+   "id": "w:Aviation (cocktail)",
+   "name": "Aviation",
+   "title": "Aviation (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "aviation"
+   ]
+  },
+  {
+   "id": "w:Vesper (cocktail)",
+   "name": "Vesper",
+   "title": "Vesper (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "vesper",
+    "vesper martini"
+   ]
+  },
+  {
+   "id": "w:Last Word (cocktail)",
+   "name": "Last Word",
+   "title": "Last Word (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "last word"
+   ]
+  },
+  {
+   "id": "w:Boulevardier (cocktail)",
+   "name": "Boulevardier",
+   "title": "Boulevardier (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "boulevardier"
+   ]
+  },
+  {
+   "id": "w:Paper Plane (cocktail)",
+   "name": "Paper Plane",
+   "title": "Paper Plane (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "paper plane"
+   ]
+  },
+  {
+   "id": "w:Penicillin (cocktail)",
+   "name": "Penicillin",
+   "title": "Penicillin (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "penicillin"
+   ]
+  },
+  {
+   "id": "w:Jungle Bird",
+   "name": "Jungle Bird",
+   "title": "Jungle Bird",
+   "tier": "uncommon",
+   "accept": [
+    "jungle bird"
+   ]
+  },
+  {
+   "id": "w:Painkiller (cocktail)",
+   "name": "Painkiller",
+   "title": "Painkiller (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "painkiller"
+   ]
+  },
+  {
+   "id": "w:Hemingway Daiquiri",
+   "name": "Hemingway Daiquiri",
+   "title": "Hemingway Daiquiri",
+   "tier": "uncommon",
+   "accept": [
+    "hemingway daiquiri",
+    "papa doble"
+   ]
+  },
+  {
+   "id": "w:Clover Club Cocktail",
+   "name": "Clover Club Cocktail",
+   "title": "Clover Club Cocktail",
+   "tier": "uncommon",
+   "accept": [
+    "clover club",
+    "clover club cocktail"
+   ]
+  },
+  {
+   "id": "w:Ramos gin fizz",
+   "name": "Ramos gin fizz",
+   "title": "Ramos gin fizz",
+   "tier": "uncommon",
+   "accept": [
+    "ramos fizz",
+    "ramos gin fizz"
+   ]
+  },
+  {
+   "id": "w:Gin fizz",
+   "name": "Gin fizz",
+   "title": "Gin fizz",
+   "tier": "uncommon",
+   "accept": [
+    "gin fizz"
+   ]
+  },
+  {
+   "id": "w:Brandy Alexander",
+   "name": "Brandy Alexander",
+   "title": "Brandy Alexander",
+   "tier": "uncommon",
+   "accept": [
+    "alexander",
+    "brandy alexander"
+   ]
+  },
+  {
+   "id": "w:Americano (cocktail)",
+   "name": "Americano",
+   "title": "Americano (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "americano",
+    "americano cocktail"
+   ]
+  },
+  {
+   "id": "w:Rob Roy (cocktail)",
+   "name": "Rob Roy",
+   "title": "Rob Roy (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "rob roy"
+   ]
+  },
+  {
+   "id": "w:Bijou",
+   "name": "Bijou",
+   "title": "Bijou",
+   "tier": "uncommon",
+   "accept": [
+    "bijou"
+   ]
+  },
+  {
+   "id": "w:Bronx (cocktail)",
+   "name": "Bronx",
+   "title": "Bronx (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "bronx"
+   ]
+  },
+  {
+   "id": "w:Planter's punch",
+   "name": "Planter's punch",
+   "title": "Planter's punch",
+   "tier": "uncommon",
+   "accept": [
+    "planters punch"
+   ]
+  },
+  {
+   "id": "w:Rum punch",
+   "name": "Rum punch",
+   "title": "Rum punch",
+   "tier": "uncommon",
+   "accept": [
+    "rum punch"
+   ]
+  },
+  {
+   "id": "w:Mudslide",
+   "name": "Mudslide",
+   "title": "Mudslide",
+   "tier": "uncommon",
+   "accept": [
+    "mud slide",
+    "mudslide"
+   ]
+  },
+  {
+   "id": "w:B-52 (cocktail)",
+   "name": "B-52",
+   "title": "B-52 (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "b 52",
+    "b52"
+   ]
+  },
+  {
+   "id": "w:Kamikaze (cocktail)",
+   "name": "Kamikaze",
+   "title": "Kamikaze (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "kamikaze"
+   ]
+  },
+  {
+   "id": "w:Lemon drop",
+   "name": "Lemon drop",
+   "title": "Lemon drop",
+   "tier": "uncommon",
+   "accept": [
+    "lemon drop",
+    "lemon drop martini",
+    "lemondrop"
+   ]
+  },
+  {
+   "id": "w:Fuzzy navel",
+   "name": "Fuzzy navel",
+   "title": "Fuzzy navel",
+   "tier": "uncommon",
+   "accept": [
+    "fuzzy navel"
+   ]
+  },
+  {
+   "id": "w:Salty dog (cocktail)",
+   "name": "Salty dog",
+   "title": "Salty dog (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "salty dog"
+   ]
+  },
+  {
+   "id": "w:Greyhound (cocktail)",
+   "name": "Greyhound",
+   "title": "Greyhound (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "greyhound"
+   ]
+  },
+  {
+   "id": "w:Sea Breeze",
+   "name": "Sea Breeze",
+   "title": "Sea Breeze",
+   "tier": "uncommon",
+   "accept": [
+    "sea breeze",
+    "seabreeze"
+   ]
+  },
+  {
+   "id": "w:Bay Breeze",
+   "name": "Bay Breeze",
+   "title": "Bay Breeze",
+   "tier": "uncommon",
+   "accept": [
+    "bay breeze"
+   ]
+  },
+  {
+   "id": "w:Madras (cocktail)",
+   "name": "Madras",
+   "title": "Madras (cocktail)",
+   "tier": "uncommon",
+   "accept": [
+    "madras"
+   ]
+  },
+  {
+   "id": "w:Cape Codder",
+   "name": "Cape Codder",
+   "title": "Cape Codder",
+   "tier": "uncommon",
+   "accept": [
+    "cape cod",
+    "cape codder",
+    "vodka cranberry"
+   ]
+  },
+  {
+   "id": "w:Bees Knees (cocktail)",
+   "name": "Bees Knees",
+   "title": "Bees Knees (cocktail)",
+   "tier": "rare",
+   "accept": [
+    "bees knees"
+   ]
+  },
+  {
+   "id": "w:Southside (cocktail)",
+   "name": "Southside",
+   "title": "Southside (cocktail)",
+   "tier": "rare",
+   "accept": [
+    "southside"
+   ]
+  },
+  {
+   "id": "w:Martinez (cocktail)",
+   "name": "Martinez",
+   "title": "Martinez (cocktail)",
+   "tier": "rare",
+   "accept": [
+    "martinez"
+   ]
+  },
+  {
+   "id": "w:Blood and Sand (cocktail)",
+   "name": "Blood and Sand",
+   "title": "Blood and Sand (cocktail)",
+   "tier": "rare",
+   "accept": [
+    "blood and sand"
+   ]
+  },
+  {
+   "id": "w:Gold Rush (cocktail)",
+   "name": "Gold Rush",
+   "title": "Gold Rush (cocktail)",
+   "tier": "rare",
+   "accept": [
+    "gold rush"
+   ]
+  },
+  {
+   "id": "w:Vieux Carré",
+   "name": "Vieux Carré",
+   "title": "Vieux Carré",
+   "tier": "rare",
+   "accept": [
+    "vieux carre"
+   ]
+  },
+  {
+   "id": "w:Pornstar martini",
+   "name": "Pornstar martini",
+   "title": "Pornstar martini",
+   "tier": "buried",
+   "accept": [
+    "passion fruit martini",
+    "porn star martini",
+    "pornstar martini"
+   ]
+  },
+  {
+   "id": "w:Appletini",
+   "name": "Appletini",
+   "title": "Appletini",
+   "tier": "buried",
+   "accept": [
+    "apple martini",
+    "appletini"
+   ]
+  },
+  {
+   "id": "w:Lychee martini",
+   "name": "Lychee martini",
+   "title": "Lychee martini",
+   "tier": "buried",
+   "accept": [
+    "lychee martini"
+   ]
+  },
+  {
+   "id": "w:Dirty martini",
+   "name": "Dirty martini",
+   "title": "Dirty martini",
+   "tier": "buried",
+   "accept": [
+    "dirty martini"
+   ]
+  },
+  {
+   "id": "w:Vodka martini",
+   "name": "Vodka martini",
+   "title": "Vodka martini",
+   "tier": "buried",
+   "accept": [
+    "vodka martini"
+   ]
+  },
+  {
+   "id": "w:Gibson (cocktail)",
+   "name": "Gibson",
+   "title": "Gibson (cocktail)",
+   "tier": "buried",
+   "accept": [
+    "gibson"
+   ]
+  },
+  {
+   "id": "w:Dry martini",
+   "name": "Dry martini",
+   "title": "Dry martini",
+   "tier": "buried",
+   "accept": [
+    "dry martini"
+   ]
+  },
+  {
+   "id": "w:Gin Rickey",
+   "name": "Gin Rickey",
+   "title": "Gin Rickey",
+   "tier": "buried",
+   "accept": [
+    "gin rickey",
+    "rickey"
+   ]
+  },
+  {
+   "id": "w:Whisky Mac",
+   "name": "Whisky Mac",
+   "title": "Whisky Mac",
+   "tier": "buried",
+   "accept": [
+    "whiskey mac",
+    "whisky mac"
+   ]
+  },
+  {
+   "id": "w:Stinger (cocktail)",
+   "name": "Stinger",
+   "title": "Stinger (cocktail)",
+   "tier": "buried",
+   "accept": [
+    "stinger"
+   ]
+  },
+  {
+   "id": "w:Hanky Panky (cocktail)",
+   "name": "Hanky Panky",
+   "title": "Hanky Panky (cocktail)",
+   "tier": "buried",
+   "accept": [
+    "hanky panky"
+   ]
+  },
+  {
+   "id": "w:Scofflaw (cocktail)",
+   "name": "Scofflaw",
+   "title": "Scofflaw (cocktail)",
+   "tier": "buried",
+   "accept": [
+    "scofflaw"
+   ]
+  },
+  {
+   "id": "w:Navy Grog",
+   "name": "Navy Grog",
+   "title": "Navy Grog",
+   "tier": "gem",
+   "accept": [
+    "navy grog"
+   ]
+  },
+  {
+   "id": "w:Scorpion bowl",
+   "name": "Scorpion bowl",
+   "title": "Scorpion bowl",
+   "tier": "gem",
+   "accept": [
+    "scorpion bowl"
+   ]
+  },
+  {
+   "id": "w:Suffering bastard",
+   "name": "Suffering bastard",
+   "title": "Suffering bastard",
+   "tier": "gem",
+   "accept": [
+    "suffering bastard"
+   ]
+  },
+  {
+   "id": "w:Bahama mama",
+   "name": "Bahama mama",
+   "title": "Bahama mama",
+   "tier": "gem",
+   "accept": [
+    "bahama mama"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "id": "coffee-drink",
+ "prompt": "Name a coffee drink",
+ "answers": [
+  {
+   "id": "w:Espresso",
+   "name": "Espresso",
+   "title": "Espresso",
+   "tier": "common",
+   "accept": [
+    "espresso",
+    "expresso",
+    "short black"
+   ]
+  },
+  {
+   "id": "w:Latte",
+   "name": "Latte",
+   "title": "Latte",
+   "tier": "common",
+   "accept": [
+    "cafe latte",
+    "caffe latte",
+    "latte"
+   ]
+  },
+  {
+   "id": "w:Cappuccino",
+   "name": "Cappuccino",
+   "title": "Cappuccino",
+   "tier": "common",
+   "accept": [
+    "cappuccino",
+    "cappucino",
+    "capuccino"
+   ]
+  },
+  {
+   "id": "w:Americano",
+   "name": "Americano",
+   "title": "Americano",
+   "tier": "common",
+   "accept": [
+    "americano",
+    "cafe americano",
+    "caffe americano"
+   ]
+  },
+  {
+   "id": "w:Mocha",
+   "name": "Mocha",
+   "title": "Mocha",
+   "tier": "common",
+   "accept": [
+    "cafe mocha",
+    "caffe mocha",
+    "mocha",
+    "mochaccino",
+    "mochachino"
+   ]
+  },
+  {
+   "id": "w:Flat white",
+   "name": "Flat white",
+   "title": "Flat white",
+   "tier": "common",
+   "accept": [
+    "flat white",
+    "flatwhite"
+   ]
+  },
+  {
+   "id": "w:Macchiato",
+   "name": "Macchiato",
+   "title": "Macchiato",
+   "tier": "common",
+   "accept": [
+    "cafe macchiato",
+    "caffe macchiato",
+    "espresso macchiato",
+    "macchiato"
+   ]
+  },
+  {
+   "id": "w:Iced coffee",
+   "name": "Iced coffee",
+   "title": "Iced coffee",
+   "tier": "common",
+   "accept": [
+    "ice coffee",
+    "iced",
+    "iced coffee"
+   ]
+  },
+  {
+   "id": "w:Black coffee",
+   "name": "Black coffee",
+   "title": "Black coffee",
+   "tier": "common",
+   "accept": [
+    "black",
+    "black coffee"
+   ]
+  },
+  {
+   "id": "w:Cold brew",
+   "name": "Cold brew",
+   "title": "Cold brew",
+   "tier": "common",
+   "accept": [
+    "cold brew",
+    "cold brew coffee",
+    "coldbrew"
+   ]
+  },
+  {
+   "id": "w:Frappuccino",
+   "name": "Frappuccino",
+   "title": "Frappuccino",
+   "tier": "known",
+   "accept": [
+    "frapp",
+    "frappe",
+    "frappuccino",
+    "frappucino"
+   ]
+  },
+  {
+   "id": "w:Affogato",
+   "name": "Affogato",
+   "title": "Affogato",
+   "tier": "known",
+   "accept": [
+    "affogato",
+    "affogato al caffe"
+   ]
+  },
+  {
+   "id": "w:Cortado",
+   "name": "Cortado",
+   "title": "Cortado",
+   "tier": "known",
+   "accept": [
+    "cafe cortado",
+    "cortado"
+   ]
+  },
+  {
+   "id": "w:Ristretto",
+   "name": "Ristretto",
+   "title": "Ristretto",
+   "tier": "known",
+   "accept": [
+    "ristretto"
+   ]
+  },
+  {
+   "id": "w:Lungo",
+   "name": "Lungo",
+   "title": "Lungo",
+   "tier": "known",
+   "accept": [
+    "lungo"
+   ]
+  },
+  {
+   "id": "w:Doppio",
+   "name": "Doppio",
+   "title": "Doppio",
+   "tier": "known",
+   "accept": [
+    "doppio",
+    "double espresso"
+   ]
+  },
+  {
+   "id": "w:Irish coffee",
+   "name": "Irish coffee",
+   "title": "Irish coffee",
+   "tier": "known",
+   "accept": [
+    "irish",
+    "irish coffee"
+   ]
+  },
+  {
+   "id": "w:Turkish coffee",
+   "name": "Turkish coffee",
+   "title": "Turkish coffee",
+   "tier": "known",
+   "accept": [
+    "turk kahvesi",
+    "turkish",
+    "turkish coffee"
+   ]
+  },
+  {
+   "id": "w:Vietnamese iced coffee",
+   "name": "Vietnamese iced coffee",
+   "title": "Vietnamese iced coffee",
+   "tier": "known",
+   "accept": [
+    "ca phe sua da",
+    "cafe sua da",
+    "vietnamese coffee",
+    "vietnamese iced coffee"
+   ]
+  },
+  {
+   "id": "w:Café au lait",
+   "name": "Café au lait",
+   "title": "Café au lait",
+   "tier": "known",
+   "accept": [
+    "cafe au lait"
+   ]
+  },
+  {
+   "id": "w:Café con leche",
+   "name": "Café con leche",
+   "title": "Café con leche",
+   "tier": "known",
+   "accept": [
+    "cafe con leche"
+   ]
+  },
+  {
+   "id": "w:Long black",
+   "name": "Long black",
+   "title": "Long black",
+   "tier": "known",
+   "accept": [
+    "long black",
+    "longblack"
+   ]
+  },
+  {
+   "id": "w:Red eye",
+   "name": "Red eye",
+   "title": "Red eye",
+   "tier": "known",
+   "accept": [
+    "red eye",
+    "redeye"
+   ]
+  },
+  {
+   "id": "w:Dalgona coffee",
+   "name": "Dalgona coffee",
+   "title": "Dalgona coffee",
+   "tier": "known",
+   "accept": [
+    "dalgona",
+    "dalgona coffee",
+    "whipped coffee"
+   ]
+  },
+  {
+   "id": "w:Nitro cold brew",
+   "name": "Nitro cold brew",
+   "title": "Nitro cold brew",
+   "tier": "known",
+   "accept": [
+    "nitro",
+    "nitro coffee",
+    "nitro cold brew"
+   ]
+  },
+  {
+   "id": "w:Pumpkin spice latte",
+   "name": "Pumpkin spice latte",
+   "title": "Pumpkin spice latte",
+   "tier": "known",
+   "accept": [
+    "psl",
+    "pumpkin latte",
+    "pumpkin spice",
+    "pumpkin spice latte"
+   ]
+  },
+  {
+   "id": "w:Caramel macchiato",
+   "name": "Caramel macchiato",
+   "title": "Caramel macchiato",
+   "tier": "known",
+   "accept": [
+    "caramel macchiato"
+   ]
+  },
+  {
+   "id": "w:White mocha",
+   "name": "White mocha",
+   "title": "White mocha",
+   "tier": "known",
+   "accept": [
+    "white chocolate mocha",
+    "white mocha"
+   ]
+  },
+  {
+   "id": "w:Instant coffee",
+   "name": "Instant coffee",
+   "title": "Instant coffee",
+   "tier": "known",
+   "accept": [
+    "instant",
+    "instant coffee",
+    "nescafe"
+   ]
+  },
+  {
+   "id": "w:Decaf",
+   "name": "Decaf",
+   "title": "Decaf",
+   "tier": "known",
+   "accept": [
+    "decaf",
+    "decaf coffee",
+    "decaffeinated",
+    "decaffeinated coffee"
+   ]
+  },
+  {
+   "id": "w:Drip coffee",
+   "name": "Drip coffee",
+   "title": "Drip coffee",
+   "tier": "known",
+   "accept": [
+    "brewed coffee",
+    "drip",
+    "drip coffee",
+    "filter coffee"
+   ]
+  },
+  {
+   "id": "w:Frappé coffee",
+   "name": "Frappé coffee",
+   "title": "Frappé coffee",
+   "tier": "known",
+   "accept": [
+    "frappe coffee",
+    "greek frappe"
+   ]
+  },
+  {
+   "id": "w:Freddo espresso",
+   "name": "Freddo espresso",
+   "title": "Freddo espresso",
+   "tier": "known",
+   "accept": [
+    "freddo",
+    "freddo espresso"
+   ]
+  },
+  {
+   "id": "w:Freddo cappuccino",
+   "name": "Freddo cappuccino",
+   "title": "Freddo cappuccino",
+   "tier": "known",
+   "accept": [
+    "freddo cappuccino"
+   ]
+  },
+  {
+   "id": "w:Greek coffee",
+   "name": "Greek coffee",
+   "title": "Greek coffee",
+   "tier": "known",
+   "accept": [
+    "greek",
+    "greek coffee"
+   ]
+  },
+  {
+   "id": "w:Café noisette",
+   "name": "Café noisette",
+   "title": "Café noisette",
+   "tier": "uncommon",
+   "accept": [
+    "cafe noisette",
+    "noisette"
+   ]
+  },
+  {
+   "id": "w:Café crème",
+   "name": "Café crème",
+   "title": "Café crème",
+   "tier": "uncommon",
+   "accept": [
+    "cafe creme",
+    "creme"
+   ]
+  },
+  {
+   "id": "w:Café allongé",
+   "name": "Café allongé",
+   "title": "Café allongé",
+   "tier": "uncommon",
+   "accept": [
+    "cafe allonge"
+   ]
+  },
+  {
+   "id": "w:Galão",
+   "name": "Galão",
+   "title": "Galão",
+   "tier": "uncommon",
+   "accept": [
+    "galao"
+   ]
+  },
+  {
+   "id": "w:Bica",
+   "name": "Bica",
+   "title": "Bica",
+   "tier": "uncommon",
+   "accept": [
+    "bica",
+    "bica coffee"
+   ]
+  },
+  {
+   "id": "w:Carajillo",
+   "name": "Carajillo",
+   "title": "Carajillo",
+   "tier": "uncommon",
+   "accept": [
+    "carajillo",
+    "carajillo coffee"
+   ]
+  },
+  {
+   "id": "w:Café de olla",
+   "name": "Café de olla",
+   "title": "Café de olla",
+   "tier": "uncommon",
+   "accept": [
+    "cafe de olla"
+   ]
+  },
+  {
+   "id": "w:Kopi luwak",
+   "name": "Kopi luwak",
+   "title": "Kopi luwak",
+   "tier": "rare",
+   "accept": [
+    "cat poop coffee",
+    "civet coffee",
+    "kopi luwak",
+    "luwak coffee"
+   ]
+  },
+  {
+   "id": "w:Kopi tubruk",
+   "name": "Kopi tubruk",
+   "title": "Kopi tubruk",
+   "tier": "rare",
+   "accept": [
+    "kopi tubruk"
+   ]
+  },
+  {
+   "id": "w:Teh tarik",
+   "name": "Teh tarik",
+   "title": "Teh tarik",
+   "tier": "rare",
+   "accept": [
+    "pulled tea",
+    "teh tarik"
+   ]
+  },
+  {
+   "id": "w:Qahwa",
+   "name": "Qahwa",
+   "title": "Qahwa",
+   "tier": "rare",
+   "accept": [
+    "arabic coffee",
+    "qahwa"
+   ]
+  },
+  {
+   "id": "w:Marocchino",
+   "name": "Marocchino",
+   "title": "Marocchino",
+   "tier": "buried",
+   "accept": [
+    "marocchino",
+    "marocchino coffee",
+    "maroccino"
+   ]
+  },
+  {
+   "id": "w:Shakerato",
+   "name": "Shakerato",
+   "title": "Shakerato",
+   "tier": "buried",
+   "accept": [
+    "caffe shakerato",
+    "shakerato"
+   ]
+  },
+  {
+   "id": "w:Caffè corretto",
+   "name": "Caffè corretto",
+   "title": "Caffè corretto",
+   "tier": "buried",
+   "accept": [
+    "caffe corretto",
+    "corretto"
+   ]
+  },
+  {
+   "id": "w:Breve",
+   "name": "Breve",
+   "title": "Breve",
+   "tier": "buried",
+   "accept": [
+    "breve",
+    "cafe breve",
+    "caffe breve"
+   ]
+  },
+  {
+   "id": "w:Latte macchiato",
+   "name": "Latte macchiato",
+   "title": "Latte macchiato",
+   "tier": "buried",
+   "accept": [
+    "latte macchiato"
+   ]
+  },
+  {
+   "id": "w:Coffee tonic",
+   "name": "Coffee tonic",
+   "title": "Coffee tonic",
+   "tier": "gem",
+   "accept": [
+    "coffee tonic"
+   ]
+  },
+  {
+   "id": "w:Espresso tonic",
+   "name": "Espresso tonic",
+   "title": "Espresso tonic",
+   "tier": "gem",
+   "accept": [
+    "espresso tonic"
+   ]
+  }
+ ]
+}

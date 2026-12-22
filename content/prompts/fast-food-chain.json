@@ -1,0 +1,498 @@
+{
+ "id": "fast-food-chain",
+ "prompt": "Name a fast-food chain",
+ "answers": [
+  {
+   "id": "w:McDonald's",
+   "name": "McDonald's",
+   "title": "McDonald's",
+   "tier": "common",
+   "accept": [
+    "maccas",
+    "mcd",
+    "mcdonald",
+    "mcdonalds"
+   ]
+  },
+  {
+   "id": "w:KFC",
+   "name": "KFC",
+   "title": "KFC",
+   "tier": "common",
+   "accept": [
+    "kentucky fried chicken",
+    "kfc"
+   ]
+  },
+  {
+   "id": "w:Burger King",
+   "name": "Burger King",
+   "title": "Burger King",
+   "tier": "common",
+   "accept": [
+    "burger king"
+   ]
+  },
+  {
+   "id": "w:Subway (restaurant)",
+   "name": "Subway",
+   "title": "Subway (restaurant)",
+   "tier": "common",
+   "accept": [
+    "subway"
+   ]
+  },
+  {
+   "id": "w:Pizza Hut",
+   "name": "Pizza Hut",
+   "title": "Pizza Hut",
+   "tier": "common",
+   "accept": [
+    "pizza hut"
+   ]
+  },
+  {
+   "id": "w:Domino's Pizza",
+   "name": "Domino's Pizza",
+   "title": "Domino's Pizza",
+   "tier": "common",
+   "accept": [
+    "domino",
+    "dominos",
+    "dominos pizza"
+   ]
+  },
+  {
+   "id": "w:Starbucks",
+   "name": "Starbucks",
+   "title": "Starbucks",
+   "tier": "common",
+   "accept": [
+    "starbucks"
+   ]
+  },
+  {
+   "id": "w:Taco Bell",
+   "name": "Taco Bell",
+   "title": "Taco Bell",
+   "tier": "common",
+   "accept": [
+    "taco bell"
+   ]
+  },
+  {
+   "id": "w:Wendy's",
+   "name": "Wendy's",
+   "title": "Wendy's",
+   "tier": "known",
+   "accept": [
+    "wendys"
+   ]
+  },
+  {
+   "id": "w:Dunkin'",
+   "name": "Dunkin'",
+   "title": "Dunkin'",
+   "tier": "known",
+   "accept": [
+    "dunkin",
+    "dunkin donuts"
+   ]
+  },
+  {
+   "id": "w:Papa John's",
+   "name": "Papa John's",
+   "title": "Papa John's",
+   "tier": "known",
+   "accept": [
+    "papa johns"
+   ]
+  },
+  {
+   "id": "w:Chick-fil-A",
+   "name": "Chick-fil-A",
+   "title": "Chick-fil-A",
+   "tier": "known",
+   "accept": [
+    "chick fil a",
+    "chickfila"
+   ]
+  },
+  {
+   "id": "w:Popeyes",
+   "name": "Popeyes",
+   "title": "Popeyes",
+   "tier": "known",
+   "accept": [
+    "popeyes"
+   ]
+  },
+  {
+   "id": "w:Five Guys",
+   "name": "Five Guys",
+   "title": "Five Guys",
+   "tier": "known",
+   "accept": [
+    "five guys"
+   ]
+  },
+  {
+   "id": "w:Dairy Queen",
+   "name": "Dairy Queen",
+   "title": "Dairy Queen",
+   "tier": "known",
+   "accept": [
+    "dairy queen",
+    "dq"
+   ]
+  },
+  {
+   "id": "w:Nando's",
+   "name": "Nando's",
+   "title": "Nando's",
+   "tier": "known",
+   "accept": [
+    "nandos"
+   ]
+  },
+  {
+   "id": "w:Little Caesars",
+   "name": "Little Caesars",
+   "title": "Little Caesars",
+   "tier": "known",
+   "accept": [
+    "little caesars"
+   ]
+  },
+  {
+   "id": "w:Sonic Drive-In",
+   "name": "Sonic Drive-In",
+   "title": "Sonic Drive-In",
+   "tier": "uncommon",
+   "accept": [
+    "sonic",
+    "sonic drive in"
+   ]
+  },
+  {
+   "id": "w:Arby's",
+   "name": "Arby's",
+   "title": "Arby's",
+   "tier": "uncommon",
+   "accept": [
+    "arbys"
+   ]
+  },
+  {
+   "id": "w:In-N-Out Burger",
+   "name": "In-N-Out Burger",
+   "title": "In-N-Out Burger",
+   "tier": "uncommon",
+   "accept": [
+    "in n out",
+    "in n out burger",
+    "innout"
+   ]
+  },
+  {
+   "id": "w:Hardee's",
+   "name": "Hardee's",
+   "title": "Hardee's",
+   "tier": "uncommon",
+   "accept": [
+    "hardees"
+   ]
+  },
+  {
+   "id": "w:Carl's Jr.",
+   "name": "Carl's Jr.",
+   "title": "Carl's Jr.",
+   "tier": "uncommon",
+   "accept": [
+    "carls jr"
+   ]
+  },
+  {
+   "id": "w:Jack in the Box",
+   "name": "Jack in the Box",
+   "title": "Jack in the Box",
+   "tier": "uncommon",
+   "accept": [
+    "jack in the box"
+   ]
+  },
+  {
+   "id": "w:Panda Express",
+   "name": "Panda Express",
+   "title": "Panda Express",
+   "tier": "uncommon",
+   "accept": [
+    "panda",
+    "panda express"
+   ]
+  },
+  {
+   "id": "w:Tim Hortons",
+   "name": "Tim Hortons",
+   "title": "Tim Hortons",
+   "tier": "uncommon",
+   "accept": [
+    "tim hortons"
+   ]
+  },
+  {
+   "id": "w:Krispy Kreme",
+   "name": "Krispy Kreme",
+   "title": "Krispy Kreme",
+   "tier": "uncommon",
+   "accept": [
+    "krispy kreme"
+   ]
+  },
+  {
+   "id": "w:Baskin-Robbins",
+   "name": "Baskin-Robbins",
+   "title": "Baskin-Robbins",
+   "tier": "uncommon",
+   "accept": [
+    "baskin robbins"
+   ]
+  },
+  {
+   "id": "w:Greggs",
+   "name": "Greggs",
+   "title": "Greggs",
+   "tier": "uncommon",
+   "accept": [
+    "greggs"
+   ]
+  },
+  {
+   "id": "w:Shake Shack",
+   "name": "Shake Shack",
+   "title": "Shake Shack",
+   "tier": "uncommon",
+   "accept": [
+    "shake shack"
+   ]
+  },
+  {
+   "id": "w:Jollibee",
+   "name": "Jollibee",
+   "title": "Jollibee",
+   "tier": "uncommon",
+   "accept": [
+    "jollibee"
+   ]
+  },
+  {
+   "id": "w:Whataburger",
+   "name": "Whataburger",
+   "title": "Whataburger",
+   "tier": "rare",
+   "accept": [
+    "whataburger"
+   ]
+  },
+  {
+   "id": "w:White Castle (restaurant)",
+   "name": "White Castle",
+   "title": "White Castle (restaurant)",
+   "tier": "rare",
+   "accept": [
+    "white castle"
+   ]
+  },
+  {
+   "id": "w:Wingstop",
+   "name": "Wingstop",
+   "title": "Wingstop",
+   "tier": "rare",
+   "accept": [
+    "wingstop"
+   ]
+  },
+  {
+   "id": "w:Del Taco",
+   "name": "Del Taco",
+   "title": "Del Taco",
+   "tier": "rare",
+   "accept": [
+    "del taco"
+   ]
+  },
+  {
+   "id": "w:A&W Restaurants",
+   "name": "A&W Restaurants",
+   "title": "A&W Restaurants",
+   "tier": "rare",
+   "accept": [
+    "a and w",
+    "a and w restaurants"
+   ]
+  },
+  {
+   "id": "w:Culver's",
+   "name": "Culver's",
+   "title": "Culver's",
+   "tier": "rare",
+   "accept": [
+    "culvers"
+   ]
+  },
+  {
+   "id": "w:Raising Cane's",
+   "name": "Raising Cane's",
+   "title": "Raising Cane's",
+   "tier": "rare",
+   "accept": [
+    "raising canes"
+   ]
+  },
+  {
+   "id": "w:Wimpy (restaurant)",
+   "name": "Wimpy",
+   "title": "Wimpy (restaurant)",
+   "tier": "rare",
+   "accept": [
+    "wimpy"
+   ]
+  },
+  {
+   "id": "w:Quiznos",
+   "name": "Quiznos",
+   "title": "Quiznos",
+   "tier": "rare",
+   "accept": [
+    "quiznos"
+   ]
+  },
+  {
+   "id": "w:Pret a Manger",
+   "name": "Pret a Manger",
+   "title": "Pret a Manger",
+   "tier": "rare",
+   "accept": [
+    "pret",
+    "pret a manger"
+   ]
+  },
+  {
+   "id": "w:Steak 'n Shake",
+   "name": "Steak 'n Shake",
+   "title": "Steak 'n Shake",
+   "tier": "buried",
+   "accept": [
+    "steak n shake"
+   ]
+  },
+  {
+   "id": "w:Church's Chicken",
+   "name": "Church's Chicken",
+   "title": "Church's Chicken",
+   "tier": "buried",
+   "accept": [
+    "churchs chicken"
+   ]
+  },
+  {
+   "id": "w:Bojangles",
+   "name": "Bojangles",
+   "title": "Bojangles",
+   "tier": "buried",
+   "accept": [
+    "bojangles"
+   ]
+  },
+  {
+   "id": "w:Long John Silver's",
+   "name": "Long John Silver's",
+   "title": "Long John Silver's",
+   "tier": "buried",
+   "accept": [
+    "long john silvers"
+   ]
+  },
+  {
+   "id": "w:Fatburger",
+   "name": "Fatburger",
+   "title": "Fatburger",
+   "tier": "buried",
+   "accept": [
+    "fatburger"
+   ]
+  },
+  {
+   "id": "w:Hesburger",
+   "name": "Hesburger",
+   "title": "Hesburger",
+   "tier": "buried",
+   "accept": [
+    "hesburger"
+   ]
+  },
+  {
+   "id": "w:Max Hamburgers",
+   "name": "Max Hamburgers",
+   "title": "Max Hamburgers",
+   "tier": "buried",
+   "accept": [
+    "max hamburgers"
+   ]
+  },
+  {
+   "id": "w:Mos Burger",
+   "name": "Mos Burger",
+   "title": "Mos Burger",
+   "tier": "buried",
+   "accept": [
+    "mos burger"
+   ]
+  },
+  {
+   "id": "w:Krystal",
+   "name": "Krystal",
+   "title": "Krystal",
+   "tier": "gem",
+   "accept": [
+    "krystal"
+   ]
+  },
+  {
+   "id": "w:Zaxby's",
+   "name": "Zaxby's",
+   "title": "Zaxby's",
+   "tier": "gem",
+   "accept": [
+    "zaxbys"
+   ]
+  },
+  {
+   "id": "w:Wienerschnitzel",
+   "name": "Wienerschnitzel",
+   "title": "Wienerschnitzel",
+   "tier": "gem",
+   "accept": [
+    "wienerschnitzel"
+   ]
+  },
+  {
+   "id": "w:Captain D's",
+   "name": "Captain D's",
+   "title": "Captain D's",
+   "tier": "gem",
+   "accept": [
+    "captain ds"
+   ]
+  },
+  {
+   "id": "w:Lotteria",
+   "name": "Lotteria",
+   "title": "Lotteria",
+   "tier": "gem",
+   "accept": [
+    "lotteria"
+   ]
+  }
+ ]
+}

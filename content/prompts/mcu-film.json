@@ -1,0 +1,389 @@
+{
+ "id": "mcu-film",
+ "prompt": "Name a Marvel Cinematic Universe film",
+ "answers": [
+  {
+   "id": "w:Iron Man (2008 film)",
+   "name": "Iron Man",
+   "title": "Iron Man (2008 film)",
+   "tier": "common",
+   "accept": [
+    "iron man"
+   ]
+  },
+  {
+   "id": "w:Avengers: Endgame",
+   "name": "Avengers: Endgame",
+   "title": "Avengers: Endgame",
+   "tier": "common",
+   "accept": [
+    "avengers endgame",
+    "endgame"
+   ]
+  },
+  {
+   "id": "w:The Avengers (2012 film)",
+   "name": "The Avengers",
+   "title": "The Avengers (2012 film)",
+   "tier": "common",
+   "accept": [
+    "avengers",
+    "avengers assemble"
+   ]
+  },
+  {
+   "id": "w:Black Panther (film)",
+   "name": "Black Panther",
+   "title": "Black Panther (film)",
+   "tier": "common",
+   "accept": [
+    "black panther"
+   ]
+  },
+  {
+   "id": "w:Spider-Man: No Way Home",
+   "name": "Spider-Man: No Way Home",
+   "title": "Spider-Man: No Way Home",
+   "tier": "common",
+   "accept": [
+    "no way home",
+    "spider man no way home"
+   ]
+  },
+  {
+   "id": "w:Avengers: Infinity War",
+   "name": "Avengers: Infinity War",
+   "title": "Avengers: Infinity War",
+   "tier": "common",
+   "accept": [
+    "avengers infinity war",
+    "infinity war"
+   ]
+  },
+  {
+   "id": "w:Guardians of the Galaxy (film)",
+   "name": "Guardians of the Galaxy",
+   "title": "Guardians of the Galaxy (film)",
+   "tier": "common",
+   "accept": [
+    "guardians of the galaxy"
+   ]
+  },
+  {
+   "id": "w:Thor (film)",
+   "name": "Thor",
+   "title": "Thor (film)",
+   "tier": "known",
+   "accept": [
+    "thor"
+   ]
+  },
+  {
+   "id": "w:Captain America: The First Avenger",
+   "name": "Captain America: The First Avenger",
+   "title": "Captain America: The First Avenger",
+   "tier": "known",
+   "accept": [
+    "captain america",
+    "captain america the first avenger",
+    "first avenger"
+   ]
+  },
+  {
+   "id": "w:Thor: Ragnarok",
+   "name": "Thor: Ragnarok",
+   "title": "Thor: Ragnarok",
+   "tier": "known",
+   "accept": [
+    "ragnarok",
+    "thor ragnarok"
+   ]
+  },
+  {
+   "id": "w:Doctor Strange (2016 film)",
+   "name": "Doctor Strange",
+   "title": "Doctor Strange (2016 film)",
+   "tier": "known",
+   "accept": [
+    "doctor strange"
+   ]
+  },
+  {
+   "id": "w:Ant-Man (film)",
+   "name": "Ant-Man",
+   "title": "Ant-Man (film)",
+   "tier": "known",
+   "accept": [
+    "ant man"
+   ]
+  },
+  {
+   "id": "w:Captain Marvel (film)",
+   "name": "Captain Marvel",
+   "title": "Captain Marvel (film)",
+   "tier": "known",
+   "accept": [
+    "captain marvel"
+   ]
+  },
+  {
+   "id": "w:Captain America: Civil War",
+   "name": "Captain America: Civil War",
+   "title": "Captain America: Civil War",
+   "tier": "known",
+   "accept": [
+    "captain america civil war",
+    "civil war"
+   ]
+  },
+  {
+   "id": "w:Spider-Man: Homecoming",
+   "name": "Spider-Man: Homecoming",
+   "title": "Spider-Man: Homecoming",
+   "tier": "known",
+   "accept": [
+    "homecoming",
+    "spider man homecoming"
+   ]
+  },
+  {
+   "id": "w:Deadpool & Wolverine",
+   "name": "Deadpool & Wolverine",
+   "title": "Deadpool & Wolverine",
+   "tier": "known",
+   "accept": [
+    "deadpool",
+    "deadpool 3",
+    "deadpool and wolverine"
+   ]
+  },
+  {
+   "id": "w:Iron Man 2",
+   "name": "Iron Man 2",
+   "title": "Iron Man 2",
+   "tier": "known",
+   "accept": [
+    "iron man 2"
+   ]
+  },
+  {
+   "id": "w:Iron Man 3",
+   "name": "Iron Man 3",
+   "title": "Iron Man 3",
+   "tier": "known",
+   "accept": [
+    "iron man 3"
+   ]
+  },
+  {
+   "id": "w:The Incredible Hulk (film)",
+   "name": "The Incredible Hulk",
+   "title": "The Incredible Hulk (film)",
+   "tier": "uncommon",
+   "accept": [
+    "incredible hulk"
+   ]
+  },
+  {
+   "id": "w:Avengers: Age of Ultron",
+   "name": "Avengers: Age of Ultron",
+   "title": "Avengers: Age of Ultron",
+   "tier": "uncommon",
+   "accept": [
+    "age of ultron",
+    "avengers age of ultron"
+   ]
+  },
+  {
+   "id": "w:Captain America: The Winter Soldier",
+   "name": "Captain America: The Winter Soldier",
+   "title": "Captain America: The Winter Soldier",
+   "tier": "uncommon",
+   "accept": [
+    "captain america the winter soldier",
+    "winter soldier"
+   ]
+  },
+  {
+   "id": "w:Black Widow (2021 film)",
+   "name": "Black Widow",
+   "title": "Black Widow (2021 film)",
+   "tier": "uncommon",
+   "accept": [
+    "black widow"
+   ]
+  },
+  {
+   "id": "w:Thor: Love and Thunder",
+   "name": "Thor: Love and Thunder",
+   "title": "Thor: Love and Thunder",
+   "tier": "uncommon",
+   "accept": [
+    "love and thunder",
+    "thor love and thunder"
+   ]
+  },
+  {
+   "id": "w:Spider-Man: Far From Home",
+   "name": "Spider-Man: Far From Home",
+   "title": "Spider-Man: Far From Home",
+   "tier": "uncommon",
+   "accept": [
+    "far from home",
+    "spider man far from home"
+   ]
+  },
+  {
+   "id": "w:Guardians of the Galaxy Vol. 2",
+   "name": "Guardians of the Galaxy Vol. 2",
+   "title": "Guardians of the Galaxy Vol. 2",
+   "tier": "uncommon",
+   "accept": [
+    "guardians of the galaxy 2",
+    "guardians of the galaxy vol 2"
+   ]
+  },
+  {
+   "id": "w:Black Panther: Wakanda Forever",
+   "name": "Black Panther: Wakanda Forever",
+   "title": "Black Panther: Wakanda Forever",
+   "tier": "uncommon",
+   "accept": [
+    "black panther 2",
+    "black panther wakanda forever",
+    "wakanda forever"
+   ]
+  },
+  {
+   "id": "w:Avengers: Doomsday",
+   "name": "Avengers: Doomsday",
+   "title": "Avengers: Doomsday",
+   "tier": "uncommon",
+   "accept": [
+    "avengers doomsday",
+    "doomsday"
+   ]
+  },
+  {
+   "id": "w:Guardians of the Galaxy Vol. 3",
+   "name": "Guardians of the Galaxy Vol. 3",
+   "title": "Guardians of the Galaxy Vol. 3",
+   "tier": "uncommon",
+   "accept": [
+    "guardians of the galaxy 3",
+    "guardians of the galaxy vol 3"
+   ]
+  },
+  {
+   "id": "w:Doctor Strange in the Multiverse of Madness",
+   "name": "Doctor Strange in the Multiverse of Madness",
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "tier": "rare",
+   "accept": [
+    "doctor strange 2",
+    "doctor strange in the multiverse of madness",
+    "multiverse of madness"
+   ]
+  },
+  {
+   "id": "w:Shang-Chi and the Legend of the Ten Rings",
+   "name": "Shang-Chi and the Legend of the Ten Rings",
+   "title": "Shang-Chi and the Legend of the Ten Rings",
+   "tier": "rare",
+   "accept": [
+    "shang chi",
+    "shang chi and the legend of the ten rings"
+   ]
+  },
+  {
+   "id": "w:Eternals (film)",
+   "name": "Eternals",
+   "title": "Eternals (film)",
+   "tier": "rare",
+   "accept": [
+    "eternals"
+   ]
+  },
+  {
+   "id": "w:The Marvels",
+   "name": "The Marvels",
+   "title": "The Marvels",
+   "tier": "rare",
+   "accept": [
+    "marvels"
+   ]
+  },
+  {
+   "id": "w:Thunderbolts*",
+   "name": "Thunderbolts*",
+   "title": "Thunderbolts*",
+   "tier": "rare",
+   "accept": [
+    "new avengers",
+    "thunderbolts"
+   ]
+  },
+  {
+   "id": "w:The Fantastic Four: First Steps",
+   "name": "The Fantastic Four: First Steps",
+   "title": "The Fantastic Four: First Steps",
+   "tier": "rare",
+   "accept": [
+    "fantastic four",
+    "fantastic four first steps",
+    "first steps"
+   ]
+  },
+  {
+   "id": "w:Thor: The Dark World",
+   "name": "Thor: The Dark World",
+   "title": "Thor: The Dark World",
+   "tier": "rare",
+   "accept": [
+    "dark world",
+    "thor 2",
+    "thor the dark world"
+   ]
+  },
+  {
+   "id": "w:Captain America: Brave New World",
+   "name": "Captain America: Brave New World",
+   "title": "Captain America: Brave New World",
+   "tier": "buried",
+   "accept": [
+    "brave new world",
+    "captain america brave new world"
+   ]
+  },
+  {
+   "id": "w:Ant-Man and the Wasp",
+   "name": "Ant-Man and the Wasp",
+   "title": "Ant-Man and the Wasp",
+   "tier": "buried",
+   "accept": [
+    "ant man and the wasp"
+   ]
+  },
+  {
+   "id": "w:Spider-Man: Brand New Day",
+   "name": "Spider-Man: Brand New Day",
+   "title": "Spider-Man: Brand New Day",
+   "tier": "buried",
+   "accept": [
+    "brand new day",
+    "spider man brand new day"
+   ]
+  },
+  {
+   "id": "w:Ant-Man and the Wasp: Quantumania",
+   "name": "Ant-Man and the Wasp: Quantumania",
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "tier": "gem",
+   "accept": [
+    "ant man 3",
+    "ant man and the wasp quantumania",
+    "quantumania"
+   ]
+  }
+ ]
+}

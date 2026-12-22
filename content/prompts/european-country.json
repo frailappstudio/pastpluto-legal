@@ -1,0 +1,476 @@
+{
+ "id": "european-country",
+ "prompt": "Name a country in Europe",
+ "answers": [
+  {
+   "id": "w:France",
+   "name": "France",
+   "title": "France",
+   "tier": "common",
+   "accept": [
+    "france"
+   ]
+  },
+  {
+   "id": "w:Germany",
+   "name": "Germany",
+   "title": "Germany",
+   "tier": "common",
+   "accept": [
+    "germany"
+   ]
+  },
+  {
+   "id": "w:Spain",
+   "name": "Spain",
+   "title": "Spain",
+   "tier": "common",
+   "accept": [
+    "spain"
+   ]
+  },
+  {
+   "id": "w:Italy",
+   "name": "Italy",
+   "title": "Italy",
+   "tier": "common",
+   "accept": [
+    "italy"
+   ]
+  },
+  {
+   "id": "w:United Kingdom",
+   "name": "United Kingdom",
+   "title": "United Kingdom",
+   "tier": "common",
+   "accept": [
+    "britain",
+    "england",
+    "great britain",
+    "uk",
+    "united kingdom"
+   ]
+  },
+  {
+   "id": "w:Portugal",
+   "name": "Portugal",
+   "title": "Portugal",
+   "tier": "known",
+   "accept": [
+    "portugal"
+   ]
+  },
+  {
+   "id": "w:Greece",
+   "name": "Greece",
+   "title": "Greece",
+   "tier": "known",
+   "accept": [
+    "greece"
+   ]
+  },
+  {
+   "id": "w:Netherlands",
+   "name": "Netherlands",
+   "title": "Netherlands",
+   "tier": "known",
+   "accept": [
+    "holland",
+    "netherlands"
+   ]
+  },
+  {
+   "id": "w:Switzerland",
+   "name": "Switzerland",
+   "title": "Switzerland",
+   "tier": "known",
+   "accept": [
+    "switzerland"
+   ]
+  },
+  {
+   "id": "w:Sweden",
+   "name": "Sweden",
+   "title": "Sweden",
+   "tier": "known",
+   "accept": [
+    "sweden"
+   ]
+  },
+  {
+   "id": "w:Belgium",
+   "name": "Belgium",
+   "title": "Belgium",
+   "tier": "known",
+   "accept": [
+    "belgium"
+   ]
+  },
+  {
+   "id": "w:Poland",
+   "name": "Poland",
+   "title": "Poland",
+   "tier": "known",
+   "accept": [
+    "poland"
+   ]
+  },
+  {
+   "id": "w:Austria",
+   "name": "Austria",
+   "title": "Austria",
+   "tier": "known",
+   "accept": [
+    "austria"
+   ]
+  },
+  {
+   "id": "w:Norway",
+   "name": "Norway",
+   "title": "Norway",
+   "tier": "known",
+   "accept": [
+    "norway"
+   ]
+  },
+  {
+   "id": "w:Denmark",
+   "name": "Denmark",
+   "title": "Denmark",
+   "tier": "known",
+   "accept": [
+    "denmark"
+   ]
+  },
+  {
+   "id": "w:Russia",
+   "name": "Russia",
+   "title": "Russia",
+   "tier": "known",
+   "accept": [
+    "russia"
+   ]
+  },
+  {
+   "id": "w:Ukraine",
+   "name": "Ukraine",
+   "title": "Ukraine",
+   "tier": "known",
+   "accept": [
+    "ukraine"
+   ]
+  },
+  {
+   "id": "w:Republic of Ireland",
+   "name": "Republic of Ireland",
+   "title": "Republic of Ireland",
+   "tier": "known",
+   "accept": [
+    "ireland",
+    "republic of ireland"
+   ]
+  },
+  {
+   "id": "w:Finland",
+   "name": "Finland",
+   "title": "Finland",
+   "tier": "uncommon",
+   "accept": [
+    "finland"
+   ]
+  },
+  {
+   "id": "w:Iceland",
+   "name": "Iceland",
+   "title": "Iceland",
+   "tier": "uncommon",
+   "accept": [
+    "iceland"
+   ]
+  },
+  {
+   "id": "w:Hungary",
+   "name": "Hungary",
+   "title": "Hungary",
+   "tier": "uncommon",
+   "accept": [
+    "hungary"
+   ]
+  },
+  {
+   "id": "w:Czech Republic",
+   "name": "Czech Republic",
+   "title": "Czech Republic",
+   "tier": "uncommon",
+   "accept": [
+    "czech republic",
+    "czechia"
+   ]
+  },
+  {
+   "id": "w:Croatia",
+   "name": "Croatia",
+   "title": "Croatia",
+   "tier": "uncommon",
+   "accept": [
+    "croatia"
+   ]
+  },
+  {
+   "id": "w:Romania",
+   "name": "Romania",
+   "title": "Romania",
+   "tier": "uncommon",
+   "accept": [
+    "romania"
+   ]
+  },
+  {
+   "id": "w:Turkey",
+   "name": "Turkey",
+   "title": "Turkey",
+   "tier": "uncommon",
+   "accept": [
+    "turkey",
+    "turkiye"
+   ]
+  },
+  {
+   "id": "w:Serbia",
+   "name": "Serbia",
+   "title": "Serbia",
+   "tier": "uncommon",
+   "accept": [
+    "serbia"
+   ]
+  },
+  {
+   "id": "w:Bulgaria",
+   "name": "Bulgaria",
+   "title": "Bulgaria",
+   "tier": "uncommon",
+   "accept": [
+    "bulgaria"
+   ]
+  },
+  {
+   "id": "w:Vatican City",
+   "name": "Vatican City",
+   "title": "Vatican City",
+   "tier": "uncommon",
+   "accept": [
+    "vatican",
+    "vatican city"
+   ]
+  },
+  {
+   "id": "w:Monaco",
+   "name": "Monaco",
+   "title": "Monaco",
+   "tier": "uncommon",
+   "accept": [
+    "monaco"
+   ]
+  },
+  {
+   "id": "w:Luxembourg",
+   "name": "Luxembourg",
+   "title": "Luxembourg",
+   "tier": "uncommon",
+   "accept": [
+    "luxembourg"
+   ]
+  },
+  {
+   "id": "w:Slovakia",
+   "name": "Slovakia",
+   "title": "Slovakia",
+   "tier": "rare",
+   "accept": [
+    "slovakia"
+   ]
+  },
+  {
+   "id": "w:Slovenia",
+   "name": "Slovenia",
+   "title": "Slovenia",
+   "tier": "rare",
+   "accept": [
+    "slovenia"
+   ]
+  },
+  {
+   "id": "w:Estonia",
+   "name": "Estonia",
+   "title": "Estonia",
+   "tier": "rare",
+   "accept": [
+    "estonia"
+   ]
+  },
+  {
+   "id": "w:Latvia",
+   "name": "Latvia",
+   "title": "Latvia",
+   "tier": "rare",
+   "accept": [
+    "latvia"
+   ]
+  },
+  {
+   "id": "w:Lithuania",
+   "name": "Lithuania",
+   "title": "Lithuania",
+   "tier": "rare",
+   "accept": [
+    "lithuania"
+   ]
+  },
+  {
+   "id": "w:Albania",
+   "name": "Albania",
+   "title": "Albania",
+   "tier": "rare",
+   "accept": [
+    "albania"
+   ]
+  },
+  {
+   "id": "w:Malta",
+   "name": "Malta",
+   "title": "Malta",
+   "tier": "rare",
+   "accept": [
+    "malta"
+   ]
+  },
+  {
+   "id": "w:Bosnia and Herzegovina",
+   "name": "Bosnia and Herzegovina",
+   "title": "Bosnia and Herzegovina",
+   "tier": "rare",
+   "accept": [
+    "bosnia",
+    "bosnia and herzegovina"
+   ]
+  },
+  {
+   "id": "w:Cyprus",
+   "name": "Cyprus",
+   "title": "Cyprus",
+   "tier": "rare",
+   "accept": [
+    "cyprus"
+   ]
+  },
+  {
+   "id": "w:Belarus",
+   "name": "Belarus",
+   "title": "Belarus",
+   "tier": "rare",
+   "accept": [
+    "belarus"
+   ]
+  },
+  {
+   "id": "w:Georgia (country)",
+   "name": "Georgia",
+   "title": "Georgia (country)",
+   "tier": "rare",
+   "accept": [
+    "georgia"
+   ]
+  },
+  {
+   "id": "w:Montenegro",
+   "name": "Montenegro",
+   "title": "Montenegro",
+   "tier": "rare",
+   "accept": [
+    "montenegro"
+   ]
+  },
+  {
+   "id": "w:Kosovo",
+   "name": "Kosovo",
+   "title": "Kosovo",
+   "tier": "buried",
+   "accept": [
+    "kosovo"
+   ]
+  },
+  {
+   "id": "w:North Macedonia",
+   "name": "North Macedonia",
+   "title": "North Macedonia",
+   "tier": "buried",
+   "accept": [
+    "macedonia",
+    "north macedonia"
+   ]
+  },
+  {
+   "id": "w:Moldova",
+   "name": "Moldova",
+   "title": "Moldova",
+   "tier": "buried",
+   "accept": [
+    "moldova"
+   ]
+  },
+  {
+   "id": "w:Andorra",
+   "name": "Andorra",
+   "title": "Andorra",
+   "tier": "buried",
+   "accept": [
+    "andorra"
+   ]
+  },
+  {
+   "id": "w:Armenia",
+   "name": "Armenia",
+   "title": "Armenia",
+   "tier": "buried",
+   "accept": [
+    "armenia"
+   ]
+  },
+  {
+   "id": "w:Azerbaijan",
+   "name": "Azerbaijan",
+   "title": "Azerbaijan",
+   "tier": "buried",
+   "accept": [
+    "azerbaijan"
+   ]
+  },
+  {
+   "id": "w:Kazakhstan",
+   "name": "Kazakhstan",
+   "title": "Kazakhstan",
+   "tier": "buried",
+   "accept": [
+    "kazakhstan"
+   ]
+  },
+  {
+   "id": "w:San Marino",
+   "name": "San Marino",
+   "title": "San Marino",
+   "tier": "gem",
+   "accept": [
+    "san marino"
+   ]
+  },
+  {
+   "id": "w:Liechtenstein",
+   "name": "Liechtenstein",
+   "title": "Liechtenstein",
+   "tier": "gem",
+   "accept": [
+    "liechtenstein"
+   ]
+  }
+ ]
+}

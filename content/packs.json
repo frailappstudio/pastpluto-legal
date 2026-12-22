@@ -1,0 +1,6 @@
+[
+ {"id": "atlas", "title": "Atlas", "blurb": "Countries and capitals", "prompts": ["asian-country", "island-country", "asian-capital", "african-capital", "americas-country", "european-country", "commonwealth-country"]},
+ {"id": "wild", "title": "Wild", "blurb": "Animals and plants", "prompts": ["dinosaur", "shark", "cetacean", "snake", "bird-of-prey", "flower", "insect"]},
+ {"id": "screen", "title": "Big screen", "blurb": "Films and the stage", "prompts": ["disney-animated", "mcu-film", "spielberg-film", "ghibli-film", "hitchcock-film", "best-animated", "stage-musical"]},
+ {"id": "lab", "title": "Table and lab", "blurb": "Food, stones and stars", "prompts": ["cheese", "herb-spice", "vegetable", "fruit", "gemstone", "constellation", "greek-letter"]}
+]

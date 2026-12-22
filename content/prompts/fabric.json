@@ -1,0 +1,1198 @@
+{
+ "id": "fabric",
+ "prompt": "Name a fabric or material clothes are made of",
+ "answers": [
+  {
+   "id": "w:Cotton",
+   "name": "Cotton",
+   "title": "Cotton",
+   "tier": "common",
+   "accept": [
+    "cotton"
+   ]
+  },
+  {
+   "id": "w:Silk",
+   "name": "Silk",
+   "title": "Silk",
+   "tier": "common",
+   "accept": [
+    "silk"
+   ]
+  },
+  {
+   "id": "w:Wool",
+   "name": "Wool",
+   "title": "Wool",
+   "tier": "common",
+   "accept": [
+    "wool"
+   ]
+  },
+  {
+   "id": "w:Denim",
+   "name": "Denim",
+   "title": "Denim",
+   "tier": "common",
+   "accept": [
+    "denim"
+   ]
+  },
+  {
+   "id": "w:Leather",
+   "name": "Leather",
+   "title": "Leather",
+   "tier": "common",
+   "accept": [
+    "leather"
+   ]
+  },
+  {
+   "id": "w:Polyester",
+   "name": "Polyester",
+   "title": "Polyester",
+   "tier": "common",
+   "accept": [
+    "polyester"
+   ]
+  },
+  {
+   "id": "w:Linen",
+   "name": "Linen",
+   "title": "Linen",
+   "tier": "common",
+   "accept": [
+    "linen"
+   ]
+  },
+  {
+   "id": "w:Nylon",
+   "name": "Nylon",
+   "title": "Nylon",
+   "tier": "known",
+   "accept": [
+    "nylon"
+   ]
+  },
+  {
+   "id": "w:Velvet",
+   "name": "Velvet",
+   "title": "Velvet",
+   "tier": "known",
+   "accept": [
+    "velvet"
+   ]
+  },
+  {
+   "id": "w:Lace",
+   "name": "Lace",
+   "title": "Lace",
+   "tier": "known",
+   "accept": [
+    "lace"
+   ]
+  },
+  {
+   "id": "w:Satin",
+   "name": "Satin",
+   "title": "Satin",
+   "tier": "known",
+   "accept": [
+    "satin"
+   ]
+  },
+  {
+   "id": "w:Fleece",
+   "name": "Fleece",
+   "title": "Fleece",
+   "tier": "known",
+   "accept": [
+    "fleece"
+   ]
+  },
+  {
+   "id": "w:Cashmere wool",
+   "name": "Cashmere wool",
+   "title": "Cashmere wool",
+   "tier": "known",
+   "accept": [
+    "cashmere",
+    "cashmere wool"
+   ]
+  },
+  {
+   "id": "w:Spandex",
+   "name": "Spandex",
+   "title": "Spandex",
+   "tier": "known",
+   "accept": [
+    "elastane",
+    "lycra",
+    "spandex"
+   ]
+  },
+  {
+   "id": "w:Fur",
+   "name": "Fur",
+   "title": "Fur",
+   "tier": "known",
+   "accept": [
+    "fur"
+   ]
+  },
+  {
+   "id": "w:Suede",
+   "name": "Suede",
+   "title": "Suede",
+   "tier": "known",
+   "accept": [
+    "suede"
+   ]
+  },
+  {
+   "id": "w:Felt",
+   "name": "Felt",
+   "title": "Felt",
+   "tier": "known",
+   "accept": [
+    "felt"
+   ]
+  },
+  {
+   "id": "w:Corduroy",
+   "name": "Corduroy",
+   "title": "Corduroy",
+   "tier": "uncommon",
+   "accept": [
+    "corduroy"
+   ]
+  },
+  {
+   "id": "w:Tweed",
+   "name": "Tweed",
+   "title": "Tweed",
+   "tier": "uncommon",
+   "accept": [
+    "tweed"
+   ]
+  },
+  {
+   "id": "w:Chiffon (fabric)",
+   "name": "Chiffon",
+   "title": "Chiffon (fabric)",
+   "tier": "uncommon",
+   "accept": [
+    "chiffon"
+   ]
+  },
+  {
+   "id": "w:Viscose",
+   "name": "Viscose",
+   "title": "Viscose",
+   "tier": "uncommon",
+   "accept": [
+    "viscose"
+   ]
+  },
+  {
+   "id": "w:Tulle (netting)",
+   "name": "Tulle",
+   "title": "Tulle (netting)",
+   "tier": "uncommon",
+   "accept": [
+    "tulle"
+   ]
+  },
+  {
+   "id": "w:Flannel",
+   "name": "Flannel",
+   "title": "Flannel",
+   "tier": "uncommon",
+   "accept": [
+    "flannel"
+   ]
+  },
+  {
+   "id": "w:Acrylic fiber",
+   "name": "Acrylic fiber",
+   "title": "Acrylic fiber",
+   "tier": "uncommon",
+   "accept": [
+    "acrylic",
+    "acrylic fiber"
+   ]
+  },
+  {
+   "id": "w:Faux fur",
+   "name": "Faux fur",
+   "title": "Faux fur",
+   "tier": "uncommon",
+   "accept": [
+    "fake fur",
+    "faux fur"
+   ]
+  },
+  {
+   "id": "w:Canvas",
+   "name": "Canvas",
+   "title": "Canvas",
+   "tier": "uncommon",
+   "accept": [
+    "canvas"
+   ]
+  },
+  {
+   "id": "w:Rayon",
+   "name": "Rayon",
+   "title": "Rayon",
+   "tier": "uncommon",
+   "accept": [
+    "rayon"
+   ]
+  },
+  {
+   "id": "w:Artificial leather",
+   "name": "Artificial leather",
+   "title": "Artificial leather",
+   "tier": "uncommon",
+   "accept": [
+    "artificial leather",
+    "fake leather",
+    "faux leather",
+    "pleather"
+   ]
+  },
+  {
+   "id": "w:Muslin",
+   "name": "Muslin",
+   "title": "Muslin",
+   "tier": "uncommon",
+   "accept": [
+    "muslin"
+   ]
+  },
+  {
+   "id": "w:Knitted fabric",
+   "name": "Knitted fabric",
+   "title": "Knitted fabric",
+   "tier": "uncommon",
+   "accept": [
+    "knitted fabric"
+   ]
+  },
+  {
+   "id": "w:Mesh",
+   "name": "Mesh",
+   "title": "Mesh",
+   "tier": "uncommon",
+   "accept": [
+    "mesh"
+   ]
+  },
+  {
+   "id": "w:Organza",
+   "name": "Organza",
+   "title": "Organza",
+   "tier": "uncommon",
+   "accept": [
+    "organza"
+   ]
+  },
+  {
+   "id": "w:Hemp",
+   "name": "Hemp",
+   "title": "Hemp",
+   "tier": "uncommon",
+   "accept": [
+    "hemp"
+   ]
+  },
+  {
+   "id": "w:Jersey (fabric)",
+   "name": "Jersey",
+   "title": "Jersey (fabric)",
+   "tier": "uncommon",
+   "accept": [
+    "jersey"
+   ]
+  },
+  {
+   "id": "w:Velour",
+   "name": "Velour",
+   "title": "Velour",
+   "tier": "uncommon",
+   "accept": [
+    "velour"
+   ]
+  },
+  {
+   "id": "w:Patent leather",
+   "name": "Patent leather",
+   "title": "Patent leather",
+   "tier": "uncommon",
+   "accept": [
+    "patent leather"
+   ]
+  },
+  {
+   "id": "w:Merino",
+   "name": "Merino",
+   "title": "Merino",
+   "tier": "uncommon",
+   "accept": [
+    "merino",
+    "merino wool"
+   ]
+  },
+  {
+   "id": "w:Taffeta",
+   "name": "Taffeta",
+   "title": "Taffeta",
+   "tier": "rare",
+   "accept": [
+    "taffeta"
+   ]
+  },
+  {
+   "id": "w:Crêpe (textile)",
+   "name": "Crêpe",
+   "title": "Crêpe (textile)",
+   "tier": "rare",
+   "accept": [
+    "crepe"
+   ]
+  },
+  {
+   "id": "w:Mohair",
+   "name": "Mohair",
+   "title": "Mohair",
+   "tier": "rare",
+   "accept": [
+    "mohair"
+   ]
+  },
+  {
+   "id": "w:Chambray",
+   "name": "Chambray",
+   "title": "Chambray",
+   "tier": "rare",
+   "accept": [
+    "chambray"
+   ]
+  },
+  {
+   "id": "w:Angora wool",
+   "name": "Angora wool",
+   "title": "Angora wool",
+   "tier": "rare",
+   "accept": [
+    "angora",
+    "angora wool"
+   ]
+  },
+  {
+   "id": "w:Gore-Tex",
+   "name": "Gore-Tex",
+   "title": "Gore-Tex",
+   "tier": "rare",
+   "accept": [
+    "gore tex"
+   ]
+  },
+  {
+   "id": "w:Terrycloth",
+   "name": "Terrycloth",
+   "title": "Terrycloth",
+   "tier": "rare",
+   "accept": [
+    "terry",
+    "terrycloth",
+    "towelling"
+   ]
+  },
+  {
+   "id": "w:Sheepskin",
+   "name": "Sheepskin",
+   "title": "Sheepskin",
+   "tier": "rare",
+   "accept": [
+    "sheepskin"
+   ]
+  },
+  {
+   "id": "w:Seersucker",
+   "name": "Seersucker",
+   "title": "Seersucker",
+   "tier": "rare",
+   "accept": [
+    "seersucker"
+   ]
+  },
+  {
+   "id": "w:Jute",
+   "name": "Jute",
+   "title": "Jute",
+   "tier": "rare",
+   "accept": [
+    "jute"
+   ]
+  },
+  {
+   "id": "w:Twill",
+   "name": "Twill",
+   "title": "Twill",
+   "tier": "rare",
+   "accept": [
+    "twill"
+   ]
+  },
+  {
+   "id": "w:Damask",
+   "name": "Damask",
+   "title": "Damask",
+   "tier": "rare",
+   "accept": [
+    "damask"
+   ]
+  },
+  {
+   "id": "w:Brocade",
+   "name": "Brocade",
+   "title": "Brocade",
+   "tier": "rare",
+   "accept": [
+    "brocade"
+   ]
+  },
+  {
+   "id": "w:Microfiber",
+   "name": "Microfiber",
+   "title": "Microfiber",
+   "tier": "rare",
+   "accept": [
+    "microfiber"
+   ]
+  },
+  {
+   "id": "w:Poplin",
+   "name": "Poplin",
+   "title": "Poplin",
+   "tier": "rare",
+   "accept": [
+    "poplin"
+   ]
+  },
+  {
+   "id": "w:Crochet",
+   "name": "Crochet",
+   "title": "Crochet",
+   "tier": "rare",
+   "accept": [
+    "crochet"
+   ]
+  },
+  {
+   "id": "w:Chenille fabric",
+   "name": "Chenille fabric",
+   "title": "Chenille fabric",
+   "tier": "rare",
+   "accept": [
+    "chenille fabric"
+   ]
+  },
+  {
+   "id": "w:Neoprene",
+   "name": "Neoprene",
+   "title": "Neoprene",
+   "tier": "rare",
+   "accept": [
+    "neoprene"
+   ]
+  },
+  {
+   "id": "w:Burlap",
+   "name": "Burlap",
+   "title": "Burlap",
+   "tier": "rare",
+   "accept": [
+    "burlap",
+    "hessian"
+   ]
+  },
+  {
+   "id": "w:Batik",
+   "name": "Batik",
+   "title": "Batik",
+   "tier": "rare",
+   "accept": [
+    "batik"
+   ]
+  },
+  {
+   "id": "w:Voile",
+   "name": "Voile",
+   "title": "Voile",
+   "tier": "rare",
+   "accept": [
+    "voile"
+   ]
+  },
+  {
+   "id": "w:Alpaca fiber",
+   "name": "Alpaca fiber",
+   "title": "Alpaca fiber",
+   "tier": "rare",
+   "accept": [
+    "alpaca",
+    "alpaca fiber"
+   ]
+  },
+  {
+   "id": "w:Georgette (fabric)",
+   "name": "Georgette",
+   "title": "Georgette (fabric)",
+   "tier": "rare",
+   "accept": [
+    "georgette"
+   ]
+  },
+  {
+   "id": "w:Oxford (cloth)",
+   "name": "Oxford",
+   "title": "Oxford (cloth)",
+   "tier": "rare",
+   "accept": [
+    "oxford"
+   ]
+  },
+  {
+   "id": "w:PVC clothing",
+   "name": "PVC clothing",
+   "title": "PVC clothing",
+   "tier": "rare",
+   "accept": [
+    "pvc",
+    "pvc clothing",
+    "vinyl"
+   ]
+  },
+  {
+   "id": "w:Harris Tweed",
+   "name": "Harris Tweed",
+   "title": "Harris Tweed",
+   "tier": "rare",
+   "accept": [
+    "harris tweed"
+   ]
+  },
+  {
+   "id": "w:Gabardine",
+   "name": "Gabardine",
+   "title": "Gabardine",
+   "tier": "rare",
+   "accept": [
+    "gabardine"
+   ]
+  },
+  {
+   "id": "w:Calico",
+   "name": "Calico",
+   "title": "Calico",
+   "tier": "rare",
+   "accept": [
+    "calico"
+   ]
+  },
+  {
+   "id": "w:Lamé (fabric)",
+   "name": "Lamé",
+   "title": "Lamé (fabric)",
+   "tier": "rare",
+   "accept": [
+    "lame"
+   ]
+  },
+  {
+   "id": "w:Lyocell",
+   "name": "Lyocell",
+   "title": "Lyocell",
+   "tier": "rare",
+   "accept": [
+    "lyocell",
+    "tencel"
+   ]
+  },
+  {
+   "id": "w:Kevlar",
+   "name": "Kevlar",
+   "title": "Kevlar",
+   "tier": "rare",
+   "accept": [
+    "kevlar"
+   ]
+  },
+  {
+   "id": "w:Latex clothing",
+   "name": "Latex clothing",
+   "title": "Latex clothing",
+   "tier": "rare",
+   "accept": [
+    "latex",
+    "latex clothing",
+    "rubber"
+   ]
+  },
+  {
+   "id": "w:Chino cloth",
+   "name": "Chino cloth",
+   "title": "Chino cloth",
+   "tier": "rare",
+   "accept": [
+    "chino",
+    "chino cloth"
+   ]
+  },
+  {
+   "id": "w:Modal (textile)",
+   "name": "Modal",
+   "title": "Modal (textile)",
+   "tier": "rare",
+   "accept": [
+    "modal"
+   ]
+  },
+  {
+   "id": "w:Cheesecloth",
+   "name": "Cheesecloth",
+   "title": "Cheesecloth",
+   "tier": "rare",
+   "accept": [
+    "cheesecloth"
+   ]
+  },
+  {
+   "id": "w:Moleskin",
+   "name": "Moleskin",
+   "title": "Moleskin",
+   "tier": "rare",
+   "accept": [
+    "moleskin"
+   ]
+  },
+  {
+   "id": "w:Acetate",
+   "name": "Acetate",
+   "title": "Acetate",
+   "tier": "rare",
+   "accept": [
+    "acetate"
+   ]
+  },
+  {
+   "id": "w:Nubuck",
+   "name": "Nubuck",
+   "title": "Nubuck",
+   "tier": "rare",
+   "accept": [
+    "nubuck"
+   ]
+  },
+  {
+   "id": "w:Bamboo textile",
+   "name": "Bamboo textile",
+   "title": "Bamboo textile",
+   "tier": "rare",
+   "accept": [
+    "bamboo",
+    "bamboo textile"
+   ]
+  },
+  {
+   "id": "w:Fishnet",
+   "name": "Fishnet",
+   "title": "Fishnet",
+   "tier": "rare",
+   "accept": [
+    "fishnet"
+   ]
+  },
+  {
+   "id": "w:Gingham",
+   "name": "Gingham",
+   "title": "Gingham",
+   "tier": "rare",
+   "accept": [
+    "gingham"
+   ]
+  },
+  {
+   "id": "w:Chintz",
+   "name": "Chintz",
+   "title": "Chintz",
+   "tier": "buried",
+   "accept": [
+    "chintz"
+   ]
+  },
+  {
+   "id": "w:Cambric",
+   "name": "Cambric",
+   "title": "Cambric",
+   "tier": "buried",
+   "accept": [
+    "cambric"
+   ]
+  },
+  {
+   "id": "w:Worsted",
+   "name": "Worsted",
+   "title": "Worsted",
+   "tier": "buried",
+   "accept": [
+    "worsted"
+   ]
+  },
+  {
+   "id": "w:Broadcloth",
+   "name": "Broadcloth",
+   "title": "Broadcloth",
+   "tier": "buried",
+   "accept": [
+    "broadcloth"
+   ]
+  },
+  {
+   "id": "w:Serge (fabric)",
+   "name": "Serge",
+   "title": "Serge (fabric)",
+   "tier": "buried",
+   "accept": [
+    "serge"
+   ]
+  },
+  {
+   "id": "w:Ripstop",
+   "name": "Ripstop",
+   "title": "Ripstop",
+   "tier": "buried",
+   "accept": [
+    "ripstop"
+   ]
+  },
+  {
+   "id": "w:Moire (fabric)",
+   "name": "Moire",
+   "title": "Moire (fabric)",
+   "tier": "buried",
+   "accept": [
+    "moire"
+   ]
+  },
+  {
+   "id": "w:Jacquard weaving",
+   "name": "Jacquard weaving",
+   "title": "Jacquard weaving",
+   "tier": "buried",
+   "accept": [
+    "jacquard",
+    "jacquard weaving"
+   ]
+  },
+  {
+   "id": "w:Dimity",
+   "name": "Dimity",
+   "title": "Dimity",
+   "tier": "buried",
+   "accept": [
+    "dimity"
+   ]
+  },
+  {
+   "id": "w:Madras (cloth)",
+   "name": "Madras",
+   "title": "Madras (cloth)",
+   "tier": "buried",
+   "accept": [
+    "madras"
+   ]
+  },
+  {
+   "id": "w:Ikat",
+   "name": "Ikat",
+   "title": "Ikat",
+   "tier": "buried",
+   "accept": [
+    "ikat"
+   ]
+  },
+  {
+   "id": "w:Khadi",
+   "name": "Khadi",
+   "title": "Khadi",
+   "tier": "buried",
+   "accept": [
+    "khadi"
+   ]
+  },
+  {
+   "id": "w:Pashmina",
+   "name": "Pashmina",
+   "title": "Pashmina",
+   "tier": "buried",
+   "accept": [
+    "pashmina"
+   ]
+  },
+  {
+   "id": "w:Boiled wool",
+   "name": "Boiled wool",
+   "title": "Boiled wool",
+   "tier": "buried",
+   "accept": [
+    "boiled wool"
+   ]
+  },
+  {
+   "id": "w:Ramie",
+   "name": "Ramie",
+   "title": "Ramie",
+   "tier": "buried",
+   "accept": [
+    "ramie"
+   ]
+  },
+  {
+   "id": "w:Grosgrain",
+   "name": "Grosgrain",
+   "title": "Grosgrain",
+   "tier": "buried",
+   "accept": [
+    "grosgrain"
+   ]
+  },
+  {
+   "id": "w:Barkcloth",
+   "name": "Barkcloth",
+   "title": "Barkcloth",
+   "tier": "buried",
+   "accept": [
+    "barkcloth"
+   ]
+  },
+  {
+   "id": "w:Bouclé",
+   "name": "Bouclé",
+   "title": "Bouclé",
+   "tier": "buried",
+   "accept": [
+    "boucle"
+   ]
+  },
+  {
+   "id": "w:Batiste",
+   "name": "Batiste",
+   "title": "Batiste",
+   "tier": "buried",
+   "accept": [
+    "batiste"
+   ]
+  },
+  {
+   "id": "w:Percale",
+   "name": "Percale",
+   "title": "Percale",
+   "tier": "buried",
+   "accept": [
+    "percale"
+   ]
+  },
+  {
+   "id": "w:Cupro",
+   "name": "Cupro",
+   "title": "Cupro",
+   "tier": "buried",
+   "accept": [
+    "cupro"
+   ]
+  },
+  {
+   "id": "w:Duck cloth",
+   "name": "Duck cloth",
+   "title": "Duck cloth",
+   "tier": "buried",
+   "accept": [
+    "duck cloth"
+   ]
+  },
+  {
+   "id": "w:Ultrasuede",
+   "name": "Ultrasuede",
+   "title": "Ultrasuede",
+   "tier": "buried",
+   "accept": [
+    "ultrasuede"
+   ]
+  },
+  {
+   "id": "w:Sateen",
+   "name": "Sateen",
+   "title": "Sateen",
+   "tier": "buried",
+   "accept": [
+    "sateen"
+   ]
+  },
+  {
+   "id": "w:Lawn cloth",
+   "name": "Lawn cloth",
+   "title": "Lawn cloth",
+   "tier": "buried",
+   "accept": [
+    "lawn cloth"
+   ]
+  },
+  {
+   "id": "w:Charmeuse",
+   "name": "Charmeuse",
+   "title": "Charmeuse",
+   "tier": "buried",
+   "accept": [
+    "charmeuse"
+   ]
+  },
+  {
+   "id": "w:Dupioni",
+   "name": "Dupioni",
+   "title": "Dupioni",
+   "tier": "buried",
+   "accept": [
+    "dupioni"
+   ]
+  },
+  {
+   "id": "w:Kente cloth",
+   "name": "Kente cloth",
+   "title": "Kente cloth",
+   "tier": "buried",
+   "accept": [
+    "kente cloth"
+   ]
+  },
+  {
+   "id": "w:Piqué (weaving)",
+   "name": "Piqué",
+   "title": "Piqué (weaving)",
+   "tier": "buried",
+   "accept": [
+    "pique"
+   ]
+  },
+  {
+   "id": "w:Sharkskin",
+   "name": "Sharkskin",
+   "title": "Sharkskin",
+   "tier": "buried",
+   "accept": [
+    "sharkskin"
+   ]
+  },
+  {
+   "id": "w:Cavalry twill",
+   "name": "Cavalry twill",
+   "title": "Cavalry twill",
+   "tier": "buried",
+   "accept": [
+    "cavalry twill"
+   ]
+  },
+  {
+   "id": "w:Plush",
+   "name": "Plush",
+   "title": "Plush",
+   "tier": "buried",
+   "accept": [
+    "plush"
+   ]
+  },
+  {
+   "id": "w:Flannelette",
+   "name": "Flannelette",
+   "title": "Flannelette",
+   "tier": "buried",
+   "accept": [
+    "flannelette"
+   ]
+  },
+  {
+   "id": "w:Vicuña",
+   "name": "Vicuña",
+   "title": "Vicuña",
+   "tier": "buried",
+   "accept": [
+    "vicuna"
+   ]
+  },
+  {
+   "id": "w:Baize",
+   "name": "Baize",
+   "title": "Baize",
+   "tier": "buried",
+   "accept": [
+    "baize"
+   ]
+  },
+  {
+   "id": "w:Organdy",
+   "name": "Organdy",
+   "title": "Organdy",
+   "tier": "buried",
+   "accept": [
+    "organdy"
+   ]
+  },
+  {
+   "id": "w:Bombazine",
+   "name": "Bombazine",
+   "title": "Bombazine",
+   "tier": "gem",
+   "accept": [
+    "bombazine"
+   ]
+  },
+  {
+   "id": "w:Fustian",
+   "name": "Fustian",
+   "title": "Fustian",
+   "tier": "gem",
+   "accept": [
+    "fustian"
+   ]
+  },
+  {
+   "id": "w:Samite",
+   "name": "Samite",
+   "title": "Samite",
+   "tier": "gem",
+   "accept": [
+    "samite"
+   ]
+  },
+  {
+   "id": "w:Byssus",
+   "name": "Byssus",
+   "title": "Byssus",
+   "tier": "gem",
+   "accept": [
+    "byssus"
+   ]
+  },
+  {
+   "id": "w:Grenadine (cloth)",
+   "name": "Grenadine",
+   "title": "Grenadine (cloth)",
+   "tier": "gem",
+   "accept": [
+    "grenadine"
+   ]
+  },
+  {
+   "id": "w:Buckram",
+   "name": "Buckram",
+   "title": "Buckram",
+   "tier": "gem",
+   "accept": [
+    "buckram"
+   ]
+  },
+  {
+   "id": "w:Qiviut",
+   "name": "Qiviut",
+   "title": "Qiviut",
+   "tier": "gem",
+   "accept": [
+    "qiviut"
+   ]
+  },
+  {
+   "id": "w:Osnaburg",
+   "name": "Osnaburg",
+   "title": "Osnaburg",
+   "tier": "gem",
+   "accept": [
+    "osnaburg"
+   ]
+  },
+  {
+   "id": "w:Linsey-woolsey",
+   "name": "Linsey-woolsey",
+   "title": "Linsey-woolsey",
+   "tier": "gem",
+   "accept": [
+    "linsey woolsey"
+   ]
+  },
+  {
+   "id": "w:Kersey (cloth)",
+   "name": "Kersey",
+   "title": "Kersey (cloth)",
+   "tier": "gem",
+   "accept": [
+    "kersey"
+   ]
+  },
+  {
+   "id": "w:Nankeen",
+   "name": "Nankeen",
+   "title": "Nankeen",
+   "tier": "gem",
+   "accept": [
+    "nankeen"
+   ]
+  },
+  {
+   "id": "w:Sarcenet",
+   "name": "Sarcenet",
+   "title": "Sarcenet",
+   "tier": "gem",
+   "accept": [
+    "sarcenet"
+   ]
+  },
+  {
+   "id": "w:Tricotine",
+   "name": "Tricotine",
+   "title": "Tricotine",
+   "tier": "gem",
+   "accept": [
+    "tricotine"
+   ]
+  },
+  {
+   "id": "w:Piña",
+   "name": "Piña",
+   "title": "Piña",
+   "tier": "gem",
+   "accept": [
+    "pina"
+   ]
+  },
+  {
+   "id": "w:Ninon",
+   "name": "Ninon",
+   "title": "Ninon",
+   "tier": "gem",
+   "accept": [
+    "ninon"
+   ]
+  },
+  {
+   "id": "w:Zibeline",
+   "name": "Zibeline",
+   "title": "Zibeline",
+   "tier": "gem",
+   "accept": [
+    "zibeline"
+   ]
+  }
+ ]
+}

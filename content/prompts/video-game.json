@@ -1,0 +1,1990 @@
+{
+ "id": "video-game",
+ "prompt": "Name a video game",
+ "answers": [
+  {
+   "id": "w:Minecraft",
+   "name": "Minecraft",
+   "title": "Minecraft",
+   "tier": "common",
+   "accept": [
+    "minecraft"
+   ]
+  },
+  {
+   "id": "w:Fortnite",
+   "name": "Fortnite",
+   "title": "Fortnite",
+   "tier": "common",
+   "accept": [
+    "fortnite"
+   ]
+  },
+  {
+   "id": "w:Super Mario Bros.",
+   "name": "Super Mario Bros.",
+   "title": "Super Mario Bros.",
+   "tier": "common",
+   "accept": [
+    "mario",
+    "super mario",
+    "super mario bros"
+   ]
+  },
+  {
+   "id": "w:The Legend of Zelda",
+   "name": "The Legend of Zelda",
+   "title": "The Legend of Zelda",
+   "tier": "common",
+   "accept": [
+    "legend of zelda",
+    "zelda"
+   ]
+  },
+  {
+   "id": "w:Tetris",
+   "name": "Tetris",
+   "title": "Tetris",
+   "tier": "common",
+   "accept": [
+    "tetris"
+   ]
+  },
+  {
+   "id": "w:Pac-Man",
+   "name": "Pac-Man",
+   "title": "Pac-Man",
+   "tier": "common",
+   "accept": [
+    "pac man"
+   ]
+  },
+  {
+   "id": "w:Pong",
+   "name": "Pong",
+   "title": "Pong",
+   "tier": "common",
+   "accept": [
+    "pong"
+   ]
+  },
+  {
+   "id": "w:Grand Theft Auto V",
+   "name": "Grand Theft Auto V",
+   "title": "Grand Theft Auto V",
+   "tier": "common",
+   "accept": [
+    "grand theft auto",
+    "grand theft auto 5",
+    "grand theft auto v",
+    "gta",
+    "gta 5",
+    "gta v"
+   ]
+  },
+  {
+   "id": "w:Call of Duty",
+   "name": "Call of Duty",
+   "title": "Call of Duty",
+   "tier": "common",
+   "accept": [
+    "call of duty",
+    "cod"
+   ]
+  },
+  {
+   "id": "w:FIFA",
+   "name": "FIFA",
+   "title": "FIFA",
+   "tier": "common",
+   "accept": [
+    "fifa"
+   ]
+  },
+  {
+   "id": "w:Pokémon Red and Blue",
+   "name": "Pokémon Red and Blue",
+   "title": "Pokémon Red and Blue",
+   "tier": "common",
+   "accept": [
+    "pokemon",
+    "pokemon blue",
+    "pokemon red",
+    "pokemon red and blue"
+   ]
+  },
+  {
+   "id": "w:Candy Crush Saga",
+   "name": "Candy Crush Saga",
+   "title": "Candy Crush Saga",
+   "tier": "common",
+   "accept": [
+    "candy crush",
+    "candy crush saga"
+   ]
+  },
+  {
+   "id": "w:Among Us",
+   "name": "Among Us",
+   "title": "Among Us",
+   "tier": "common",
+   "accept": [
+    "among us"
+   ]
+  },
+  {
+   "id": "w:Roblox",
+   "name": "Roblox",
+   "title": "Roblox",
+   "tier": "common",
+   "accept": [
+    "roblox"
+   ]
+  },
+  {
+   "id": "w:Mario Kart",
+   "name": "Mario Kart",
+   "title": "Mario Kart",
+   "tier": "common",
+   "accept": [
+    "mario kart"
+   ]
+  },
+  {
+   "id": "w:Sonic the Hedgehog",
+   "name": "Sonic the Hedgehog",
+   "title": "Sonic the Hedgehog",
+   "tier": "common",
+   "accept": [
+    "sonic",
+    "sonic the hedgehog"
+   ]
+  },
+  {
+   "id": "w:Space Invaders",
+   "name": "Space Invaders",
+   "title": "Space Invaders",
+   "tier": "common",
+   "accept": [
+    "space invaders"
+   ]
+  },
+  {
+   "id": "w:Donkey Kong",
+   "name": "Donkey Kong",
+   "title": "Donkey Kong",
+   "tier": "known",
+   "accept": [
+    "donkey kong"
+   ]
+  },
+  {
+   "id": "w:Street Fighter II",
+   "name": "Street Fighter II",
+   "title": "Street Fighter II",
+   "tier": "known",
+   "accept": [
+    "street fighter",
+    "street fighter 2",
+    "street fighter ii"
+   ]
+  },
+  {
+   "id": "w:Mortal Kombat",
+   "name": "Mortal Kombat",
+   "title": "Mortal Kombat",
+   "tier": "known",
+   "accept": [
+    "mortal kombat"
+   ]
+  },
+  {
+   "id": "w:Tekken",
+   "name": "Tekken",
+   "title": "Tekken",
+   "tier": "known",
+   "accept": [
+    "tekken"
+   ]
+  },
+  {
+   "id": "w:Halo: Combat Evolved",
+   "name": "Halo: Combat Evolved",
+   "title": "Halo: Combat Evolved",
+   "tier": "known",
+   "accept": [
+    "halo",
+    "halo combat evolved"
+   ]
+  },
+  {
+   "id": "w:Counter-Strike",
+   "name": "Counter-Strike",
+   "title": "Counter-Strike",
+   "tier": "known",
+   "accept": [
+    "counter strike"
+   ]
+  },
+  {
+   "id": "w:The Sims",
+   "name": "The Sims",
+   "title": "The Sims",
+   "tier": "known",
+   "accept": [
+    "sims"
+   ]
+  },
+  {
+   "id": "w:SimCity",
+   "name": "SimCity",
+   "title": "SimCity",
+   "tier": "known",
+   "accept": [
+    "simcity"
+   ]
+  },
+  {
+   "id": "w:Age of Empires",
+   "name": "Age of Empires",
+   "title": "Age of Empires",
+   "tier": "known",
+   "accept": [
+    "age of empires"
+   ]
+  },
+  {
+   "id": "w:Civilization (series)",
+   "name": "Civilization",
+   "title": "Civilization (series)",
+   "tier": "known",
+   "accept": [
+    "civ",
+    "civilization"
+   ]
+  },
+  {
+   "id": "w:World of Warcraft",
+   "name": "World of Warcraft",
+   "title": "World of Warcraft",
+   "tier": "known",
+   "accept": [
+    "world of warcraft",
+    "wow"
+   ]
+  },
+  {
+   "id": "w:League of Legends",
+   "name": "League of Legends",
+   "title": "League of Legends",
+   "tier": "known",
+   "accept": [
+    "league",
+    "league of legends",
+    "lol"
+   ]
+  },
+  {
+   "id": "w:Dota 2",
+   "name": "Dota 2",
+   "title": "Dota 2",
+   "tier": "known",
+   "accept": [
+    "dota",
+    "dota 2"
+   ]
+  },
+  {
+   "id": "w:Overwatch",
+   "name": "Overwatch",
+   "title": "Overwatch",
+   "tier": "known",
+   "accept": [
+    "overwatch"
+   ]
+  },
+  {
+   "id": "w:Valorant",
+   "name": "Valorant",
+   "title": "Valorant",
+   "tier": "known",
+   "accept": [
+    "valorant"
+   ]
+  },
+  {
+   "id": "w:Apex Legends",
+   "name": "Apex Legends",
+   "title": "Apex Legends",
+   "tier": "known",
+   "accept": [
+    "apex legends"
+   ]
+  },
+  {
+   "id": "w:PUBG: Battlegrounds",
+   "name": "PUBG: Battlegrounds",
+   "title": "PUBG: Battlegrounds",
+   "tier": "known",
+   "accept": [
+    "pubg",
+    "pubg battlegrounds"
+   ]
+  },
+  {
+   "id": "w:Red Dead Redemption 2",
+   "name": "Red Dead Redemption 2",
+   "title": "Red Dead Redemption 2",
+   "tier": "known",
+   "accept": [
+    "rdr2",
+    "red dead",
+    "red dead redemption",
+    "red dead redemption 2"
+   ]
+  },
+  {
+   "id": "w:The Witcher 3: Wild Hunt",
+   "name": "The Witcher 3: Wild Hunt",
+   "title": "The Witcher 3: Wild Hunt",
+   "tier": "known",
+   "accept": [
+    "witcher",
+    "witcher 3",
+    "witcher 3 wild hunt"
+   ]
+  },
+  {
+   "id": "w:Skyrim",
+   "name": "Skyrim",
+   "title": "Skyrim",
+   "tier": "known",
+   "accept": [
+    "elder scrolls skyrim",
+    "elder scrolls v skyrim",
+    "skyrim"
+   ]
+  },
+  {
+   "id": "w:Fallout 4",
+   "name": "Fallout 4",
+   "title": "Fallout 4",
+   "tier": "known",
+   "accept": [
+    "fallout",
+    "fallout 4"
+   ]
+  },
+  {
+   "id": "w:God of War",
+   "name": "God of War",
+   "title": "God of War",
+   "tier": "known",
+   "accept": [
+    "god of war"
+   ]
+  },
+  {
+   "id": "w:Uncharted",
+   "name": "Uncharted",
+   "title": "Uncharted",
+   "tier": "known",
+   "accept": [
+    "uncharted"
+   ]
+  },
+  {
+   "id": "w:The Last of Us",
+   "name": "The Last of Us",
+   "title": "The Last of Us",
+   "tier": "known",
+   "accept": [
+    "last of us"
+   ]
+  },
+  {
+   "id": "w:Assassin's Creed",
+   "name": "Assassin's Creed",
+   "title": "Assassin's Creed",
+   "tier": "known",
+   "accept": [
+    "assassins creed"
+   ]
+  },
+  {
+   "id": "w:Resident Evil",
+   "name": "Resident Evil",
+   "title": "Resident Evil",
+   "tier": "known",
+   "accept": [
+    "resident evil"
+   ]
+  },
+  {
+   "id": "w:Metal Gear Solid",
+   "name": "Metal Gear Solid",
+   "title": "Metal Gear Solid",
+   "tier": "known",
+   "accept": [
+    "metal gear solid"
+   ]
+  },
+  {
+   "id": "w:Final Fantasy VII",
+   "name": "Final Fantasy VII",
+   "title": "Final Fantasy VII",
+   "tier": "known",
+   "accept": [
+    "ff7",
+    "final fantasy",
+    "final fantasy 7",
+    "final fantasy vii"
+   ]
+  },
+  {
+   "id": "w:Kingdom Hearts",
+   "name": "Kingdom Hearts",
+   "title": "Kingdom Hearts",
+   "tier": "known",
+   "accept": [
+    "kingdom hearts"
+   ]
+  },
+  {
+   "id": "w:Animal Crossing: New Horizons",
+   "name": "Animal Crossing: New Horizons",
+   "title": "Animal Crossing: New Horizons",
+   "tier": "known",
+   "accept": [
+    "animal crossing",
+    "animal crossing new horizons"
+   ]
+  },
+  {
+   "id": "w:Super Smash Bros.",
+   "name": "Super Smash Bros.",
+   "title": "Super Smash Bros.",
+   "tier": "known",
+   "accept": [
+    "smash",
+    "smash bros",
+    "super smash bros"
+   ]
+  },
+  {
+   "id": "w:Splatoon",
+   "name": "Splatoon",
+   "title": "Splatoon",
+   "tier": "known",
+   "accept": [
+    "splatoon"
+   ]
+  },
+  {
+   "id": "w:Angry Birds",
+   "name": "Angry Birds",
+   "title": "Angry Birds",
+   "tier": "known",
+   "accept": [
+    "angry birds"
+   ]
+  },
+  {
+   "id": "w:Temple Run",
+   "name": "Temple Run",
+   "title": "Temple Run",
+   "tier": "known",
+   "accept": [
+    "temple run"
+   ]
+  },
+  {
+   "id": "w:Subway Surfers",
+   "name": "Subway Surfers",
+   "title": "Subway Surfers",
+   "tier": "known",
+   "accept": [
+    "subway surfers"
+   ]
+  },
+  {
+   "id": "w:Fruit Ninja",
+   "name": "Fruit Ninja",
+   "title": "Fruit Ninja",
+   "tier": "known",
+   "accept": [
+    "fruit ninja"
+   ]
+  },
+  {
+   "id": "w:Flappy Bird",
+   "name": "Flappy Bird",
+   "title": "Flappy Bird",
+   "tier": "known",
+   "accept": [
+    "flappy bird"
+   ]
+  },
+  {
+   "id": "w:Cut the Rope",
+   "name": "Cut the Rope",
+   "title": "Cut the Rope",
+   "tier": "known",
+   "accept": [
+    "cut the rope"
+   ]
+  },
+  {
+   "id": "w:Plants vs. Zombies",
+   "name": "Plants vs. Zombies",
+   "title": "Plants vs. Zombies",
+   "tier": "known",
+   "accept": [
+    "plants vs zombies",
+    "pvz"
+   ]
+  },
+  {
+   "id": "w:Clash of Clans",
+   "name": "Clash of Clans",
+   "title": "Clash of Clans",
+   "tier": "known",
+   "accept": [
+    "clash of clans"
+   ]
+  },
+  {
+   "id": "w:Clash Royale",
+   "name": "Clash Royale",
+   "title": "Clash Royale",
+   "tier": "known",
+   "accept": [
+    "clash royale"
+   ]
+  },
+  {
+   "id": "w:Genshin Impact",
+   "name": "Genshin Impact",
+   "title": "Genshin Impact",
+   "tier": "known",
+   "accept": [
+    "genshin impact"
+   ]
+  },
+  {
+   "id": "w:Stardew Valley",
+   "name": "Stardew Valley",
+   "title": "Stardew Valley",
+   "tier": "known",
+   "accept": [
+    "stardew valley"
+   ]
+  },
+  {
+   "id": "w:Terraria",
+   "name": "Terraria",
+   "title": "Terraria",
+   "tier": "known",
+   "accept": [
+    "terraria"
+   ]
+  },
+  {
+   "id": "w:Cyberpunk 2077",
+   "name": "Cyberpunk 2077",
+   "title": "Cyberpunk 2077",
+   "tier": "known",
+   "accept": [
+    "cyberpunk 2077"
+   ]
+  },
+  {
+   "id": "w:Elden Ring",
+   "name": "Elden Ring",
+   "title": "Elden Ring",
+   "tier": "known",
+   "accept": [
+    "elden ring"
+   ]
+  },
+  {
+   "id": "w:Dark Souls",
+   "name": "Dark Souls",
+   "title": "Dark Souls",
+   "tier": "known",
+   "accept": [
+    "dark souls"
+   ]
+  },
+  {
+   "id": "w:Hollow Knight",
+   "name": "Hollow Knight",
+   "title": "Hollow Knight",
+   "tier": "known",
+   "accept": [
+    "hollow knight"
+   ]
+  },
+  {
+   "id": "w:Celeste",
+   "name": "Celeste",
+   "title": "Celeste",
+   "tier": "known",
+   "accept": [
+    "celeste"
+   ]
+  },
+  {
+   "id": "w:Hades (video game)",
+   "name": "Hades",
+   "title": "Hades (video game)",
+   "tier": "known",
+   "accept": [
+    "hades"
+   ]
+  },
+  {
+   "id": "w:Portal 2",
+   "name": "Portal 2",
+   "title": "Portal 2",
+   "tier": "known",
+   "accept": [
+    "portal 2"
+   ]
+  },
+  {
+   "id": "w:Half-Life 2",
+   "name": "Half-Life 2",
+   "title": "Half-Life 2",
+   "tier": "known",
+   "accept": [
+    "half life 2"
+   ]
+  },
+  {
+   "id": "w:Left 4 Dead",
+   "name": "Left 4 Dead",
+   "title": "Left 4 Dead",
+   "tier": "known",
+   "accept": [
+    "left 4 dead"
+   ]
+  },
+  {
+   "id": "w:Team Fortress 2",
+   "name": "Team Fortress 2",
+   "title": "Team Fortress 2",
+   "tier": "known",
+   "accept": [
+    "team fortress 2"
+   ]
+  },
+  {
+   "id": "w:Rocket League",
+   "name": "Rocket League",
+   "title": "Rocket League",
+   "tier": "known",
+   "accept": [
+    "rocket league"
+   ]
+  },
+  {
+   "id": "w:Need for Speed",
+   "name": "Need for Speed",
+   "title": "Need for Speed",
+   "tier": "known",
+   "accept": [
+    "need for speed"
+   ]
+  },
+  {
+   "id": "w:Gran Turismo",
+   "name": "Gran Turismo",
+   "title": "Gran Turismo",
+   "tier": "known",
+   "accept": [
+    "gran turismo"
+   ]
+  },
+  {
+   "id": "w:Forza Horizon",
+   "name": "Forza Horizon",
+   "title": "Forza Horizon",
+   "tier": "known",
+   "accept": [
+    "forza horizon"
+   ]
+  },
+  {
+   "id": "w:Crash Bandicoot",
+   "name": "Crash Bandicoot",
+   "title": "Crash Bandicoot",
+   "tier": "known",
+   "accept": [
+    "crash bandicoot"
+   ]
+  },
+  {
+   "id": "w:Spyro the Dragon",
+   "name": "Spyro the Dragon",
+   "title": "Spyro the Dragon",
+   "tier": "known",
+   "accept": [
+    "spyro the dragon"
+   ]
+  },
+  {
+   "id": "w:Tomb Raider",
+   "name": "Tomb Raider",
+   "title": "Tomb Raider",
+   "tier": "known",
+   "accept": [
+    "tomb raider"
+   ]
+  },
+  {
+   "id": "w:Prince of Persia",
+   "name": "Prince of Persia",
+   "title": "Prince of Persia",
+   "tier": "known",
+   "accept": [
+    "prince of persia"
+   ]
+  },
+  {
+   "id": "w:Doom (1993 video game)",
+   "name": "Doom",
+   "title": "Doom (1993 video game)",
+   "tier": "known",
+   "accept": [
+    "doom"
+   ]
+  },
+  {
+   "id": "w:Quake",
+   "name": "Quake",
+   "title": "Quake",
+   "tier": "known",
+   "accept": [
+    "quake"
+   ]
+  },
+  {
+   "id": "w:Wolfenstein 3D",
+   "name": "Wolfenstein 3D",
+   "title": "Wolfenstein 3D",
+   "tier": "known",
+   "accept": [
+    "wolfenstein",
+    "wolfenstein 3d"
+   ]
+  },
+  {
+   "id": "w:Duke Nukem 3D",
+   "name": "Duke Nukem 3D",
+   "title": "Duke Nukem 3D",
+   "tier": "known",
+   "accept": [
+    "duke nukem",
+    "duke nukem 3d"
+   ]
+  },
+  {
+   "id": "w:Pitfall!",
+   "name": "Pitfall!",
+   "title": "Pitfall!",
+   "tier": "uncommon",
+   "accept": [
+    "pitfall"
+   ]
+  },
+  {
+   "id": "w:Adventure (1980 video game)",
+   "name": "Adventure",
+   "title": "Adventure (1980 video game)",
+   "tier": "uncommon",
+   "accept": [
+    "adventure"
+   ]
+  },
+  {
+   "id": "w:Asteroids",
+   "name": "Asteroids",
+   "title": "Asteroids",
+   "tier": "uncommon",
+   "accept": [
+    "asteroids"
+   ]
+  },
+  {
+   "id": "w:Galaga",
+   "name": "Galaga",
+   "title": "Galaga",
+   "tier": "uncommon",
+   "accept": [
+    "galaga"
+   ]
+  },
+  {
+   "id": "w:Frogger",
+   "name": "Frogger",
+   "title": "Frogger",
+   "tier": "uncommon",
+   "accept": [
+    "frogger"
+   ]
+  },
+  {
+   "id": "w:Centipede",
+   "name": "Centipede",
+   "title": "Centipede",
+   "tier": "uncommon",
+   "accept": [
+    "centipede"
+   ]
+  },
+  {
+   "id": "w:Missile Command",
+   "name": "Missile Command",
+   "title": "Missile Command",
+   "tier": "uncommon",
+   "accept": [
+    "missile command"
+   ]
+  },
+  {
+   "id": "w:Defender",
+   "name": "Defender",
+   "title": "Defender",
+   "tier": "uncommon",
+   "accept": [
+    "defender"
+   ]
+  },
+  {
+   "id": "w:Dig Dug",
+   "name": "Dig Dug",
+   "title": "Dig Dug",
+   "tier": "uncommon",
+   "accept": [
+    "dig dug"
+   ]
+  },
+  {
+   "id": "w:Q*bert",
+   "name": "Q*bert",
+   "title": "Q*bert",
+   "tier": "uncommon",
+   "accept": [
+    "q bert"
+   ]
+  },
+  {
+   "id": "w:Joust",
+   "name": "Joust",
+   "title": "Joust",
+   "tier": "uncommon",
+   "accept": [
+    "joust"
+   ]
+  },
+  {
+   "id": "w:Pole Position",
+   "name": "Pole Position",
+   "title": "Pole Position",
+   "tier": "uncommon",
+   "accept": [
+    "pole position"
+   ]
+  },
+  {
+   "id": "w:Paperboy",
+   "name": "Paperboy",
+   "title": "Paperboy",
+   "tier": "uncommon",
+   "accept": [
+    "paperboy"
+   ]
+  },
+  {
+   "id": "w:Double Dragon",
+   "name": "Double Dragon",
+   "title": "Double Dragon",
+   "tier": "uncommon",
+   "accept": [
+    "double dragon"
+   ]
+  },
+  {
+   "id": "w:Contra",
+   "name": "Contra",
+   "title": "Contra",
+   "tier": "uncommon",
+   "accept": [
+    "contra"
+   ]
+  },
+  {
+   "id": "w:Mega Man",
+   "name": "Mega Man",
+   "title": "Mega Man",
+   "tier": "uncommon",
+   "accept": [
+    "mega man"
+   ]
+  },
+  {
+   "id": "w:Castlevania",
+   "name": "Castlevania",
+   "title": "Castlevania",
+   "tier": "uncommon",
+   "accept": [
+    "castlevania"
+   ]
+  },
+  {
+   "id": "w:Metroid",
+   "name": "Metroid",
+   "title": "Metroid",
+   "tier": "uncommon",
+   "accept": [
+    "metroid"
+   ]
+  },
+  {
+   "id": "w:Kirby's Dream Land",
+   "name": "Kirby's Dream Land",
+   "title": "Kirby's Dream Land",
+   "tier": "uncommon",
+   "accept": [
+    "kirby",
+    "kirbys dream land"
+   ]
+  },
+  {
+   "id": "w:Earthbound",
+   "name": "Earthbound",
+   "title": "Earthbound",
+   "tier": "uncommon",
+   "accept": [
+    "earthbound"
+   ]
+  },
+  {
+   "id": "w:Chrono Trigger",
+   "name": "Chrono Trigger",
+   "title": "Chrono Trigger",
+   "tier": "uncommon",
+   "accept": [
+    "chrono trigger"
+   ]
+  },
+  {
+   "id": "w:Secret of Mana",
+   "name": "Secret of Mana",
+   "title": "Secret of Mana",
+   "tier": "uncommon",
+   "accept": [
+    "secret of mana"
+   ]
+  },
+  {
+   "id": "w:Phantasy Star",
+   "name": "Phantasy Star",
+   "title": "Phantasy Star",
+   "tier": "uncommon",
+   "accept": [
+    "phantasy star"
+   ]
+  },
+  {
+   "id": "w:Ecco the Dolphin",
+   "name": "Ecco the Dolphin",
+   "title": "Ecco the Dolphin",
+   "tier": "uncommon",
+   "accept": [
+    "ecco the dolphin"
+   ]
+  },
+  {
+   "id": "w:Streets of Rage",
+   "name": "Streets of Rage",
+   "title": "Streets of Rage",
+   "tier": "uncommon",
+   "accept": [
+    "streets of rage"
+   ]
+  },
+  {
+   "id": "w:Golden Axe",
+   "name": "Golden Axe",
+   "title": "Golden Axe",
+   "tier": "uncommon",
+   "accept": [
+    "golden axe"
+   ]
+  },
+  {
+   "id": "w:Altered Beast",
+   "name": "Altered Beast",
+   "title": "Altered Beast",
+   "tier": "uncommon",
+   "accept": [
+    "altered beast"
+   ]
+  },
+  {
+   "id": "w:Shinobi",
+   "name": "Shinobi",
+   "title": "Shinobi",
+   "tier": "uncommon",
+   "accept": [
+    "shinobi"
+   ]
+  },
+  {
+   "id": "w:Gunstar Heroes",
+   "name": "Gunstar Heroes",
+   "title": "Gunstar Heroes",
+   "tier": "uncommon",
+   "accept": [
+    "gunstar heroes"
+   ]
+  },
+  {
+   "id": "w:Earthworm Jim",
+   "name": "Earthworm Jim",
+   "title": "Earthworm Jim",
+   "tier": "uncommon",
+   "accept": [
+    "earthworm jim"
+   ]
+  },
+  {
+   "id": "w:Banjo-Kazooie",
+   "name": "Banjo-Kazooie",
+   "title": "Banjo-Kazooie",
+   "tier": "uncommon",
+   "accept": [
+    "banjo kazooie"
+   ]
+  },
+  {
+   "id": "w:Conker's Bad Fur Day",
+   "name": "Conker's Bad Fur Day",
+   "title": "Conker's Bad Fur Day",
+   "tier": "uncommon",
+   "accept": [
+    "conkers bad fur day"
+   ]
+  },
+  {
+   "id": "w:GoldenEye 007",
+   "name": "GoldenEye 007",
+   "title": "GoldenEye 007",
+   "tier": "uncommon",
+   "accept": [
+    "goldeneye 007"
+   ]
+  },
+  {
+   "id": "w:Perfect Dark",
+   "name": "Perfect Dark",
+   "title": "Perfect Dark",
+   "tier": "uncommon",
+   "accept": [
+    "perfect dark"
+   ]
+  },
+  {
+   "id": "w:Diddy Kong Racing",
+   "name": "Diddy Kong Racing",
+   "title": "Diddy Kong Racing",
+   "tier": "uncommon",
+   "accept": [
+    "diddy kong racing"
+   ]
+  },
+  {
+   "id": "w:Star Fox 64",
+   "name": "Star Fox 64",
+   "title": "Star Fox 64",
+   "tier": "uncommon",
+   "accept": [
+    "star fox 64"
+   ]
+  },
+  {
+   "id": "w:Ocarina of Time",
+   "name": "Ocarina of Time",
+   "title": "Ocarina of Time",
+   "tier": "uncommon",
+   "accept": [
+    "legend of zelda ocarina of time",
+    "ocarina of time",
+    "zelda ocarina of time"
+   ]
+  },
+  {
+   "id": "w:Majora's Mask",
+   "name": "Majora's Mask",
+   "title": "Majora's Mask",
+   "tier": "uncommon",
+   "accept": [
+    "majoras mask",
+    "zelda majoras mask"
+   ]
+  },
+  {
+   "id": "w:Wind Waker",
+   "name": "Wind Waker",
+   "title": "Wind Waker",
+   "tier": "uncommon",
+   "accept": [
+    "wind waker"
+   ]
+  },
+  {
+   "id": "w:Twilight Princess",
+   "name": "Twilight Princess",
+   "title": "Twilight Princess",
+   "tier": "uncommon",
+   "accept": [
+    "twilight princess",
+    "zelda twilight princess"
+   ]
+  },
+  {
+   "id": "w:Breath of the Wild",
+   "name": "Breath of the Wild",
+   "title": "Breath of the Wild",
+   "tier": "uncommon",
+   "accept": [
+    "botw",
+    "breath of the wild",
+    "zelda breath of the wild"
+   ]
+  },
+  {
+   "id": "w:Tears of the Kingdom",
+   "name": "Tears of the Kingdom",
+   "title": "Tears of the Kingdom",
+   "tier": "uncommon",
+   "accept": [
+    "tears of the kingdom",
+    "totk"
+   ]
+  },
+  {
+   "id": "w:Myst",
+   "name": "Myst",
+   "title": "Myst",
+   "tier": "rare",
+   "accept": [
+    "myst"
+   ]
+  },
+  {
+   "id": "w:Riven",
+   "name": "Riven",
+   "title": "Riven",
+   "tier": "rare",
+   "accept": [
+    "riven"
+   ]
+  },
+  {
+   "id": "w:Monkey Island",
+   "name": "Monkey Island",
+   "title": "Monkey Island",
+   "tier": "rare",
+   "accept": [
+    "monkey island",
+    "secret of monkey island"
+   ]
+  },
+  {
+   "id": "w:Day of the Tentacle",
+   "name": "Day of the Tentacle",
+   "title": "Day of the Tentacle",
+   "tier": "rare",
+   "accept": [
+    "day of the tentacle"
+   ]
+  },
+  {
+   "id": "w:Grim Fandango",
+   "name": "Grim Fandango",
+   "title": "Grim Fandango",
+   "tier": "rare",
+   "accept": [
+    "grim fandango"
+   ]
+  },
+  {
+   "id": "w:Full Throttle",
+   "name": "Full Throttle",
+   "title": "Full Throttle",
+   "tier": "rare",
+   "accept": [
+    "full throttle"
+   ]
+  },
+  {
+   "id": "w:Sam & Max",
+   "name": "Sam & Max",
+   "title": "Sam & Max",
+   "tier": "rare",
+   "accept": [
+    "sam and max"
+   ]
+  },
+  {
+   "id": "w:King's Quest",
+   "name": "King's Quest",
+   "title": "King's Quest",
+   "tier": "rare",
+   "accept": [
+    "kings quest"
+   ]
+  },
+  {
+   "id": "w:Space Quest",
+   "name": "Space Quest",
+   "title": "Space Quest",
+   "tier": "rare",
+   "accept": [
+    "space quest"
+   ]
+  },
+  {
+   "id": "w:Leisure Suit Larry",
+   "name": "Leisure Suit Larry",
+   "title": "Leisure Suit Larry",
+   "tier": "rare",
+   "accept": [
+    "leisure suit larry"
+   ]
+  },
+  {
+   "id": "w:Police Quest",
+   "name": "Police Quest",
+   "title": "Police Quest",
+   "tier": "rare",
+   "accept": [
+    "police quest"
+   ]
+  },
+  {
+   "id": "w:Maniac Mansion",
+   "name": "Maniac Mansion",
+   "title": "Maniac Mansion",
+   "tier": "rare",
+   "accept": [
+    "maniac mansion"
+   ]
+  },
+  {
+   "id": "w:Zork",
+   "name": "Zork",
+   "title": "Zork",
+   "tier": "rare",
+   "accept": [
+    "zork"
+   ]
+  },
+  {
+   "id": "w:Colossal Cave Adventure",
+   "name": "Colossal Cave Adventure",
+   "title": "Colossal Cave Adventure",
+   "tier": "rare",
+   "accept": [
+    "colossal cave adventure"
+   ]
+  },
+  {
+   "id": "w:Rogue (video game)",
+   "name": "Rogue",
+   "title": "Rogue (video game)",
+   "tier": "rare",
+   "accept": [
+    "rogue"
+   ]
+  },
+  {
+   "id": "w:NetHack",
+   "name": "NetHack",
+   "title": "NetHack",
+   "tier": "rare",
+   "accept": [
+    "nethack"
+   ]
+  },
+  {
+   "id": "w:Dwarf Fortress",
+   "name": "Dwarf Fortress",
+   "title": "Dwarf Fortress",
+   "tier": "rare",
+   "accept": [
+    "dwarf fortress"
+   ]
+  },
+  {
+   "id": "w:Elite (video game)",
+   "name": "Elite",
+   "title": "Elite (video game)",
+   "tier": "rare",
+   "accept": [
+    "elite"
+   ]
+  },
+  {
+   "id": "w:Ultima",
+   "name": "Ultima",
+   "title": "Ultima",
+   "tier": "rare",
+   "accept": [
+    "ultima"
+   ]
+  },
+  {
+   "id": "w:Wizardry",
+   "name": "Wizardry",
+   "title": "Wizardry",
+   "tier": "rare",
+   "accept": [
+    "wizardry"
+   ]
+  },
+  {
+   "id": "w:Might and Magic",
+   "name": "Might and Magic",
+   "title": "Might and Magic",
+   "tier": "rare",
+   "accept": [
+    "might and magic"
+   ]
+  },
+  {
+   "id": "w:Baldur's Gate",
+   "name": "Baldur's Gate",
+   "title": "Baldur's Gate",
+   "tier": "rare",
+   "accept": [
+    "baldurs gate"
+   ]
+  },
+  {
+   "id": "w:Planescape: Torment",
+   "name": "Planescape: Torment",
+   "title": "Planescape: Torment",
+   "tier": "rare",
+   "accept": [
+    "planescape torment"
+   ]
+  },
+  {
+   "id": "w:Deus Ex",
+   "name": "Deus Ex",
+   "title": "Deus Ex",
+   "tier": "rare",
+   "accept": [
+    "deus ex"
+   ]
+  },
+  {
+   "id": "w:System Shock",
+   "name": "System Shock",
+   "title": "System Shock",
+   "tier": "rare",
+   "accept": [
+    "system shock"
+   ]
+  },
+  {
+   "id": "w:Thief: The Dark Project",
+   "name": "Thief: The Dark Project",
+   "title": "Thief: The Dark Project",
+   "tier": "rare",
+   "accept": [
+    "thief the dark project"
+   ]
+  },
+  {
+   "id": "w:Half-Life",
+   "name": "Half-Life",
+   "title": "Half-Life",
+   "tier": "rare",
+   "accept": [
+    "half life"
+   ]
+  },
+  {
+   "id": "w:StarCraft",
+   "name": "StarCraft",
+   "title": "StarCraft",
+   "tier": "rare",
+   "accept": [
+    "starcraft"
+   ]
+  },
+  {
+   "id": "w:Warcraft III",
+   "name": "Warcraft III",
+   "title": "Warcraft III",
+   "tier": "rare",
+   "accept": [
+    "warcraft iii"
+   ]
+  },
+  {
+   "id": "w:Diablo II",
+   "name": "Diablo II",
+   "title": "Diablo II",
+   "tier": "rare",
+   "accept": [
+    "diablo ii"
+   ]
+  },
+  {
+   "id": "w:Command & Conquer",
+   "name": "Command & Conquer",
+   "title": "Command & Conquer",
+   "tier": "rare",
+   "accept": [
+    "command and conquer"
+   ]
+  },
+  {
+   "id": "w:Dune II",
+   "name": "Dune II",
+   "title": "Dune II",
+   "tier": "rare",
+   "accept": [
+    "dune ii"
+   ]
+  },
+  {
+   "id": "w:Total Annihilation",
+   "name": "Total Annihilation",
+   "title": "Total Annihilation",
+   "tier": "rare",
+   "accept": [
+    "total annihilation"
+   ]
+  },
+  {
+   "id": "w:Homeworld",
+   "name": "Homeworld",
+   "title": "Homeworld",
+   "tier": "rare",
+   "accept": [
+    "homeworld"
+   ]
+  },
+  {
+   "id": "w:Tropico",
+   "name": "Tropico",
+   "title": "Tropico",
+   "tier": "rare",
+   "accept": [
+    "tropico"
+   ]
+  },
+  {
+   "id": "w:Dungeon Keeper",
+   "name": "Dungeon Keeper",
+   "title": "Dungeon Keeper",
+   "tier": "rare",
+   "accept": [
+    "dungeon keeper"
+   ]
+  },
+  {
+   "id": "w:Theme Park (video game)",
+   "name": "Theme Park",
+   "title": "Theme Park (video game)",
+   "tier": "rare",
+   "accept": [
+    "theme park"
+   ]
+  },
+  {
+   "id": "w:Theme Hospital",
+   "name": "Theme Hospital",
+   "title": "Theme Hospital",
+   "tier": "rare",
+   "accept": [
+    "theme hospital"
+   ]
+  },
+  {
+   "id": "w:RollerCoaster Tycoon",
+   "name": "RollerCoaster Tycoon",
+   "title": "RollerCoaster Tycoon",
+   "tier": "rare",
+   "accept": [
+    "rollercoaster tycoon"
+   ]
+  },
+  {
+   "id": "w:Transport Tycoon",
+   "name": "Transport Tycoon",
+   "title": "Transport Tycoon",
+   "tier": "rare",
+   "accept": [
+    "transport tycoon"
+   ]
+  },
+  {
+   "id": "w:Sid Meier's Pirates!",
+   "name": "Sid Meier's Pirates!",
+   "title": "Sid Meier's Pirates!",
+   "tier": "rare",
+   "accept": [
+    "sid meiers pirates"
+   ]
+  },
+  {
+   "id": "w:Lemmings",
+   "name": "Lemmings",
+   "title": "Lemmings",
+   "tier": "rare",
+   "accept": [
+    "lemmings"
+   ]
+  },
+  {
+   "id": "w:Worms (series)",
+   "name": "Worms",
+   "title": "Worms (series)",
+   "tier": "rare",
+   "accept": [
+    "worms"
+   ]
+  },
+  {
+   "id": "w:Cannon Fodder",
+   "name": "Cannon Fodder",
+   "title": "Cannon Fodder",
+   "tier": "rare",
+   "accept": [
+    "cannon fodder"
+   ]
+  },
+  {
+   "id": "w:Sensible Soccer",
+   "name": "Sensible Soccer",
+   "title": "Sensible Soccer",
+   "tier": "rare",
+   "accept": [
+    "sensible soccer"
+   ]
+  },
+  {
+   "id": "w:Championship Manager",
+   "name": "Championship Manager",
+   "title": "Championship Manager",
+   "tier": "rare",
+   "accept": [
+    "championship manager"
+   ]
+  },
+  {
+   "id": "w:Football Manager",
+   "name": "Football Manager",
+   "title": "Football Manager",
+   "tier": "rare",
+   "accept": [
+    "football manager"
+   ]
+  },
+  {
+   "id": "w:Ico",
+   "name": "Ico",
+   "title": "Ico",
+   "tier": "buried",
+   "accept": [
+    "ico"
+   ]
+  },
+  {
+   "id": "w:Shadow of the Colossus",
+   "name": "Shadow of the Colossus",
+   "title": "Shadow of the Colossus",
+   "tier": "buried",
+   "accept": [
+    "shadow of the colossus"
+   ]
+  },
+  {
+   "id": "w:Journey (2012 video game)",
+   "name": "Journey",
+   "title": "Journey (2012 video game)",
+   "tier": "buried",
+   "accept": [
+    "journey"
+   ]
+  },
+  {
+   "id": "w:Flower (video game)",
+   "name": "Flower",
+   "title": "Flower (video game)",
+   "tier": "buried",
+   "accept": [
+    "flower"
+   ]
+  },
+  {
+   "id": "w:Braid (video game)",
+   "name": "Braid",
+   "title": "Braid (video game)",
+   "tier": "buried",
+   "accept": [
+    "braid"
+   ]
+  },
+  {
+   "id": "w:Fez (video game)",
+   "name": "Fez",
+   "title": "Fez (video game)",
+   "tier": "buried",
+   "accept": [
+    "fez"
+   ]
+  },
+  {
+   "id": "w:Limbo (video game)",
+   "name": "Limbo",
+   "title": "Limbo (video game)",
+   "tier": "buried",
+   "accept": [
+    "limbo"
+   ]
+  },
+  {
+   "id": "w:Inside (video game)",
+   "name": "Inside",
+   "title": "Inside (video game)",
+   "tier": "buried",
+   "accept": [
+    "inside"
+   ]
+  },
+  {
+   "id": "w:Papers, Please",
+   "name": "Papers, Please",
+   "title": "Papers, Please",
+   "tier": "buried",
+   "accept": [
+    "papers please"
+   ]
+  },
+  {
+   "id": "w:Undertale",
+   "name": "Undertale",
+   "title": "Undertale",
+   "tier": "buried",
+   "accept": [
+    "undertale"
+   ]
+  },
+  {
+   "id": "w:Return of the Obra Dinn",
+   "name": "Return of the Obra Dinn",
+   "title": "Return of the Obra Dinn",
+   "tier": "buried",
+   "accept": [
+    "return of the obra dinn"
+   ]
+  },
+  {
+   "id": "w:Disco Elysium",
+   "name": "Disco Elysium",
+   "title": "Disco Elysium",
+   "tier": "buried",
+   "accept": [
+    "disco elysium"
+   ]
+  },
+  {
+   "id": "w:Outer Wilds",
+   "name": "Outer Wilds",
+   "title": "Outer Wilds",
+   "tier": "buried",
+   "accept": [
+    "outer wilds"
+   ]
+  },
+  {
+   "id": "w:Baba Is You",
+   "name": "Baba Is You",
+   "title": "Baba Is You",
+   "tier": "buried",
+   "accept": [
+    "baba is you"
+   ]
+  },
+  {
+   "id": "w:Katamari Damacy",
+   "name": "Katamari Damacy",
+   "title": "Katamari Damacy",
+   "tier": "buried",
+   "accept": [
+    "katamari damacy"
+   ]
+  },
+  {
+   "id": "w:Okami",
+   "name": "Okami",
+   "title": "Okami",
+   "tier": "buried",
+   "accept": [
+    "okami"
+   ]
+  },
+  {
+   "id": "w:Rez",
+   "name": "Rez",
+   "title": "Rez",
+   "tier": "buried",
+   "accept": [
+    "rez"
+   ]
+  },
+  {
+   "id": "w:Parappa the Rapper",
+   "name": "Parappa the Rapper",
+   "title": "Parappa the Rapper",
+   "tier": "buried",
+   "accept": [
+    "parappa the rapper"
+   ]
+  },
+  {
+   "id": "w:Vib-Ribbon",
+   "name": "Vib-Ribbon",
+   "title": "Vib-Ribbon",
+   "tier": "buried",
+   "accept": [
+    "vib ribbon"
+   ]
+  },
+  {
+   "id": "w:Noita",
+   "name": "Noita",
+   "title": "Noita",
+   "tier": "buried",
+   "accept": [
+    "noita"
+   ]
+  },
+  {
+   "id": "w:Spelunky",
+   "name": "Spelunky",
+   "title": "Spelunky",
+   "tier": "buried",
+   "accept": [
+    "spelunky"
+   ]
+  },
+  {
+   "id": "w:Dead Cells",
+   "name": "Dead Cells",
+   "title": "Dead Cells",
+   "tier": "buried",
+   "accept": [
+    "dead cells"
+   ]
+  },
+  {
+   "id": "w:Slay the Spire",
+   "name": "Slay the Spire",
+   "title": "Slay the Spire",
+   "tier": "buried",
+   "accept": [
+    "slay the spire"
+   ]
+  },
+  {
+   "id": "w:Balatro",
+   "name": "Balatro",
+   "title": "Balatro",
+   "tier": "buried",
+   "accept": [
+    "balatro"
+   ]
+  },
+  {
+   "id": "w:Vampire Survivors",
+   "name": "Vampire Survivors",
+   "title": "Vampire Survivors",
+   "tier": "buried",
+   "accept": [
+    "vampire survivors"
+   ]
+  },
+  {
+   "id": "w:Cuphead",
+   "name": "Cuphead",
+   "title": "Cuphead",
+   "tier": "buried",
+   "accept": [
+    "cuphead"
+   ]
+  },
+  {
+   "id": "w:Untitled Goose Game",
+   "name": "Untitled Goose Game",
+   "title": "Untitled Goose Game",
+   "tier": "buried",
+   "accept": [
+    "untitled goose game"
+   ]
+  },
+  {
+   "id": "w:Among Trees",
+   "name": "Among Trees",
+   "title": "Among Trees",
+   "tier": "buried",
+   "accept": [
+    "among trees"
+   ]
+  },
+  {
+   "id": "w:Cookie Clicker",
+   "name": "Cookie Clicker",
+   "title": "Cookie Clicker",
+   "tier": "gem",
+   "accept": [
+    "cookie clicker"
+   ]
+  },
+  {
+   "id": "w:A Dark Room",
+   "name": "A Dark Room",
+   "title": "A Dark Room",
+   "tier": "gem",
+   "accept": [
+    "a dark room"
+   ]
+  },
+  {
+   "id": "w:Progress Quest",
+   "name": "Progress Quest",
+   "title": "Progress Quest",
+   "tier": "gem",
+   "accept": [
+    "progress quest"
+   ]
+  },
+  {
+   "id": "w:Kittens Game",
+   "name": "Kittens Game",
+   "title": "Kittens Game",
+   "tier": "gem",
+   "accept": [
+    "kittens game"
+   ]
+  },
+  {
+   "id": "w:Universal Paperclips",
+   "name": "Universal Paperclips",
+   "title": "Universal Paperclips",
+   "tier": "gem",
+   "accept": [
+    "universal paperclips"
+   ]
+  },
+  {
+   "id": "w:Candy Box",
+   "name": "Candy Box",
+   "title": "Candy Box",
+   "tier": "gem",
+   "accept": [
+    "candy box"
+   ]
+  },
+  {
+   "id": "w:Spaceship",
+   "name": "Spaceship",
+   "title": "Spaceship",
+   "tier": "gem",
+   "accept": [
+    "spaceship"
+   ]
+  },
+  {
+   "id": "w:Frog Fractions",
+   "name": "Frog Fractions",
+   "title": "Frog Fractions",
+   "tier": "gem",
+   "accept": [
+    "frog fractions"
+   ]
+  },
+  {
+   "id": "w:Sunless Sea",
+   "name": "Sunless Sea",
+   "title": "Sunless Sea",
+   "tier": "gem",
+   "accept": [
+    "sunless sea"
+   ]
+  },
+  {
+   "id": "w:Dear Esther",
+   "name": "Dear Esther",
+   "title": "Dear Esther",
+   "tier": "gem",
+   "accept": [
+    "dear esther"
+   ]
+  },
+  {
+   "id": "w:Gone Home",
+   "name": "Gone Home",
+   "title": "Gone Home",
+   "tier": "gem",
+   "accept": [
+    "gone home"
+   ]
+  },
+  {
+   "id": "w:Stanley Parable",
+   "name": "Stanley Parable",
+   "title": "Stanley Parable",
+   "tier": "gem",
+   "accept": [
+    "stanley parable"
+   ]
+  },
+  {
+   "id": "w:Kentucky Route Zero",
+   "name": "Kentucky Route Zero",
+   "title": "Kentucky Route Zero",
+   "tier": "gem",
+   "accept": [
+    "kentucky route zero"
+   ]
+  },
+  {
+   "id": "w:Papers",
+   "name": "Papers",
+   "title": "Papers",
+   "tier": "gem",
+   "accept": [
+    "papers"
+   ]
+  },
+  {
+   "id": "w:Everything (video game)",
+   "name": "Everything",
+   "title": "Everything (video game)",
+   "tier": "gem",
+   "accept": [
+    "everything"
+   ]
+  }
+ ]
+}

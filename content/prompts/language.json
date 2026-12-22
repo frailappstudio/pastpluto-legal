@@ -1,0 +1,1063 @@
+{
+ "id": "language",
+ "prompt": "Name a language",
+ "answers": [
+  {
+   "id": "w:English",
+   "name": "English",
+   "title": "English",
+   "tier": "common",
+   "accept": [
+    "english"
+   ]
+  },
+  {
+   "id": "w:Spanish",
+   "name": "Spanish",
+   "title": "Spanish",
+   "tier": "common",
+   "accept": [
+    "espanol",
+    "spanish"
+   ]
+  },
+  {
+   "id": "w:French",
+   "name": "French",
+   "title": "French",
+   "tier": "common",
+   "accept": [
+    "french"
+   ]
+  },
+  {
+   "id": "w:German",
+   "name": "German",
+   "title": "German",
+   "tier": "common",
+   "accept": [
+    "german"
+   ]
+  },
+  {
+   "id": "w:Chinese",
+   "name": "Chinese",
+   "title": "Chinese",
+   "tier": "common",
+   "accept": [
+    "chinese",
+    "chinese language"
+   ]
+  },
+  {
+   "id": "w:Arabic",
+   "name": "Arabic",
+   "title": "Arabic",
+   "tier": "common",
+   "accept": [
+    "arabic"
+   ]
+  },
+  {
+   "id": "w:Hindi",
+   "name": "Hindi",
+   "title": "Hindi",
+   "tier": "common",
+   "accept": [
+    "hindi"
+   ]
+  },
+  {
+   "id": "w:Urdu",
+   "name": "Urdu",
+   "title": "Urdu",
+   "tier": "common",
+   "accept": [
+    "urdu"
+   ]
+  },
+  {
+   "id": "w:Portuguese",
+   "name": "Portuguese",
+   "title": "Portuguese",
+   "tier": "common",
+   "accept": [
+    "portuguese"
+   ]
+  },
+  {
+   "id": "w:Russian",
+   "name": "Russian",
+   "title": "Russian",
+   "tier": "common",
+   "accept": [
+    "russian"
+   ]
+  },
+  {
+   "id": "w:Japanese",
+   "name": "Japanese",
+   "title": "Japanese",
+   "tier": "common",
+   "accept": [
+    "japanese"
+   ]
+  },
+  {
+   "id": "w:Italian",
+   "name": "Italian",
+   "title": "Italian",
+   "tier": "common",
+   "accept": [
+    "italian"
+   ]
+  },
+  {
+   "id": "w:Korean",
+   "name": "Korean",
+   "title": "Korean",
+   "tier": "known",
+   "accept": [
+    "korean"
+   ]
+  },
+  {
+   "id": "w:Turkish",
+   "name": "Turkish",
+   "title": "Turkish",
+   "tier": "known",
+   "accept": [
+    "turkish"
+   ]
+  },
+  {
+   "id": "w:Dutch",
+   "name": "Dutch",
+   "title": "Dutch",
+   "tier": "known",
+   "accept": [
+    "dutch",
+    "nederlands"
+   ]
+  },
+  {
+   "id": "w:Greek",
+   "name": "Greek",
+   "title": "Greek",
+   "tier": "known",
+   "accept": [
+    "greek"
+   ]
+  },
+  {
+   "id": "w:Swedish",
+   "name": "Swedish",
+   "title": "Swedish",
+   "tier": "known",
+   "accept": [
+    "swedish"
+   ]
+  },
+  {
+   "id": "w:Bengali",
+   "name": "Bengali",
+   "title": "Bengali",
+   "tier": "known",
+   "accept": [
+    "bengali"
+   ]
+  },
+  {
+   "id": "w:Punjabi",
+   "name": "Punjabi",
+   "title": "Punjabi",
+   "tier": "known",
+   "accept": [
+    "punjabi"
+   ]
+  },
+  {
+   "id": "w:Polish",
+   "name": "Polish",
+   "title": "Polish",
+   "tier": "known",
+   "accept": [
+    "polish"
+   ]
+  },
+  {
+   "id": "w:Persian",
+   "name": "Persian",
+   "title": "Persian",
+   "tier": "known",
+   "accept": [
+    "farsi",
+    "persian"
+   ]
+  },
+  {
+   "id": "w:Vietnamese",
+   "name": "Vietnamese",
+   "title": "Vietnamese",
+   "tier": "known",
+   "accept": [
+    "vietnamese"
+   ]
+  },
+  {
+   "id": "w:Thai",
+   "name": "Thai",
+   "title": "Thai",
+   "tier": "known",
+   "accept": [
+    "thai"
+   ]
+  },
+  {
+   "id": "w:Latin",
+   "name": "Latin",
+   "title": "Latin",
+   "tier": "known",
+   "accept": [
+    "latin"
+   ]
+  },
+  {
+   "id": "w:Hebrew",
+   "name": "Hebrew",
+   "title": "Hebrew",
+   "tier": "known",
+   "accept": [
+    "hebrew"
+   ]
+  },
+  {
+   "id": "w:Indonesian",
+   "name": "Indonesian",
+   "title": "Indonesian",
+   "tier": "known",
+   "accept": [
+    "indonesian"
+   ]
+  },
+  {
+   "id": "w:Swahili",
+   "name": "Swahili",
+   "title": "Swahili",
+   "tier": "known",
+   "accept": [
+    "swahili"
+   ]
+  },
+  {
+   "id": "w:Tamil",
+   "name": "Tamil",
+   "title": "Tamil",
+   "tier": "known",
+   "accept": [
+    "tamil"
+   ]
+  },
+  {
+   "id": "w:Norwegian",
+   "name": "Norwegian",
+   "title": "Norwegian",
+   "tier": "known",
+   "accept": [
+    "norwegian"
+   ]
+  },
+  {
+   "id": "w:Danish",
+   "name": "Danish",
+   "title": "Danish",
+   "tier": "known",
+   "accept": [
+    "danish"
+   ]
+  },
+  {
+   "id": "w:Finnish",
+   "name": "Finnish",
+   "title": "Finnish",
+   "tier": "known",
+   "accept": [
+    "finnish"
+   ]
+  },
+  {
+   "id": "w:Ukrainian",
+   "name": "Ukrainian",
+   "title": "Ukrainian",
+   "tier": "known",
+   "accept": [
+    "ukrainian"
+   ]
+  },
+  {
+   "id": "w:Czech",
+   "name": "Czech",
+   "title": "Czech",
+   "tier": "known",
+   "accept": [
+    "czech"
+   ]
+  },
+  {
+   "id": "w:Romanian",
+   "name": "Romanian",
+   "title": "Romanian",
+   "tier": "known",
+   "accept": [
+    "romanian"
+   ]
+  },
+  {
+   "id": "w:Hungarian",
+   "name": "Hungarian",
+   "title": "Hungarian",
+   "tier": "known",
+   "accept": [
+    "hungarian"
+   ]
+  },
+  {
+   "id": "w:Mandarin Chinese",
+   "name": "Mandarin Chinese",
+   "title": "Mandarin Chinese",
+   "tier": "uncommon",
+   "accept": [
+    "mandarin",
+    "mandarin chinese"
+   ]
+  },
+  {
+   "id": "w:Cantonese",
+   "name": "Cantonese",
+   "title": "Cantonese",
+   "tier": "uncommon",
+   "accept": [
+    "cantonese"
+   ]
+  },
+  {
+   "id": "w:Pashto",
+   "name": "Pashto",
+   "title": "Pashto",
+   "tier": "uncommon",
+   "accept": [
+    "pashto"
+   ]
+  },
+  {
+   "id": "w:Sindhi",
+   "name": "Sindhi",
+   "title": "Sindhi",
+   "tier": "uncommon",
+   "accept": [
+    "sindhi"
+   ]
+  },
+  {
+   "id": "w:Gujarati",
+   "name": "Gujarati",
+   "title": "Gujarati",
+   "tier": "uncommon",
+   "accept": [
+    "gujarati"
+   ]
+  },
+  {
+   "id": "w:Marathi",
+   "name": "Marathi",
+   "title": "Marathi",
+   "tier": "uncommon",
+   "accept": [
+    "marathi"
+   ]
+  },
+  {
+   "id": "w:Telugu",
+   "name": "Telugu",
+   "title": "Telugu",
+   "tier": "uncommon",
+   "accept": [
+    "telugu"
+   ]
+  },
+  {
+   "id": "w:Malay",
+   "name": "Malay",
+   "title": "Malay",
+   "tier": "uncommon",
+   "accept": [
+    "malay"
+   ]
+  },
+  {
+   "id": "w:Tagalog",
+   "name": "Tagalog",
+   "title": "Tagalog",
+   "tier": "uncommon",
+   "accept": [
+    "filipino",
+    "tagalog"
+   ]
+  },
+  {
+   "id": "w:Welsh",
+   "name": "Welsh",
+   "title": "Welsh",
+   "tier": "uncommon",
+   "accept": [
+    "welsh"
+   ]
+  },
+  {
+   "id": "w:Irish",
+   "name": "Irish",
+   "title": "Irish",
+   "tier": "uncommon",
+   "accept": [
+    "irish"
+   ]
+  },
+  {
+   "id": "w:Scottish Gaelic",
+   "name": "Scottish Gaelic",
+   "title": "Scottish Gaelic",
+   "tier": "uncommon",
+   "accept": [
+    "gaelic",
+    "scots gaelic",
+    "scottish gaelic"
+   ]
+  },
+  {
+   "id": "w:Afrikaans",
+   "name": "Afrikaans",
+   "title": "Afrikaans",
+   "tier": "uncommon",
+   "accept": [
+    "afrikaans"
+   ]
+  },
+  {
+   "id": "w:Zulu",
+   "name": "Zulu",
+   "title": "Zulu",
+   "tier": "uncommon",
+   "accept": [
+    "zulu"
+   ]
+  },
+  {
+   "id": "w:Xhosa",
+   "name": "Xhosa",
+   "title": "Xhosa",
+   "tier": "uncommon",
+   "accept": [
+    "xhosa"
+   ]
+  },
+  {
+   "id": "w:Amharic",
+   "name": "Amharic",
+   "title": "Amharic",
+   "tier": "uncommon",
+   "accept": [
+    "amharic"
+   ]
+  },
+  {
+   "id": "w:Somali",
+   "name": "Somali",
+   "title": "Somali",
+   "tier": "uncommon",
+   "accept": [
+    "somali"
+   ]
+  },
+  {
+   "id": "w:Yoruba",
+   "name": "Yoruba",
+   "title": "Yoruba",
+   "tier": "uncommon",
+   "accept": [
+    "yoruba"
+   ]
+  },
+  {
+   "id": "w:Hausa",
+   "name": "Hausa",
+   "title": "Hausa",
+   "tier": "uncommon",
+   "accept": [
+    "hausa"
+   ]
+  },
+  {
+   "id": "w:Catalan",
+   "name": "Catalan",
+   "title": "Catalan",
+   "tier": "uncommon",
+   "accept": [
+    "catalan"
+   ]
+  },
+  {
+   "id": "w:Basque",
+   "name": "Basque",
+   "title": "Basque",
+   "tier": "uncommon",
+   "accept": [
+    "basque"
+   ]
+  },
+  {
+   "id": "w:Serbian",
+   "name": "Serbian",
+   "title": "Serbian",
+   "tier": "uncommon",
+   "accept": [
+    "serbian"
+   ]
+  },
+  {
+   "id": "w:Croatian",
+   "name": "Croatian",
+   "title": "Croatian",
+   "tier": "uncommon",
+   "accept": [
+    "croatian"
+   ]
+  },
+  {
+   "id": "w:Bulgarian",
+   "name": "Bulgarian",
+   "title": "Bulgarian",
+   "tier": "uncommon",
+   "accept": [
+    "bulgarian"
+   ]
+  },
+  {
+   "id": "w:Slovak",
+   "name": "Slovak",
+   "title": "Slovak",
+   "tier": "uncommon",
+   "accept": [
+    "slovak"
+   ]
+  },
+  {
+   "id": "w:Lithuanian",
+   "name": "Lithuanian",
+   "title": "Lithuanian",
+   "tier": "uncommon",
+   "accept": [
+    "lithuanian"
+   ]
+  },
+  {
+   "id": "w:Icelandic",
+   "name": "Icelandic",
+   "title": "Icelandic",
+   "tier": "uncommon",
+   "accept": [
+    "icelandic"
+   ]
+  },
+  {
+   "id": "w:Georgian",
+   "name": "Georgian",
+   "title": "Georgian",
+   "tier": "uncommon",
+   "accept": [
+    "georgian"
+   ]
+  },
+  {
+   "id": "w:Armenian",
+   "name": "Armenian",
+   "title": "Armenian",
+   "tier": "uncommon",
+   "accept": [
+    "armenian"
+   ]
+  },
+  {
+   "id": "w:Kazakh",
+   "name": "Kazakh",
+   "title": "Kazakh",
+   "tier": "uncommon",
+   "accept": [
+    "kazakh"
+   ]
+  },
+  {
+   "id": "w:Mongolian",
+   "name": "Mongolian",
+   "title": "Mongolian",
+   "tier": "uncommon",
+   "accept": [
+    "mongolian"
+   ]
+  },
+  {
+   "id": "w:Nepali",
+   "name": "Nepali",
+   "title": "Nepali",
+   "tier": "uncommon",
+   "accept": [
+    "nepali"
+   ]
+  },
+  {
+   "id": "w:Sinhala",
+   "name": "Sinhala",
+   "title": "Sinhala",
+   "tier": "uncommon",
+   "accept": [
+    "sinhala",
+    "sinhalese"
+   ]
+  },
+  {
+   "id": "w:Burmese",
+   "name": "Burmese",
+   "title": "Burmese",
+   "tier": "uncommon",
+   "accept": [
+    "burmese"
+   ]
+  },
+  {
+   "id": "w:Khmer",
+   "name": "Khmer",
+   "title": "Khmer",
+   "tier": "uncommon",
+   "accept": [
+    "khmer"
+   ]
+  },
+  {
+   "id": "w:Esperanto",
+   "name": "Esperanto",
+   "title": "Esperanto",
+   "tier": "uncommon",
+   "accept": [
+    "esperanto"
+   ]
+  },
+  {
+   "id": "w:Sanskrit",
+   "name": "Sanskrit",
+   "title": "Sanskrit",
+   "tier": "uncommon",
+   "accept": [
+    "sanskrit"
+   ]
+  },
+  {
+   "id": "w:Kurdish",
+   "name": "Kurdish",
+   "title": "Kurdish",
+   "tier": "uncommon",
+   "accept": [
+    "kurdish"
+   ]
+  },
+  {
+   "id": "w:Albanian",
+   "name": "Albanian",
+   "title": "Albanian",
+   "tier": "uncommon",
+   "accept": [
+    "albanian"
+   ]
+  },
+  {
+   "id": "w:Maltese",
+   "name": "Maltese",
+   "title": "Maltese",
+   "tier": "uncommon",
+   "accept": [
+    "maltese"
+   ]
+  },
+  {
+   "id": "w:Maori",
+   "name": "Maori",
+   "title": "Maori",
+   "tier": "rare",
+   "accept": [
+    "maori"
+   ]
+  },
+  {
+   "id": "w:Hawaiian",
+   "name": "Hawaiian",
+   "title": "Hawaiian",
+   "tier": "rare",
+   "accept": [
+    "hawaiian"
+   ]
+  },
+  {
+   "id": "w:Samoan",
+   "name": "Samoan",
+   "title": "Samoan",
+   "tier": "rare",
+   "accept": [
+    "samoan"
+   ]
+  },
+  {
+   "id": "w:Tongan",
+   "name": "Tongan",
+   "title": "Tongan",
+   "tier": "rare",
+   "accept": [
+    "tongan"
+   ]
+  },
+  {
+   "id": "w:Fijian",
+   "name": "Fijian",
+   "title": "Fijian",
+   "tier": "rare",
+   "accept": [
+    "fijian"
+   ]
+  },
+  {
+   "id": "w:Quechua",
+   "name": "Quechua",
+   "title": "Quechua",
+   "tier": "rare",
+   "accept": [
+    "quechua"
+   ]
+  },
+  {
+   "id": "w:Guarani",
+   "name": "Guarani",
+   "title": "Guarani",
+   "tier": "rare",
+   "accept": [
+    "guarani"
+   ]
+  },
+  {
+   "id": "w:Navajo",
+   "name": "Navajo",
+   "title": "Navajo",
+   "tier": "rare",
+   "accept": [
+    "navajo"
+   ]
+  },
+  {
+   "id": "w:Cherokee",
+   "name": "Cherokee",
+   "title": "Cherokee",
+   "tier": "rare",
+   "accept": [
+    "cherokee"
+   ]
+  },
+  {
+   "id": "w:Haitian Creole",
+   "name": "Haitian Creole",
+   "title": "Haitian Creole",
+   "tier": "rare",
+   "accept": [
+    "creole",
+    "haitian creole"
+   ]
+  },
+  {
+   "id": "w:Yiddish",
+   "name": "Yiddish",
+   "title": "Yiddish",
+   "tier": "rare",
+   "accept": [
+    "yiddish"
+   ]
+  },
+  {
+   "id": "w:Aramaic",
+   "name": "Aramaic",
+   "title": "Aramaic",
+   "tier": "rare",
+   "accept": [
+    "aramaic"
+   ]
+  },
+  {
+   "id": "w:Old English",
+   "name": "Old English",
+   "title": "Old English",
+   "tier": "rare",
+   "accept": [
+    "old english"
+   ]
+  },
+  {
+   "id": "w:Old Norse",
+   "name": "Old Norse",
+   "title": "Old Norse",
+   "tier": "rare",
+   "accept": [
+    "old norse"
+   ]
+  },
+  {
+   "id": "w:Ancient Greek",
+   "name": "Ancient Greek",
+   "title": "Ancient Greek",
+   "tier": "rare",
+   "accept": [
+    "ancient greek",
+    "classical greek"
+   ]
+  },
+  {
+   "id": "w:Tibetan",
+   "name": "Tibetan",
+   "title": "Tibetan",
+   "tier": "rare",
+   "accept": [
+    "tibetan"
+   ]
+  },
+  {
+   "id": "w:Uyghur",
+   "name": "Uyghur",
+   "title": "Uyghur",
+   "tier": "rare",
+   "accept": [
+    "uyghur"
+   ]
+  },
+  {
+   "id": "w:Kannada",
+   "name": "Kannada",
+   "title": "Kannada",
+   "tier": "rare",
+   "accept": [
+    "kannada"
+   ]
+  },
+  {
+   "id": "w:Malayalam",
+   "name": "Malayalam",
+   "title": "Malayalam",
+   "tier": "rare",
+   "accept": [
+    "malayalam"
+   ]
+  },
+  {
+   "id": "w:Balochi",
+   "name": "Balochi",
+   "title": "Balochi",
+   "tier": "rare",
+   "accept": [
+    "balochi"
+   ]
+  },
+  {
+   "id": "w:Saraiki",
+   "name": "Saraiki",
+   "title": "Saraiki",
+   "tier": "rare",
+   "accept": [
+    "saraiki"
+   ]
+  },
+  {
+   "id": "w:Kashmiri",
+   "name": "Kashmiri",
+   "title": "Kashmiri",
+   "tier": "rare",
+   "accept": [
+    "kashmiri"
+   ]
+  },
+  {
+   "id": "w:Breton",
+   "name": "Breton",
+   "title": "Breton",
+   "tier": "buried",
+   "accept": [
+    "breton"
+   ]
+  },
+  {
+   "id": "w:Cornish",
+   "name": "Cornish",
+   "title": "Cornish",
+   "tier": "buried",
+   "accept": [
+    "cornish"
+   ]
+  },
+  {
+   "id": "w:Manx",
+   "name": "Manx",
+   "title": "Manx",
+   "tier": "buried",
+   "accept": [
+    "manx"
+   ]
+  },
+  {
+   "id": "w:Faroese",
+   "name": "Faroese",
+   "title": "Faroese",
+   "tier": "buried",
+   "accept": [
+    "faroese"
+   ]
+  },
+  {
+   "id": "w:Luxembourgish",
+   "name": "Luxembourgish",
+   "title": "Luxembourgish",
+   "tier": "buried",
+   "accept": [
+    "luxembourgish"
+   ]
+  },
+  {
+   "id": "w:Frisian",
+   "name": "Frisian",
+   "title": "Frisian",
+   "tier": "buried",
+   "accept": [
+    "frisian"
+   ]
+  },
+  {
+   "id": "w:Romansh",
+   "name": "Romansh",
+   "title": "Romansh",
+   "tier": "buried",
+   "accept": [
+    "romansh"
+   ]
+  },
+  {
+   "id": "w:Sardinian",
+   "name": "Sardinian",
+   "title": "Sardinian",
+   "tier": "buried",
+   "accept": [
+    "sardinian"
+   ]
+  },
+  {
+   "id": "w:Corsican",
+   "name": "Corsican",
+   "title": "Corsican",
+   "tier": "buried",
+   "accept": [
+    "corsican"
+   ]
+  },
+  {
+   "id": "w:Occitan",
+   "name": "Occitan",
+   "title": "Occitan",
+   "tier": "buried",
+   "accept": [
+    "occitan"
+   ]
+  },
+  {
+   "id": "w:Ladino",
+   "name": "Ladino",
+   "title": "Ladino",
+   "tier": "buried",
+   "accept": [
+    "ladino"
+   ]
+  },
+  {
+   "id": "w:Chechen",
+   "name": "Chechen",
+   "title": "Chechen",
+   "tier": "buried",
+   "accept": [
+    "chechen"
+   ]
+  },
+  {
+   "id": "w:Klingon",
+   "name": "Klingon",
+   "title": "Klingon",
+   "tier": "gem",
+   "accept": [
+    "klingon"
+   ]
+  },
+  {
+   "id": "w:Elvish",
+   "name": "Elvish",
+   "title": "Elvish",
+   "tier": "gem",
+   "accept": [
+    "elvish",
+    "quenya",
+    "sindarin"
+   ]
+  },
+  {
+   "id": "w:Toki Pona",
+   "name": "Toki Pona",
+   "title": "Toki Pona",
+   "tier": "gem",
+   "accept": [
+    "toki pona"
+   ]
+  },
+  {
+   "id": "w:Volapük",
+   "name": "Volapük",
+   "title": "Volapük",
+   "tier": "gem",
+   "accept": [
+    "volapuk"
+   ]
+  },
+  {
+   "id": "w:Pirahã",
+   "name": "Pirahã",
+   "title": "Pirahã",
+   "tier": "gem",
+   "accept": [
+    "piraha"
+   ]
+  },
+  {
+   "id": "w:Silbo Gomero",
+   "name": "Silbo Gomero",
+   "title": "Silbo Gomero",
+   "tier": "gem",
+   "accept": [
+    "silbo gomero"
+   ]
+  },
+  {
+   "id": "w:Ainu",
+   "name": "Ainu",
+   "title": "Ainu",
+   "tier": "gem",
+   "accept": [
+    "ainu"
+   ]
+  }
+ ]
+}

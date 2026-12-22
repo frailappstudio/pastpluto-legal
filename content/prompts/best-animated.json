@@ -1,0 +1,238 @@
+{
+ "id": "best-animated",
+ "prompt": "Name a film that won the Oscar for Best Animated Feature",
+ "answers": [
+  {
+   "id": "w:Shrek",
+   "name": "Shrek",
+   "title": "Shrek",
+   "tier": "common",
+   "accept": [
+    "shrek"
+   ]
+  },
+  {
+   "id": "w:Frozen (2013 film)",
+   "name": "Frozen",
+   "title": "Frozen (2013 film)",
+   "tier": "common",
+   "accept": [
+    "frozen"
+   ]
+  },
+  {
+   "id": "w:Finding Nemo",
+   "name": "Finding Nemo",
+   "title": "Finding Nemo",
+   "tier": "common",
+   "accept": [
+    "finding nemo"
+   ]
+  },
+  {
+   "id": "w:Toy Story 3",
+   "name": "Toy Story 3",
+   "title": "Toy Story 3",
+   "tier": "common",
+   "accept": [
+    "toy story 3"
+   ]
+  },
+  {
+   "id": "w:Up (2009 film)",
+   "name": "Up",
+   "title": "Up (2009 film)",
+   "tier": "common",
+   "accept": [
+    "up"
+   ]
+  },
+  {
+   "id": "w:The Incredibles",
+   "name": "The Incredibles",
+   "title": "The Incredibles",
+   "tier": "known",
+   "accept": [
+    "incredibles"
+   ]
+  },
+  {
+   "id": "w:WALL-E",
+   "name": "WALL-E",
+   "title": "WALL-E",
+   "tier": "known",
+   "accept": [
+    "wall e",
+    "walle"
+   ]
+  },
+  {
+   "id": "w:Inside Out (2015 film)",
+   "name": "Inside Out",
+   "title": "Inside Out (2015 film)",
+   "tier": "known",
+   "accept": [
+    "inside out"
+   ]
+  },
+  {
+   "id": "w:Coco (2017 film)",
+   "name": "Coco",
+   "title": "Coco (2017 film)",
+   "tier": "known",
+   "accept": [
+    "coco"
+   ]
+  },
+  {
+   "id": "w:Spirited Away",
+   "name": "Spirited Away",
+   "title": "Spirited Away",
+   "tier": "known",
+   "accept": [
+    "spirited away"
+   ]
+  },
+  {
+   "id": "w:Ratatouille (film)",
+   "name": "Ratatouille",
+   "title": "Ratatouille (film)",
+   "tier": "known",
+   "accept": [
+    "ratatouille"
+   ]
+  },
+  {
+   "id": "w:Encanto",
+   "name": "Encanto",
+   "title": "Encanto",
+   "tier": "known",
+   "accept": [
+    "encanto"
+   ]
+  },
+  {
+   "id": "w:Zootopia",
+   "name": "Zootopia",
+   "title": "Zootopia",
+   "tier": "known",
+   "accept": [
+    "zootopia",
+    "zootropolis"
+   ]
+  },
+  {
+   "id": "w:Spider-Man: Into the Spider-Verse",
+   "name": "Spider-Man: Into the Spider-Verse",
+   "title": "Spider-Man: Into the Spider-Verse",
+   "tier": "known",
+   "accept": [
+    "into the spider verse",
+    "spider man into the spider verse",
+    "spider verse"
+   ]
+  },
+  {
+   "id": "w:Brave (2012 film)",
+   "name": "Brave",
+   "title": "Brave (2012 film)",
+   "tier": "uncommon",
+   "accept": [
+    "brave"
+   ]
+  },
+  {
+   "id": "w:Big Hero 6 (film)",
+   "name": "Big Hero 6",
+   "title": "Big Hero 6 (film)",
+   "tier": "uncommon",
+   "accept": [
+    "big hero 6"
+   ]
+  },
+  {
+   "id": "w:Toy Story 4",
+   "name": "Toy Story 4",
+   "title": "Toy Story 4",
+   "tier": "uncommon",
+   "accept": [
+    "toy story 4"
+   ]
+  },
+  {
+   "id": "w:Happy Feet",
+   "name": "Happy Feet",
+   "title": "Happy Feet",
+   "tier": "uncommon",
+   "accept": [
+    "happy feet"
+   ]
+  },
+  {
+   "id": "w:KPop Demon Hunters",
+   "name": "KPop Demon Hunters",
+   "title": "KPop Demon Hunters",
+   "tier": "uncommon",
+   "accept": [
+    "kpop demon hunters"
+   ]
+  },
+  {
+   "id": "w:Soul (2020 film)",
+   "name": "Soul",
+   "title": "Soul (2020 film)",
+   "tier": "uncommon",
+   "accept": [
+    "soul"
+   ]
+  },
+  {
+   "id": "w:Guillermo del Toro's Pinocchio",
+   "name": "Guillermo del Toro's Pinocchio",
+   "title": "Guillermo del Toro's Pinocchio",
+   "tier": "uncommon",
+   "accept": [
+    "guillermo del toros pinocchio",
+    "pinocchio"
+   ]
+  },
+  {
+   "id": "w:The Boy and the Heron",
+   "name": "The Boy and the Heron",
+   "title": "The Boy and the Heron",
+   "tier": "rare",
+   "accept": [
+    "boy and the heron"
+   ]
+  },
+  {
+   "id": "w:Wallace & Gromit: The Curse of the Were-Rabbit",
+   "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "tier": "rare",
+   "accept": [
+    "curse of the were rabbit",
+    "wallace and gromit",
+    "wallace and gromit the curse of the were rabbit"
+   ]
+  },
+  {
+   "id": "w:Rango (2011 film)",
+   "name": "Rango",
+   "title": "Rango (2011 film)",
+   "tier": "buried",
+   "accept": [
+    "rango"
+   ]
+  },
+  {
+   "id": "w:Flow (2024 film)",
+   "name": "Flow",
+   "title": "Flow (2024 film)",
+   "tier": "gem",
+   "accept": [
+    "flow"
+   ]
+  }
+ ]
+}

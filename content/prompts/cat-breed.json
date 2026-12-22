@@ -1,0 +1,878 @@
+{
+ "id": "cat-breed",
+ "prompt": "Name a cat breed",
+ "answers": [
+  {
+   "id": "w:Persian cat",
+   "name": "Persian cat",
+   "title": "Persian cat",
+   "tier": "common",
+   "accept": [
+    "persian",
+    "persian cat",
+    "persian cats"
+   ]
+  },
+  {
+   "id": "w:Siamese cat",
+   "name": "Siamese cat",
+   "title": "Siamese cat",
+   "tier": "common",
+   "accept": [
+    "siamese",
+    "siamese cat"
+   ]
+  },
+  {
+   "id": "w:Maine Coon",
+   "name": "Maine Coon",
+   "title": "Maine Coon",
+   "tier": "common",
+   "accept": [
+    "maincoon",
+    "maine coon",
+    "maine coon cat"
+   ]
+  },
+  {
+   "id": "w:Bengal cat",
+   "name": "Bengal cat",
+   "title": "Bengal cat",
+   "tier": "common",
+   "accept": [
+    "bengal",
+    "bengal cat"
+   ]
+  },
+  {
+   "id": "w:Ragdoll",
+   "name": "Ragdoll",
+   "title": "Ragdoll",
+   "tier": "common",
+   "accept": [
+    "rag doll",
+    "ragdoll"
+   ]
+  },
+  {
+   "id": "w:Sphynx cat",
+   "name": "Sphynx cat",
+   "title": "Sphynx cat",
+   "tier": "common",
+   "accept": [
+    "hairless cat",
+    "sphinx",
+    "sphynx",
+    "sphynx cat"
+   ]
+  },
+  {
+   "id": "w:British Shorthair",
+   "name": "British Shorthair",
+   "title": "British Shorthair",
+   "tier": "common",
+   "accept": [
+    "british blue",
+    "british shorthair"
+   ]
+  },
+  {
+   "id": "w:Scottish Fold",
+   "name": "Scottish Fold",
+   "title": "Scottish Fold",
+   "tier": "common",
+   "accept": [
+    "scottish fold"
+   ]
+  },
+  {
+   "id": "w:Russian Blue",
+   "name": "Russian Blue",
+   "title": "Russian Blue",
+   "tier": "common",
+   "accept": [
+    "russian blue"
+   ]
+  },
+  {
+   "id": "w:Abyssinian cat",
+   "name": "Abyssinian cat",
+   "title": "Abyssinian cat",
+   "tier": "common",
+   "accept": [
+    "abyssinian",
+    "abyssinian cat"
+   ]
+  },
+  {
+   "id": "w:Birman",
+   "name": "Birman",
+   "title": "Birman",
+   "tier": "known",
+   "accept": [
+    "birman",
+    "sacred cat of burma"
+   ]
+  },
+  {
+   "id": "w:Burmese cat",
+   "name": "Burmese cat",
+   "title": "Burmese cat",
+   "tier": "known",
+   "accept": [
+    "burmese",
+    "burmese cat"
+   ]
+  },
+  {
+   "id": "w:Norwegian Forest cat",
+   "name": "Norwegian Forest cat",
+   "title": "Norwegian Forest cat",
+   "tier": "known",
+   "accept": [
+    "norwegian forest",
+    "norwegian forest cat"
+   ]
+  },
+  {
+   "id": "w:Siberian cat",
+   "name": "Siberian cat",
+   "title": "Siberian cat",
+   "tier": "known",
+   "accept": [
+    "siberian",
+    "siberian cat"
+   ]
+  },
+  {
+   "id": "w:American Shorthair",
+   "name": "American Shorthair",
+   "title": "American Shorthair",
+   "tier": "known",
+   "accept": [
+    "american shorthair"
+   ]
+  },
+  {
+   "id": "w:Devon Rex",
+   "name": "Devon Rex",
+   "title": "Devon Rex",
+   "tier": "known",
+   "accept": [
+    "devon rex"
+   ]
+  },
+  {
+   "id": "w:Cornish Rex",
+   "name": "Cornish Rex",
+   "title": "Cornish Rex",
+   "tier": "known",
+   "accept": [
+    "cornish rex"
+   ]
+  },
+  {
+   "id": "w:Oriental Shorthair",
+   "name": "Oriental Shorthair",
+   "title": "Oriental Shorthair",
+   "tier": "known",
+   "accept": [
+    "oriental",
+    "oriental shorthair"
+   ]
+  },
+  {
+   "id": "w:Manx cat",
+   "name": "Manx cat",
+   "title": "Manx cat",
+   "tier": "known",
+   "accept": [
+    "manx",
+    "manx cat"
+   ]
+  },
+  {
+   "id": "w:Turkish Angora",
+   "name": "Turkish Angora",
+   "title": "Turkish Angora",
+   "tier": "known",
+   "accept": [
+    "angora",
+    "turkish angora"
+   ]
+  },
+  {
+   "id": "w:Turkish Van",
+   "name": "Turkish Van",
+   "title": "Turkish Van",
+   "tier": "known",
+   "accept": [
+    "turkish van",
+    "van cat"
+   ]
+  },
+  {
+   "id": "w:Exotic Shorthair",
+   "name": "Exotic Shorthair",
+   "title": "Exotic Shorthair",
+   "tier": "known",
+   "accept": [
+    "exotic",
+    "exotic shorthair"
+   ]
+  },
+  {
+   "id": "w:Himalayan cat",
+   "name": "Himalayan cat",
+   "title": "Himalayan cat",
+   "tier": "known",
+   "accept": [
+    "himalayan",
+    "himalayan cat"
+   ]
+  },
+  {
+   "id": "w:Savannah cat",
+   "name": "Savannah cat",
+   "title": "Savannah cat",
+   "tier": "known",
+   "accept": [
+    "savannah",
+    "savannah cat"
+   ]
+  },
+  {
+   "id": "w:Tonkinese cat",
+   "name": "Tonkinese cat",
+   "title": "Tonkinese cat",
+   "tier": "known",
+   "accept": [
+    "tonkinese",
+    "tonkinese cat"
+   ]
+  },
+  {
+   "id": "w:Balinese cat",
+   "name": "Balinese cat",
+   "title": "Balinese cat",
+   "tier": "known",
+   "accept": [
+    "balinese",
+    "balinese cat"
+   ]
+  },
+  {
+   "id": "w:Chartreux",
+   "name": "Chartreux",
+   "title": "Chartreux",
+   "tier": "known",
+   "accept": [
+    "chartreux"
+   ]
+  },
+  {
+   "id": "w:Egyptian Mau",
+   "name": "Egyptian Mau",
+   "title": "Egyptian Mau",
+   "tier": "known",
+   "accept": [
+    "egyptian mau",
+    "mau"
+   ]
+  },
+  {
+   "id": "w:Ocicat",
+   "name": "Ocicat",
+   "title": "Ocicat",
+   "tier": "known",
+   "accept": [
+    "ocicat"
+   ]
+  },
+  {
+   "id": "w:Somali cat",
+   "name": "Somali cat",
+   "title": "Somali cat",
+   "tier": "known",
+   "accept": [
+    "somali",
+    "somali cat"
+   ]
+  },
+  {
+   "id": "w:Munchkin cat",
+   "name": "Munchkin cat",
+   "title": "Munchkin cat",
+   "tier": "known",
+   "accept": [
+    "munchkin",
+    "munchkin cat"
+   ]
+  },
+  {
+   "id": "w:American Curl",
+   "name": "American Curl",
+   "title": "American Curl",
+   "tier": "known",
+   "accept": [
+    "american curl"
+   ]
+  },
+  {
+   "id": "w:Selkirk Rex",
+   "name": "Selkirk Rex",
+   "title": "Selkirk Rex",
+   "tier": "known",
+   "accept": [
+    "selkirk rex"
+   ]
+  },
+  {
+   "id": "w:Singapura",
+   "name": "Singapura",
+   "title": "Singapura",
+   "tier": "known",
+   "accept": [
+    "singapura"
+   ]
+  },
+  {
+   "id": "w:Havana Brown",
+   "name": "Havana Brown",
+   "title": "Havana Brown",
+   "tier": "known",
+   "accept": [
+    "havana",
+    "havana brown"
+   ]
+  },
+  {
+   "id": "w:Korat",
+   "name": "Korat",
+   "title": "Korat",
+   "tier": "known",
+   "accept": [
+    "korat"
+   ]
+  },
+  {
+   "id": "w:Bombay cat",
+   "name": "Bombay cat",
+   "title": "Bombay cat",
+   "tier": "known",
+   "accept": [
+    "bombay",
+    "bombay cat"
+   ]
+  },
+  {
+   "id": "w:LaPerm",
+   "name": "LaPerm",
+   "title": "LaPerm",
+   "tier": "known",
+   "accept": [
+    "laperm"
+   ]
+  },
+  {
+   "id": "w:Snowshoe cat",
+   "name": "Snowshoe cat",
+   "title": "Snowshoe cat",
+   "tier": "known",
+   "accept": [
+    "snowshoe",
+    "snowshoe cat"
+   ]
+  },
+  {
+   "id": "w:Toyger",
+   "name": "Toyger",
+   "title": "Toyger",
+   "tier": "uncommon",
+   "accept": [
+    "toyger"
+   ]
+  },
+  {
+   "id": "w:Pixie-bob",
+   "name": "Pixie-bob",
+   "title": "Pixie-bob",
+   "tier": "uncommon",
+   "accept": [
+    "pixie bob",
+    "pixiebob"
+   ]
+  },
+  {
+   "id": "w:Japanese Bobtail",
+   "name": "Japanese Bobtail",
+   "title": "Japanese Bobtail",
+   "tier": "uncommon",
+   "accept": [
+    "japanese bobtail"
+   ]
+  },
+  {
+   "id": "w:American Bobtail",
+   "name": "American Bobtail",
+   "title": "American Bobtail",
+   "tier": "uncommon",
+   "accept": [
+    "american bobtail"
+   ]
+  },
+  {
+   "id": "w:Kurilian Bobtail",
+   "name": "Kurilian Bobtail",
+   "title": "Kurilian Bobtail",
+   "tier": "uncommon",
+   "accept": [
+    "kurilian bobtail"
+   ]
+  },
+  {
+   "id": "w:Cymric cat",
+   "name": "Cymric cat",
+   "title": "Cymric cat",
+   "tier": "uncommon",
+   "accept": [
+    "cymric",
+    "cymric cat"
+   ]
+  },
+  {
+   "id": "w:Nebelung",
+   "name": "Nebelung",
+   "title": "Nebelung",
+   "tier": "uncommon",
+   "accept": [
+    "nebelung"
+   ]
+  },
+  {
+   "id": "w:Ragamuffin cat",
+   "name": "Ragamuffin cat",
+   "title": "Ragamuffin cat",
+   "tier": "uncommon",
+   "accept": [
+    "ragamuffin",
+    "ragamuffin cat"
+   ]
+  },
+  {
+   "id": "w:Peterbald",
+   "name": "Peterbald",
+   "title": "Peterbald",
+   "tier": "uncommon",
+   "accept": [
+    "peterbald"
+   ]
+  },
+  {
+   "id": "w:Donskoy cat",
+   "name": "Donskoy cat",
+   "title": "Donskoy cat",
+   "tier": "uncommon",
+   "accept": [
+    "don sphynx",
+    "donskoy",
+    "donskoy cat"
+   ]
+  },
+  {
+   "id": "w:Lykoi",
+   "name": "Lykoi",
+   "title": "Lykoi",
+   "tier": "uncommon",
+   "accept": [
+    "lykoi",
+    "werewolf cat"
+   ]
+  },
+  {
+   "id": "w:Khao Manee",
+   "name": "Khao Manee",
+   "title": "Khao Manee",
+   "tier": "uncommon",
+   "accept": [
+    "khao manee",
+    "white gem"
+   ]
+  },
+  {
+   "id": "w:Sokoke",
+   "name": "Sokoke",
+   "title": "Sokoke",
+   "tier": "uncommon",
+   "accept": [
+    "sokoke"
+   ]
+  },
+  {
+   "id": "w:Chausie",
+   "name": "Chausie",
+   "title": "Chausie",
+   "tier": "uncommon",
+   "accept": [
+    "chausie"
+   ]
+  },
+  {
+   "id": "w:Serengeti cat",
+   "name": "Serengeti cat",
+   "title": "Serengeti cat",
+   "tier": "uncommon",
+   "accept": [
+    "serengeti cat"
+   ]
+  },
+  {
+   "id": "w:Ukrainian Levkoy",
+   "name": "Ukrainian Levkoy",
+   "title": "Ukrainian Levkoy",
+   "tier": "uncommon",
+   "accept": [
+    "ukrainian levkoy"
+   ]
+  },
+  {
+   "id": "w:Minskin",
+   "name": "Minskin",
+   "title": "Minskin",
+   "tier": "uncommon",
+   "accept": [
+    "minskin"
+   ]
+  },
+  {
+   "id": "w:Bambino cat",
+   "name": "Bambino cat",
+   "title": "Bambino cat",
+   "tier": "uncommon",
+   "accept": [
+    "bambino",
+    "bambino cat"
+   ]
+  },
+  {
+   "id": "w:Burmilla",
+   "name": "Burmilla",
+   "title": "Burmilla",
+   "tier": "uncommon",
+   "accept": [
+    "burmilla"
+   ]
+  },
+  {
+   "id": "w:Asian cat",
+   "name": "Asian cat",
+   "title": "Asian cat",
+   "tier": "uncommon",
+   "accept": [
+    "asian",
+    "asian cat"
+   ]
+  },
+  {
+   "id": "w:Australian Mist",
+   "name": "Australian Mist",
+   "title": "Australian Mist",
+   "tier": "uncommon",
+   "accept": [
+    "australian mist"
+   ]
+  },
+  {
+   "id": "w:Colorpoint Shorthair",
+   "name": "Colorpoint Shorthair",
+   "title": "Colorpoint Shorthair",
+   "tier": "uncommon",
+   "accept": [
+    "colorpoint shorthair"
+   ]
+  },
+  {
+   "id": "w:Javanese cat",
+   "name": "Javanese cat",
+   "title": "Javanese cat",
+   "tier": "uncommon",
+   "accept": [
+    "javanese cat"
+   ]
+  },
+  {
+   "id": "w:Napoleon cat",
+   "name": "Napoleon cat",
+   "title": "Napoleon cat",
+   "tier": "uncommon",
+   "accept": [
+    "minuet",
+    "napoleon",
+    "napoleon cat"
+   ]
+  },
+  {
+   "id": "w:Highlander cat",
+   "name": "Highlander cat",
+   "title": "Highlander cat",
+   "tier": "uncommon",
+   "accept": [
+    "highlander",
+    "highlander cat"
+   ]
+  },
+  {
+   "id": "w:Arabian Mau",
+   "name": "Arabian Mau",
+   "title": "Arabian Mau",
+   "tier": "uncommon",
+   "accept": [
+    "arabian mau"
+   ]
+  },
+  {
+   "id": "w:Dwelf",
+   "name": "Dwelf",
+   "title": "Dwelf",
+   "tier": "rare",
+   "accept": [
+    "dwelf"
+   ]
+  },
+  {
+   "id": "w:Tiffanie",
+   "name": "Tiffanie",
+   "title": "Tiffanie",
+   "tier": "rare",
+   "accept": [
+    "tiffanie"
+   ]
+  },
+  {
+   "id": "w:Foreign White",
+   "name": "Foreign White",
+   "title": "Foreign White",
+   "tier": "rare",
+   "accept": [
+    "foreign white"
+   ]
+  },
+  {
+   "id": "w:York Chocolate",
+   "name": "York Chocolate",
+   "title": "York Chocolate",
+   "tier": "rare",
+   "accept": [
+    "york chocolate"
+   ]
+  },
+  {
+   "id": "w:Aphrodite Giant",
+   "name": "Aphrodite Giant",
+   "title": "Aphrodite Giant",
+   "tier": "rare",
+   "accept": [
+    "aphrodite giant"
+   ]
+  },
+  {
+   "id": "w:Chantilly-Tiffany",
+   "name": "Chantilly-Tiffany",
+   "title": "Chantilly-Tiffany",
+   "tier": "rare",
+   "accept": [
+    "chantilly tiffany"
+   ]
+  },
+  {
+   "id": "w:Thai cat",
+   "name": "Thai cat",
+   "title": "Thai cat",
+   "tier": "rare",
+   "accept": [
+    "old style siamese",
+    "thai",
+    "thai cat",
+    "traditional siamese"
+   ]
+  },
+  {
+   "id": "w:Wichien Maat",
+   "name": "Wichien Maat",
+   "title": "Wichien Maat",
+   "tier": "rare",
+   "accept": [
+    "wichien maat"
+   ]
+  },
+  {
+   "id": "w:Suphalak",
+   "name": "Suphalak",
+   "title": "Suphalak",
+   "tier": "rare",
+   "accept": [
+    "suphalak"
+   ]
+  },
+  {
+   "id": "w:Cyprus cat",
+   "name": "Cyprus cat",
+   "title": "Cyprus cat",
+   "tier": "buried",
+   "accept": [
+    "cyprus",
+    "cyprus cat"
+   ]
+  },
+  {
+   "id": "w:Karelian Bobtail",
+   "name": "Karelian Bobtail",
+   "title": "Karelian Bobtail",
+   "tier": "buried",
+   "accept": [
+    "karelian bobtail"
+   ]
+  },
+  {
+   "id": "w:Kinkalow",
+   "name": "Kinkalow",
+   "title": "Kinkalow",
+   "tier": "buried",
+   "accept": [
+    "kinkalow"
+   ]
+  },
+  {
+   "id": "w:Skookum cat",
+   "name": "Skookum cat",
+   "title": "Skookum cat",
+   "tier": "buried",
+   "accept": [
+    "skookum",
+    "skookum cat"
+   ]
+  },
+  {
+   "id": "w:Lambkin",
+   "name": "Lambkin",
+   "title": "Lambkin",
+   "tier": "buried",
+   "accept": [
+    "lambkin"
+   ]
+  },
+  {
+   "id": "w:Cheetoh",
+   "name": "Cheetoh",
+   "title": "Cheetoh",
+   "tier": "buried",
+   "accept": [
+    "cheetoh"
+   ]
+  },
+  {
+   "id": "w:Ashera",
+   "name": "Ashera",
+   "title": "Ashera",
+   "tier": "buried",
+   "accept": [
+    "ashera"
+   ]
+  },
+  {
+   "id": "w:Sam Sawet",
+   "name": "Sam Sawet",
+   "title": "Sam Sawet",
+   "tier": "buried",
+   "accept": [
+    "sam sawet"
+   ]
+  },
+  {
+   "id": "w:Mandalay cat",
+   "name": "Mandalay cat",
+   "title": "Mandalay cat",
+   "tier": "buried",
+   "accept": [
+    "mandalay",
+    "mandalay cat"
+   ]
+  },
+  {
+   "id": "w:Raas cat",
+   "name": "Raas cat",
+   "title": "Raas cat",
+   "tier": "buried",
+   "accept": [
+    "raas",
+    "raas cat"
+   ]
+  },
+  {
+   "id": "w:Neva Masquerade",
+   "name": "Neva Masquerade",
+   "title": "Neva Masquerade",
+   "tier": "buried",
+   "accept": [
+    "neva masquerade"
+   ]
+  },
+  {
+   "id": "w:European Shorthair",
+   "name": "European Shorthair",
+   "title": "European Shorthair",
+   "tier": "buried",
+   "accept": [
+    "european shorthair"
+   ]
+  },
+  {
+   "id": "w:Celtic Shorthair",
+   "name": "Celtic Shorthair",
+   "title": "Celtic Shorthair",
+   "tier": "buried",
+   "accept": [
+    "celtic shorthair"
+   ]
+  },
+  {
+   "id": "w:Mekong Bobtail",
+   "name": "Mekong Bobtail",
+   "title": "Mekong Bobtail",
+   "tier": "gem",
+   "accept": [
+    "mekong bobtail",
+    "thai bobtail"
+   ]
+  },
+  {
+   "id": "w:Dragon Li",
+   "name": "Dragon Li",
+   "title": "Dragon Li",
+   "tier": "gem",
+   "accept": [
+    "dragon li",
+    "li hua"
+   ]
+  },
+  {
+   "id": "w:Ojos Azules",
+   "name": "Ojos Azules",
+   "title": "Ojos Azules",
+   "tier": "gem",
+   "accept": [
+    "ojos azules"
+   ]
+  },
+  {
+   "id": "w:Lynx point",
+   "name": "Lynx point",
+   "title": "Lynx point",
+   "tier": "gem",
+   "accept": [
+    "lynx point",
+    "lynx point siamese"
+   ]
+  }
+ ]
+}

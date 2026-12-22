@@ -1,0 +1,392 @@
+{
+ "id": "moon-astronaut",
+ "prompt": "Name an Apollo astronaut who flew to the Moon",
+ "answers": [
+  {
+   "id": "Q1615",
+   "name": "Neil Armstrong",
+   "title": "Neil Armstrong",
+   "tier": "common",
+   "accept": [
+    "armstrong",
+    "armstrong neil",
+    "armstrong neil alden",
+    "astronaut armstrong",
+    "first man on moon",
+    "first man on the moon",
+    "janet shearon",
+    "neal armstrong",
+    "neil a armstrong",
+    "neil alden armstrong",
+    "neil armstorng",
+    "neil armstrong",
+    "niel armstrong"
+   ]
+  },
+  {
+   "id": "Q2252",
+   "name": "Buzz Aldrin",
+   "title": "Buzz Aldrin",
+   "tier": "common",
+   "accept": [
+    "aldrin",
+    "aldrin edwin eugene jr",
+    "buzz aldren",
+    "buzz aldrin",
+    "dr rendezvous",
+    "edwin aldrin",
+    "edwin aldrin jr",
+    "edwin buzz aldrin",
+    "edwin e aldrin",
+    "edwin e aldrin jr",
+    "edwin eugene aldrin",
+    "edwin eugene aldrin jr",
+    "edwin eugene jr aldrin",
+    "marion gaddys moon"
+   ]
+  },
+  {
+   "id": "Q104859",
+   "name": "Michael Collins",
+   "title": "Michael Collins (astronaut)",
+   "tier": "known",
+   "accept": [
+    "collins",
+    "michael collins"
+   ]
+  },
+  {
+   "id": "Q111240",
+   "name": "Jim Lovell",
+   "title": "Jim Lovell",
+   "tier": "known",
+   "accept": [
+    "james a lovell",
+    "james a lovell jr",
+    "james arthur lovell",
+    "james arthur lovell jr",
+    "james jim arthur lovell jr",
+    "james lovell",
+    "james lovell jr",
+    "jim a lovell jr",
+    "jim arthur lovell jr",
+    "jim lovell",
+    "lovell",
+    "marilyn lovell"
+   ]
+  },
+  {
+   "id": "Q174979",
+   "name": "Alan Shepard",
+   "title": "Alan Shepard",
+   "tier": "known",
+   "accept": [
+    "al shepard",
+    "alan b shepard",
+    "alan b shepard jr",
+    "alan b shepard junior",
+    "alan bartlett jr shepard",
+    "alan bartlett shepard",
+    "alan bartlett shepard jr",
+    "alan shepard",
+    "alan shepard jr",
+    "alan shephard",
+    "alan sheppard",
+    "first american in space",
+    "oldest person on the moon",
+    "shepard",
+    "shepard alan",
+    "shepard alan bartlett jr",
+    "shepards prayer"
+   ]
+  },
+  {
+   "id": "Q213076",
+   "name": "Pete Conrad",
+   "title": "Pete Conrad",
+   "tier": "uncommon",
+   "accept": [
+    "charles conrad",
+    "charles conrad jr",
+    "charles pete conrad",
+    "charles pete conrad jr",
+    "conrad",
+    "conrad pete",
+    "pete conrad",
+    "pete conrad jr"
+   ]
+  },
+  {
+   "id": "Q310924",
+   "name": "Alan Bean",
+   "title": "Alan Bean",
+   "tier": "uncommon",
+   "accept": [
+    "al bean",
+    "alan bean",
+    "alan l bean",
+    "alan lavern bean",
+    "bean"
+   ]
+  },
+  {
+   "id": "Q348358",
+   "name": "Jack Swigert",
+   "title": "Jack Swigert",
+   "tier": "uncommon",
+   "accept": [
+    "jack swigert",
+    "jack swigert jr",
+    "john l swigert",
+    "john l swigert jr",
+    "john leonard jack swigert jr",
+    "john leonard swigert",
+    "john leonard swigert jr",
+    "john swigert",
+    "john swigert jr",
+    "swigert"
+   ]
+  },
+  {
+   "id": "Q318965",
+   "name": "Fred Haise",
+   "title": "Fred Haise",
+   "tier": "uncommon",
+   "accept": [
+    "fred haise",
+    "fred haise jr",
+    "fred hayes",
+    "fred w haise",
+    "fred w haise jr",
+    "fred wallace haise",
+    "fred wallace haise jr",
+    "haise"
+   ]
+  },
+  {
+   "id": "Q107667",
+   "name": "John Young",
+   "title": "John Young (astronaut)",
+   "tier": "uncommon",
+   "accept": [
+    "captain john watts young",
+    "john w young",
+    "john watts young",
+    "john young",
+    "young"
+   ]
+  },
+  {
+   "id": "Q158486",
+   "name": "Gene Cernan",
+   "title": "Gene Cernan",
+   "tier": "uncommon",
+   "accept": [
+    "cernan",
+    "eugene a cernan",
+    "eugene andrew cernan",
+    "eugene cernan",
+    "gene cernan",
+    "last man on the moon"
+   ]
+  },
+  {
+   "id": "Q18762",
+   "name": "Frank Borman",
+   "title": "Frank Borman",
+   "tier": "rare",
+   "accept": [
+    "borman",
+    "borman frank",
+    "frank borman",
+    "frank borman ii",
+    "frank f borman ii",
+    "frank frederick borman",
+    "frank frederick borman ii"
+   ]
+  },
+  {
+   "id": "Q108886",
+   "name": "Harrison Schmitt",
+   "title": "Harrison Schmitt",
+   "tier": "rare",
+   "accept": [
+    "harrison h schmitt",
+    "harrison hagan jack schmitt",
+    "harrison hagan schmitt",
+    "harrison schmidt",
+    "harrison schmitt",
+    "jack schmitt",
+    "schmitt",
+    "schmitt harrison"
+   ]
+  },
+  {
+   "id": "Q112284",
+   "name": "Charles Duke",
+   "title": "Charles Duke",
+   "tier": "rare",
+   "accept": [
+    "charles duke",
+    "charles duke jr",
+    "charles m duke",
+    "charles m duke jr",
+    "charles moss duke",
+    "charles moss duke jr",
+    "charlie duke",
+    "duke",
+    "duke charles"
+   ]
+  },
+  {
+   "id": "Q278656",
+   "name": "David Scott",
+   "title": "David Scott",
+   "tier": "rare",
+   "accept": [
+    "dave scott",
+    "david r scott",
+    "david randolph scott",
+    "david scott",
+    "scott",
+    "scott david"
+   ]
+  },
+  {
+   "id": "Q295873",
+   "name": "Edgar Mitchell",
+   "title": "Edgar Mitchell",
+   "tier": "rare",
+   "accept": [
+    "edgar d mitchell",
+    "edgar dean mitchell",
+    "edgar dean mitchell dsc",
+    "edgar mitchell",
+    "mitchell"
+   ]
+  },
+  {
+   "id": "Q297801",
+   "name": "James Irwin",
+   "title": "James Irwin",
+   "tier": "rare",
+   "accept": [
+    "irwin",
+    "irwin james",
+    "james b irwin",
+    "james benson irwin",
+    "james irwin",
+    "jim irwin"
+   ]
+  },
+  {
+   "id": "Q19242",
+   "name": "William Anders",
+   "title": "William Anders",
+   "tier": "rare",
+   "accept": [
+    "anders",
+    "anders william",
+    "bill a anders",
+    "bill anders",
+    "w a anders",
+    "william a anders",
+    "william alison anders",
+    "william anders"
+   ]
+  },
+  {
+   "id": "Q316417",
+   "name": "Thomas P. Stafford",
+   "title": "Thomas P. Stafford",
+   "tier": "buried",
+   "accept": [
+    "general thomas p stafford",
+    "stafford",
+    "thomas p stafford",
+    "thomas patten stafford",
+    "thomas stafford",
+    "tom stafford"
+   ]
+  },
+  {
+   "id": "Q318513",
+   "name": "Ken Mattingly",
+   "title": "Ken Mattingly",
+   "tier": "buried",
+   "accept": [
+    "ken mattingly",
+    "ken mattingly ii",
+    "kenneth mattingly",
+    "kenneth mattingly ii",
+    "mattingly",
+    "thomas k mattingly",
+    "thomas k mattingly ii",
+    "thomas k mattingly jr",
+    "thomas kenneth ken mattingly",
+    "thomas kenneth mattingly",
+    "thomas kenneth mattingly ii",
+    "thomas mattingly",
+    "thomas mattingly ii"
+   ]
+  },
+  {
+   "id": "Q539385",
+   "name": "Alfred Worden",
+   "title": "Alfred Worden",
+   "tier": "buried",
+   "accept": [
+    "al worden",
+    "alfred m worden",
+    "alfred merrill worden",
+    "alfred worden",
+    "worden"
+   ]
+  },
+  {
+   "id": "Q375065",
+   "name": "Stuart Roosa",
+   "title": "Stuart Roosa",
+   "tier": "buried",
+   "accept": [
+    "roosa",
+    "stu roosa",
+    "stuart a roosa",
+    "stuart allen roosa",
+    "stuart allen roosa stuart a roosa",
+    "stuart roosa"
+   ]
+  },
+  {
+   "id": "Q502963",
+   "name": "Richard F. Gordon Jr.",
+   "title": "Richard F. Gordon Jr.",
+   "tier": "gem",
+   "accept": [
+    "dick gordon",
+    "richard f gordon",
+    "richard f gordon jr",
+    "richard francis gordon",
+    "richard francis gordon jr",
+    "richard gordon",
+    "richard gordon jr"
+   ]
+  },
+  {
+   "id": "Q313543",
+   "name": "Ronald Evans",
+   "title": "Ronald Evans (astronaut)",
+   "tier": "gem",
+   "accept": [
+    "evans",
+    "ron evans",
+    "ronald e evans",
+    "ronald e evans jr",
+    "ronald ellwin evans",
+    "ronald ellwin evans jr",
+    "ronald evans",
+    "ronald evans jr"
+   ]
+  }
+ ]
+}

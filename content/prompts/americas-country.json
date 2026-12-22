@@ -1,0 +1,331 @@
+{
+ "id": "americas-country",
+ "prompt": "Name a country in the Americas",
+ "answers": [
+  {
+   "id": "w:United States",
+   "name": "United States",
+   "title": "United States",
+   "tier": "common",
+   "accept": [
+    "america",
+    "united states",
+    "us",
+    "usa"
+   ]
+  },
+  {
+   "id": "w:Canada",
+   "name": "Canada",
+   "title": "Canada",
+   "tier": "common",
+   "accept": [
+    "canada"
+   ]
+  },
+  {
+   "id": "w:Mexico",
+   "name": "Mexico",
+   "title": "Mexico",
+   "tier": "common",
+   "accept": [
+    "mexico"
+   ]
+  },
+  {
+   "id": "w:Brazil",
+   "name": "Brazil",
+   "title": "Brazil",
+   "tier": "common",
+   "accept": [
+    "brazil"
+   ]
+  },
+  {
+   "id": "w:Argentina",
+   "name": "Argentina",
+   "title": "Argentina",
+   "tier": "common",
+   "accept": [
+    "argentina"
+   ]
+  },
+  {
+   "id": "w:Colombia",
+   "name": "Colombia",
+   "title": "Colombia",
+   "tier": "known",
+   "accept": [
+    "colombia"
+   ]
+  },
+  {
+   "id": "w:Chile",
+   "name": "Chile",
+   "title": "Chile",
+   "tier": "known",
+   "accept": [
+    "chile"
+   ]
+  },
+  {
+   "id": "w:Peru",
+   "name": "Peru",
+   "title": "Peru",
+   "tier": "known",
+   "accept": [
+    "peru"
+   ]
+  },
+  {
+   "id": "w:Cuba",
+   "name": "Cuba",
+   "title": "Cuba",
+   "tier": "known",
+   "accept": [
+    "cuba"
+   ]
+  },
+  {
+   "id": "w:Jamaica",
+   "name": "Jamaica",
+   "title": "Jamaica",
+   "tier": "known",
+   "accept": [
+    "jamaica"
+   ]
+  },
+  {
+   "id": "w:Venezuela",
+   "name": "Venezuela",
+   "title": "Venezuela",
+   "tier": "known",
+   "accept": [
+    "venezuela"
+   ]
+  },
+  {
+   "id": "w:Ecuador",
+   "name": "Ecuador",
+   "title": "Ecuador",
+   "tier": "uncommon",
+   "accept": [
+    "ecuador"
+   ]
+  },
+  {
+   "id": "w:Bolivia",
+   "name": "Bolivia",
+   "title": "Bolivia",
+   "tier": "uncommon",
+   "accept": [
+    "bolivia"
+   ]
+  },
+  {
+   "id": "w:Uruguay",
+   "name": "Uruguay",
+   "title": "Uruguay",
+   "tier": "uncommon",
+   "accept": [
+    "uruguay"
+   ]
+  },
+  {
+   "id": "w:Costa Rica",
+   "name": "Costa Rica",
+   "title": "Costa Rica",
+   "tier": "uncommon",
+   "accept": [
+    "costa rica"
+   ]
+  },
+  {
+   "id": "w:Panama",
+   "name": "Panama",
+   "title": "Panama",
+   "tier": "uncommon",
+   "accept": [
+    "panama"
+   ]
+  },
+  {
+   "id": "w:Haiti",
+   "name": "Haiti",
+   "title": "Haiti",
+   "tier": "uncommon",
+   "accept": [
+    "haiti"
+   ]
+  },
+  {
+   "id": "w:Dominican Republic",
+   "name": "Dominican Republic",
+   "title": "Dominican Republic",
+   "tier": "uncommon",
+   "accept": [
+    "dominican republic"
+   ]
+  },
+  {
+   "id": "w:The Bahamas",
+   "name": "The Bahamas",
+   "title": "The Bahamas",
+   "tier": "uncommon",
+   "accept": [
+    "bahamas"
+   ]
+  },
+  {
+   "id": "w:Guatemala",
+   "name": "Guatemala",
+   "title": "Guatemala",
+   "tier": "uncommon",
+   "accept": [
+    "guatemala"
+   ]
+  },
+  {
+   "id": "w:Honduras",
+   "name": "Honduras",
+   "title": "Honduras",
+   "tier": "rare",
+   "accept": [
+    "honduras"
+   ]
+  },
+  {
+   "id": "w:Nicaragua",
+   "name": "Nicaragua",
+   "title": "Nicaragua",
+   "tier": "rare",
+   "accept": [
+    "nicaragua"
+   ]
+  },
+  {
+   "id": "w:El Salvador",
+   "name": "El Salvador",
+   "title": "El Salvador",
+   "tier": "rare",
+   "accept": [
+    "el salvador"
+   ]
+  },
+  {
+   "id": "w:Paraguay",
+   "name": "Paraguay",
+   "title": "Paraguay",
+   "tier": "rare",
+   "accept": [
+    "paraguay"
+   ]
+  },
+  {
+   "id": "w:Barbados",
+   "name": "Barbados",
+   "title": "Barbados",
+   "tier": "rare",
+   "accept": [
+    "barbados"
+   ]
+  },
+  {
+   "id": "w:Trinidad and Tobago",
+   "name": "Trinidad and Tobago",
+   "title": "Trinidad and Tobago",
+   "tier": "rare",
+   "accept": [
+    "trinidad",
+    "trinidad and tobago"
+   ]
+  },
+  {
+   "id": "w:Belize",
+   "name": "Belize",
+   "title": "Belize",
+   "tier": "buried",
+   "accept": [
+    "belize"
+   ]
+  },
+  {
+   "id": "w:Guyana",
+   "name": "Guyana",
+   "title": "Guyana",
+   "tier": "buried",
+   "accept": [
+    "guyana"
+   ]
+  },
+  {
+   "id": "w:Suriname",
+   "name": "Suriname",
+   "title": "Suriname",
+   "tier": "buried",
+   "accept": [
+    "suriname"
+   ]
+  },
+  {
+   "id": "w:Grenada",
+   "name": "Grenada",
+   "title": "Grenada",
+   "tier": "buried",
+   "accept": [
+    "grenada"
+   ]
+  },
+  {
+   "id": "w:Saint Lucia",
+   "name": "Saint Lucia",
+   "title": "Saint Lucia",
+   "tier": "buried",
+   "accept": [
+    "saint lucia",
+    "st lucia"
+   ]
+  },
+  {
+   "id": "w:Antigua and Barbuda",
+   "name": "Antigua and Barbuda",
+   "title": "Antigua and Barbuda",
+   "tier": "buried",
+   "accept": [
+    "antigua",
+    "antigua and barbuda"
+   ]
+  },
+  {
+   "id": "w:Dominica",
+   "name": "Dominica",
+   "title": "Dominica",
+   "tier": "buried",
+   "accept": [
+    "dominica"
+   ]
+  },
+  {
+   "id": "w:Saint Kitts and Nevis",
+   "name": "Saint Kitts and Nevis",
+   "title": "Saint Kitts and Nevis",
+   "tier": "gem",
+   "accept": [
+    "saint kitts and nevis",
+    "st kitts",
+    "st kitts and nevis"
+   ]
+  },
+  {
+   "id": "w:Saint Vincent and the Grenadines",
+   "name": "Saint Vincent and the Grenadines",
+   "title": "Saint Vincent and the Grenadines",
+   "tier": "gem",
+   "accept": [
+    "saint vincent and the grenadines",
+    "st vincent",
+    "st vincent and the grenadines"
+   ]
+  }
+ ]
+}

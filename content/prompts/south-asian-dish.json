@@ -1,0 +1,1779 @@
+{
+ "id": "south-asian-dish",
+ "prompt": "Name a South Asian dish",
+ "answers": [
+  {
+   "id": "w:Biryani",
+   "name": "Biryani",
+   "title": "Biryani",
+   "tier": "common",
+   "accept": [
+    "biriyani",
+    "biryani",
+    "briani",
+    "briyani"
+   ]
+  },
+  {
+   "id": "w:Butter chicken",
+   "name": "Butter chicken",
+   "title": "Butter chicken",
+   "tier": "common",
+   "accept": [
+    "butter chicken",
+    "makhani chicken",
+    "murgh makhani"
+   ]
+  },
+  {
+   "id": "w:Samosa",
+   "name": "Samosa",
+   "title": "Samosa",
+   "tier": "common",
+   "accept": [
+    "samosa",
+    "samosas",
+    "samosay",
+    "samose"
+   ]
+  },
+  {
+   "id": "w:Naan",
+   "name": "Naan",
+   "title": "Naan",
+   "tier": "common",
+   "accept": [
+    "naan",
+    "naan bread",
+    "nan"
+   ]
+  },
+  {
+   "id": "w:Chicken tikka masala",
+   "name": "Chicken tikka masala",
+   "title": "Chicken tikka masala",
+   "tier": "common",
+   "accept": [
+    "chicken tikka",
+    "chicken tikka masala",
+    "ctm",
+    "tikka masala"
+   ]
+  },
+  {
+   "id": "w:Paratha",
+   "name": "Paratha",
+   "title": "Paratha",
+   "tier": "common",
+   "accept": [
+    "parantha",
+    "paratha",
+    "parotta"
+   ]
+  },
+  {
+   "id": "w:Dal",
+   "name": "Dal",
+   "title": "Dal",
+   "tier": "common",
+   "accept": [
+    "daal",
+    "dahl",
+    "dal",
+    "dhal",
+    "lentils"
+   ]
+  },
+  {
+   "id": "w:Chapati",
+   "name": "Chapati",
+   "title": "Chapati",
+   "tier": "common",
+   "accept": [
+    "chapati",
+    "chapatis",
+    "chapatti",
+    "phulka",
+    "roti"
+   ]
+  },
+  {
+   "id": "w:Pakora",
+   "name": "Pakora",
+   "title": "Pakora",
+   "tier": "common",
+   "accept": [
+    "bhaji",
+    "bhajia",
+    "pakoda",
+    "pakora",
+    "pakoras",
+    "pakoray"
+   ]
+  },
+  {
+   "id": "w:Tandoori chicken",
+   "name": "Tandoori chicken",
+   "title": "Tandoori chicken",
+   "tier": "common",
+   "accept": [
+    "tandoori",
+    "tandoori chicken"
+   ]
+  },
+  {
+   "id": "w:Kebab",
+   "name": "Kebab",
+   "title": "Kebab",
+   "tier": "common",
+   "accept": [
+    "kabab",
+    "kabob",
+    "kebab",
+    "kebabs"
+   ]
+  },
+  {
+   "id": "w:Curry",
+   "name": "Curry",
+   "title": "Curry",
+   "tier": "common",
+   "accept": [
+    "curry",
+    "salan"
+   ]
+  },
+  {
+   "id": "w:Nihari",
+   "name": "Nihari",
+   "title": "Nihari",
+   "tier": "known",
+   "accept": [
+    "nehari",
+    "nihari"
+   ]
+  },
+  {
+   "id": "w:Haleem",
+   "name": "Haleem",
+   "title": "Haleem",
+   "tier": "known",
+   "accept": [
+    "daleem",
+    "haleem"
+   ]
+  },
+  {
+   "id": "w:Karahi",
+   "name": "Karahi",
+   "title": "Karahi",
+   "tier": "known",
+   "accept": [
+    "kadai",
+    "kadhai",
+    "karahi",
+    "karahi gosht",
+    "karai"
+   ]
+  },
+  {
+   "id": "w:Seekh kebab",
+   "name": "Seekh kebab",
+   "title": "Seekh kebab",
+   "tier": "known",
+   "accept": [
+    "seekh",
+    "seekh kabab",
+    "seekh kebab",
+    "sheesh kebab"
+   ]
+  },
+  {
+   "id": "w:Chana masala",
+   "name": "Chana masala",
+   "title": "Chana masala",
+   "tier": "known",
+   "accept": [
+    "chana",
+    "chana masala",
+    "channa masala",
+    "chole"
+   ]
+  },
+  {
+   "id": "w:Palak paneer",
+   "name": "Palak paneer",
+   "title": "Palak paneer",
+   "tier": "known",
+   "accept": [
+    "palak paneer",
+    "saag paneer",
+    "spinach paneer"
+   ]
+  },
+  {
+   "id": "w:Paneer tikka",
+   "name": "Paneer tikka",
+   "title": "Paneer tikka",
+   "tier": "known",
+   "accept": [
+    "paneer tikka"
+   ]
+  },
+  {
+   "id": "w:Aloo gobi",
+   "name": "Aloo gobi",
+   "title": "Aloo gobi",
+   "tier": "known",
+   "accept": [
+    "aloo gobhi",
+    "aloo gobi",
+    "alu gobi"
+   ]
+  },
+  {
+   "id": "w:Dosa",
+   "name": "Dosa",
+   "title": "Dosa",
+   "tier": "known",
+   "accept": [
+    "dosa",
+    "dosai",
+    "masala dosa"
+   ]
+  },
+  {
+   "id": "w:Idli",
+   "name": "Idli",
+   "title": "Idli",
+   "tier": "known",
+   "accept": [
+    "idli",
+    "idlis",
+    "idly"
+   ]
+  },
+  {
+   "id": "w:Vada",
+   "name": "Vada",
+   "title": "Vada",
+   "tier": "known",
+   "accept": [
+    "medu vada",
+    "vada",
+    "vadai",
+    "wada"
+   ]
+  },
+  {
+   "id": "w:Sambar",
+   "name": "Sambar",
+   "title": "Sambar",
+   "tier": "known",
+   "accept": [
+    "sambar",
+    "sambhar"
+   ]
+  },
+  {
+   "id": "w:Chaat",
+   "name": "Chaat",
+   "title": "Chaat",
+   "tier": "known",
+   "accept": [
+    "chaat",
+    "chat"
+   ]
+  },
+  {
+   "id": "w:Pani puri",
+   "name": "Pani puri",
+   "title": "Pani puri",
+   "tier": "known",
+   "accept": [
+    "gol gappa",
+    "gol gappay",
+    "golgappa",
+    "pani puri",
+    "phuchka",
+    "puchka"
+   ]
+  },
+  {
+   "id": "w:Bhel puri",
+   "name": "Bhel puri",
+   "title": "Bhel puri",
+   "tier": "known",
+   "accept": [
+    "bhel",
+    "bhel puri"
+   ]
+  },
+  {
+   "id": "w:Pav bhaji",
+   "name": "Pav bhaji",
+   "title": "Pav bhaji",
+   "tier": "known",
+   "accept": [
+    "pao bhaji",
+    "pav bhaji"
+   ]
+  },
+  {
+   "id": "w:Vada pav",
+   "name": "Vada pav",
+   "title": "Vada pav",
+   "tier": "known",
+   "accept": [
+    "vada pav",
+    "wada pav"
+   ]
+  },
+  {
+   "id": "w:Rogan josh",
+   "name": "Rogan josh",
+   "title": "Rogan josh",
+   "tier": "known",
+   "accept": [
+    "rogan ghosht",
+    "rogan josh",
+    "roghan josh"
+   ]
+  },
+  {
+   "id": "w:Korma",
+   "name": "Korma",
+   "title": "Korma",
+   "tier": "known",
+   "accept": [
+    "korma",
+    "kurma",
+    "qorma"
+   ]
+  },
+  {
+   "id": "w:Vindaloo",
+   "name": "Vindaloo",
+   "title": "Vindaloo",
+   "tier": "known",
+   "accept": [
+    "vindalho",
+    "vindaloo"
+   ]
+  },
+  {
+   "id": "w:Raita",
+   "name": "Raita",
+   "title": "Raita",
+   "tier": "known",
+   "accept": [
+    "raita",
+    "raitha"
+   ]
+  },
+  {
+   "id": "w:Lassi",
+   "name": "Lassi",
+   "title": "Lassi",
+   "tier": "known",
+   "accept": [
+    "lassi"
+   ]
+  },
+  {
+   "id": "w:Gulab jamun",
+   "name": "Gulab jamun",
+   "title": "Gulab jamun",
+   "tier": "known",
+   "accept": [
+    "gulab jaman",
+    "gulab jamun",
+    "gulabjamun"
+   ]
+  },
+  {
+   "id": "w:Jalebi",
+   "name": "Jalebi",
+   "title": "Jalebi",
+   "tier": "known",
+   "accept": [
+    "jalebi",
+    "jilebi"
+   ]
+  },
+  {
+   "id": "w:Kheer",
+   "name": "Kheer",
+   "title": "Kheer",
+   "tier": "known",
+   "accept": [
+    "kheer"
+   ]
+  },
+  {
+   "id": "w:Kulfi",
+   "name": "Kulfi",
+   "title": "Kulfi",
+   "tier": "known",
+   "accept": [
+    "kulfi"
+   ]
+  },
+  {
+   "id": "w:Pulao",
+   "name": "Pulao",
+   "title": "Pulao",
+   "tier": "known",
+   "accept": [
+    "pilaf",
+    "pilao",
+    "pilau",
+    "pulao",
+    "pulav"
+   ]
+  },
+  {
+   "id": "w:Khichdi",
+   "name": "Khichdi",
+   "title": "Khichdi",
+   "tier": "known",
+   "accept": [
+    "khichdi",
+    "khichri",
+    "khichuri",
+    "kichdi"
+   ]
+  },
+  {
+   "id": "w:Puri",
+   "name": "Puri",
+   "title": "Puri",
+   "tier": "known",
+   "accept": [
+    "poori",
+    "puri"
+   ]
+  },
+  {
+   "id": "w:Chole bhature",
+   "name": "Chole bhature",
+   "title": "Chole bhature",
+   "tier": "known",
+   "accept": [
+    "bhatura",
+    "bhature",
+    "chana bhatura",
+    "chole bhature"
+   ]
+  },
+  {
+   "id": "w:Rajma",
+   "name": "Rajma",
+   "title": "Rajma",
+   "tier": "known",
+   "accept": [
+    "kidney bean curry",
+    "rajma",
+    "rajma chawal",
+    "rajmah"
+   ]
+  },
+  {
+   "id": "w:Aloo paratha",
+   "name": "Aloo paratha",
+   "title": "Aloo paratha",
+   "tier": "known",
+   "accept": [
+    "aloo ka paratha",
+    "aloo paratha",
+    "alu paratha"
+   ]
+  },
+  {
+   "id": "w:Tikka",
+   "name": "Tikka",
+   "title": "Tikka",
+   "tier": "known",
+   "accept": [
+    "tikka"
+   ]
+  },
+  {
+   "id": "w:Shami kebab",
+   "name": "Shami kebab",
+   "title": "Shami kebab",
+   "tier": "known",
+   "accept": [
+    "shami",
+    "shami kabab",
+    "shami kebab"
+   ]
+  },
+  {
+   "id": "w:Chapli kebab",
+   "name": "Chapli kebab",
+   "title": "Chapli kebab",
+   "tier": "known",
+   "accept": [
+    "chapli",
+    "chapli kabab",
+    "chapli kebab"
+   ]
+  },
+  {
+   "id": "w:Halwa puri",
+   "name": "Halwa puri",
+   "title": "Halwa puri",
+   "tier": "known",
+   "accept": [
+    "halwa poori",
+    "halwa puri"
+   ]
+  },
+  {
+   "id": "w:Paya",
+   "name": "Paya",
+   "title": "Paya",
+   "tier": "known",
+   "accept": [
+    "paya",
+    "paye",
+    "siri paye",
+    "trotters"
+   ]
+  },
+  {
+   "id": "w:Dum aloo",
+   "name": "Dum aloo",
+   "title": "Dum aloo",
+   "tier": "uncommon",
+   "accept": [
+    "dum aloo"
+   ]
+  },
+  {
+   "id": "w:Baingan bharta",
+   "name": "Baingan bharta",
+   "title": "Baingan bharta",
+   "tier": "uncommon",
+   "accept": [
+    "baigan bharta",
+    "baingan bharta",
+    "baingan ka bharta",
+    "bharta"
+   ]
+  },
+  {
+   "id": "w:Malai kofta",
+   "name": "Malai kofta",
+   "title": "Malai kofta",
+   "tier": "uncommon",
+   "accept": [
+    "malai kofta"
+   ]
+  },
+  {
+   "id": "w:Kadhi",
+   "name": "Kadhi",
+   "title": "Kadhi",
+   "tier": "uncommon",
+   "accept": [
+    "kadhi",
+    "karhi",
+    "kari"
+   ]
+  },
+  {
+   "id": "w:Bhindi masala",
+   "name": "Bhindi masala",
+   "title": "Bhindi masala",
+   "tier": "uncommon",
+   "accept": [
+    "bhindi",
+    "bhindi masala",
+    "okra masala"
+   ]
+  },
+  {
+   "id": "w:Aloo matar",
+   "name": "Aloo matar",
+   "title": "Aloo matar",
+   "tier": "uncommon",
+   "accept": [
+    "aloo matar",
+    "aloo mutter"
+   ]
+  },
+  {
+   "id": "w:Dal makhani",
+   "name": "Dal makhani",
+   "title": "Dal makhani",
+   "tier": "uncommon",
+   "accept": [
+    "black dal",
+    "daal makhani",
+    "dal makhani",
+    "dal makhni"
+   ]
+  },
+  {
+   "id": "w:Dal tadka",
+   "name": "Dal tadka",
+   "title": "Dal tadka",
+   "tier": "uncommon",
+   "accept": [
+    "dal tadka",
+    "tadka dal"
+   ]
+  },
+  {
+   "id": "w:Rasmalai",
+   "name": "Rasmalai",
+   "title": "Rasmalai",
+   "tier": "uncommon",
+   "accept": [
+    "ras malai",
+    "rasmalai"
+   ]
+  },
+  {
+   "id": "w:Rasgulla",
+   "name": "Rasgulla",
+   "title": "Rasgulla",
+   "tier": "uncommon",
+   "accept": [
+    "rasagola",
+    "rasgula",
+    "rasgulla",
+    "rosogolla"
+   ]
+  },
+  {
+   "id": "w:Barfi",
+   "name": "Barfi",
+   "title": "Barfi",
+   "tier": "uncommon",
+   "accept": [
+    "barfi",
+    "burfi"
+   ]
+  },
+  {
+   "id": "w:Ladoo",
+   "name": "Ladoo",
+   "title": "Ladoo",
+   "tier": "uncommon",
+   "accept": [
+    "laddoo",
+    "laddu",
+    "ladoo"
+   ]
+  },
+  {
+   "id": "w:Falooda",
+   "name": "Falooda",
+   "title": "Falooda",
+   "tier": "uncommon",
+   "accept": [
+    "falooda",
+    "faluda"
+   ]
+  },
+  {
+   "id": "w:Dahi bhalla",
+   "name": "Dahi bhalla",
+   "title": "Dahi bhalla",
+   "tier": "uncommon",
+   "accept": [
+    "dahi baray",
+    "dahi bhalla",
+    "dahi bhallay",
+    "dahi vada"
+   ]
+  },
+  {
+   "id": "w:Papri chaat",
+   "name": "Papri chaat",
+   "title": "Papri chaat",
+   "tier": "uncommon",
+   "accept": [
+    "papdi chaat",
+    "papri chaat",
+    "papri chat"
+   ]
+  },
+  {
+   "id": "w:Aloo tikki",
+   "name": "Aloo tikki",
+   "title": "Aloo tikki",
+   "tier": "uncommon",
+   "accept": [
+    "aloo tikki",
+    "alu tikki"
+   ]
+  },
+  {
+   "id": "w:Kachori",
+   "name": "Kachori",
+   "title": "Kachori",
+   "tier": "uncommon",
+   "accept": [
+    "kachauri",
+    "kachori"
+   ]
+  },
+  {
+   "id": "w:Dhokla",
+   "name": "Dhokla",
+   "title": "Dhokla",
+   "tier": "uncommon",
+   "accept": [
+    "dhokla"
+   ]
+  },
+  {
+   "id": "w:Thepla",
+   "name": "Thepla",
+   "title": "Thepla",
+   "tier": "uncommon",
+   "accept": [
+    "thepla"
+   ]
+  },
+  {
+   "id": "w:Undhiyu",
+   "name": "Undhiyu",
+   "title": "Undhiyu",
+   "tier": "uncommon",
+   "accept": [
+    "undhiya",
+    "undhiyu"
+   ]
+  },
+  {
+   "id": "w:Misal pav",
+   "name": "Misal pav",
+   "title": "Misal pav",
+   "tier": "uncommon",
+   "accept": [
+    "misal",
+    "misal pav"
+   ]
+  },
+  {
+   "id": "w:Poha",
+   "name": "Poha",
+   "title": "Poha",
+   "tier": "uncommon",
+   "accept": [
+    "poha",
+    "pohe"
+   ]
+  },
+  {
+   "id": "w:Upma",
+   "name": "Upma",
+   "title": "Upma",
+   "tier": "uncommon",
+   "accept": [
+    "upma",
+    "uppuma"
+   ]
+  },
+  {
+   "id": "w:Uttapam",
+   "name": "Uttapam",
+   "title": "Uttapam",
+   "tier": "uncommon",
+   "accept": [
+    "oothappam",
+    "uthappam",
+    "uttapam"
+   ]
+  },
+  {
+   "id": "w:Rasam",
+   "name": "Rasam",
+   "title": "Rasam",
+   "tier": "uncommon",
+   "accept": [
+    "rasam"
+   ]
+  },
+  {
+   "id": "w:Avial",
+   "name": "Avial",
+   "title": "Avial",
+   "tier": "uncommon",
+   "accept": [
+    "avial",
+    "aviyal"
+   ]
+  },
+  {
+   "id": "w:Appam",
+   "name": "Appam",
+   "title": "Appam",
+   "tier": "uncommon",
+   "accept": [
+    "aappam",
+    "appam"
+   ]
+  },
+  {
+   "id": "w:Puttu",
+   "name": "Puttu",
+   "title": "Puttu",
+   "tier": "uncommon",
+   "accept": [
+    "puttu"
+   ]
+  },
+  {
+   "id": "w:Hyderabadi biryani",
+   "name": "Hyderabadi biryani",
+   "title": "Hyderabadi biryani",
+   "tier": "uncommon",
+   "accept": [
+    "hyderabadi biryani",
+    "hyderabadi dum biryani"
+   ]
+  },
+  {
+   "id": "w:Lucknowi biryani",
+   "name": "Lucknowi biryani",
+   "title": "Lucknowi biryani",
+   "tier": "uncommon",
+   "accept": [
+    "awadhi biryani",
+    "lucknowi biryani"
+   ]
+  },
+  {
+   "id": "w:Sindhi biryani",
+   "name": "Sindhi biryani",
+   "title": "Sindhi biryani",
+   "tier": "uncommon",
+   "accept": [
+    "sindhi biryani"
+   ]
+  },
+  {
+   "id": "w:Sajji",
+   "name": "Sajji",
+   "title": "Sajji",
+   "tier": "uncommon",
+   "accept": [
+    "saji",
+    "sajji"
+   ]
+  },
+  {
+   "id": "w:Chicken karahi",
+   "name": "Chicken karahi",
+   "title": "Chicken karahi",
+   "tier": "uncommon",
+   "accept": [
+    "chicken kadai",
+    "chicken karahi"
+   ]
+  },
+  {
+   "id": "w:Mutton karahi",
+   "name": "Mutton karahi",
+   "title": "Mutton karahi",
+   "tier": "uncommon",
+   "accept": [
+    "mutton karahi"
+   ]
+  },
+  {
+   "id": "w:Lahori fish",
+   "name": "Lahori fish",
+   "title": "Lahori fish",
+   "tier": "uncommon",
+   "accept": [
+    "fried fish",
+    "lahori fish"
+   ]
+  },
+  {
+   "id": "w:Chicken handi",
+   "name": "Chicken handi",
+   "title": "Chicken handi",
+   "tier": "uncommon",
+   "accept": [
+    "chicken handi",
+    "handi"
+   ]
+  },
+  {
+   "id": "w:Beef nihari",
+   "name": "Beef nihari",
+   "title": "Beef nihari",
+   "tier": "uncommon",
+   "accept": [
+    "beef nihari"
+   ]
+  },
+  {
+   "id": "w:Aloo keema",
+   "name": "Aloo keema",
+   "title": "Aloo keema",
+   "tier": "uncommon",
+   "accept": [
+    "aloo keema",
+    "keema aloo"
+   ]
+  },
+  {
+   "id": "w:Keema naan",
+   "name": "Keema naan",
+   "title": "Keema naan",
+   "tier": "uncommon",
+   "accept": [
+    "keema naan"
+   ]
+  },
+  {
+   "id": "w:Peshawari chapli kebab",
+   "name": "Peshawari chapli kebab",
+   "title": "Peshawari chapli kebab",
+   "tier": "uncommon",
+   "accept": [
+    "peshawari chapli",
+    "peshawari chapli kebab"
+   ]
+  },
+  {
+   "id": "w:Kabuli pulao",
+   "name": "Kabuli pulao",
+   "title": "Kabuli pulao",
+   "tier": "uncommon",
+   "accept": [
+    "kabuli palaw",
+    "kabuli pilaf",
+    "kabuli pulao"
+   ]
+  },
+  {
+   "id": "w:Mantu",
+   "name": "Mantu",
+   "title": "Mantu",
+   "tier": "uncommon",
+   "accept": [
+    "manto",
+    "mantu"
+   ]
+  },
+  {
+   "id": "w:Qeema",
+   "name": "Qeema",
+   "title": "Qeema",
+   "tier": "uncommon",
+   "accept": [
+    "keema",
+    "kheema",
+    "qeema"
+   ]
+  },
+  {
+   "id": "w:Saag",
+   "name": "Saag",
+   "title": "Saag",
+   "tier": "uncommon",
+   "accept": [
+    "saag",
+    "sag"
+   ]
+  },
+  {
+   "id": "w:Sarson da saag",
+   "name": "Sarson da saag",
+   "title": "Sarson da saag",
+   "tier": "uncommon",
+   "accept": [
+    "sarson da saag",
+    "sarson ka saag"
+   ]
+  },
+  {
+   "id": "w:Makki di roti",
+   "name": "Makki di roti",
+   "title": "Makki di roti",
+   "tier": "uncommon",
+   "accept": [
+    "makki di roti",
+    "makki ki roti"
+   ]
+  },
+  {
+   "id": "w:Gajar halwa",
+   "name": "Gajar halwa",
+   "title": "Gajar halwa",
+   "tier": "uncommon",
+   "accept": [
+    "carrot halwa",
+    "gajar halwa",
+    "gajar ka halwa",
+    "gajrela"
+   ]
+  },
+  {
+   "id": "w:Zarda",
+   "name": "Zarda",
+   "title": "Zarda",
+   "tier": "uncommon",
+   "accept": [
+    "meethe chawal",
+    "zarda"
+   ]
+  },
+  {
+   "id": "w:Phirni",
+   "name": "Phirni",
+   "title": "Phirni",
+   "tier": "uncommon",
+   "accept": [
+    "firni",
+    "phirni"
+   ]
+  },
+  {
+   "id": "w:Machher jhol",
+   "name": "Machher jhol",
+   "title": "Machher jhol",
+   "tier": "rare",
+   "accept": [
+    "fish curry bengali",
+    "macher jhol",
+    "machher jhol"
+   ]
+  },
+  {
+   "id": "w:Shorshe ilish",
+   "name": "Shorshe ilish",
+   "title": "Shorshe ilish",
+   "tier": "rare",
+   "accept": [
+    "hilsa mustard",
+    "ilish",
+    "shorshe ilish"
+   ]
+  },
+  {
+   "id": "w:Kosha mangsho",
+   "name": "Kosha mangsho",
+   "title": "Kosha mangsho",
+   "tier": "rare",
+   "accept": [
+    "kosha mangsho"
+   ]
+  },
+  {
+   "id": "w:Luchi",
+   "name": "Luchi",
+   "title": "Luchi",
+   "tier": "rare",
+   "accept": [
+    "luchi"
+   ]
+  },
+  {
+   "id": "w:Mishti doi",
+   "name": "Mishti doi",
+   "title": "Mishti doi",
+   "tier": "rare",
+   "accept": [
+    "mishti doi",
+    "mishti doy"
+   ]
+  },
+  {
+   "id": "w:Sandesh",
+   "name": "Sandesh",
+   "title": "Sandesh",
+   "tier": "rare",
+   "accept": [
+    "sandesh"
+   ]
+  },
+  {
+   "id": "w:Chingri malai curry",
+   "name": "Chingri malai curry",
+   "title": "Chingri malai curry",
+   "tier": "rare",
+   "accept": [
+    "chingri malai curry",
+    "prawn malai curry"
+   ]
+  },
+  {
+   "id": "w:Panta bhat",
+   "name": "Panta bhat",
+   "title": "Panta bhat",
+   "tier": "rare",
+   "accept": [
+    "panta bhat",
+    "pantabhat"
+   ]
+  },
+  {
+   "id": "w:Bhapa ilish",
+   "name": "Bhapa ilish",
+   "title": "Bhapa ilish",
+   "tier": "rare",
+   "accept": [
+    "bhapa ilish"
+   ]
+  },
+  {
+   "id": "w:Litti chokha",
+   "name": "Litti chokha",
+   "title": "Litti chokha",
+   "tier": "rare",
+   "accept": [
+    "litti chokha"
+   ]
+  },
+  {
+   "id": "w:Dal baati churma",
+   "name": "Dal baati churma",
+   "title": "Dal baati churma",
+   "tier": "rare",
+   "accept": [
+    "dal baati churma",
+    "dal bati churma"
+   ]
+  },
+  {
+   "id": "w:Gatte ki sabzi",
+   "name": "Gatte ki sabzi",
+   "title": "Gatte ki sabzi",
+   "tier": "rare",
+   "accept": [
+    "gatte",
+    "gatte ki sabzi"
+   ]
+  },
+  {
+   "id": "w:Laal maas",
+   "name": "Laal maas",
+   "title": "Laal maas",
+   "tier": "rare",
+   "accept": [
+    "laal maas",
+    "lal maas"
+   ]
+  },
+  {
+   "id": "w:Ker sangri",
+   "name": "Ker sangri",
+   "title": "Ker sangri",
+   "tier": "rare",
+   "accept": [
+    "ker sangri"
+   ]
+  },
+  {
+   "id": "w:Pyaaz kachori",
+   "name": "Pyaaz kachori",
+   "title": "Pyaaz kachori",
+   "tier": "rare",
+   "accept": [
+    "onion kachori",
+    "pyaaz kachori"
+   ]
+  },
+  {
+   "id": "w:Mirchi bada",
+   "name": "Mirchi bada",
+   "title": "Mirchi bada",
+   "tier": "rare",
+   "accept": [
+    "mirchi bada",
+    "mirchi vada"
+   ]
+  },
+  {
+   "id": "w:Bisi bele bath",
+   "name": "Bisi bele bath",
+   "title": "Bisi bele bath",
+   "tier": "rare",
+   "accept": [
+    "bisi bele bath",
+    "bisibelebath"
+   ]
+  },
+  {
+   "id": "w:Mysore pak",
+   "name": "Mysore pak",
+   "title": "Mysore pak",
+   "tier": "rare",
+   "accept": [
+    "mysore pak",
+    "mysorepak"
+   ]
+  },
+  {
+   "id": "w:Chettinad chicken",
+   "name": "Chettinad chicken",
+   "title": "Chettinad chicken",
+   "tier": "rare",
+   "accept": [
+    "chettinad chicken"
+   ]
+  },
+  {
+   "id": "w:Kerala fish curry",
+   "name": "Kerala fish curry",
+   "title": "Kerala fish curry",
+   "tier": "rare",
+   "accept": [
+    "kerala fish curry",
+    "meen curry"
+   ]
+  },
+  {
+   "id": "w:Malabar biryani",
+   "name": "Malabar biryani",
+   "title": "Malabar biryani",
+   "tier": "rare",
+   "accept": [
+    "malabar biryani"
+   ]
+  },
+  {
+   "id": "w:Moplah biryani",
+   "name": "Moplah biryani",
+   "title": "Moplah biryani",
+   "tier": "rare",
+   "accept": [
+    "mappila biryani",
+    "moplah biryani"
+   ]
+  },
+  {
+   "id": "w:Thalassery biryani",
+   "name": "Thalassery biryani",
+   "title": "Thalassery biryani",
+   "tier": "rare",
+   "accept": [
+    "tellicherry biryani",
+    "thalassery biryani"
+   ]
+  },
+  {
+   "id": "w:Karimeen pollichathu",
+   "name": "Karimeen pollichathu",
+   "title": "Karimeen pollichathu",
+   "tier": "rare",
+   "accept": [
+    "karimeen",
+    "karimeen pollichathu"
+   ]
+  },
+  {
+   "id": "w:Pesarattu",
+   "name": "Pesarattu",
+   "title": "Pesarattu",
+   "tier": "rare",
+   "accept": [
+    "pesarattu"
+   ]
+  },
+  {
+   "id": "w:Gongura",
+   "name": "Gongura",
+   "title": "Gongura",
+   "tier": "rare",
+   "accept": [
+    "gongura",
+    "gongura mutton"
+   ]
+  },
+  {
+   "id": "w:Hyderabadi haleem",
+   "name": "Hyderabadi haleem",
+   "title": "Hyderabadi haleem",
+   "tier": "rare",
+   "accept": [
+    "hyderabadi haleem"
+   ]
+  },
+  {
+   "id": "w:Double ka meetha",
+   "name": "Double ka meetha",
+   "title": "Double ka meetha",
+   "tier": "rare",
+   "accept": [
+    "double ka meetha"
+   ]
+  },
+  {
+   "id": "w:Khubani ka meetha",
+   "name": "Khubani ka meetha",
+   "title": "Khubani ka meetha",
+   "tier": "rare",
+   "accept": [
+    "khubani ka meetha"
+   ]
+  },
+  {
+   "id": "w:Sheer khurma",
+   "name": "Sheer khurma",
+   "title": "Sheer khurma",
+   "tier": "rare",
+   "accept": [
+    "sheer khorma",
+    "sheer khurma"
+   ]
+  },
+  {
+   "id": "w:Shahi tukda",
+   "name": "Shahi tukda",
+   "title": "Shahi tukda",
+   "tier": "rare",
+   "accept": [
+    "shahi tukda",
+    "shahi tukde",
+    "shahi tukray"
+   ]
+  },
+  {
+   "id": "w:Nargisi kofta",
+   "name": "Nargisi kofta",
+   "title": "Nargisi kofta",
+   "tier": "rare",
+   "accept": [
+    "nargisi kofta"
+   ]
+  },
+  {
+   "id": "w:Kakori kebab",
+   "name": "Kakori kebab",
+   "title": "Kakori kebab",
+   "tier": "rare",
+   "accept": [
+    "kakori kabab",
+    "kakori kebab"
+   ]
+  },
+  {
+   "id": "w:Galouti kebab",
+   "name": "Galouti kebab",
+   "title": "Galouti kebab",
+   "tier": "rare",
+   "accept": [
+    "galawati kebab",
+    "galouti kebab"
+   ]
+  },
+  {
+   "id": "w:Tunday kebab",
+   "name": "Tunday kebab",
+   "title": "Tunday kebab",
+   "tier": "rare",
+   "accept": [
+    "tunday kababi",
+    "tunday kebab"
+   ]
+  },
+  {
+   "id": "w:Momo",
+   "name": "Momo",
+   "title": "Momo",
+   "tier": "buried",
+   "accept": [
+    "momo",
+    "momo dumplings",
+    "momos"
+   ]
+  },
+  {
+   "id": "w:Thukpa",
+   "name": "Thukpa",
+   "title": "Thukpa",
+   "tier": "buried",
+   "accept": [
+    "thukpa"
+   ]
+  },
+  {
+   "id": "w:Dal bhat",
+   "name": "Dal bhat",
+   "title": "Dal bhat",
+   "tier": "buried",
+   "accept": [
+    "daal bhat",
+    "dal bhat"
+   ]
+  },
+  {
+   "id": "w:Sel roti",
+   "name": "Sel roti",
+   "title": "Sel roti",
+   "tier": "buried",
+   "accept": [
+    "sel roti"
+   ]
+  },
+  {
+   "id": "w:Gundruk",
+   "name": "Gundruk",
+   "title": "Gundruk",
+   "tier": "buried",
+   "accept": [
+    "gundruk"
+   ]
+  },
+  {
+   "id": "w:Newari khaja",
+   "name": "Newari khaja",
+   "title": "Newari khaja",
+   "tier": "buried",
+   "accept": [
+    "newari khaja"
+   ]
+  },
+  {
+   "id": "w:Choila",
+   "name": "Choila",
+   "title": "Choila",
+   "tier": "buried",
+   "accept": [
+    "choila"
+   ]
+  },
+  {
+   "id": "w:Hilsa",
+   "name": "Hilsa",
+   "title": "Hilsa",
+   "tier": "buried",
+   "accept": [
+    "hilsa"
+   ]
+  },
+  {
+   "id": "w:Shorshe",
+   "name": "Shorshe",
+   "title": "Shorshe",
+   "tier": "buried",
+   "accept": [
+    "shorshe"
+   ]
+  },
+  {
+   "id": "w:Bhuna khichuri",
+   "name": "Bhuna khichuri",
+   "title": "Bhuna khichuri",
+   "tier": "buried",
+   "accept": [
+    "bhuna khichuri"
+   ]
+  },
+  {
+   "id": "w:Shutki",
+   "name": "Shutki",
+   "title": "Shutki",
+   "tier": "buried",
+   "accept": [
+    "shutki",
+    "shutki maach"
+   ]
+  },
+  {
+   "id": "w:Kala bhuna",
+   "name": "Kala bhuna",
+   "title": "Kala bhuna",
+   "tier": "buried",
+   "accept": [
+    "kala bhuna"
+   ]
+  },
+  {
+   "id": "w:Haleem Bangladeshi",
+   "name": "Haleem Bangladeshi",
+   "title": "Haleem Bangladeshi",
+   "tier": "buried",
+   "accept": [
+    "bangladeshi haleem",
+    "haleem bangladeshi"
+   ]
+  },
+  {
+   "id": "w:Kacchi biryani",
+   "name": "Kacchi biryani",
+   "title": "Kacchi biryani",
+   "tier": "buried",
+   "accept": [
+    "kacchi biryani",
+    "kachchi biryani"
+   ]
+  },
+  {
+   "id": "w:Tehari",
+   "name": "Tehari",
+   "title": "Tehari",
+   "tier": "buried",
+   "accept": [
+    "tehari",
+    "tehri"
+   ]
+  },
+  {
+   "id": "w:Pitha",
+   "name": "Pitha",
+   "title": "Pitha",
+   "tier": "buried",
+   "accept": [
+    "peetha",
+    "pitha"
+   ]
+  },
+  {
+   "id": "w:Mezban",
+   "name": "Mezban",
+   "title": "Mezban",
+   "tier": "buried",
+   "accept": [
+    "mezban",
+    "mezbani"
+   ]
+  },
+  {
+   "id": "w:Hoppers",
+   "name": "Hoppers",
+   "title": "Hoppers",
+   "tier": "buried",
+   "accept": [
+    "appa",
+    "hoppers"
+   ]
+  },
+  {
+   "id": "w:Kottu roti",
+   "name": "Kottu roti",
+   "title": "Kottu roti",
+   "tier": "buried",
+   "accept": [
+    "kothu roti",
+    "kottu",
+    "kottu roti"
+   ]
+  },
+  {
+   "id": "w:Lamprais",
+   "name": "Lamprais",
+   "title": "Lamprais",
+   "tier": "buried",
+   "accept": [
+    "lamprais"
+   ]
+  },
+  {
+   "id": "w:Pol sambol",
+   "name": "Pol sambol",
+   "title": "Pol sambol",
+   "tier": "buried",
+   "accept": [
+    "pol sambol"
+   ]
+  },
+  {
+   "id": "w:String hoppers",
+   "name": "String hoppers",
+   "title": "String hoppers",
+   "tier": "buried",
+   "accept": [
+    "idiyappam",
+    "string hoppers"
+   ]
+  },
+  {
+   "id": "w:Wattalapam",
+   "name": "Wattalapam",
+   "title": "Wattalapam",
+   "tier": "buried",
+   "accept": [
+    "wattalapam"
+   ]
+  },
+  {
+   "id": "w:Kiribath",
+   "name": "Kiribath",
+   "title": "Kiribath",
+   "tier": "buried",
+   "accept": [
+    "kiribath",
+    "milk rice"
+   ]
+  },
+  {
+   "id": "w:Pittu",
+   "name": "Pittu",
+   "title": "Pittu",
+   "tier": "buried",
+   "accept": [
+    "pittu"
+   ]
+  },
+  {
+   "id": "w:Gotukola sambol",
+   "name": "Gotukola sambol",
+   "title": "Gotukola sambol",
+   "tier": "buried",
+   "accept": [
+    "gotukola sambol"
+   ]
+  },
+  {
+   "id": "w:Fish ambul thiyal",
+   "name": "Fish ambul thiyal",
+   "title": "Fish ambul thiyal",
+   "tier": "buried",
+   "accept": [
+    "ambul thiyal",
+    "fish ambul thiyal"
+   ]
+  },
+  {
+   "id": "w:Jaffna crab curry",
+   "name": "Jaffna crab curry",
+   "title": "Jaffna crab curry",
+   "tier": "buried",
+   "accept": [
+    "crab curry",
+    "jaffna crab curry"
+   ]
+  },
+  {
+   "id": "w:Noon chai",
+   "name": "Noon chai",
+   "title": "Noon chai",
+   "tier": "gem",
+   "accept": [
+    "kashmiri pink tea",
+    "noon chai",
+    "pink tea"
+   ]
+  },
+  {
+   "id": "w:Kashmiri chai",
+   "name": "Kashmiri chai",
+   "title": "Kashmiri chai",
+   "tier": "gem",
+   "accept": [
+    "kashmiri chai"
+   ]
+  },
+  {
+   "id": "w:Kahwa",
+   "name": "Kahwa",
+   "title": "Kahwa",
+   "tier": "gem",
+   "accept": [
+    "kahwa",
+    "kehwa",
+    "qahwa"
+   ]
+  },
+  {
+   "id": "w:Wazwan",
+   "name": "Wazwan",
+   "title": "Wazwan",
+   "tier": "gem",
+   "accept": [
+    "wazwan"
+   ]
+  },
+  {
+   "id": "w:Goshtaba",
+   "name": "Goshtaba",
+   "title": "Goshtaba",
+   "tier": "gem",
+   "accept": [
+    "goshtaba",
+    "gushtaba"
+   ]
+  },
+  {
+   "id": "w:Rista",
+   "name": "Rista",
+   "title": "Rista",
+   "tier": "gem",
+   "accept": [
+    "rishta",
+    "rista"
+   ]
+  },
+  {
+   "id": "w:Tabak maaz",
+   "name": "Tabak maaz",
+   "title": "Tabak maaz",
+   "tier": "gem",
+   "accept": [
+    "tabak maaz",
+    "tabak maz"
+   ]
+  },
+  {
+   "id": "w:Yakhni",
+   "name": "Yakhni",
+   "title": "Yakhni",
+   "tier": "gem",
+   "accept": [
+    "yakhni",
+    "yakhni curry"
+   ]
+  },
+  {
+   "id": "w:Dum olav",
+   "name": "Dum olav",
+   "title": "Dum olav",
+   "tier": "gem",
+   "accept": [
+    "dum aloo kashmiri",
+    "dum olav"
+   ]
+  },
+  {
+   "id": "w:Modur pulav",
+   "name": "Modur pulav",
+   "title": "Modur pulav",
+   "tier": "gem",
+   "accept": [
+    "modur pulav"
+   ]
+  },
+  {
+   "id": "w:Harissa (Kashmiri)",
+   "name": "Harissa",
+   "title": "Harissa (Kashmiri)",
+   "tier": "gem",
+   "accept": [
+    "harissa",
+    "kashmiri harissa"
+   ]
+  },
+  {
+   "id": "w:Nadru yakhni",
+   "name": "Nadru yakhni",
+   "title": "Nadru yakhni",
+   "tier": "gem",
+   "accept": [
+    "lotus stem yakhni",
+    "nadru yakhni"
+   ]
+  },
+  {
+   "id": "w:Kashmiri pulao",
+   "name": "Kashmiri pulao",
+   "title": "Kashmiri pulao",
+   "tier": "gem",
+   "accept": [
+    "kashmiri pulao"
+   ]
+  }
+ ]
+}

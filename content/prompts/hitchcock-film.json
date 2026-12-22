@@ -1,0 +1,476 @@
+{
+ "id": "hitchcock-film",
+ "prompt": "Name a film directed by Alfred Hitchcock",
+ "answers": [
+  {
+   "id": "w:Psycho (1960 film)",
+   "name": "Psycho",
+   "title": "Psycho (1960 film)",
+   "tier": "common",
+   "accept": [
+    "psycho"
+   ]
+  },
+  {
+   "id": "w:The Birds (film)",
+   "name": "The Birds",
+   "title": "The Birds (film)",
+   "tier": "common",
+   "accept": [
+    "birds"
+   ]
+  },
+  {
+   "id": "w:Vertigo (film)",
+   "name": "Vertigo",
+   "title": "Vertigo (film)",
+   "tier": "common",
+   "accept": [
+    "vertigo"
+   ]
+  },
+  {
+   "id": "w:Rear Window",
+   "name": "Rear Window",
+   "title": "Rear Window",
+   "tier": "common",
+   "accept": [
+    "rear window"
+   ]
+  },
+  {
+   "id": "w:North by Northwest",
+   "name": "North by Northwest",
+   "title": "North by Northwest",
+   "tier": "known",
+   "accept": [
+    "north by northwest"
+   ]
+  },
+  {
+   "id": "w:Dial M for Murder",
+   "name": "Dial M for Murder",
+   "title": "Dial M for Murder",
+   "tier": "known",
+   "accept": [
+    "dial m for murder"
+   ]
+  },
+  {
+   "id": "w:Rebecca (1940 film)",
+   "name": "Rebecca",
+   "title": "Rebecca (1940 film)",
+   "tier": "known",
+   "accept": [
+    "rebecca"
+   ]
+  },
+  {
+   "id": "w:Strangers on a Train (film)",
+   "name": "Strangers on a Train",
+   "title": "Strangers on a Train (film)",
+   "tier": "known",
+   "accept": [
+    "strangers on a train"
+   ]
+  },
+  {
+   "id": "w:The 39 Steps (1935 film)",
+   "name": "The 39 Steps",
+   "title": "The 39 Steps (1935 film)",
+   "tier": "uncommon",
+   "accept": [
+    "39 steps",
+    "thirty nine steps"
+   ]
+  },
+  {
+   "id": "w:Rope (film)",
+   "name": "Rope",
+   "title": "Rope (film)",
+   "tier": "uncommon",
+   "accept": [
+    "rope"
+   ]
+  },
+  {
+   "id": "w:Notorious (1946 film)",
+   "name": "Notorious",
+   "title": "Notorious (1946 film)",
+   "tier": "uncommon",
+   "accept": [
+    "notorious"
+   ]
+  },
+  {
+   "id": "w:To Catch a Thief",
+   "name": "To Catch a Thief",
+   "title": "To Catch a Thief",
+   "tier": "uncommon",
+   "accept": [
+    "to catch a thief"
+   ]
+  },
+  {
+   "id": "w:The Lady Vanishes",
+   "name": "The Lady Vanishes",
+   "title": "The Lady Vanishes",
+   "tier": "uncommon",
+   "accept": [
+    "lady vanishes"
+   ]
+  },
+  {
+   "id": "w:The Man Who Knew Too Much (1956 film)",
+   "name": "The Man Who Knew Too Much",
+   "title": "The Man Who Knew Too Much (1956 film)",
+   "tier": "uncommon",
+   "accept": [
+    "man who knew too much"
+   ]
+  },
+  {
+   "id": "w:Frenzy",
+   "name": "Frenzy",
+   "title": "Frenzy",
+   "tier": "uncommon",
+   "accept": [
+    "frenzy"
+   ]
+  },
+  {
+   "id": "w:Marnie (film)",
+   "name": "Marnie",
+   "title": "Marnie (film)",
+   "tier": "uncommon",
+   "accept": [
+    "marnie"
+   ]
+  },
+  {
+   "id": "w:Shadow of a Doubt",
+   "name": "Shadow of a Doubt",
+   "title": "Shadow of a Doubt",
+   "tier": "rare",
+   "accept": [
+    "shadow of a doubt"
+   ]
+  },
+  {
+   "id": "w:Spellbound (1945 film)",
+   "name": "Spellbound",
+   "title": "Spellbound (1945 film)",
+   "tier": "rare",
+   "accept": [
+    "spellbound"
+   ]
+  },
+  {
+   "id": "w:Lifeboat (1944 film)",
+   "name": "Lifeboat",
+   "title": "Lifeboat (1944 film)",
+   "tier": "rare",
+   "accept": [
+    "lifeboat"
+   ]
+  },
+  {
+   "id": "w:Torn Curtain",
+   "name": "Torn Curtain",
+   "title": "Torn Curtain",
+   "tier": "rare",
+   "accept": [
+    "torn curtain"
+   ]
+  },
+  {
+   "id": "w:Topaz (1969 film)",
+   "name": "Topaz",
+   "title": "Topaz (1969 film)",
+   "tier": "rare",
+   "accept": [
+    "topaz"
+   ]
+  },
+  {
+   "id": "w:Suspicion (1941 film)",
+   "name": "Suspicion",
+   "title": "Suspicion (1941 film)",
+   "tier": "rare",
+   "accept": [
+    "suspicion"
+   ]
+  },
+  {
+   "id": "w:Family Plot",
+   "name": "Family Plot",
+   "title": "Family Plot",
+   "tier": "rare",
+   "accept": [
+    "family plot"
+   ]
+  },
+  {
+   "id": "w:The Wrong Man",
+   "name": "The Wrong Man",
+   "title": "The Wrong Man",
+   "tier": "rare",
+   "accept": [
+    "wrong man"
+   ]
+  },
+  {
+   "id": "w:The Trouble with Harry",
+   "name": "The Trouble with Harry",
+   "title": "The Trouble with Harry",
+   "tier": "rare",
+   "accept": [
+    "trouble with harry"
+   ]
+  },
+  {
+   "id": "w:Foreign Correspondent (film)",
+   "name": "Foreign Correspondent",
+   "title": "Foreign Correspondent (film)",
+   "tier": "rare",
+   "accept": [
+    "foreign correspondent"
+   ]
+  },
+  {
+   "id": "w:Sabotage (1936 film)",
+   "name": "Sabotage",
+   "title": "Sabotage (1936 film)",
+   "tier": "rare",
+   "accept": [
+    "sabotage"
+   ]
+  },
+  {
+   "id": "w:Jamaica Inn (film)",
+   "name": "Jamaica Inn",
+   "title": "Jamaica Inn (film)",
+   "tier": "rare",
+   "accept": [
+    "jamaica inn"
+   ]
+  },
+  {
+   "id": "w:Saboteur (film)",
+   "name": "Saboteur",
+   "title": "Saboteur (film)",
+   "tier": "rare",
+   "accept": [
+    "saboteur"
+   ]
+  },
+  {
+   "id": "w:I Confess (film)",
+   "name": "I Confess",
+   "title": "I Confess (film)",
+   "tier": "rare",
+   "accept": [
+    "i confess"
+   ]
+  },
+  {
+   "id": "w:The Lodger: A Story of the London Fog",
+   "name": "The Lodger: A Story of the London Fog",
+   "title": "The Lodger: A Story of the London Fog",
+   "tier": "buried",
+   "accept": [
+    "lodger",
+    "lodger a story of the london fog"
+   ]
+  },
+  {
+   "id": "w:Blackmail (1929 film)",
+   "name": "Blackmail",
+   "title": "Blackmail (1929 film)",
+   "tier": "buried",
+   "accept": [
+    "blackmail"
+   ]
+  },
+  {
+   "id": "w:Secret Agent (1936 film)",
+   "name": "Secret Agent",
+   "title": "Secret Agent (1936 film)",
+   "tier": "buried",
+   "accept": [
+    "secret agent"
+   ]
+  },
+  {
+   "id": "w:Young and Innocent",
+   "name": "Young and Innocent",
+   "title": "Young and Innocent",
+   "tier": "buried",
+   "accept": [
+    "young and innocent"
+   ]
+  },
+  {
+   "id": "w:The Paradine Case",
+   "name": "The Paradine Case",
+   "title": "The Paradine Case",
+   "tier": "buried",
+   "accept": [
+    "paradine case"
+   ]
+  },
+  {
+   "id": "w:Under Capricorn",
+   "name": "Under Capricorn",
+   "title": "Under Capricorn",
+   "tier": "buried",
+   "accept": [
+    "under capricorn"
+   ]
+  },
+  {
+   "id": "w:Stage Fright (1950 film)",
+   "name": "Stage Fright",
+   "title": "Stage Fright (1950 film)",
+   "tier": "buried",
+   "accept": [
+    "stage fright"
+   ]
+  },
+  {
+   "id": "w:Mr. & Mrs. Smith (1941 film)",
+   "name": "Mr. & Mrs. Smith",
+   "title": "Mr. & Mrs. Smith (1941 film)",
+   "tier": "buried",
+   "accept": [
+    "mr and mrs smith"
+   ]
+  },
+  {
+   "id": "w:Number Seventeen",
+   "name": "Number Seventeen",
+   "title": "Number Seventeen",
+   "tier": "buried",
+   "accept": [
+    "number seventeen"
+   ]
+  },
+  {
+   "id": "w:Murder! (1930 film)",
+   "name": "Murder!",
+   "title": "Murder! (1930 film)",
+   "tier": "buried",
+   "accept": [
+    "murder"
+   ]
+  },
+  {
+   "id": "w:The Ring (1927 film)",
+   "name": "The Ring",
+   "title": "The Ring (1927 film)",
+   "tier": "buried",
+   "accept": [
+    "ring"
+   ]
+  },
+  {
+   "id": "w:Rich and Strange",
+   "name": "Rich and Strange",
+   "title": "Rich and Strange",
+   "tier": "buried",
+   "accept": [
+    "rich and strange"
+   ]
+  },
+  {
+   "id": "w:The Pleasure Garden (1925 film)",
+   "name": "The Pleasure Garden",
+   "title": "The Pleasure Garden (1925 film)",
+   "tier": "buried",
+   "accept": [
+    "pleasure garden"
+   ]
+  },
+  {
+   "id": "w:The Farmer's Wife",
+   "name": "The Farmer's Wife",
+   "title": "The Farmer's Wife",
+   "tier": "buried",
+   "accept": [
+    "farmers wife"
+   ]
+  },
+  {
+   "id": "w:The Skin Game (1931 film)",
+   "name": "The Skin Game",
+   "title": "The Skin Game (1931 film)",
+   "tier": "gem",
+   "accept": [
+    "skin game"
+   ]
+  },
+  {
+   "id": "w:Juno and the Paycock (film)",
+   "name": "Juno and the Paycock",
+   "title": "Juno and the Paycock (film)",
+   "tier": "gem",
+   "accept": [
+    "juno and the paycock"
+   ]
+  },
+  {
+   "id": "w:Waltzes from Vienna",
+   "name": "Waltzes from Vienna",
+   "title": "Waltzes from Vienna",
+   "tier": "gem",
+   "accept": [
+    "waltzes from vienna"
+   ]
+  },
+  {
+   "id": "w:Champagne (1928 film)",
+   "name": "Champagne",
+   "title": "Champagne (1928 film)",
+   "tier": "gem",
+   "accept": [
+    "champagne"
+   ]
+  },
+  {
+   "id": "w:The Manxman",
+   "name": "The Manxman",
+   "title": "The Manxman",
+   "tier": "gem",
+   "accept": [
+    "manxman"
+   ]
+  },
+  {
+   "id": "w:Easy Virtue (1928 film)",
+   "name": "Easy Virtue",
+   "title": "Easy Virtue (1928 film)",
+   "tier": "gem",
+   "accept": [
+    "easy virtue"
+   ]
+  },
+  {
+   "id": "w:Downhill (1927 film)",
+   "name": "Downhill",
+   "title": "Downhill (1927 film)",
+   "tier": "gem",
+   "accept": [
+    "downhill"
+   ]
+  },
+  {
+   "id": "w:The Mountain Eagle",
+   "name": "The Mountain Eagle",
+   "title": "The Mountain Eagle",
+   "tier": "gem",
+   "accept": [
+    "mountain eagle"
+   ]
+  }
+ ]
+}

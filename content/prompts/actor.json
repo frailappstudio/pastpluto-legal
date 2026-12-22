@@ -1,0 +1,1994 @@
+{
+ "id": "actor",
+ "prompt": "Name an actor",
+ "answers": [
+  {
+   "id": "w:Tom Cruise",
+   "name": "Tom Cruise",
+   "title": "Tom Cruise",
+   "tier": "common",
+   "accept": [
+    "cruise",
+    "tom cruise"
+   ]
+  },
+  {
+   "id": "w:Brad Pitt",
+   "name": "Brad Pitt",
+   "title": "Brad Pitt",
+   "tier": "common",
+   "accept": [
+    "brad pitt",
+    "pitt"
+   ]
+  },
+  {
+   "id": "w:Leonardo DiCaprio",
+   "name": "Leonardo DiCaprio",
+   "title": "Leonardo DiCaprio",
+   "tier": "common",
+   "accept": [
+    "dicaprio",
+    "leonardo dicaprio"
+   ]
+  },
+  {
+   "id": "w:Johnny Depp",
+   "name": "Johnny Depp",
+   "title": "Johnny Depp",
+   "tier": "common",
+   "accept": [
+    "depp",
+    "johnny depp"
+   ]
+  },
+  {
+   "id": "w:Will Smith",
+   "name": "Will Smith",
+   "title": "Will Smith",
+   "tier": "common",
+   "accept": [
+    "will smith"
+   ]
+  },
+  {
+   "id": "w:Robert Downey Jr.",
+   "name": "Robert Downey Jr.",
+   "title": "Robert Downey Jr.",
+   "tier": "common",
+   "accept": [
+    "downey",
+    "rdj",
+    "robert downey jr",
+    "robert downey junior"
+   ]
+  },
+  {
+   "id": "w:Tom Hanks",
+   "name": "Tom Hanks",
+   "title": "Tom Hanks",
+   "tier": "common",
+   "accept": [
+    "hanks",
+    "tom hanks"
+   ]
+  },
+  {
+   "id": "w:Dwayne Johnson",
+   "name": "Dwayne Johnson",
+   "title": "Dwayne Johnson",
+   "tier": "common",
+   "accept": [
+    "dwayne johnson",
+    "johnson",
+    "rock"
+   ]
+  },
+  {
+   "id": "w:Shah Rukh Khan",
+   "name": "Shah Rukh Khan",
+   "title": "Shah Rukh Khan",
+   "tier": "common",
+   "accept": [
+    "shah rukh",
+    "shah rukh khan",
+    "shahrukh",
+    "shahrukh khan",
+    "srk"
+   ]
+  },
+  {
+   "id": "w:Keanu Reeves",
+   "name": "Keanu Reeves",
+   "title": "Keanu Reeves",
+   "tier": "common",
+   "accept": [
+    "keanu reeves",
+    "reeves"
+   ]
+  },
+  {
+   "id": "w:Denzel Washington",
+   "name": "Denzel Washington",
+   "title": "Denzel Washington",
+   "tier": "known",
+   "accept": [
+    "denzel washington",
+    "washington"
+   ]
+  },
+  {
+   "id": "w:Morgan Freeman",
+   "name": "Morgan Freeman",
+   "title": "Morgan Freeman",
+   "tier": "known",
+   "accept": [
+    "freeman",
+    "morgan freeman"
+   ]
+  },
+  {
+   "id": "w:Jackie Chan",
+   "name": "Jackie Chan",
+   "title": "Jackie Chan",
+   "tier": "known",
+   "accept": [
+    "chan",
+    "jackie chan"
+   ]
+  },
+  {
+   "id": "w:Arnold Schwarzenegger",
+   "name": "Arnold Schwarzenegger",
+   "title": "Arnold Schwarzenegger",
+   "tier": "known",
+   "accept": [
+    "arnold schwarzenegger",
+    "schwarzenegger"
+   ]
+  },
+  {
+   "id": "w:Sylvester Stallone",
+   "name": "Sylvester Stallone",
+   "title": "Sylvester Stallone",
+   "tier": "known",
+   "accept": [
+    "stallone",
+    "sylvester stallone"
+   ]
+  },
+  {
+   "id": "w:Harrison Ford",
+   "name": "Harrison Ford",
+   "title": "Harrison Ford",
+   "tier": "known",
+   "accept": [
+    "ford",
+    "harrison ford"
+   ]
+  },
+  {
+   "id": "w:Clint Eastwood",
+   "name": "Clint Eastwood",
+   "title": "Clint Eastwood",
+   "tier": "known",
+   "accept": [
+    "clint eastwood",
+    "eastwood"
+   ]
+  },
+  {
+   "id": "w:Al Pacino",
+   "name": "Al Pacino",
+   "title": "Al Pacino",
+   "tier": "known",
+   "accept": [
+    "al pacino",
+    "pacino"
+   ]
+  },
+  {
+   "id": "w:Robert De Niro",
+   "name": "Robert De Niro",
+   "title": "Robert De Niro",
+   "tier": "known",
+   "accept": [
+    "niro",
+    "robert de niro"
+   ]
+  },
+  {
+   "id": "w:Jack Nicholson",
+   "name": "Jack Nicholson",
+   "title": "Jack Nicholson",
+   "tier": "known",
+   "accept": [
+    "jack nicholson",
+    "nicholson"
+   ]
+  },
+  {
+   "id": "w:Matt Damon",
+   "name": "Matt Damon",
+   "title": "Matt Damon",
+   "tier": "known",
+   "accept": [
+    "damon",
+    "matt damon"
+   ]
+  },
+  {
+   "id": "w:Ben Affleck",
+   "name": "Ben Affleck",
+   "title": "Ben Affleck",
+   "tier": "known",
+   "accept": [
+    "affleck",
+    "ben affleck"
+   ]
+  },
+  {
+   "id": "w:George Clooney",
+   "name": "George Clooney",
+   "title": "George Clooney",
+   "tier": "known",
+   "accept": [
+    "clooney",
+    "george clooney"
+   ]
+  },
+  {
+   "id": "w:Christian Bale",
+   "name": "Christian Bale",
+   "title": "Christian Bale",
+   "tier": "known",
+   "accept": [
+    "bale",
+    "christian bale"
+   ]
+  },
+  {
+   "id": "w:Hugh Jackman",
+   "name": "Hugh Jackman",
+   "title": "Hugh Jackman",
+   "tier": "known",
+   "accept": [
+    "hugh jackman",
+    "jackman"
+   ]
+  },
+  {
+   "id": "w:Chris Hemsworth",
+   "name": "Chris Hemsworth",
+   "title": "Chris Hemsworth",
+   "tier": "known",
+   "accept": [
+    "chris hemsworth",
+    "hemsworth"
+   ]
+  },
+  {
+   "id": "w:Chris Evans",
+   "name": "Chris Evans",
+   "title": "Chris Evans",
+   "tier": "known",
+   "accept": [
+    "chris evans",
+    "evans"
+   ]
+  },
+  {
+   "id": "w:Chris Pratt",
+   "name": "Chris Pratt",
+   "title": "Chris Pratt",
+   "tier": "known",
+   "accept": [
+    "chris pratt",
+    "pratt"
+   ]
+  },
+  {
+   "id": "w:Ryan Reynolds",
+   "name": "Ryan Reynolds",
+   "title": "Ryan Reynolds",
+   "tier": "known",
+   "accept": [
+    "reynolds",
+    "ryan reynolds"
+   ]
+  },
+  {
+   "id": "w:Ryan Gosling",
+   "name": "Ryan Gosling",
+   "title": "Ryan Gosling",
+   "tier": "known",
+   "accept": [
+    "gosling",
+    "ryan gosling"
+   ]
+  },
+  {
+   "id": "w:Jim Carrey",
+   "name": "Jim Carrey",
+   "title": "Jim Carrey",
+   "tier": "known",
+   "accept": [
+    "carrey",
+    "jim carrey"
+   ]
+  },
+  {
+   "id": "w:Adam Sandler",
+   "name": "Adam Sandler",
+   "title": "Adam Sandler",
+   "tier": "known",
+   "accept": [
+    "adam sandler",
+    "sandler"
+   ]
+  },
+  {
+   "id": "w:Eddie Murphy",
+   "name": "Eddie Murphy",
+   "title": "Eddie Murphy",
+   "tier": "known",
+   "accept": [
+    "eddie murphy"
+   ]
+  },
+  {
+   "id": "w:Samuel L. Jackson",
+   "name": "Samuel L. Jackson",
+   "title": "Samuel L. Jackson",
+   "tier": "known",
+   "accept": [
+    "jackson",
+    "samuel jackson",
+    "samuel l jackson"
+   ]
+  },
+  {
+   "id": "w:Bruce Willis",
+   "name": "Bruce Willis",
+   "title": "Bruce Willis",
+   "tier": "known",
+   "accept": [
+    "bruce willis",
+    "willis"
+   ]
+  },
+  {
+   "id": "w:Mel Gibson",
+   "name": "Mel Gibson",
+   "title": "Mel Gibson",
+   "tier": "known",
+   "accept": [
+    "gibson",
+    "mel gibson"
+   ]
+  },
+  {
+   "id": "w:Nicolas Cage",
+   "name": "Nicolas Cage",
+   "title": "Nicolas Cage",
+   "tier": "known",
+   "accept": [
+    "cage",
+    "nicolas cage"
+   ]
+  },
+  {
+   "id": "w:Daniel Radcliffe",
+   "name": "Daniel Radcliffe",
+   "title": "Daniel Radcliffe",
+   "tier": "known",
+   "accept": [
+    "daniel radcliffe",
+    "radcliffe"
+   ]
+  },
+  {
+   "id": "w:Tom Holland",
+   "name": "Tom Holland",
+   "title": "Tom Holland",
+   "tier": "known",
+   "accept": [
+    "holland",
+    "tom holland"
+   ]
+  },
+  {
+   "id": "w:Timothée Chalamet",
+   "name": "Timothée Chalamet",
+   "title": "Timothée Chalamet",
+   "tier": "known",
+   "accept": [
+    "chalamet",
+    "timothee chalamet"
+   ]
+  },
+  {
+   "id": "w:Joaquin Phoenix",
+   "name": "Joaquin Phoenix",
+   "title": "Joaquin Phoenix",
+   "tier": "known",
+   "accept": [
+    "joaquin phoenix",
+    "phoenix"
+   ]
+  },
+  {
+   "id": "w:Salman Khan",
+   "name": "Salman Khan",
+   "title": "Salman Khan",
+   "tier": "known",
+   "accept": [
+    "salman",
+    "salman khan"
+   ]
+  },
+  {
+   "id": "w:Amitabh Bachchan",
+   "name": "Amitabh Bachchan",
+   "title": "Amitabh Bachchan",
+   "tier": "known",
+   "accept": [
+    "amitabh bachchan",
+    "bachchan"
+   ]
+  },
+  {
+   "id": "w:Aamir Khan",
+   "name": "Aamir Khan",
+   "title": "Aamir Khan",
+   "tier": "known",
+   "accept": [
+    "aamir",
+    "aamir khan"
+   ]
+  },
+  {
+   "id": "w:Hrithik Roshan",
+   "name": "Hrithik Roshan",
+   "title": "Hrithik Roshan",
+   "tier": "known",
+   "accept": [
+    "hrithik roshan",
+    "roshan"
+   ]
+  },
+  {
+   "id": "w:Anthony Hopkins",
+   "name": "Anthony Hopkins",
+   "title": "Anthony Hopkins",
+   "tier": "uncommon",
+   "accept": [
+    "anthony hopkins",
+    "hopkins"
+   ]
+  },
+  {
+   "id": "w:Ian McKellen",
+   "name": "Ian McKellen",
+   "title": "Ian McKellen",
+   "tier": "uncommon",
+   "accept": [
+    "ian mckellen",
+    "mckellen"
+   ]
+  },
+  {
+   "id": "w:Patrick Stewart",
+   "name": "Patrick Stewart",
+   "title": "Patrick Stewart",
+   "tier": "uncommon",
+   "accept": [
+    "patrick stewart"
+   ]
+  },
+  {
+   "id": "w:Michael Caine",
+   "name": "Michael Caine",
+   "title": "Michael Caine",
+   "tier": "uncommon",
+   "accept": [
+    "caine",
+    "michael caine"
+   ]
+  },
+  {
+   "id": "w:Sean Connery",
+   "name": "Sean Connery",
+   "title": "Sean Connery",
+   "tier": "uncommon",
+   "accept": [
+    "connery",
+    "sean connery"
+   ]
+  },
+  {
+   "id": "w:Daniel Craig",
+   "name": "Daniel Craig",
+   "title": "Daniel Craig",
+   "tier": "uncommon",
+   "accept": [
+    "craig",
+    "daniel craig"
+   ]
+  },
+  {
+   "id": "w:Roger Moore",
+   "name": "Roger Moore",
+   "title": "Roger Moore",
+   "tier": "uncommon",
+   "accept": [
+    "moore",
+    "roger moore"
+   ]
+  },
+  {
+   "id": "w:Pierce Brosnan",
+   "name": "Pierce Brosnan",
+   "title": "Pierce Brosnan",
+   "tier": "uncommon",
+   "accept": [
+    "brosnan",
+    "pierce brosnan"
+   ]
+  },
+  {
+   "id": "w:Benedict Cumberbatch",
+   "name": "Benedict Cumberbatch",
+   "title": "Benedict Cumberbatch",
+   "tier": "uncommon",
+   "accept": [
+    "benedict cumberbatch",
+    "cumberbatch"
+   ]
+  },
+  {
+   "id": "w:Tom Hardy",
+   "name": "Tom Hardy",
+   "title": "Tom Hardy",
+   "tier": "uncommon",
+   "accept": [
+    "hardy",
+    "tom hardy"
+   ]
+  },
+  {
+   "id": "w:Idris Elba",
+   "name": "Idris Elba",
+   "title": "Idris Elba",
+   "tier": "uncommon",
+   "accept": [
+    "elba",
+    "idris elba"
+   ]
+  },
+  {
+   "id": "w:Eddie Redmayne",
+   "name": "Eddie Redmayne",
+   "title": "Eddie Redmayne",
+   "tier": "uncommon",
+   "accept": [
+    "eddie redmayne",
+    "redmayne"
+   ]
+  },
+  {
+   "id": "w:Colin Firth",
+   "name": "Colin Firth",
+   "title": "Colin Firth",
+   "tier": "uncommon",
+   "accept": [
+    "colin firth",
+    "firth"
+   ]
+  },
+  {
+   "id": "w:Hugh Grant",
+   "name": "Hugh Grant",
+   "title": "Hugh Grant",
+   "tier": "uncommon",
+   "accept": [
+    "hugh grant"
+   ]
+  },
+  {
+   "id": "w:Jude Law",
+   "name": "Jude Law",
+   "title": "Jude Law",
+   "tier": "uncommon",
+   "accept": [
+    "jude law",
+    "law"
+   ]
+  },
+  {
+   "id": "w:Orlando Bloom",
+   "name": "Orlando Bloom",
+   "title": "Orlando Bloom",
+   "tier": "uncommon",
+   "accept": [
+    "bloom",
+    "orlando bloom"
+   ]
+  },
+  {
+   "id": "w:Robert Pattinson",
+   "name": "Robert Pattinson",
+   "title": "Robert Pattinson",
+   "tier": "uncommon",
+   "accept": [
+    "pattinson",
+    "robert pattinson"
+   ]
+  },
+  {
+   "id": "w:Henry Cavill",
+   "name": "Henry Cavill",
+   "title": "Henry Cavill",
+   "tier": "uncommon",
+   "accept": [
+    "cavill",
+    "henry cavill"
+   ]
+  },
+  {
+   "id": "w:Gary Oldman",
+   "name": "Gary Oldman",
+   "title": "Gary Oldman",
+   "tier": "uncommon",
+   "accept": [
+    "gary oldman",
+    "oldman"
+   ]
+  },
+  {
+   "id": "w:Ralph Fiennes",
+   "name": "Ralph Fiennes",
+   "title": "Ralph Fiennes",
+   "tier": "uncommon",
+   "accept": [
+    "fiennes",
+    "ralph fiennes"
+   ]
+  },
+  {
+   "id": "w:Jeremy Irons",
+   "name": "Jeremy Irons",
+   "title": "Jeremy Irons",
+   "tier": "uncommon",
+   "accept": [
+    "irons",
+    "jeremy irons"
+   ]
+  },
+  {
+   "id": "w:Liam Neeson",
+   "name": "Liam Neeson",
+   "title": "Liam Neeson",
+   "tier": "uncommon",
+   "accept": [
+    "liam neeson",
+    "neeson"
+   ]
+  },
+  {
+   "id": "w:Russell Crowe",
+   "name": "Russell Crowe",
+   "title": "Russell Crowe",
+   "tier": "uncommon",
+   "accept": [
+    "crowe",
+    "russell crowe"
+   ]
+  },
+  {
+   "id": "w:Heath Ledger",
+   "name": "Heath Ledger",
+   "title": "Heath Ledger",
+   "tier": "uncommon",
+   "accept": [
+    "heath ledger",
+    "ledger"
+   ]
+  },
+  {
+   "id": "w:Mark Wahlberg",
+   "name": "Mark Wahlberg",
+   "title": "Mark Wahlberg",
+   "tier": "uncommon",
+   "accept": [
+    "mark wahlberg",
+    "wahlberg"
+   ]
+  },
+  {
+   "id": "w:Jamie Foxx",
+   "name": "Jamie Foxx",
+   "title": "Jamie Foxx",
+   "tier": "uncommon",
+   "accept": [
+    "foxx",
+    "jamie foxx"
+   ]
+  },
+  {
+   "id": "w:Kevin Hart",
+   "name": "Kevin Hart",
+   "title": "Kevin Hart",
+   "tier": "uncommon",
+   "accept": [
+    "hart",
+    "kevin hart"
+   ]
+  },
+  {
+   "id": "w:Steve Carell",
+   "name": "Steve Carell",
+   "title": "Steve Carell",
+   "tier": "uncommon",
+   "accept": [
+    "carell",
+    "steve carell"
+   ]
+  },
+  {
+   "id": "w:Ben Stiller",
+   "name": "Ben Stiller",
+   "title": "Ben Stiller",
+   "tier": "uncommon",
+   "accept": [
+    "ben stiller",
+    "stiller"
+   ]
+  },
+  {
+   "id": "w:Owen Wilson",
+   "name": "Owen Wilson",
+   "title": "Owen Wilson",
+   "tier": "uncommon",
+   "accept": [
+    "owen wilson",
+    "wilson"
+   ]
+  },
+  {
+   "id": "w:Vince Vaughn",
+   "name": "Vince Vaughn",
+   "title": "Vince Vaughn",
+   "tier": "uncommon",
+   "accept": [
+    "vaughn",
+    "vince vaughn"
+   ]
+  },
+  {
+   "id": "w:Seth Rogen",
+   "name": "Seth Rogen",
+   "title": "Seth Rogen",
+   "tier": "uncommon",
+   "accept": [
+    "rogen",
+    "seth rogen"
+   ]
+  },
+  {
+   "id": "w:Jonah Hill",
+   "name": "Jonah Hill",
+   "title": "Jonah Hill",
+   "tier": "uncommon",
+   "accept": [
+    "hill",
+    "jonah hill"
+   ]
+  },
+  {
+   "id": "w:Bill Murray",
+   "name": "Bill Murray",
+   "title": "Bill Murray",
+   "tier": "uncommon",
+   "accept": [
+    "bill murray",
+    "murray"
+   ]
+  },
+  {
+   "id": "w:Robin Williams",
+   "name": "Robin Williams",
+   "title": "Robin Williams",
+   "tier": "uncommon",
+   "accept": [
+    "robin williams",
+    "williams"
+   ]
+  },
+  {
+   "id": "w:Dustin Hoffman",
+   "name": "Dustin Hoffman",
+   "title": "Dustin Hoffman",
+   "tier": "uncommon",
+   "accept": [
+    "dustin hoffman",
+    "hoffman"
+   ]
+  },
+  {
+   "id": "w:Marlon Brando",
+   "name": "Marlon Brando",
+   "title": "Marlon Brando",
+   "tier": "uncommon",
+   "accept": [
+    "brando",
+    "marlon brando"
+   ]
+  },
+  {
+   "id": "w:James Dean",
+   "name": "James Dean",
+   "title": "James Dean",
+   "tier": "uncommon",
+   "accept": [
+    "dean",
+    "james dean"
+   ]
+  },
+  {
+   "id": "w:Humphrey Bogart",
+   "name": "Humphrey Bogart",
+   "title": "Humphrey Bogart",
+   "tier": "uncommon",
+   "accept": [
+    "bogart",
+    "humphrey bogart"
+   ]
+  },
+  {
+   "id": "w:Cary Grant",
+   "name": "Cary Grant",
+   "title": "Cary Grant",
+   "tier": "uncommon",
+   "accept": [
+    "cary grant"
+   ]
+  },
+  {
+   "id": "w:John Wayne",
+   "name": "John Wayne",
+   "title": "John Wayne",
+   "tier": "uncommon",
+   "accept": [
+    "john wayne",
+    "wayne"
+   ]
+  },
+  {
+   "id": "w:Charlie Chaplin",
+   "name": "Charlie Chaplin",
+   "title": "Charlie Chaplin",
+   "tier": "uncommon",
+   "accept": [
+    "chaplin",
+    "charlie chaplin"
+   ]
+  },
+  {
+   "id": "w:Fahad Mustafa",
+   "name": "Fahad Mustafa",
+   "title": "Fahad Mustafa",
+   "tier": "uncommon",
+   "accept": [
+    "fahad mustafa",
+    "mustafa"
+   ]
+  },
+  {
+   "id": "w:Fawad Khan",
+   "name": "Fawad Khan",
+   "title": "Fawad Khan",
+   "tier": "uncommon",
+   "accept": [
+    "fawad",
+    "fawad khan"
+   ]
+  },
+  {
+   "id": "w:Imran Abbas",
+   "name": "Imran Abbas",
+   "title": "Imran Abbas",
+   "tier": "uncommon",
+   "accept": [
+    "abbas",
+    "imran abbas"
+   ]
+  },
+  {
+   "id": "w:Ahad Raza Mir",
+   "name": "Ahad Raza Mir",
+   "title": "Ahad Raza Mir",
+   "tier": "uncommon",
+   "accept": [
+    "ahad raza mir",
+    "mir"
+   ]
+  },
+  {
+   "id": "w:Humayun Saeed",
+   "name": "Humayun Saeed",
+   "title": "Humayun Saeed",
+   "tier": "uncommon",
+   "accept": [
+    "humayun saeed",
+    "saeed"
+   ]
+  },
+  {
+   "id": "w:Mahira Khan",
+   "name": "Mahira Khan",
+   "title": "Mahira Khan",
+   "tier": "uncommon",
+   "accept": [
+    "mahira",
+    "mahira khan"
+   ]
+  },
+  {
+   "id": "w:Gene Hackman",
+   "name": "Gene Hackman",
+   "title": "Gene Hackman",
+   "tier": "rare",
+   "accept": [
+    "gene hackman",
+    "hackman"
+   ]
+  },
+  {
+   "id": "w:Paul Newman",
+   "name": "Paul Newman",
+   "title": "Paul Newman",
+   "tier": "rare",
+   "accept": [
+    "newman",
+    "paul newman"
+   ]
+  },
+  {
+   "id": "w:Robert Redford",
+   "name": "Robert Redford",
+   "title": "Robert Redford",
+   "tier": "rare",
+   "accept": [
+    "redford",
+    "robert redford"
+   ]
+  },
+  {
+   "id": "w:Steve McQueen",
+   "name": "Steve McQueen",
+   "title": "Steve McQueen",
+   "tier": "rare",
+   "accept": [
+    "mcqueen",
+    "steve mcqueen"
+   ]
+  },
+  {
+   "id": "w:Burt Lancaster",
+   "name": "Burt Lancaster",
+   "title": "Burt Lancaster",
+   "tier": "rare",
+   "accept": [
+    "burt lancaster",
+    "lancaster"
+   ]
+  },
+  {
+   "id": "w:Kirk Douglas",
+   "name": "Kirk Douglas",
+   "title": "Kirk Douglas",
+   "tier": "rare",
+   "accept": [
+    "douglas",
+    "kirk douglas"
+   ]
+  },
+  {
+   "id": "w:Gregory Peck",
+   "name": "Gregory Peck",
+   "title": "Gregory Peck",
+   "tier": "rare",
+   "accept": [
+    "gregory peck",
+    "peck"
+   ]
+  },
+  {
+   "id": "w:Henry Fonda",
+   "name": "Henry Fonda",
+   "title": "Henry Fonda",
+   "tier": "rare",
+   "accept": [
+    "fonda",
+    "henry fonda"
+   ]
+  },
+  {
+   "id": "w:James Stewart",
+   "name": "James Stewart",
+   "title": "James Stewart",
+   "tier": "rare",
+   "accept": [
+    "james stewart"
+   ]
+  },
+  {
+   "id": "w:Spencer Tracy",
+   "name": "Spencer Tracy",
+   "title": "Spencer Tracy",
+   "tier": "rare",
+   "accept": [
+    "spencer tracy",
+    "tracy"
+   ]
+  },
+  {
+   "id": "w:Peter O'Toole",
+   "name": "Peter O'Toole",
+   "title": "Peter O'Toole",
+   "tier": "rare",
+   "accept": [
+    "otoole",
+    "peter otoole"
+   ]
+  },
+  {
+   "id": "w:Richard Burton",
+   "name": "Richard Burton",
+   "title": "Richard Burton",
+   "tier": "rare",
+   "accept": [
+    "burton",
+    "richard burton"
+   ]
+  },
+  {
+   "id": "w:Alec Guinness",
+   "name": "Alec Guinness",
+   "title": "Alec Guinness",
+   "tier": "rare",
+   "accept": [
+    "alec guinness",
+    "guinness"
+   ]
+  },
+  {
+   "id": "w:Laurence Olivier",
+   "name": "Laurence Olivier",
+   "title": "Laurence Olivier",
+   "tier": "rare",
+   "accept": [
+    "laurence olivier",
+    "olivier"
+   ]
+  },
+  {
+   "id": "w:Peter Sellers",
+   "name": "Peter Sellers",
+   "title": "Peter Sellers",
+   "tier": "rare",
+   "accept": [
+    "peter sellers",
+    "sellers"
+   ]
+  },
+  {
+   "id": "w:Rowan Atkinson",
+   "name": "Rowan Atkinson",
+   "title": "Rowan Atkinson",
+   "tier": "rare",
+   "accept": [
+    "atkinson",
+    "rowan atkinson"
+   ]
+  },
+  {
+   "id": "w:Hugh Laurie",
+   "name": "Hugh Laurie",
+   "title": "Hugh Laurie",
+   "tier": "rare",
+   "accept": [
+    "hugh laurie",
+    "laurie"
+   ]
+  },
+  {
+   "id": "w:Stephen Fry",
+   "name": "Stephen Fry",
+   "title": "Stephen Fry",
+   "tier": "rare",
+   "accept": [
+    "fry",
+    "stephen fry"
+   ]
+  },
+  {
+   "id": "w:David Tennant",
+   "name": "David Tennant",
+   "title": "David Tennant",
+   "tier": "rare",
+   "accept": [
+    "david tennant",
+    "tennant"
+   ]
+  },
+  {
+   "id": "w:Matt Smith",
+   "name": "Matt Smith",
+   "title": "Matt Smith",
+   "tier": "rare",
+   "accept": [
+    "matt smith"
+   ]
+  },
+  {
+   "id": "w:Andrew Garfield",
+   "name": "Andrew Garfield",
+   "title": "Andrew Garfield",
+   "tier": "rare",
+   "accept": [
+    "andrew garfield",
+    "garfield"
+   ]
+  },
+  {
+   "id": "w:Dev Patel",
+   "name": "Dev Patel",
+   "title": "Dev Patel",
+   "tier": "rare",
+   "accept": [
+    "dev patel",
+    "patel"
+   ]
+  },
+  {
+   "id": "w:Riz Ahmed",
+   "name": "Riz Ahmed",
+   "title": "Riz Ahmed",
+   "tier": "rare",
+   "accept": [
+    "ahmed",
+    "riz ahmed"
+   ]
+  },
+  {
+   "id": "w:Kumail Nanjiani",
+   "name": "Kumail Nanjiani",
+   "title": "Kumail Nanjiani",
+   "tier": "rare",
+   "accept": [
+    "kumail nanjiani",
+    "nanjiani"
+   ]
+  },
+  {
+   "id": "w:Omar Sy",
+   "name": "Omar Sy",
+   "title": "Omar Sy",
+   "tier": "rare",
+   "accept": [
+    "omar sy"
+   ]
+  },
+  {
+   "id": "w:Gael García Bernal",
+   "name": "Gael García Bernal",
+   "title": "Gael García Bernal",
+   "tier": "rare",
+   "accept": [
+    "bernal",
+    "gael garcia bernal"
+   ]
+  },
+  {
+   "id": "w:Diego Luna",
+   "name": "Diego Luna",
+   "title": "Diego Luna",
+   "tier": "rare",
+   "accept": [
+    "diego luna",
+    "luna"
+   ]
+  },
+  {
+   "id": "w:Javier Bardem",
+   "name": "Javier Bardem",
+   "title": "Javier Bardem",
+   "tier": "rare",
+   "accept": [
+    "bardem",
+    "javier bardem"
+   ]
+  },
+  {
+   "id": "w:Antonio Banderas",
+   "name": "Antonio Banderas",
+   "title": "Antonio Banderas",
+   "tier": "rare",
+   "accept": [
+    "antonio banderas",
+    "banderas"
+   ]
+  },
+  {
+   "id": "w:Benicio del Toro",
+   "name": "Benicio del Toro",
+   "title": "Benicio del Toro",
+   "tier": "rare",
+   "accept": [
+    "benicio del toro",
+    "toro"
+   ]
+  },
+  {
+   "id": "w:Oscar Isaac",
+   "name": "Oscar Isaac",
+   "title": "Oscar Isaac",
+   "tier": "rare",
+   "accept": [
+    "isaac",
+    "oscar isaac"
+   ]
+  },
+  {
+   "id": "w:Pedro Pascal",
+   "name": "Pedro Pascal",
+   "title": "Pedro Pascal",
+   "tier": "rare",
+   "accept": [
+    "pascal",
+    "pedro pascal"
+   ]
+  },
+  {
+   "id": "w:Mahershala Ali",
+   "name": "Mahershala Ali",
+   "title": "Mahershala Ali",
+   "tier": "rare",
+   "accept": [
+    "ali",
+    "mahershala ali"
+   ]
+  },
+  {
+   "id": "w:Chadwick Boseman",
+   "name": "Chadwick Boseman",
+   "title": "Chadwick Boseman",
+   "tier": "rare",
+   "accept": [
+    "boseman",
+    "chadwick boseman"
+   ]
+  },
+  {
+   "id": "w:Michael B. Jordan",
+   "name": "Michael B. Jordan",
+   "title": "Michael B. Jordan",
+   "tier": "rare",
+   "accept": [
+    "jordan",
+    "michael b jordan"
+   ]
+  },
+  {
+   "id": "w:Daniel Kaluuya",
+   "name": "Daniel Kaluuya",
+   "title": "Daniel Kaluuya",
+   "tier": "rare",
+   "accept": [
+    "daniel kaluuya",
+    "kaluuya"
+   ]
+  },
+  {
+   "id": "w:John Boyega",
+   "name": "John Boyega",
+   "title": "John Boyega",
+   "tier": "rare",
+   "accept": [
+    "boyega",
+    "john boyega"
+   ]
+  },
+  {
+   "id": "w:Donald Glover",
+   "name": "Donald Glover",
+   "title": "Donald Glover",
+   "tier": "rare",
+   "accept": [
+    "donald glover",
+    "glover"
+   ]
+  },
+  {
+   "id": "w:Jaden Smith",
+   "name": "Jaden Smith",
+   "title": "Jaden Smith",
+   "tier": "rare",
+   "accept": [
+    "jaden smith"
+   ]
+  },
+  {
+   "id": "w:Rami Malek",
+   "name": "Rami Malek",
+   "title": "Rami Malek",
+   "tier": "rare",
+   "accept": [
+    "malek",
+    "rami malek"
+   ]
+  },
+  {
+   "id": "w:Bradley Cooper",
+   "name": "Bradley Cooper",
+   "title": "Bradley Cooper",
+   "tier": "rare",
+   "accept": [
+    "bradley cooper",
+    "cooper"
+   ]
+  },
+  {
+   "id": "w:Jake Gyllenhaal",
+   "name": "Jake Gyllenhaal",
+   "title": "Jake Gyllenhaal",
+   "tier": "rare",
+   "accept": [
+    "gyllenhaal",
+    "jake gyllenhaal"
+   ]
+  },
+  {
+   "id": "w:Cillian Murphy",
+   "name": "Cillian Murphy",
+   "title": "Cillian Murphy",
+   "tier": "rare",
+   "accept": [
+    "cillian murphy"
+   ]
+  },
+  {
+   "id": "w:Michael Fassbender",
+   "name": "Michael Fassbender",
+   "title": "Michael Fassbender",
+   "tier": "rare",
+   "accept": [
+    "fassbender",
+    "michael fassbender"
+   ]
+  },
+  {
+   "id": "w:Colin Farrell",
+   "name": "Colin Farrell",
+   "title": "Colin Farrell",
+   "tier": "rare",
+   "accept": [
+    "colin farrell",
+    "farrell"
+   ]
+  },
+  {
+   "id": "w:Domhnall Gleeson",
+   "name": "Domhnall Gleeson",
+   "title": "Domhnall Gleeson",
+   "tier": "rare",
+   "accept": [
+    "domhnall gleeson",
+    "gleeson"
+   ]
+  },
+  {
+   "id": "w:Barry Keoghan",
+   "name": "Barry Keoghan",
+   "title": "Barry Keoghan",
+   "tier": "rare",
+   "accept": [
+    "barry keoghan",
+    "keoghan"
+   ]
+  },
+  {
+   "id": "w:Toshiro Mifune",
+   "name": "Toshiro Mifune",
+   "title": "Toshiro Mifune",
+   "tier": "buried",
+   "accept": [
+    "mifune",
+    "toshiro mifune"
+   ]
+  },
+  {
+   "id": "w:Ken Watanabe",
+   "name": "Ken Watanabe",
+   "title": "Ken Watanabe",
+   "tier": "buried",
+   "accept": [
+    "ken watanabe",
+    "watanabe"
+   ]
+  },
+  {
+   "id": "w:Takeshi Kitano",
+   "name": "Takeshi Kitano",
+   "title": "Takeshi Kitano",
+   "tier": "buried",
+   "accept": [
+    "kitano",
+    "takeshi kitano"
+   ]
+  },
+  {
+   "id": "w:Chow Yun-fat",
+   "name": "Chow Yun-fat",
+   "title": "Chow Yun-fat",
+   "tier": "buried",
+   "accept": [
+    "chow yun fat",
+    "yun fat"
+   ]
+  },
+  {
+   "id": "w:Tony Leung",
+   "name": "Tony Leung",
+   "title": "Tony Leung",
+   "tier": "buried",
+   "accept": [
+    "leung",
+    "tony leung"
+   ]
+  },
+  {
+   "id": "w:Jet Li",
+   "name": "Jet Li",
+   "title": "Jet Li",
+   "tier": "buried",
+   "accept": [
+    "jet li"
+   ]
+  },
+  {
+   "id": "w:Donnie Yen",
+   "name": "Donnie Yen",
+   "title": "Donnie Yen",
+   "tier": "buried",
+   "accept": [
+    "donnie yen",
+    "yen"
+   ]
+  },
+  {
+   "id": "w:Bruce Lee",
+   "name": "Bruce Lee",
+   "title": "Bruce Lee",
+   "tier": "buried",
+   "accept": [
+    "bruce lee"
+   ]
+  },
+  {
+   "id": "w:Song Kang-ho",
+   "name": "Song Kang-ho",
+   "title": "Song Kang-ho",
+   "tier": "buried",
+   "accept": [
+    "kang ho",
+    "song kang ho"
+   ]
+  },
+  {
+   "id": "w:Lee Byung-hun",
+   "name": "Lee Byung-hun",
+   "title": "Lee Byung-hun",
+   "tier": "buried",
+   "accept": [
+    "byung hun",
+    "lee byung hun"
+   ]
+  },
+  {
+   "id": "w:Gong Yoo",
+   "name": "Gong Yoo",
+   "title": "Gong Yoo",
+   "tier": "buried",
+   "accept": [
+    "gong yoo",
+    "yoo"
+   ]
+  },
+  {
+   "id": "w:Park Seo-joon",
+   "name": "Park Seo-joon",
+   "title": "Park Seo-joon",
+   "tier": "buried",
+   "accept": [
+    "park seo joon",
+    "seo joon"
+   ]
+  },
+  {
+   "id": "w:Max von Sydow",
+   "name": "Max von Sydow",
+   "title": "Max von Sydow",
+   "tier": "buried",
+   "accept": [
+    "max von sydow",
+    "sydow"
+   ]
+  },
+  {
+   "id": "w:Mads Mikkelsen",
+   "name": "Mads Mikkelsen",
+   "title": "Mads Mikkelsen",
+   "tier": "buried",
+   "accept": [
+    "mads mikkelsen",
+    "mikkelsen"
+   ]
+  },
+  {
+   "id": "w:Stellan Skarsgård",
+   "name": "Stellan Skarsgård",
+   "title": "Stellan Skarsgård",
+   "tier": "buried",
+   "accept": [
+    "stellan skarsgard"
+   ]
+  },
+  {
+   "id": "w:Alexander Skarsgård",
+   "name": "Alexander Skarsgård",
+   "title": "Alexander Skarsgård",
+   "tier": "buried",
+   "accept": [
+    "alexander skarsgard"
+   ]
+  },
+  {
+   "id": "w:Viggo Mortensen",
+   "name": "Viggo Mortensen",
+   "title": "Viggo Mortensen",
+   "tier": "buried",
+   "accept": [
+    "mortensen",
+    "viggo mortensen"
+   ]
+  },
+  {
+   "id": "w:Christoph Waltz",
+   "name": "Christoph Waltz",
+   "title": "Christoph Waltz",
+   "tier": "buried",
+   "accept": [
+    "christoph waltz",
+    "waltz"
+   ]
+  },
+  {
+   "id": "w:Daniel Brühl",
+   "name": "Daniel Brühl",
+   "title": "Daniel Brühl",
+   "tier": "buried",
+   "accept": [
+    "bruhl",
+    "daniel bruhl"
+   ]
+  },
+  {
+   "id": "w:Jean Reno",
+   "name": "Jean Reno",
+   "title": "Jean Reno",
+   "tier": "buried",
+   "accept": [
+    "jean reno",
+    "reno"
+   ]
+  },
+  {
+   "id": "w:Gérard Depardieu",
+   "name": "Gérard Depardieu",
+   "title": "Gérard Depardieu",
+   "tier": "buried",
+   "accept": [
+    "depardieu",
+    "gerard depardieu"
+   ]
+  },
+  {
+   "id": "w:Alain Delon",
+   "name": "Alain Delon",
+   "title": "Alain Delon",
+   "tier": "buried",
+   "accept": [
+    "alain delon",
+    "delon"
+   ]
+  },
+  {
+   "id": "w:Jean-Paul Belmondo",
+   "name": "Jean-Paul Belmondo",
+   "title": "Jean-Paul Belmondo",
+   "tier": "buried",
+   "accept": [
+    "belmondo",
+    "jean paul belmondo"
+   ]
+  },
+  {
+   "id": "w:Vincent Cassel",
+   "name": "Vincent Cassel",
+   "title": "Vincent Cassel",
+   "tier": "buried",
+   "accept": [
+    "cassel",
+    "vincent cassel"
+   ]
+  },
+  {
+   "id": "w:Marcello Mastroianni",
+   "name": "Marcello Mastroianni",
+   "title": "Marcello Mastroianni",
+   "tier": "buried",
+   "accept": [
+    "marcello mastroianni",
+    "mastroianni"
+   ]
+  },
+  {
+   "id": "w:Roberto Benigni",
+   "name": "Roberto Benigni",
+   "title": "Roberto Benigni",
+   "tier": "buried",
+   "accept": [
+    "benigni",
+    "roberto benigni"
+   ]
+  },
+  {
+   "id": "w:Toni Servillo",
+   "name": "Toni Servillo",
+   "title": "Toni Servillo",
+   "tier": "buried",
+   "accept": [
+    "servillo",
+    "toni servillo"
+   ]
+  },
+  {
+   "id": "w:Rajkummar Rao",
+   "name": "Rajkummar Rao",
+   "title": "Rajkummar Rao",
+   "tier": "buried",
+   "accept": [
+    "rajkummar rao",
+    "rao"
+   ]
+  },
+  {
+   "id": "w:Irrfan Khan",
+   "name": "Irrfan Khan",
+   "title": "Irrfan Khan",
+   "tier": "buried",
+   "accept": [
+    "irrfan khan"
+   ]
+  },
+  {
+   "id": "w:Nawazuddin Siddiqui",
+   "name": "Nawazuddin Siddiqui",
+   "title": "Nawazuddin Siddiqui",
+   "tier": "buried",
+   "accept": [
+    "nawazuddin siddiqui",
+    "siddiqui"
+   ]
+  },
+  {
+   "id": "w:Pankaj Tripathi",
+   "name": "Pankaj Tripathi",
+   "title": "Pankaj Tripathi",
+   "tier": "buried",
+   "accept": [
+    "pankaj tripathi",
+    "tripathi"
+   ]
+  },
+  {
+   "id": "w:Manoj Bajpayee",
+   "name": "Manoj Bajpayee",
+   "title": "Manoj Bajpayee",
+   "tier": "buried",
+   "accept": [
+    "bajpayee",
+    "manoj bajpayee"
+   ]
+  },
+  {
+   "id": "w:Naseeruddin Shah",
+   "name": "Naseeruddin Shah",
+   "title": "Naseeruddin Shah",
+   "tier": "buried",
+   "accept": [
+    "naseeruddin shah",
+    "shah"
+   ]
+  },
+  {
+   "id": "w:Om Puri",
+   "name": "Om Puri",
+   "title": "Om Puri",
+   "tier": "buried",
+   "accept": [
+    "om puri",
+    "puri"
+   ]
+  },
+  {
+   "id": "w:Mammootty",
+   "name": "Mammootty",
+   "title": "Mammootty",
+   "tier": "buried",
+   "accept": [
+    "mammootty"
+   ]
+  },
+  {
+   "id": "w:Mohanlal",
+   "name": "Mohanlal",
+   "title": "Mohanlal",
+   "tier": "buried",
+   "accept": [
+    "mohanlal"
+   ]
+  },
+  {
+   "id": "w:Rajinikanth",
+   "name": "Rajinikanth",
+   "title": "Rajinikanth",
+   "tier": "buried",
+   "accept": [
+    "rajinikanth"
+   ]
+  },
+  {
+   "id": "w:Kamal Haasan",
+   "name": "Kamal Haasan",
+   "title": "Kamal Haasan",
+   "tier": "buried",
+   "accept": [
+    "haasan",
+    "kamal haasan"
+   ]
+  },
+  {
+   "id": "w:Vijay (actor)",
+   "name": "Vijay",
+   "title": "Vijay (actor)",
+   "tier": "buried",
+   "accept": [
+    "thalapathy vijay",
+    "vijay"
+   ]
+  },
+  {
+   "id": "w:Allu Arjun",
+   "name": "Allu Arjun",
+   "title": "Allu Arjun",
+   "tier": "buried",
+   "accept": [
+    "allu arjun",
+    "arjun"
+   ]
+  },
+  {
+   "id": "w:Lon Chaney",
+   "name": "Lon Chaney",
+   "title": "Lon Chaney",
+   "tier": "gem",
+   "accept": [
+    "chaney",
+    "lon chaney"
+   ]
+  },
+  {
+   "id": "w:Boris Karloff",
+   "name": "Boris Karloff",
+   "title": "Boris Karloff",
+   "tier": "gem",
+   "accept": [
+    "boris karloff",
+    "karloff"
+   ]
+  },
+  {
+   "id": "w:Bela Lugosi",
+   "name": "Bela Lugosi",
+   "title": "Bela Lugosi",
+   "tier": "gem",
+   "accept": [
+    "bela lugosi",
+    "lugosi"
+   ]
+  },
+  {
+   "id": "w:Vincent Price",
+   "name": "Vincent Price",
+   "title": "Vincent Price",
+   "tier": "gem",
+   "accept": [
+    "price",
+    "vincent price"
+   ]
+  },
+  {
+   "id": "w:Christopher Lee",
+   "name": "Christopher Lee",
+   "title": "Christopher Lee",
+   "tier": "gem",
+   "accept": [
+    "christopher lee"
+   ]
+  },
+  {
+   "id": "w:Peter Cushing",
+   "name": "Peter Cushing",
+   "title": "Peter Cushing",
+   "tier": "gem",
+   "accept": [
+    "cushing",
+    "peter cushing"
+   ]
+  },
+  {
+   "id": "w:Basil Rathbone",
+   "name": "Basil Rathbone",
+   "title": "Basil Rathbone",
+   "tier": "gem",
+   "accept": [
+    "basil rathbone",
+    "rathbone"
+   ]
+  },
+  {
+   "id": "w:Errol Flynn",
+   "name": "Errol Flynn",
+   "title": "Errol Flynn",
+   "tier": "gem",
+   "accept": [
+    "errol flynn",
+    "flynn"
+   ]
+  },
+  {
+   "id": "w:Douglas Fairbanks",
+   "name": "Douglas Fairbanks",
+   "title": "Douglas Fairbanks",
+   "tier": "gem",
+   "accept": [
+    "douglas fairbanks",
+    "fairbanks"
+   ]
+  },
+  {
+   "id": "w:Rudolph Valentino",
+   "name": "Rudolph Valentino",
+   "title": "Rudolph Valentino",
+   "tier": "gem",
+   "accept": [
+    "rudolph valentino",
+    "valentino"
+   ]
+  },
+  {
+   "id": "w:Buster Keaton",
+   "name": "Buster Keaton",
+   "title": "Buster Keaton",
+   "tier": "gem",
+   "accept": [
+    "buster keaton",
+    "keaton"
+   ]
+  },
+  {
+   "id": "w:Harold Lloyd",
+   "name": "Harold Lloyd",
+   "title": "Harold Lloyd",
+   "tier": "gem",
+   "accept": [
+    "harold lloyd",
+    "lloyd"
+   ]
+  },
+  {
+   "id": "w:Sessue Hayakawa",
+   "name": "Sessue Hayakawa",
+   "title": "Sessue Hayakawa",
+   "tier": "gem",
+   "accept": [
+    "hayakawa",
+    "sessue hayakawa"
+   ]
+  },
+  {
+   "id": "w:Anna May Wong",
+   "name": "Anna May Wong",
+   "title": "Anna May Wong",
+   "tier": "gem",
+   "accept": [
+    "anna may wong",
+    "wong"
+   ]
+  },
+  {
+   "id": "w:Rin Tin Tin",
+   "name": "Rin Tin Tin",
+   "title": "Rin Tin Tin",
+   "tier": "gem",
+   "accept": [
+    "rin tin tin",
+    "tin"
+   ]
+  },
+  {
+   "id": "w:Fatty Arbuckle",
+   "name": "Fatty Arbuckle",
+   "title": "Fatty Arbuckle",
+   "tier": "gem",
+   "accept": [
+    "arbuckle",
+    "fatty arbuckle"
+   ]
+  },
+  {
+   "id": "w:Ben Turpin",
+   "name": "Ben Turpin",
+   "title": "Ben Turpin",
+   "tier": "gem",
+   "accept": [
+    "ben turpin",
+    "turpin"
+   ]
+  },
+  {
+   "id": "w:Ramon Novarro",
+   "name": "Ramon Novarro",
+   "title": "Ramon Novarro",
+   "tier": "gem",
+   "accept": [
+    "novarro",
+    "ramon novarro"
+   ]
+  },
+  {
+   "id": "w:Wallace Beery",
+   "name": "Wallace Beery",
+   "title": "Wallace Beery",
+   "tier": "gem",
+   "accept": [
+    "beery",
+    "wallace beery"
+   ]
+  },
+  {
+   "id": "w:Lionel Barrymore",
+   "name": "Lionel Barrymore",
+   "title": "Lionel Barrymore",
+   "tier": "gem",
+   "accept": [
+    "barrymore",
+    "lionel barrymore"
+   ]
+  }
+ ]
+}

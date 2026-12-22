@@ -1,0 +1,1865 @@
+{
+ "id": "flower",
+ "prompt": "Name a flower",
+ "answers": [
+  {
+   "id": "w:Rose",
+   "name": "Rose",
+   "title": "Rose",
+   "tier": "common",
+   "accept": [
+    "rose"
+   ]
+  },
+  {
+   "id": "w:Tulip",
+   "name": "Tulip",
+   "title": "Tulip",
+   "tier": "common",
+   "accept": [
+    "tulip"
+   ]
+  },
+  {
+   "id": "w:Helianthus",
+   "name": "Sunflower",
+   "title": "Helianthus",
+   "tier": "common",
+   "accept": [
+    "helianthus",
+    "sunflower"
+   ]
+  },
+  {
+   "id": "w:Lilium",
+   "name": "Lily",
+   "title": "Lilium",
+   "tier": "common",
+   "accept": [
+    "lilium",
+    "lily"
+   ]
+  },
+  {
+   "id": "w:Narcissus (plant)",
+   "name": "Daffodil",
+   "title": "Narcissus (plant)",
+   "tier": "common",
+   "accept": [
+    "daffodil",
+    "narcissus"
+   ]
+  },
+  {
+   "id": "w:Orchid",
+   "name": "Orchid",
+   "title": "Orchid",
+   "tier": "common",
+   "accept": [
+    "orchid"
+   ]
+  },
+  {
+   "id": "w:Lavandula",
+   "name": "Lavender",
+   "title": "Lavandula",
+   "tier": "known",
+   "accept": [
+    "lavandula",
+    "lavender"
+   ]
+  },
+  {
+   "id": "w:Dianthus caryophyllus",
+   "name": "Carnation",
+   "title": "Dianthus caryophyllus",
+   "tier": "known",
+   "accept": [
+    "carnation",
+    "dianthus caryophyllus"
+   ]
+  },
+  {
+   "id": "w:Iris (plant)",
+   "name": "Iris",
+   "title": "Iris (plant)",
+   "tier": "known",
+   "accept": [
+    "iris"
+   ]
+  },
+  {
+   "id": "w:Hibiscus",
+   "name": "Hibiscus",
+   "title": "Hibiscus",
+   "tier": "known",
+   "accept": [
+    "hibiscus"
+   ]
+  },
+  {
+   "id": "w:Bellis perennis",
+   "name": "Daisy",
+   "title": "Bellis perennis",
+   "tier": "known",
+   "accept": [
+    "bellis perennis",
+    "daisy"
+   ]
+  },
+  {
+   "id": "w:Pansy",
+   "name": "Pansy",
+   "title": "Pansy",
+   "tier": "known",
+   "accept": [
+    "pansy"
+   ]
+  },
+  {
+   "id": "w:Peony",
+   "name": "Peony",
+   "title": "Peony",
+   "tier": "known",
+   "accept": [
+    "peony"
+   ]
+  },
+  {
+   "id": "w:Hydrangea",
+   "name": "Hydrangea",
+   "title": "Hydrangea",
+   "tier": "known",
+   "accept": [
+    "hydrangea"
+   ]
+  },
+  {
+   "id": "w:Taraxacum",
+   "name": "Dandelion",
+   "title": "Taraxacum",
+   "tier": "known",
+   "accept": [
+    "dandelion",
+    "taraxacum"
+   ]
+  },
+  {
+   "id": "w:Jasmine",
+   "name": "Jasmine",
+   "title": "Jasmine",
+   "tier": "known",
+   "accept": [
+    "jasmine"
+   ]
+  },
+  {
+   "id": "w:Crocus",
+   "name": "Crocus",
+   "title": "Crocus",
+   "tier": "known",
+   "accept": [
+    "crocus"
+   ]
+  },
+  {
+   "id": "w:Chrysanthemum",
+   "name": "Chrysanthemum",
+   "title": "Chrysanthemum",
+   "tier": "known",
+   "accept": [
+    "chrysanthemum"
+   ]
+  },
+  {
+   "id": "w:Dahlia",
+   "name": "Dahlia",
+   "title": "Dahlia",
+   "tier": "known",
+   "accept": [
+    "dahlia"
+   ]
+  },
+  {
+   "id": "w:Magnolia",
+   "name": "Magnolia",
+   "title": "Magnolia",
+   "tier": "known",
+   "accept": [
+    "magnolia"
+   ]
+  },
+  {
+   "id": "w:Viola (plant)",
+   "name": "Violet",
+   "title": "Viola (plant)",
+   "tier": "known",
+   "accept": [
+    "viola",
+    "violet"
+   ]
+  },
+  {
+   "id": "w:Tagetes",
+   "name": "Marigold",
+   "title": "Tagetes",
+   "tier": "known",
+   "accept": [
+    "marigold",
+    "tagetes"
+   ]
+  },
+  {
+   "id": "w:Ranunculus",
+   "name": "Buttercup",
+   "title": "Ranunculus",
+   "tier": "known",
+   "accept": [
+    "buttercup",
+    "ranunculus"
+   ]
+  },
+  {
+   "id": "w:Nelumbo nucifera",
+   "name": "Lotus",
+   "title": "Nelumbo nucifera",
+   "tier": "known",
+   "accept": [
+    "lotus",
+    "lotus flower",
+    "nelumbo nucifera"
+   ]
+  },
+  {
+   "id": "w:Pelargonium",
+   "name": "Geranium",
+   "title": "Pelargonium",
+   "tier": "known",
+   "accept": [
+    "geranium",
+    "pelargonium"
+   ]
+  },
+  {
+   "id": "w:Poppy",
+   "name": "Poppy",
+   "title": "Poppy",
+   "tier": "known",
+   "accept": [
+    "poppy"
+   ]
+  },
+  {
+   "id": "w:Hyacinth (plant)",
+   "name": "Hyacinth",
+   "title": "Hyacinth (plant)",
+   "tier": "uncommon",
+   "accept": [
+    "hyacinth"
+   ]
+  },
+  {
+   "id": "w:Begonia",
+   "name": "Begonia",
+   "title": "Begonia",
+   "tier": "uncommon",
+   "accept": [
+    "begonia"
+   ]
+  },
+  {
+   "id": "w:Petunia",
+   "name": "Petunia",
+   "title": "Petunia",
+   "tier": "uncommon",
+   "accept": [
+    "petunia"
+   ]
+  },
+  {
+   "id": "w:Azalea",
+   "name": "Azalea",
+   "title": "Azalea",
+   "tier": "uncommon",
+   "accept": [
+    "azalea"
+   ]
+  },
+  {
+   "id": "w:Cherry blossom",
+   "name": "Cherry blossom",
+   "title": "Cherry blossom",
+   "tier": "uncommon",
+   "accept": [
+    "cherry blossom"
+   ]
+  },
+  {
+   "id": "w:Camellia",
+   "name": "Camellia",
+   "title": "Camellia",
+   "tier": "uncommon",
+   "accept": [
+    "camellia"
+   ]
+  },
+  {
+   "id": "w:Rhododendron",
+   "name": "Rhododendron",
+   "title": "Rhododendron",
+   "tier": "uncommon",
+   "accept": [
+    "rhododendron"
+   ]
+  },
+  {
+   "id": "w:Gardenia",
+   "name": "Gardenia",
+   "title": "Gardenia",
+   "tier": "uncommon",
+   "accept": [
+    "gardenia"
+   ]
+  },
+  {
+   "id": "w:Delphinium",
+   "name": "Delphinium",
+   "title": "Delphinium",
+   "tier": "uncommon",
+   "accept": [
+    "delphinium"
+   ]
+  },
+  {
+   "id": "w:Gladiolus",
+   "name": "Gladiolus",
+   "title": "Gladiolus",
+   "tier": "uncommon",
+   "accept": [
+    "gladiolus"
+   ]
+  },
+  {
+   "id": "w:Freesia",
+   "name": "Freesia",
+   "title": "Freesia",
+   "tier": "uncommon",
+   "accept": [
+    "freesia"
+   ]
+  },
+  {
+   "id": "w:Hyacinthoides non-scripta",
+   "name": "Bluebell",
+   "title": "Hyacinthoides non-scripta",
+   "tier": "uncommon",
+   "accept": [
+    "bluebell",
+    "hyacinthoides non scripta"
+   ]
+  },
+  {
+   "id": "w:Lily of the valley",
+   "name": "Lily of the valley",
+   "title": "Lily of the valley",
+   "tier": "uncommon",
+   "accept": [
+    "lily of the valley"
+   ]
+  },
+  {
+   "id": "w:Bougainvillea",
+   "name": "Bougainvillea",
+   "title": "Bougainvillea",
+   "tier": "uncommon",
+   "accept": [
+    "bougainvillea"
+   ]
+  },
+  {
+   "id": "w:Zinnia",
+   "name": "Zinnia",
+   "title": "Zinnia",
+   "tier": "uncommon",
+   "accept": [
+    "zinnia"
+   ]
+  },
+  {
+   "id": "w:Aster (genus)",
+   "name": "Aster",
+   "title": "Aster (genus)",
+   "tier": "uncommon",
+   "accept": [
+    "aster"
+   ]
+  },
+  {
+   "id": "w:Clematis",
+   "name": "Clematis",
+   "title": "Clematis",
+   "tier": "uncommon",
+   "accept": [
+    "clematis"
+   ]
+  },
+  {
+   "id": "w:Wisteria",
+   "name": "Wisteria",
+   "title": "Wisteria",
+   "tier": "uncommon",
+   "accept": [
+    "wisteria"
+   ]
+  },
+  {
+   "id": "w:Digitalis",
+   "name": "Foxglove",
+   "title": "Digitalis",
+   "tier": "uncommon",
+   "accept": [
+    "digitalis",
+    "foxglove"
+   ]
+  },
+  {
+   "id": "w:Myosotis",
+   "name": "Forget me not",
+   "title": "Myosotis",
+   "tier": "uncommon",
+   "accept": [
+    "forget me not",
+    "myosotis"
+   ]
+  },
+  {
+   "id": "w:Antirrhinum",
+   "name": "Snapdragon",
+   "title": "Antirrhinum",
+   "tier": "uncommon",
+   "accept": [
+    "antirrhinum",
+    "snapdragon"
+   ]
+  },
+  {
+   "id": "w:Zantedeschia",
+   "name": "Calla lily",
+   "title": "Zantedeschia",
+   "tier": "uncommon",
+   "accept": [
+    "arum lily",
+    "calla lily",
+    "zantedeschia"
+   ]
+  },
+  {
+   "id": "w:Calluna",
+   "name": "Heather",
+   "title": "Calluna",
+   "tier": "uncommon",
+   "accept": [
+    "calluna",
+    "heather"
+   ]
+  },
+  {
+   "id": "w:Lathyrus odoratus",
+   "name": "Sweet pea",
+   "title": "Lathyrus odoratus",
+   "tier": "uncommon",
+   "accept": [
+    "lathyrus odoratus",
+    "sweet pea"
+   ]
+  },
+  {
+   "id": "w:Nymphaeaceae",
+   "name": "Water lily",
+   "title": "Nymphaeaceae",
+   "tier": "uncommon",
+   "accept": [
+    "nymphaeaceae",
+    "water lily"
+   ]
+  },
+  {
+   "id": "w:Honeysuckle",
+   "name": "Honeysuckle",
+   "title": "Honeysuckle",
+   "tier": "uncommon",
+   "accept": [
+    "honeysuckle"
+   ]
+  },
+  {
+   "id": "w:Primula vulgaris",
+   "name": "Primrose",
+   "title": "Primula vulgaris",
+   "tier": "uncommon",
+   "accept": [
+    "primrose",
+    "primula",
+    "primula vulgaris"
+   ]
+  },
+  {
+   "id": "w:Hippeastrum",
+   "name": "Amaryllis",
+   "title": "Hippeastrum",
+   "tier": "uncommon",
+   "accept": [
+    "amaryllis",
+    "hippeastrum"
+   ]
+  },
+  {
+   "id": "w:Centaurea cyanus",
+   "name": "Cornflower",
+   "title": "Centaurea cyanus",
+   "tier": "uncommon",
+   "accept": [
+    "centaurea cyanus",
+    "cornflower"
+   ]
+  },
+  {
+   "id": "w:Syringa vulgaris",
+   "name": "Lilac",
+   "title": "Syringa vulgaris",
+   "tier": "uncommon",
+   "accept": [
+    "lilac",
+    "syringa vulgaris"
+   ]
+  },
+  {
+   "id": "w:Fuchsia",
+   "name": "Fuchsia",
+   "title": "Fuchsia",
+   "tier": "uncommon",
+   "accept": [
+    "fuchsia"
+   ]
+  },
+  {
+   "id": "w:Anemone",
+   "name": "Anemone",
+   "title": "Anemone",
+   "tier": "uncommon",
+   "accept": [
+    "anemone"
+   ]
+  },
+  {
+   "id": "w:Gypsophila",
+   "name": "Babys breath",
+   "title": "Gypsophila",
+   "tier": "rare",
+   "accept": [
+    "babys breath",
+    "gypsophila"
+   ]
+  },
+  {
+   "id": "w:Allium",
+   "name": "Allium",
+   "title": "Allium",
+   "tier": "rare",
+   "accept": [
+    "allium"
+   ]
+  },
+  {
+   "id": "w:Edelweiss",
+   "name": "Edelweiss",
+   "title": "Edelweiss",
+   "tier": "rare",
+   "accept": [
+    "edelweiss"
+   ]
+  },
+  {
+   "id": "w:Aquilegia",
+   "name": "Columbine",
+   "title": "Aquilegia",
+   "tier": "rare",
+   "accept": [
+    "aquilegia",
+    "columbine"
+   ]
+  },
+  {
+   "id": "w:Nasturtium",
+   "name": "Nasturtium",
+   "title": "Nasturtium",
+   "tier": "rare",
+   "accept": [
+    "nasturtium"
+   ]
+  },
+  {
+   "id": "w:Alstroemeria",
+   "name": "Alstroemeria",
+   "title": "Alstroemeria",
+   "tier": "rare",
+   "accept": [
+    "alstroemeria"
+   ]
+  },
+  {
+   "id": "w:Protea",
+   "name": "Protea",
+   "title": "Protea",
+   "tier": "rare",
+   "accept": [
+    "protea"
+   ]
+  },
+  {
+   "id": "w:Plumeria",
+   "name": "Frangipani",
+   "title": "Plumeria",
+   "tier": "rare",
+   "accept": [
+    "frangipani",
+    "plumeria"
+   ]
+  },
+  {
+   "id": "w:Verbena",
+   "name": "Verbena",
+   "title": "Verbena",
+   "tier": "rare",
+   "accept": [
+    "verbena"
+   ]
+  },
+  {
+   "id": "w:Lobelia",
+   "name": "Lobelia",
+   "title": "Lobelia",
+   "tier": "rare",
+   "accept": [
+    "lobelia"
+   ]
+  },
+  {
+   "id": "w:Echinacea",
+   "name": "Echinacea",
+   "title": "Echinacea",
+   "tier": "rare",
+   "accept": [
+    "echinacea"
+   ]
+  },
+  {
+   "id": "w:Poinsettia",
+   "name": "Poinsettia",
+   "title": "Poinsettia",
+   "tier": "rare",
+   "accept": [
+    "poinsettia"
+   ]
+  },
+  {
+   "id": "w:Impatiens",
+   "name": "Busy lizzie",
+   "title": "Impatiens",
+   "tier": "rare",
+   "accept": [
+    "busy lizzie",
+    "impatiens"
+   ]
+  },
+  {
+   "id": "w:Phlox",
+   "name": "Phlox",
+   "title": "Phlox",
+   "tier": "rare",
+   "accept": [
+    "phlox"
+   ]
+  },
+  {
+   "id": "w:Buddleja",
+   "name": "Buddleja",
+   "title": "Buddleja",
+   "tier": "rare",
+   "accept": [
+    "buddleja"
+   ]
+  },
+  {
+   "id": "w:Campanula",
+   "name": "Campanula",
+   "title": "Campanula",
+   "tier": "rare",
+   "accept": [
+    "campanula"
+   ]
+  },
+  {
+   "id": "w:Lantana",
+   "name": "Lantana",
+   "title": "Lantana",
+   "tier": "rare",
+   "accept": [
+    "lantana"
+   ]
+  },
+  {
+   "id": "w:Rafflesia",
+   "name": "Rafflesia",
+   "title": "Rafflesia",
+   "tier": "rare",
+   "accept": [
+    "rafflesia"
+   ]
+  },
+  {
+   "id": "w:Amorphophallus titanum",
+   "name": "Corpse flower",
+   "title": "Amorphophallus titanum",
+   "tier": "rare",
+   "accept": [
+    "amorphophallus titanum",
+    "corpse flower",
+    "titan arum"
+   ]
+  },
+  {
+   "id": "w:Oleander",
+   "name": "Oleander",
+   "title": "Oleander",
+   "tier": "rare",
+   "accept": [
+    "oleander"
+   ]
+  },
+  {
+   "id": "w:Forsythia",
+   "name": "Forsythia",
+   "title": "Forsythia",
+   "tier": "rare",
+   "accept": [
+    "forsythia"
+   ]
+  },
+  {
+   "id": "w:Nigella damascena",
+   "name": "Love in a mist",
+   "title": "Nigella damascena",
+   "tier": "rare",
+   "accept": [
+    "love in a mist",
+    "nigella",
+    "nigella damascena"
+   ]
+  },
+  {
+   "id": "w:Matthiola incana",
+   "name": "Stock",
+   "title": "Matthiola incana",
+   "tier": "rare",
+   "accept": [
+    "matthiola incana",
+    "stock"
+   ]
+  },
+  {
+   "id": "w:Strelitzia",
+   "name": "Bird of paradise",
+   "title": "Strelitzia",
+   "tier": "rare",
+   "accept": [
+    "bird of paradise",
+    "strelitzia"
+   ]
+  },
+  {
+   "id": "w:Red clover",
+   "name": "Red clover",
+   "title": "Red clover",
+   "tier": "rare",
+   "accept": [
+    "red clover"
+   ]
+  },
+  {
+   "id": "w:Chamomile",
+   "name": "Chamomile",
+   "title": "Chamomile",
+   "tier": "rare",
+   "accept": [
+    "chamomile"
+   ]
+  },
+  {
+   "id": "w:Achillea millefolium",
+   "name": "Yarrow",
+   "title": "Achillea millefolium",
+   "tier": "rare",
+   "accept": [
+    "achillea millefolium",
+    "yarrow"
+   ]
+  },
+  {
+   "id": "w:Gazania",
+   "name": "Gazania",
+   "title": "Gazania",
+   "tier": "rare",
+   "accept": [
+    "gazania"
+   ]
+  },
+  {
+   "id": "w:African violet",
+   "name": "African violet",
+   "title": "African violet",
+   "tier": "rare",
+   "accept": [
+    "african violet"
+   ]
+  },
+  {
+   "id": "w:Rudbeckia hirta",
+   "name": "Black eyed susan",
+   "title": "Rudbeckia hirta",
+   "tier": "rare",
+   "accept": [
+    "black eyed susan",
+    "rudbeckia",
+    "rudbeckia hirta"
+   ]
+  },
+  {
+   "id": "w:Canna (plant)",
+   "name": "Canna",
+   "title": "Canna (plant)",
+   "tier": "rare",
+   "accept": [
+    "canna"
+   ]
+  },
+  {
+   "id": "w:Kniphofia",
+   "name": "Red hot poker",
+   "title": "Kniphofia",
+   "tier": "rare",
+   "accept": [
+    "kniphofia",
+    "red hot poker"
+   ]
+  },
+  {
+   "id": "w:Anthurium",
+   "name": "Anthurium",
+   "title": "Anthurium",
+   "tier": "rare",
+   "accept": [
+    "anthurium"
+   ]
+  },
+  {
+   "id": "w:Agapanthus",
+   "name": "Agapanthus",
+   "title": "Agapanthus",
+   "tier": "rare",
+   "accept": [
+    "agapanthus"
+   ]
+  },
+  {
+   "id": "w:Calendula officinalis",
+   "name": "Pot marigold",
+   "title": "Calendula officinalis",
+   "tier": "rare",
+   "accept": [
+    "calendula",
+    "calendula officinalis",
+    "pot marigold"
+   ]
+  },
+  {
+   "id": "w:Trillium",
+   "name": "Trillium",
+   "title": "Trillium",
+   "tier": "rare",
+   "accept": [
+    "trillium"
+   ]
+  },
+  {
+   "id": "w:Lamprocapnos",
+   "name": "Bleeding heart",
+   "title": "Lamprocapnos",
+   "tier": "rare",
+   "accept": [
+    "bleeding heart",
+    "lamprocapnos"
+   ]
+  },
+  {
+   "id": "w:Passiflora",
+   "name": "Passion flower",
+   "title": "Passiflora",
+   "tier": "rare",
+   "accept": [
+    "passiflora",
+    "passion flower",
+    "passionflower"
+   ]
+  },
+  {
+   "id": "w:Thistle",
+   "name": "Thistle",
+   "title": "Thistle",
+   "tier": "rare",
+   "accept": [
+    "thistle"
+   ]
+  },
+  {
+   "id": "w:Ipomoea",
+   "name": "Morning glory",
+   "title": "Ipomoea",
+   "tier": "rare",
+   "accept": [
+    "ipomoea",
+    "morning glory"
+   ]
+  },
+  {
+   "id": "w:Lilium lancifolium",
+   "name": "Tiger lily",
+   "title": "Lilium lancifolium",
+   "tier": "rare",
+   "accept": [
+    "lilium lancifolium",
+    "tiger lily"
+   ]
+  },
+  {
+   "id": "w:Gentiana",
+   "name": "Gentian",
+   "title": "Gentiana",
+   "tier": "rare",
+   "accept": [
+    "gentian",
+    "gentiana"
+   ]
+  },
+  {
+   "id": "w:Cosmos bipinnatus",
+   "name": "Cosmos",
+   "title": "Cosmos bipinnatus",
+   "tier": "rare",
+   "accept": [
+    "cosmos",
+    "cosmos bipinnatus"
+   ]
+  },
+  {
+   "id": "w:Alcea",
+   "name": "Hollyhock",
+   "title": "Alcea",
+   "tier": "rare",
+   "accept": [
+    "alcea",
+    "hollyhock"
+   ]
+  },
+  {
+   "id": "w:Daylily",
+   "name": "Daylily",
+   "title": "Daylily",
+   "tier": "rare",
+   "accept": [
+    "daylily"
+   ]
+  },
+  {
+   "id": "w:Salvia",
+   "name": "Salvia",
+   "title": "Salvia",
+   "tier": "rare",
+   "accept": [
+    "salvia"
+   ]
+  },
+  {
+   "id": "w:Cyclamen",
+   "name": "Cyclamen",
+   "title": "Cyclamen",
+   "tier": "rare",
+   "accept": [
+    "cyclamen"
+   ]
+  },
+  {
+   "id": "w:Lupinus",
+   "name": "Lupin",
+   "title": "Lupinus",
+   "tier": "rare",
+   "accept": [
+    "lupin",
+    "lupine",
+    "lupinus"
+   ]
+  },
+  {
+   "id": "w:Hellebore",
+   "name": "Hellebore",
+   "title": "Hellebore",
+   "tier": "rare",
+   "accept": [
+    "hellebore"
+   ]
+  },
+  {
+   "id": "w:Dianthus barbatus",
+   "name": "Sweet william",
+   "title": "Dianthus barbatus",
+   "tier": "rare",
+   "accept": [
+    "dianthus barbatus",
+    "sweet william"
+   ]
+  },
+  {
+   "id": "w:Gerbera",
+   "name": "Gerbera",
+   "title": "Gerbera",
+   "tier": "rare",
+   "accept": [
+    "gerbera"
+   ]
+  },
+  {
+   "id": "w:Oenothera",
+   "name": "Evening primrose",
+   "title": "Oenothera",
+   "tier": "rare",
+   "accept": [
+    "evening primrose",
+    "oenothera"
+   ]
+  },
+  {
+   "id": "w:Astilbe",
+   "name": "Astilbe",
+   "title": "Astilbe",
+   "tier": "buried",
+   "accept": [
+    "astilbe"
+   ]
+  },
+  {
+   "id": "w:Osteospermum",
+   "name": "Osteospermum",
+   "title": "Osteospermum",
+   "tier": "buried",
+   "accept": [
+    "osteospermum"
+   ]
+  },
+  {
+   "id": "w:Scabiosa",
+   "name": "Scabiosa",
+   "title": "Scabiosa",
+   "tier": "buried",
+   "accept": [
+    "scabiosa"
+   ]
+  },
+  {
+   "id": "w:Saxifraga",
+   "name": "Saxifraga",
+   "title": "Saxifraga",
+   "tier": "buried",
+   "accept": [
+    "saxifraga"
+   ]
+  },
+  {
+   "id": "w:Ageratum",
+   "name": "Ageratum",
+   "title": "Ageratum",
+   "tier": "buried",
+   "accept": [
+    "ageratum"
+   ]
+  },
+  {
+   "id": "w:Alyssum",
+   "name": "Alyssum",
+   "title": "Alyssum",
+   "tier": "buried",
+   "accept": [
+    "alyssum"
+   ]
+  },
+  {
+   "id": "w:Heliotropium",
+   "name": "Heliotropium",
+   "title": "Heliotropium",
+   "tier": "buried",
+   "accept": [
+    "heliotropium"
+   ]
+  },
+  {
+   "id": "w:Crocosmia",
+   "name": "Crocosmia",
+   "title": "Crocosmia",
+   "tier": "buried",
+   "accept": [
+    "crocosmia"
+   ]
+  },
+  {
+   "id": "w:Fritillaria",
+   "name": "Fritillaria",
+   "title": "Fritillaria",
+   "tier": "buried",
+   "accept": [
+    "fritillaria"
+   ]
+  },
+  {
+   "id": "w:Eryngium",
+   "name": "Sea holly",
+   "title": "Eryngium",
+   "tier": "buried",
+   "accept": [
+    "eryngium",
+    "sea holly"
+   ]
+  },
+  {
+   "id": "w:Echinops",
+   "name": "Echinops",
+   "title": "Echinops",
+   "tier": "buried",
+   "accept": [
+    "echinops"
+   ]
+  },
+  {
+   "id": "w:Erysimum",
+   "name": "Wallflower",
+   "title": "Erysimum",
+   "tier": "buried",
+   "accept": [
+    "erysimum",
+    "wallflower"
+   ]
+  },
+  {
+   "id": "w:Lunaria annua",
+   "name": "Honesty",
+   "title": "Lunaria annua",
+   "tier": "buried",
+   "accept": [
+    "honesty",
+    "lunaria annua"
+   ]
+  },
+  {
+   "id": "w:Agrostemma githago",
+   "name": "Corncockle",
+   "title": "Agrostemma githago",
+   "tier": "buried",
+   "accept": [
+    "agrostemma githago",
+    "corncockle"
+   ]
+  },
+  {
+   "id": "w:Tansy",
+   "name": "Tansy",
+   "title": "Tansy",
+   "tier": "buried",
+   "accept": [
+    "tansy"
+   ]
+  },
+  {
+   "id": "w:Muscari",
+   "name": "Grape hyacinth",
+   "title": "Muscari",
+   "tier": "buried",
+   "accept": [
+    "grape hyacinth",
+    "muscari"
+   ]
+  },
+  {
+   "id": "w:Scilla",
+   "name": "Scilla",
+   "title": "Scilla",
+   "tier": "buried",
+   "accept": [
+    "scilla"
+   ]
+  },
+  {
+   "id": "w:Chionodoxa",
+   "name": "Chionodoxa",
+   "title": "Chionodoxa",
+   "tier": "buried",
+   "accept": [
+    "chionodoxa"
+   ]
+  },
+  {
+   "id": "w:Papaver rhoeas",
+   "name": "Common poppy",
+   "title": "Papaver rhoeas",
+   "tier": "buried",
+   "accept": [
+    "common poppy",
+    "corn poppy",
+    "papaver rhoeas"
+   ]
+  },
+  {
+   "id": "w:Eschscholzia californica",
+   "name": "California poppy",
+   "title": "Eschscholzia californica",
+   "tier": "buried",
+   "accept": [
+    "california poppy",
+    "eschscholzia californica"
+   ]
+  },
+  {
+   "id": "w:Meconopsis",
+   "name": "Meconopsis",
+   "title": "Meconopsis",
+   "tier": "buried",
+   "accept": [
+    "meconopsis"
+   ]
+  },
+  {
+   "id": "w:Nemesia (plant)",
+   "name": "Nemesia",
+   "title": "Nemesia (plant)",
+   "tier": "buried",
+   "accept": [
+    "nemesia"
+   ]
+  },
+  {
+   "id": "w:Diascia",
+   "name": "Diascia",
+   "title": "Diascia",
+   "tier": "buried",
+   "accept": [
+    "diascia"
+   ]
+  },
+  {
+   "id": "w:Portulaca",
+   "name": "Portulaca",
+   "title": "Portulaca",
+   "tier": "buried",
+   "accept": [
+    "portulaca"
+   ]
+  },
+  {
+   "id": "w:Salpiglossis",
+   "name": "Salpiglossis",
+   "title": "Salpiglossis",
+   "tier": "buried",
+   "accept": [
+    "salpiglossis"
+   ]
+  },
+  {
+   "id": "w:Monarda",
+   "name": "Monarda",
+   "title": "Monarda",
+   "tier": "buried",
+   "accept": [
+    "monarda"
+   ]
+  },
+  {
+   "id": "w:Liatris",
+   "name": "Liatris",
+   "title": "Liatris",
+   "tier": "buried",
+   "accept": [
+    "liatris"
+   ]
+  },
+  {
+   "id": "w:Gaillardia",
+   "name": "Gaillardia",
+   "title": "Gaillardia",
+   "tier": "buried",
+   "accept": [
+    "gaillardia"
+   ]
+  },
+  {
+   "id": "w:Coreopsis",
+   "name": "Coreopsis",
+   "title": "Coreopsis",
+   "tier": "buried",
+   "accept": [
+    "coreopsis"
+   ]
+  },
+  {
+   "id": "w:Platycodon",
+   "name": "Balloon flower",
+   "title": "Platycodon",
+   "tier": "buried",
+   "accept": [
+    "balloon flower",
+    "platycodon"
+   ]
+  },
+  {
+   "id": "w:Nerine",
+   "name": "Nerine",
+   "title": "Nerine",
+   "tier": "buried",
+   "accept": [
+    "nerine"
+   ]
+  },
+  {
+   "id": "w:Tuberose",
+   "name": "Tuberose",
+   "title": "Tuberose",
+   "tier": "buried",
+   "accept": [
+    "tuberose"
+   ]
+  },
+  {
+   "id": "w:Ixora",
+   "name": "Ixora",
+   "title": "Ixora",
+   "tier": "buried",
+   "accept": [
+    "ixora"
+   ]
+  },
+  {
+   "id": "w:Mandevilla",
+   "name": "Mandevilla",
+   "title": "Mandevilla",
+   "tier": "buried",
+   "accept": [
+    "mandevilla"
+   ]
+  },
+  {
+   "id": "w:Clivia",
+   "name": "Clivia",
+   "title": "Clivia",
+   "tier": "buried",
+   "accept": [
+    "clivia"
+   ]
+  },
+  {
+   "id": "w:Nemophila",
+   "name": "Nemophila",
+   "title": "Nemophila",
+   "tier": "buried",
+   "accept": [
+    "nemophila"
+   ]
+  },
+  {
+   "id": "w:Clarkia",
+   "name": "Clarkia",
+   "title": "Clarkia",
+   "tier": "buried",
+   "accept": [
+    "clarkia"
+   ]
+  },
+  {
+   "id": "w:Centaurea",
+   "name": "Centaurea",
+   "title": "Centaurea",
+   "tier": "buried",
+   "accept": [
+    "centaurea"
+   ]
+  },
+  {
+   "id": "w:Solidago",
+   "name": "Goldenrod",
+   "title": "Solidago",
+   "tier": "buried",
+   "accept": [
+    "goldenrod",
+    "solidago"
+   ]
+  },
+  {
+   "id": "w:Amaranthus caudatus",
+   "name": "Love lies bleeding",
+   "title": "Amaranthus caudatus",
+   "tier": "buried",
+   "accept": [
+    "amaranthus caudatus",
+    "love lies bleeding"
+   ]
+  },
+  {
+   "id": "w:Celosia",
+   "name": "Celosia",
+   "title": "Celosia",
+   "tier": "buried",
+   "accept": [
+    "celosia"
+   ]
+  },
+  {
+   "id": "w:Trollius",
+   "name": "Trollius",
+   "title": "Trollius",
+   "tier": "buried",
+   "accept": [
+    "trollius"
+   ]
+  },
+  {
+   "id": "w:Armeria maritima",
+   "name": "Thrift",
+   "title": "Armeria maritima",
+   "tier": "buried",
+   "accept": [
+    "armeria maritima",
+    "sea thrift",
+    "thrift"
+   ]
+  },
+  {
+   "id": "w:Aubrieta",
+   "name": "Aubrieta",
+   "title": "Aubrieta",
+   "tier": "buried",
+   "accept": [
+    "aubrieta"
+   ]
+  },
+  {
+   "id": "w:Galanthus",
+   "name": "Snowdrop",
+   "title": "Galanthus",
+   "tier": "buried",
+   "accept": [
+    "galanthus",
+    "snowdrop"
+   ]
+  },
+  {
+   "id": "w:Banksia",
+   "name": "Banksia",
+   "title": "Banksia",
+   "tier": "buried",
+   "accept": [
+    "banksia"
+   ]
+  },
+  {
+   "id": "w:Weigela",
+   "name": "Weigela",
+   "title": "Weigela",
+   "tier": "buried",
+   "accept": [
+    "weigela"
+   ]
+  },
+  {
+   "id": "w:Deutzia",
+   "name": "Deutzia",
+   "title": "Deutzia",
+   "tier": "buried",
+   "accept": [
+    "deutzia"
+   ]
+  },
+  {
+   "id": "w:Philadelphus",
+   "name": "Philadelphus",
+   "title": "Philadelphus",
+   "tier": "buried",
+   "accept": [
+    "philadelphus"
+   ]
+  },
+  {
+   "id": "w:Kalanchoe",
+   "name": "Kalanchoe",
+   "title": "Kalanchoe",
+   "tier": "buried",
+   "accept": [
+    "kalanchoe"
+   ]
+  },
+  {
+   "id": "w:Bromeliad",
+   "name": "Bromeliad",
+   "title": "Bromeliad",
+   "tier": "buried",
+   "accept": [
+    "bromeliad"
+   ]
+  },
+  {
+   "id": "w:Vinca",
+   "name": "Periwinkle",
+   "title": "Vinca",
+   "tier": "buried",
+   "accept": [
+    "periwinkle",
+    "vinca"
+   ]
+  },
+  {
+   "id": "w:Veronica (plant)",
+   "name": "Veronica",
+   "title": "Veronica (plant)",
+   "tier": "buried",
+   "accept": [
+    "veronica"
+   ]
+  },
+  {
+   "id": "w:Borage",
+   "name": "Borage",
+   "title": "Borage",
+   "tier": "buried",
+   "accept": [
+    "borage"
+   ]
+  },
+  {
+   "id": "w:Aconitum",
+   "name": "Wolfsbane",
+   "title": "Aconitum",
+   "tier": "buried",
+   "accept": [
+    "aconitum",
+    "monkshood",
+    "wolfsbane"
+   ]
+  },
+  {
+   "id": "w:Datura",
+   "name": "Datura",
+   "title": "Datura",
+   "tier": "buried",
+   "accept": [
+    "datura"
+   ]
+  },
+  {
+   "id": "w:Brugmansia",
+   "name": "Brugmansia",
+   "title": "Brugmansia",
+   "tier": "buried",
+   "accept": [
+    "brugmansia"
+   ]
+  },
+  {
+   "id": "w:Eustoma",
+   "name": "Lisianthus",
+   "title": "Eustoma",
+   "tier": "buried",
+   "accept": [
+    "eustoma",
+    "lisianthus"
+   ]
+  },
+  {
+   "id": "w:Limonium",
+   "name": "Statice",
+   "title": "Limonium",
+   "tier": "buried",
+   "accept": [
+    "limonium",
+    "sea lavender",
+    "statice"
+   ]
+  },
+  {
+   "id": "w:Primula veris",
+   "name": "Cowslip",
+   "title": "Primula veris",
+   "tier": "buried",
+   "accept": [
+    "cowslip",
+    "primula veris"
+   ]
+  },
+  {
+   "id": "w:Silene flos-cuculi",
+   "name": "Ragged robin",
+   "title": "Silene flos-cuculi",
+   "tier": "buried",
+   "accept": [
+    "ragged robin",
+    "silene flos cuculi"
+   ]
+  },
+  {
+   "id": "w:Comfrey",
+   "name": "Comfrey",
+   "title": "Comfrey",
+   "tier": "buried",
+   "accept": [
+    "comfrey"
+   ]
+  },
+  {
+   "id": "w:Penstemon",
+   "name": "Penstemon",
+   "title": "Penstemon",
+   "tier": "buried",
+   "accept": [
+    "penstemon"
+   ]
+  },
+  {
+   "id": "w:Corydalis",
+   "name": "Corydalis",
+   "title": "Corydalis",
+   "tier": "gem",
+   "accept": [
+    "corydalis"
+   ]
+  },
+  {
+   "id": "w:Ixia",
+   "name": "Ixia",
+   "title": "Ixia",
+   "tier": "gem",
+   "accept": [
+    "ixia"
+   ]
+  },
+  {
+   "id": "w:Tigridia",
+   "name": "Tigridia",
+   "title": "Tigridia",
+   "tier": "gem",
+   "accept": [
+    "tigridia"
+   ]
+  },
+  {
+   "id": "w:Tithonia",
+   "name": "Tithonia",
+   "title": "Tithonia",
+   "tier": "gem",
+   "accept": [
+    "tithonia"
+   ]
+  },
+  {
+   "id": "w:Sparaxis",
+   "name": "Sparaxis",
+   "title": "Sparaxis",
+   "tier": "gem",
+   "accept": [
+    "sparaxis"
+   ]
+  },
+  {
+   "id": "w:Babiana",
+   "name": "Babiana",
+   "title": "Babiana",
+   "tier": "gem",
+   "accept": [
+    "babiana"
+   ]
+  },
+  {
+   "id": "w:Lewisia",
+   "name": "Lewisia",
+   "title": "Lewisia",
+   "tier": "gem",
+   "accept": [
+    "lewisia"
+   ]
+  },
+  {
+   "id": "w:Sanguinaria",
+   "name": "Sanguinaria",
+   "title": "Sanguinaria",
+   "tier": "gem",
+   "accept": [
+    "sanguinaria"
+   ]
+  },
+  {
+   "id": "w:Hepatica",
+   "name": "Hepatica",
+   "title": "Hepatica",
+   "tier": "gem",
+   "accept": [
+    "hepatica"
+   ]
+  },
+  {
+   "id": "w:Erythronium",
+   "name": "Erythronium",
+   "title": "Erythronium",
+   "tier": "gem",
+   "accept": [
+    "erythronium"
+   ]
+  },
+  {
+   "id": "w:Camassia",
+   "name": "Camassia",
+   "title": "Camassia",
+   "tier": "gem",
+   "accept": [
+    "camassia"
+   ]
+  },
+  {
+   "id": "w:Ipheion",
+   "name": "Ipheion",
+   "title": "Ipheion",
+   "tier": "gem",
+   "accept": [
+    "ipheion"
+   ]
+  },
+  {
+   "id": "w:Epimedium",
+   "name": "Epimedium",
+   "title": "Epimedium",
+   "tier": "gem",
+   "accept": [
+    "epimedium"
+   ]
+  },
+  {
+   "id": "w:Stokesia",
+   "name": "Stokesia",
+   "title": "Stokesia",
+   "tier": "gem",
+   "accept": [
+    "stokesia"
+   ]
+  },
+  {
+   "id": "w:Thalictrum",
+   "name": "Thalictrum",
+   "title": "Thalictrum",
+   "tier": "gem",
+   "accept": [
+    "thalictrum"
+   ]
+  },
+  {
+   "id": "w:Tricyrtis",
+   "name": "Tricyrtis",
+   "title": "Tricyrtis",
+   "tier": "gem",
+   "accept": [
+    "tricyrtis"
+   ]
+  },
+  {
+   "id": "w:Jade vine",
+   "name": "Jade vine",
+   "title": "Jade vine",
+   "tier": "gem",
+   "accept": [
+    "jade vine"
+   ]
+  },
+  {
+   "id": "w:Galtonia",
+   "name": "Galtonia",
+   "title": "Galtonia",
+   "tier": "gem",
+   "accept": [
+    "galtonia"
+   ]
+  },
+  {
+   "id": "w:Puschkinia",
+   "name": "Puschkinia",
+   "title": "Puschkinia",
+   "tier": "gem",
+   "accept": [
+    "puschkinia"
+   ]
+  },
+  {
+   "id": "w:Eremurus",
+   "name": "Eremurus",
+   "title": "Eremurus",
+   "tier": "gem",
+   "accept": [
+    "eremurus"
+   ]
+  },
+  {
+   "id": "w:Cleome",
+   "name": "Cleome",
+   "title": "Cleome",
+   "tier": "gem",
+   "accept": [
+    "cleome"
+   ]
+  },
+  {
+   "id": "w:Cerinthe",
+   "name": "Cerinthe",
+   "title": "Cerinthe",
+   "tier": "gem",
+   "accept": [
+    "cerinthe"
+   ]
+  },
+  {
+   "id": "w:Moluccella laevis",
+   "name": "Moluccella laevis",
+   "title": "Moluccella laevis",
+   "tier": "gem",
+   "accept": [
+    "moluccella laevis"
+   ]
+  },
+  {
+   "id": "w:Middlemist's Red",
+   "name": "Middlemist's Red",
+   "title": "Middlemist's Red",
+   "tier": "gem",
+   "accept": [
+    "middlemists red"
+   ]
+  },
+  {
+   "id": "w:Schizanthus",
+   "name": "Schizanthus",
+   "title": "Schizanthus",
+   "tier": "gem",
+   "accept": [
+    "schizanthus"
+   ]
+  }
+ ]
+}

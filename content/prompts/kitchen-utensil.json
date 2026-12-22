@@ -1,0 +1,942 @@
+{
+ "id": "kitchen-utensil",
+ "prompt": "Name something you find in a kitchen",
+ "answers": [
+  {
+   "id": "w:Knife",
+   "name": "Knife",
+   "title": "Knife",
+   "tier": "common",
+   "accept": [
+    "knife",
+    "knives"
+   ]
+  },
+  {
+   "id": "w:Fork",
+   "name": "Fork",
+   "title": "Fork",
+   "tier": "common",
+   "accept": [
+    "fork",
+    "forks"
+   ]
+  },
+  {
+   "id": "w:Spoon",
+   "name": "Spoon",
+   "title": "Spoon",
+   "tier": "common",
+   "accept": [
+    "spoon",
+    "spoons"
+   ]
+  },
+  {
+   "id": "w:Plate",
+   "name": "Plate",
+   "title": "Plate",
+   "tier": "common",
+   "accept": [
+    "plate",
+    "plates"
+   ]
+  },
+  {
+   "id": "w:Bowl",
+   "name": "Bowl",
+   "title": "Bowl",
+   "tier": "common",
+   "accept": [
+    "bowl",
+    "bowls"
+   ]
+  },
+  {
+   "id": "w:Cup",
+   "name": "Cup",
+   "title": "Cup",
+   "tier": "common",
+   "accept": [
+    "cup",
+    "cups"
+   ]
+  },
+  {
+   "id": "w:Pot",
+   "name": "Pot",
+   "title": "Pot",
+   "tier": "common",
+   "accept": [
+    "pot",
+    "pots"
+   ]
+  },
+  {
+   "id": "w:Pan",
+   "name": "Pan",
+   "title": "Pan",
+   "tier": "common",
+   "accept": [
+    "pan",
+    "pans"
+   ]
+  },
+  {
+   "id": "w:Oven",
+   "name": "Oven",
+   "title": "Oven",
+   "tier": "common",
+   "accept": [
+    "oven"
+   ]
+  },
+  {
+   "id": "w:Fridge",
+   "name": "Fridge",
+   "title": "Fridge",
+   "tier": "common",
+   "accept": [
+    "fridge",
+    "fridge freezer",
+    "refrigerator"
+   ]
+  },
+  {
+   "id": "w:Sink",
+   "name": "Sink",
+   "title": "Sink",
+   "tier": "common",
+   "accept": [
+    "sink"
+   ]
+  },
+  {
+   "id": "w:Kettle",
+   "name": "Kettle",
+   "title": "Kettle",
+   "tier": "common",
+   "accept": [
+    "kettle"
+   ]
+  },
+  {
+   "id": "w:Toaster",
+   "name": "Toaster",
+   "title": "Toaster",
+   "tier": "common",
+   "accept": [
+    "toaster"
+   ]
+  },
+  {
+   "id": "w:Microwave oven",
+   "name": "Microwave oven",
+   "title": "Microwave oven",
+   "tier": "common",
+   "accept": [
+    "microwave",
+    "microwave oven"
+   ]
+  },
+  {
+   "id": "w:Spatula",
+   "name": "Spatula",
+   "title": "Spatula",
+   "tier": "known",
+   "accept": [
+    "spatula"
+   ]
+  },
+  {
+   "id": "w:Whisk",
+   "name": "Whisk",
+   "title": "Whisk",
+   "tier": "known",
+   "accept": [
+    "whisk"
+   ]
+  },
+  {
+   "id": "w:Ladle",
+   "name": "Ladle",
+   "title": "Ladle",
+   "tier": "known",
+   "accept": [
+    "ladle"
+   ]
+  },
+  {
+   "id": "w:Colander",
+   "name": "Colander",
+   "title": "Colander",
+   "tier": "known",
+   "accept": [
+    "colander"
+   ]
+  },
+  {
+   "id": "w:Grater",
+   "name": "Grater",
+   "title": "Grater",
+   "tier": "known",
+   "accept": [
+    "grater"
+   ]
+  },
+  {
+   "id": "w:Chopping board",
+   "name": "Chopping board",
+   "title": "Chopping board",
+   "tier": "known",
+   "accept": [
+    "chopping board",
+    "cutting board"
+   ]
+  },
+  {
+   "id": "w:Rolling pin",
+   "name": "Rolling pin",
+   "title": "Rolling pin",
+   "tier": "known",
+   "accept": [
+    "rolling pin"
+   ]
+  },
+  {
+   "id": "w:Tongs",
+   "name": "Tongs",
+   "title": "Tongs",
+   "tier": "known",
+   "accept": [
+    "tongs"
+   ]
+  },
+  {
+   "id": "w:Peeler",
+   "name": "Peeler",
+   "title": "Peeler",
+   "tier": "known",
+   "accept": [
+    "peeler"
+   ]
+  },
+  {
+   "id": "w:Tin opener",
+   "name": "Tin opener",
+   "title": "Tin opener",
+   "tier": "known",
+   "accept": [
+    "can opener",
+    "tin opener"
+   ]
+  },
+  {
+   "id": "w:Frying pan",
+   "name": "Frying pan",
+   "title": "Frying pan",
+   "tier": "known",
+   "accept": [
+    "fry pan",
+    "frying pan",
+    "frypan",
+    "skillet"
+   ]
+  },
+  {
+   "id": "w:Saucepan",
+   "name": "Saucepan",
+   "title": "Saucepan",
+   "tier": "known",
+   "accept": [
+    "saucepan"
+   ]
+  },
+  {
+   "id": "w:Blender",
+   "name": "Blender",
+   "title": "Blender",
+   "tier": "known",
+   "accept": [
+    "blender"
+   ]
+  },
+  {
+   "id": "w:Mixer",
+   "name": "Mixer",
+   "title": "Mixer",
+   "tier": "known",
+   "accept": [
+    "hand mixer",
+    "mixer",
+    "stand mixer"
+   ]
+  },
+  {
+   "id": "w:Oven mitt",
+   "name": "Oven mitt",
+   "title": "Oven mitt",
+   "tier": "known",
+   "accept": [
+    "oven mitt"
+   ]
+  },
+  {
+   "id": "w:Freezer",
+   "name": "Freezer",
+   "title": "Freezer",
+   "tier": "known",
+   "accept": [
+    "freezer"
+   ]
+  },
+  {
+   "id": "w:Dishwasher",
+   "name": "Dishwasher",
+   "title": "Dishwasher",
+   "tier": "known",
+   "accept": [
+    "dish washer",
+    "dishwasher"
+   ]
+  },
+  {
+   "id": "w:Teapot",
+   "name": "Teapot",
+   "title": "Teapot",
+   "tier": "known",
+   "accept": [
+    "teapot"
+   ]
+  },
+  {
+   "id": "w:Mug",
+   "name": "Mug",
+   "title": "Mug",
+   "tier": "known",
+   "accept": [
+    "mug"
+   ]
+  },
+  {
+   "id": "w:Glass",
+   "name": "Glass",
+   "title": "Glass",
+   "tier": "known",
+   "accept": [
+    "glass"
+   ]
+  },
+  {
+   "id": "w:Wooden spoon",
+   "name": "Wooden spoon",
+   "title": "Wooden spoon",
+   "tier": "known",
+   "accept": [
+    "wooden spoon"
+   ]
+  },
+  {
+   "id": "w:Baking tray",
+   "name": "Baking tray",
+   "title": "Baking tray",
+   "tier": "known",
+   "accept": [
+    "baking tray"
+   ]
+  },
+  {
+   "id": "w:Measuring cup",
+   "name": "Measuring cup",
+   "title": "Measuring cup",
+   "tier": "known",
+   "accept": [
+    "measuring cup"
+   ]
+  },
+  {
+   "id": "w:Scissors",
+   "name": "Scissors",
+   "title": "Scissors",
+   "tier": "known",
+   "accept": [
+    "scissors"
+   ]
+  },
+  {
+   "id": "w:Sieve",
+   "name": "Sieve",
+   "title": "Sieve",
+   "tier": "known",
+   "accept": [
+    "sieve",
+    "strainer"
+   ]
+  },
+  {
+   "id": "w:Timer",
+   "name": "Timer",
+   "title": "Timer",
+   "tier": "known",
+   "accept": [
+    "timer"
+   ]
+  },
+  {
+   "id": "w:Bottle opener",
+   "name": "Bottle opener",
+   "title": "Bottle opener",
+   "tier": "known",
+   "accept": [
+    "bottle opener"
+   ]
+  },
+  {
+   "id": "w:Apron",
+   "name": "Apron",
+   "title": "Apron",
+   "tier": "known",
+   "accept": [
+    "apron"
+   ]
+  },
+  {
+   "id": "w:Tea towel",
+   "name": "Tea towel",
+   "title": "Tea towel",
+   "tier": "known",
+   "accept": [
+    "tea towel"
+   ]
+  },
+  {
+   "id": "w:Stove",
+   "name": "Stove",
+   "title": "Stove",
+   "tier": "known",
+   "accept": [
+    "cooker",
+    "hob",
+    "stove"
+   ]
+  },
+  {
+   "id": "w:Cleaver",
+   "name": "Cleaver",
+   "title": "Cleaver",
+   "tier": "uncommon",
+   "accept": [
+    "cleaver"
+   ]
+  },
+  {
+   "id": "w:Mortar and pestle",
+   "name": "Mortar and pestle",
+   "title": "Mortar and pestle",
+   "tier": "uncommon",
+   "accept": [
+    "mortar and pestle"
+   ]
+  },
+  {
+   "id": "w:Masher",
+   "name": "Masher",
+   "title": "Masher",
+   "tier": "uncommon",
+   "accept": [
+    "masher"
+   ]
+  },
+  {
+   "id": "w:Corkscrew",
+   "name": "Corkscrew",
+   "title": "Corkscrew",
+   "tier": "uncommon",
+   "accept": [
+    "corkscrew"
+   ]
+  },
+  {
+   "id": "w:Garlic press",
+   "name": "Garlic press",
+   "title": "Garlic press",
+   "tier": "uncommon",
+   "accept": [
+    "garlic press"
+   ]
+  },
+  {
+   "id": "w:Pizza cutter",
+   "name": "Pizza cutter",
+   "title": "Pizza cutter",
+   "tier": "uncommon",
+   "accept": [
+    "pizza cutter"
+   ]
+  },
+  {
+   "id": "w:Casserole dish",
+   "name": "Casserole dish",
+   "title": "Casserole dish",
+   "tier": "uncommon",
+   "accept": [
+    "casserole dish"
+   ]
+  },
+  {
+   "id": "w:Wok",
+   "name": "Wok",
+   "title": "Wok",
+   "tier": "uncommon",
+   "accept": [
+    "wok"
+   ]
+  },
+  {
+   "id": "w:Pressure cooker",
+   "name": "Pressure cooker",
+   "title": "Pressure cooker",
+   "tier": "uncommon",
+   "accept": [
+    "pressure cooker"
+   ]
+  },
+  {
+   "id": "w:Slow cooker",
+   "name": "Slow cooker",
+   "title": "Slow cooker",
+   "tier": "uncommon",
+   "accept": [
+    "slow cooker"
+   ]
+  },
+  {
+   "id": "w:Air fryer",
+   "name": "Air fryer",
+   "title": "Air fryer",
+   "tier": "uncommon",
+   "accept": [
+    "air fryer",
+    "airfryer"
+   ]
+  },
+  {
+   "id": "w:Rice cooker",
+   "name": "Rice cooker",
+   "title": "Rice cooker",
+   "tier": "uncommon",
+   "accept": [
+    "rice cooker"
+   ]
+  },
+  {
+   "id": "w:Food processor",
+   "name": "Food processor",
+   "title": "Food processor",
+   "tier": "uncommon",
+   "accept": [
+    "food processor"
+   ]
+  },
+  {
+   "id": "w:Juicer",
+   "name": "Juicer",
+   "title": "Juicer",
+   "tier": "uncommon",
+   "accept": [
+    "juicer"
+   ]
+  },
+  {
+   "id": "w:Coffee maker",
+   "name": "Coffee maker",
+   "title": "Coffee maker",
+   "tier": "uncommon",
+   "accept": [
+    "coffee maker"
+   ]
+  },
+  {
+   "id": "w:French press",
+   "name": "French press",
+   "title": "French press",
+   "tier": "uncommon",
+   "accept": [
+    "french press"
+   ]
+  },
+  {
+   "id": "w:Skewer",
+   "name": "Skewer",
+   "title": "Skewer",
+   "tier": "uncommon",
+   "accept": [
+    "skewer"
+   ]
+  },
+  {
+   "id": "w:Butter knife",
+   "name": "Butter knife",
+   "title": "Butter knife",
+   "tier": "uncommon",
+   "accept": [
+    "butter knife"
+   ]
+  },
+  {
+   "id": "w:Bread knife",
+   "name": "Bread knife",
+   "title": "Bread knife",
+   "tier": "uncommon",
+   "accept": [
+    "bread knife"
+   ]
+  },
+  {
+   "id": "w:Meat thermometer",
+   "name": "Meat thermometer",
+   "title": "Meat thermometer",
+   "tier": "uncommon",
+   "accept": [
+    "meat thermometer"
+   ]
+  },
+  {
+   "id": "w:Pastry brush",
+   "name": "Pastry brush",
+   "title": "Pastry brush",
+   "tier": "uncommon",
+   "accept": [
+    "pastry brush"
+   ]
+  },
+  {
+   "id": "w:Cookie cutter",
+   "name": "Cookie cutter",
+   "title": "Cookie cutter",
+   "tier": "uncommon",
+   "accept": [
+    "cookie cutter"
+   ]
+  },
+  {
+   "id": "w:Funnel",
+   "name": "Funnel",
+   "title": "Funnel",
+   "tier": "uncommon",
+   "accept": [
+    "funnel"
+   ]
+  },
+  {
+   "id": "w:Salt shaker",
+   "name": "Salt shaker",
+   "title": "Salt shaker",
+   "tier": "uncommon",
+   "accept": [
+    "salt shaker"
+   ]
+  },
+  {
+   "id": "w:Pepper mill",
+   "name": "Pepper mill",
+   "title": "Pepper mill",
+   "tier": "uncommon",
+   "accept": [
+    "pepper mill"
+   ]
+  },
+  {
+   "id": "w:Trivet",
+   "name": "Trivet",
+   "title": "Trivet",
+   "tier": "uncommon",
+   "accept": [
+    "trivet"
+   ]
+  },
+  {
+   "id": "w:Zester",
+   "name": "Zester",
+   "title": "Zester",
+   "tier": "rare",
+   "accept": [
+    "zester"
+   ]
+  },
+  {
+   "id": "w:Melon baller",
+   "name": "Melon baller",
+   "title": "Melon baller",
+   "tier": "rare",
+   "accept": [
+    "melon baller"
+   ]
+  },
+  {
+   "id": "w:Apple corer",
+   "name": "Apple corer",
+   "title": "Apple corer",
+   "tier": "rare",
+   "accept": [
+    "apple corer"
+   ]
+  },
+  {
+   "id": "w:Egg slicer",
+   "name": "Egg slicer",
+   "title": "Egg slicer",
+   "tier": "rare",
+   "accept": [
+    "egg slicer"
+   ]
+  },
+  {
+   "id": "w:Potato ricer",
+   "name": "Potato ricer",
+   "title": "Potato ricer",
+   "tier": "rare",
+   "accept": [
+    "potato ricer"
+   ]
+  },
+  {
+   "id": "w:Salad spinner",
+   "name": "Salad spinner",
+   "title": "Salad spinner",
+   "tier": "rare",
+   "accept": [
+    "salad spinner"
+   ]
+  },
+  {
+   "id": "w:Skimmer",
+   "name": "Skimmer",
+   "title": "Skimmer",
+   "tier": "rare",
+   "accept": [
+    "skimmer"
+   ]
+  },
+  {
+   "id": "w:Tagine",
+   "name": "Tagine",
+   "title": "Tagine",
+   "tier": "rare",
+   "accept": [
+    "tagine"
+   ]
+  },
+  {
+   "id": "w:Dutch oven",
+   "name": "Dutch oven",
+   "title": "Dutch oven",
+   "tier": "rare",
+   "accept": [
+    "dutch oven"
+   ]
+  },
+  {
+   "id": "w:Ramekin",
+   "name": "Ramekin",
+   "title": "Ramekin",
+   "tier": "rare",
+   "accept": [
+    "ramekin"
+   ]
+  },
+  {
+   "id": "w:Gravy boat",
+   "name": "Gravy boat",
+   "title": "Gravy boat",
+   "tier": "rare",
+   "accept": [
+    "gravy boat"
+   ]
+  },
+  {
+   "id": "w:Fish slice",
+   "name": "Fish slice",
+   "title": "Fish slice",
+   "tier": "rare",
+   "accept": [
+    "fish slice",
+    "turner"
+   ]
+  },
+  {
+   "id": "w:Mezzaluna",
+   "name": "Mezzaluna",
+   "title": "Mezzaluna",
+   "tier": "rare",
+   "accept": [
+    "mezzaluna"
+   ]
+  },
+  {
+   "id": "w:Kitchen scale",
+   "name": "Kitchen scale",
+   "title": "Kitchen scale",
+   "tier": "rare",
+   "accept": [
+    "kitchen scale"
+   ]
+  },
+  {
+   "id": "w:Pasta machine",
+   "name": "Pasta machine",
+   "title": "Pasta machine",
+   "tier": "rare",
+   "accept": [
+    "pasta machine"
+   ]
+  },
+  {
+   "id": "w:Nutcracker",
+   "name": "Nutcracker",
+   "title": "Nutcracker",
+   "tier": "rare",
+   "accept": [
+    "nutcracker"
+   ]
+  },
+  {
+   "id": "w:Mandoline",
+   "name": "Mandoline",
+   "title": "Mandoline",
+   "tier": "rare",
+   "accept": [
+    "mandoline"
+   ]
+  },
+  {
+   "id": "w:Springform pan",
+   "name": "Springform pan",
+   "title": "Springform pan",
+   "tier": "rare",
+   "accept": [
+    "springform pan"
+   ]
+  },
+  {
+   "id": "w:Bundt pan",
+   "name": "Bundt pan",
+   "title": "Bundt pan",
+   "tier": "rare",
+   "accept": [
+    "bundt pan"
+   ]
+  },
+  {
+   "id": "w:Tawa",
+   "name": "Tawa",
+   "title": "Tawa",
+   "tier": "buried",
+   "accept": [
+    "tava",
+    "tawa"
+   ]
+  },
+  {
+   "id": "w:Karahi",
+   "name": "Karahi",
+   "title": "Karahi",
+   "tier": "buried",
+   "accept": [
+    "kadai",
+    "karahi",
+    "karai"
+   ]
+  },
+  {
+   "id": "w:Tandoor",
+   "name": "Tandoor",
+   "title": "Tandoor",
+   "tier": "buried",
+   "accept": [
+    "tandoor"
+   ]
+  },
+  {
+   "id": "w:Idli steamer",
+   "name": "Idli steamer",
+   "title": "Idli steamer",
+   "tier": "buried",
+   "accept": [
+    "idli steamer"
+   ]
+  },
+  {
+   "id": "w:Santoku",
+   "name": "Santoku",
+   "title": "Santoku",
+   "tier": "buried",
+   "accept": [
+    "santoku"
+   ]
+  },
+  {
+   "id": "w:Bain-marie",
+   "name": "Bain-marie",
+   "title": "Bain-marie",
+   "tier": "buried",
+   "accept": [
+    "bain marie"
+   ]
+  },
+  {
+   "id": "w:Chinois",
+   "name": "Chinois",
+   "title": "Chinois",
+   "tier": "buried",
+   "accept": [
+    "chinois"
+   ]
+  },
+  {
+   "id": "w:Madeleine pan",
+   "name": "Madeleine pan",
+   "title": "Madeleine pan",
+   "tier": "buried",
+   "accept": [
+    "madeleine pan"
+   ]
+  },
+  {
+   "id": "w:Nakiri",
+   "name": "Nakiri",
+   "title": "Nakiri",
+   "tier": "gem",
+   "accept": [
+    "nakiri"
+   ]
+  },
+  {
+   "id": "w:Gyuto",
+   "name": "Gyuto",
+   "title": "Gyuto",
+   "tier": "gem",
+   "accept": [
+    "gyuto"
+   ]
+  },
+  {
+   "id": "w:Yanagiba",
+   "name": "Yanagiba",
+   "title": "Yanagiba",
+   "tier": "gem",
+   "accept": [
+    "yanagiba"
+   ]
+  },
+  {
+   "id": "w:Deba",
+   "name": "Deba",
+   "title": "Deba",
+   "tier": "gem",
+   "accept": [
+    "deba"
+   ]
+  }
+ ]
+}

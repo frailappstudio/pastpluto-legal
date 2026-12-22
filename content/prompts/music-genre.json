@@ -1,0 +1,1525 @@
+{
+ "id": "music-genre",
+ "prompt": "Name a genre of music",
+ "answers": [
+  {
+   "id": "w:Pop",
+   "name": "Pop",
+   "title": "Pop",
+   "tier": "common",
+   "accept": [
+    "pop"
+   ]
+  },
+  {
+   "id": "w:Rock",
+   "name": "Rock",
+   "title": "Rock",
+   "tier": "common",
+   "accept": [
+    "rock"
+   ]
+  },
+  {
+   "id": "w:Hip hop",
+   "name": "Hip hop",
+   "title": "Hip hop",
+   "tier": "common",
+   "accept": [
+    "hip hop",
+    "hiphop"
+   ]
+  },
+  {
+   "id": "w:Jazz",
+   "name": "Jazz",
+   "title": "Jazz",
+   "tier": "common",
+   "accept": [
+    "jazz"
+   ]
+  },
+  {
+   "id": "w:Classical music",
+   "name": "Classical music",
+   "title": "Classical music",
+   "tier": "common",
+   "accept": [
+    "classical",
+    "classical music"
+   ]
+  },
+  {
+   "id": "w:Country music",
+   "name": "Country music",
+   "title": "Country music",
+   "tier": "common",
+   "accept": [
+    "country",
+    "country music"
+   ]
+  },
+  {
+   "id": "w:Reggae",
+   "name": "Reggae",
+   "title": "Reggae",
+   "tier": "common",
+   "accept": [
+    "reggae"
+   ]
+  },
+  {
+   "id": "w:Blues",
+   "name": "Blues",
+   "title": "Blues",
+   "tier": "common",
+   "accept": [
+    "blues"
+   ]
+  },
+  {
+   "id": "w:Heavy metal",
+   "name": "Heavy metal",
+   "title": "Heavy metal",
+   "tier": "common",
+   "accept": [
+    "heavy metal",
+    "metal"
+   ]
+  },
+  {
+   "id": "w:Rap",
+   "name": "Rap",
+   "title": "Rap",
+   "tier": "common",
+   "accept": [
+    "rap"
+   ]
+  },
+  {
+   "id": "w:Soul music",
+   "name": "Soul music",
+   "title": "Soul music",
+   "tier": "common",
+   "accept": [
+    "soul",
+    "soul music"
+   ]
+  },
+  {
+   "id": "w:R&B",
+   "name": "R&B",
+   "title": "R&B",
+   "tier": "common",
+   "accept": [
+    "r and b",
+    "r n b",
+    "rhythm and blues",
+    "rnb"
+   ]
+  },
+  {
+   "id": "w:Punk rock",
+   "name": "Punk rock",
+   "title": "Punk rock",
+   "tier": "common",
+   "accept": [
+    "punk",
+    "punk rock"
+   ]
+  },
+  {
+   "id": "w:Electronic music",
+   "name": "Electronic music",
+   "title": "Electronic music",
+   "tier": "common",
+   "accept": [
+    "edm",
+    "electronic",
+    "electronic music",
+    "electronica"
+   ]
+  },
+  {
+   "id": "w:Folk music",
+   "name": "Folk music",
+   "title": "Folk music",
+   "tier": "known",
+   "accept": [
+    "folk",
+    "folk music"
+   ]
+  },
+  {
+   "id": "w:Disco",
+   "name": "Disco",
+   "title": "Disco",
+   "tier": "known",
+   "accept": [
+    "disco"
+   ]
+  },
+  {
+   "id": "w:Funk",
+   "name": "Funk",
+   "title": "Funk",
+   "tier": "known",
+   "accept": [
+    "funk"
+   ]
+  },
+  {
+   "id": "w:Gospel music",
+   "name": "Gospel music",
+   "title": "Gospel music",
+   "tier": "known",
+   "accept": [
+    "gospel",
+    "gospel music"
+   ]
+  },
+  {
+   "id": "w:Techno",
+   "name": "Techno",
+   "title": "Techno",
+   "tier": "known",
+   "accept": [
+    "techno"
+   ]
+  },
+  {
+   "id": "w:House music",
+   "name": "House music",
+   "title": "House music",
+   "tier": "known",
+   "accept": [
+    "house",
+    "house music"
+   ]
+  },
+  {
+   "id": "w:Opera",
+   "name": "Opera",
+   "title": "Opera",
+   "tier": "known",
+   "accept": [
+    "opera"
+   ]
+  },
+  {
+   "id": "w:Indie rock",
+   "name": "Indie rock",
+   "title": "Indie rock",
+   "tier": "known",
+   "accept": [
+    "indie rock"
+   ]
+  },
+  {
+   "id": "w:Latin music",
+   "name": "Latin music",
+   "title": "Latin music",
+   "tier": "known",
+   "accept": [
+    "latin",
+    "latin music"
+   ]
+  },
+  {
+   "id": "w:K-pop",
+   "name": "K-pop",
+   "title": "K-pop",
+   "tier": "known",
+   "accept": [
+    "k pop",
+    "kpop"
+   ]
+  },
+  {
+   "id": "w:Reggaeton",
+   "name": "Reggaeton",
+   "title": "Reggaeton",
+   "tier": "known",
+   "accept": [
+    "reggaeton"
+   ]
+  },
+  {
+   "id": "w:Dance music",
+   "name": "Dance music",
+   "title": "Dance music",
+   "tier": "known",
+   "accept": [
+    "dance",
+    "dance music"
+   ]
+  },
+  {
+   "id": "w:Ska",
+   "name": "Ska",
+   "title": "Ska",
+   "tier": "known",
+   "accept": [
+    "ska"
+   ]
+  },
+  {
+   "id": "w:Grunge",
+   "name": "Grunge",
+   "title": "Grunge",
+   "tier": "known",
+   "accept": [
+    "grunge"
+   ]
+  },
+  {
+   "id": "w:Alternative rock",
+   "name": "Alternative rock",
+   "title": "Alternative rock",
+   "tier": "known",
+   "accept": [
+    "alternative rock"
+   ]
+  },
+  {
+   "id": "w:Dubstep",
+   "name": "Dubstep",
+   "title": "Dubstep",
+   "tier": "known",
+   "accept": [
+    "dub step",
+    "dubstep"
+   ]
+  },
+  {
+   "id": "w:Trap music",
+   "name": "Trap music",
+   "title": "Trap music",
+   "tier": "known",
+   "accept": [
+    "trap",
+    "trap music"
+   ]
+  },
+  {
+   "id": "w:Lo-fi",
+   "name": "Lo-fi",
+   "title": "Lo-fi",
+   "tier": "known",
+   "accept": [
+    "lo fi",
+    "lofi"
+   ]
+  },
+  {
+   "id": "w:Ambient music",
+   "name": "Ambient music",
+   "title": "Ambient music",
+   "tier": "known",
+   "accept": [
+    "ambient",
+    "ambient music"
+   ]
+  },
+  {
+   "id": "w:Bluegrass",
+   "name": "Bluegrass",
+   "title": "Bluegrass",
+   "tier": "known",
+   "accept": [
+    "bluegrass"
+   ]
+  },
+  {
+   "id": "w:Swing music",
+   "name": "Swing music",
+   "title": "Swing music",
+   "tier": "known",
+   "accept": [
+    "swing",
+    "swing music"
+   ]
+  },
+  {
+   "id": "w:Hard rock",
+   "name": "Hard rock",
+   "title": "Hard rock",
+   "tier": "known",
+   "accept": [
+    "hard rock"
+   ]
+  },
+  {
+   "id": "w:Soft rock",
+   "name": "Soft rock",
+   "title": "Soft rock",
+   "tier": "known",
+   "accept": [
+    "soft rock"
+   ]
+  },
+  {
+   "id": "w:Progressive rock",
+   "name": "Progressive rock",
+   "title": "Progressive rock",
+   "tier": "known",
+   "accept": [
+    "prog",
+    "prog rock",
+    "progressive",
+    "progressive rock"
+   ]
+  },
+  {
+   "id": "w:Afrobeats",
+   "name": "Afrobeats",
+   "title": "Afrobeats",
+   "tier": "known",
+   "accept": [
+    "afro beats",
+    "afrobeat",
+    "afrobeats"
+   ]
+  },
+  {
+   "id": "w:Salsa music",
+   "name": "Salsa music",
+   "title": "Salsa music",
+   "tier": "known",
+   "accept": [
+    "salsa",
+    "salsa music"
+   ]
+  },
+  {
+   "id": "w:Qawwali",
+   "name": "Qawwali",
+   "title": "Qawwali",
+   "tier": "known",
+   "accept": [
+    "kawwali",
+    "qawali",
+    "qawwali"
+   ]
+  },
+  {
+   "id": "w:Bollywood music",
+   "name": "Bollywood music",
+   "title": "Bollywood music",
+   "tier": "known",
+   "accept": [
+    "bollywood",
+    "bollywood music"
+   ]
+  },
+  {
+   "id": "w:Ghazal",
+   "name": "Ghazal",
+   "title": "Ghazal",
+   "tier": "known",
+   "accept": [
+    "gazal",
+    "ghazal",
+    "ghazals"
+   ]
+  },
+  {
+   "id": "w:Bhangra",
+   "name": "Bhangra",
+   "title": "Bhangra",
+   "tier": "known",
+   "accept": [
+    "bhangra"
+   ]
+  },
+  {
+   "id": "w:Drum and bass",
+   "name": "Drum and bass",
+   "title": "Drum and bass",
+   "tier": "uncommon",
+   "accept": [
+    "d and b",
+    "dnb",
+    "drum and bass",
+    "drum n bass"
+   ]
+  },
+  {
+   "id": "w:Trance music",
+   "name": "Trance music",
+   "title": "Trance music",
+   "tier": "uncommon",
+   "accept": [
+    "trance",
+    "trance music"
+   ]
+  },
+  {
+   "id": "w:Garage rock",
+   "name": "Garage rock",
+   "title": "Garage rock",
+   "tier": "uncommon",
+   "accept": [
+    "garage rock"
+   ]
+  },
+  {
+   "id": "w:Psychedelic rock",
+   "name": "Psychedelic rock",
+   "title": "Psychedelic rock",
+   "tier": "uncommon",
+   "accept": [
+    "psychedelic rock"
+   ]
+  },
+  {
+   "id": "w:New wave",
+   "name": "New wave",
+   "title": "New wave",
+   "tier": "uncommon",
+   "accept": [
+    "new wave"
+   ]
+  },
+  {
+   "id": "w:Synth-pop",
+   "name": "Synth-pop",
+   "title": "Synth-pop",
+   "tier": "uncommon",
+   "accept": [
+    "synth pop",
+    "synthpop"
+   ]
+  },
+  {
+   "id": "w:Glam rock",
+   "name": "Glam rock",
+   "title": "Glam rock",
+   "tier": "uncommon",
+   "accept": [
+    "glam rock"
+   ]
+  },
+  {
+   "id": "w:Emo",
+   "name": "Emo",
+   "title": "Emo",
+   "tier": "uncommon",
+   "accept": [
+    "emo"
+   ]
+  },
+  {
+   "id": "w:Post-punk",
+   "name": "Post-punk",
+   "title": "Post-punk",
+   "tier": "uncommon",
+   "accept": [
+    "post punk"
+   ]
+  },
+  {
+   "id": "w:Shoegaze",
+   "name": "Shoegaze",
+   "title": "Shoegaze",
+   "tier": "uncommon",
+   "accept": [
+    "shoegaze"
+   ]
+  },
+  {
+   "id": "w:Britpop",
+   "name": "Britpop",
+   "title": "Britpop",
+   "tier": "uncommon",
+   "accept": [
+    "brit pop",
+    "britpop"
+   ]
+  },
+  {
+   "id": "w:Death metal",
+   "name": "Death metal",
+   "title": "Death metal",
+   "tier": "uncommon",
+   "accept": [
+    "death metal"
+   ]
+  },
+  {
+   "id": "w:Black metal",
+   "name": "Black metal",
+   "title": "Black metal",
+   "tier": "uncommon",
+   "accept": [
+    "black metal"
+   ]
+  },
+  {
+   "id": "w:Thrash metal",
+   "name": "Thrash metal",
+   "title": "Thrash metal",
+   "tier": "uncommon",
+   "accept": [
+    "thrash metal"
+   ]
+  },
+  {
+   "id": "w:Doom metal",
+   "name": "Doom metal",
+   "title": "Doom metal",
+   "tier": "uncommon",
+   "accept": [
+    "doom metal"
+   ]
+  },
+  {
+   "id": "w:Bossa nova",
+   "name": "Bossa nova",
+   "title": "Bossa nova",
+   "tier": "uncommon",
+   "accept": [
+    "bossa nova"
+   ]
+  },
+  {
+   "id": "w:Samba",
+   "name": "Samba",
+   "title": "Samba",
+   "tier": "uncommon",
+   "accept": [
+    "samba"
+   ]
+  },
+  {
+   "id": "w:Tango",
+   "name": "Tango",
+   "title": "Tango",
+   "tier": "uncommon",
+   "accept": [
+    "tango"
+   ]
+  },
+  {
+   "id": "w:Flamenco",
+   "name": "Flamenco",
+   "title": "Flamenco",
+   "tier": "uncommon",
+   "accept": [
+    "flamenco"
+   ]
+  },
+  {
+   "id": "w:Fado",
+   "name": "Fado",
+   "title": "Fado",
+   "tier": "uncommon",
+   "accept": [
+    "fado"
+   ]
+  },
+  {
+   "id": "w:Calypso",
+   "name": "Calypso",
+   "title": "Calypso",
+   "tier": "uncommon",
+   "accept": [
+    "calypso"
+   ]
+  },
+  {
+   "id": "w:Dancehall",
+   "name": "Dancehall",
+   "title": "Dancehall",
+   "tier": "uncommon",
+   "accept": [
+    "dancehall"
+   ]
+  },
+  {
+   "id": "w:Dub music",
+   "name": "Dub music",
+   "title": "Dub music",
+   "tier": "uncommon",
+   "accept": [
+    "dub",
+    "dub music"
+   ]
+  },
+  {
+   "id": "w:Rocksteady",
+   "name": "Rocksteady",
+   "title": "Rocksteady",
+   "tier": "uncommon",
+   "accept": [
+    "rock steady",
+    "rocksteady"
+   ]
+  },
+  {
+   "id": "w:Highlife",
+   "name": "Highlife",
+   "title": "Highlife",
+   "tier": "uncommon",
+   "accept": [
+    "highlife"
+   ]
+  },
+  {
+   "id": "w:Soukous",
+   "name": "Soukous",
+   "title": "Soukous",
+   "tier": "uncommon",
+   "accept": [
+    "soukous"
+   ]
+  },
+  {
+   "id": "w:Mbalax",
+   "name": "Mbalax",
+   "title": "Mbalax",
+   "tier": "uncommon",
+   "accept": [
+    "mbalax"
+   ]
+  },
+  {
+   "id": "w:Rai (music)",
+   "name": "Rai",
+   "title": "Rai (music)",
+   "tier": "uncommon",
+   "accept": [
+    "rai"
+   ]
+  },
+  {
+   "id": "w:Mariachi",
+   "name": "Mariachi",
+   "title": "Mariachi",
+   "tier": "uncommon",
+   "accept": [
+    "mariachi"
+   ]
+  },
+  {
+   "id": "w:Cumbia",
+   "name": "Cumbia",
+   "title": "Cumbia",
+   "tier": "uncommon",
+   "accept": [
+    "cumbia"
+   ]
+  },
+  {
+   "id": "w:Bachata",
+   "name": "Bachata",
+   "title": "Bachata",
+   "tier": "uncommon",
+   "accept": [
+    "bachata"
+   ]
+  },
+  {
+   "id": "w:Merengue",
+   "name": "Merengue",
+   "title": "Merengue",
+   "tier": "uncommon",
+   "accept": [
+    "merengue"
+   ]
+  },
+  {
+   "id": "w:Zydeco",
+   "name": "Zydeco",
+   "title": "Zydeco",
+   "tier": "uncommon",
+   "accept": [
+    "zydeco"
+   ]
+  },
+  {
+   "id": "w:Cajun music",
+   "name": "Cajun music",
+   "title": "Cajun music",
+   "tier": "uncommon",
+   "accept": [
+    "cajun",
+    "cajun music"
+   ]
+  },
+  {
+   "id": "w:Ragtime",
+   "name": "Ragtime",
+   "title": "Ragtime",
+   "tier": "uncommon",
+   "accept": [
+    "ragtime"
+   ]
+  },
+  {
+   "id": "w:Bebop",
+   "name": "Bebop",
+   "title": "Bebop",
+   "tier": "uncommon",
+   "accept": [
+    "bebop"
+   ]
+  },
+  {
+   "id": "w:Big band",
+   "name": "Big band",
+   "title": "Big band",
+   "tier": "uncommon",
+   "accept": [
+    "big band"
+   ]
+  },
+  {
+   "id": "w:Doo-wop",
+   "name": "Doo-wop",
+   "title": "Doo-wop",
+   "tier": "uncommon",
+   "accept": [
+    "doo wop",
+    "doowop"
+   ]
+  },
+  {
+   "id": "w:Motown",
+   "name": "Motown",
+   "title": "Motown",
+   "tier": "uncommon",
+   "accept": [
+    "motown",
+    "motown sound"
+   ]
+  },
+  {
+   "id": "w:Rockabilly",
+   "name": "Rockabilly",
+   "title": "Rockabilly",
+   "tier": "uncommon",
+   "accept": [
+    "rockabilly"
+   ]
+  },
+  {
+   "id": "w:Skiffle",
+   "name": "Skiffle",
+   "title": "Skiffle",
+   "tier": "uncommon",
+   "accept": [
+    "skiffle"
+   ]
+  },
+  {
+   "id": "w:Americana (music)",
+   "name": "Americana",
+   "title": "Americana (music)",
+   "tier": "uncommon",
+   "accept": [
+    "americana"
+   ]
+  },
+  {
+   "id": "w:Honky-tonk",
+   "name": "Honky-tonk",
+   "title": "Honky-tonk",
+   "tier": "uncommon",
+   "accept": [
+    "honky tonk"
+   ]
+  },
+  {
+   "id": "w:Western swing",
+   "name": "Western swing",
+   "title": "Western swing",
+   "tier": "uncommon",
+   "accept": [
+    "western swing"
+   ]
+  },
+  {
+   "id": "w:Gamelan",
+   "name": "Gamelan",
+   "title": "Gamelan",
+   "tier": "rare",
+   "accept": [
+    "gamelan"
+   ]
+  },
+  {
+   "id": "w:Enka",
+   "name": "Enka",
+   "title": "Enka",
+   "tier": "rare",
+   "accept": [
+    "enka"
+   ]
+  },
+  {
+   "id": "w:J-pop",
+   "name": "J-pop",
+   "title": "J-pop",
+   "tier": "rare",
+   "accept": [
+    "j pop",
+    "jpop"
+   ]
+  },
+  {
+   "id": "w:City pop",
+   "name": "City pop",
+   "title": "City pop",
+   "tier": "rare",
+   "accept": [
+    "city pop"
+   ]
+  },
+  {
+   "id": "w:Shibuya-kei",
+   "name": "Shibuya-kei",
+   "title": "Shibuya-kei",
+   "tier": "rare",
+   "accept": [
+    "shibuya kei"
+   ]
+  },
+  {
+   "id": "w:Mandopop",
+   "name": "Mandopop",
+   "title": "Mandopop",
+   "tier": "rare",
+   "accept": [
+    "mando pop",
+    "mandopop"
+   ]
+  },
+  {
+   "id": "w:Cantopop",
+   "name": "Cantopop",
+   "title": "Cantopop",
+   "tier": "rare",
+   "accept": [
+    "canto pop",
+    "cantopop"
+   ]
+  },
+  {
+   "id": "w:Dangdut",
+   "name": "Dangdut",
+   "title": "Dangdut",
+   "tier": "rare",
+   "accept": [
+    "dangdut"
+   ]
+  },
+  {
+   "id": "w:Luk thung",
+   "name": "Luk thung",
+   "title": "Luk thung",
+   "tier": "rare",
+   "accept": [
+    "luk thung"
+   ]
+  },
+  {
+   "id": "w:Mor lam",
+   "name": "Mor lam",
+   "title": "Mor lam",
+   "tier": "rare",
+   "accept": [
+    "mor lam"
+   ]
+  },
+  {
+   "id": "w:Carnatic music",
+   "name": "Carnatic music",
+   "title": "Carnatic music",
+   "tier": "rare",
+   "accept": [
+    "carnatic",
+    "carnatic music"
+   ]
+  },
+  {
+   "id": "w:Hindustani classical music",
+   "name": "Hindustani classical music",
+   "title": "Hindustani classical music",
+   "tier": "rare",
+   "accept": [
+    "hindustani",
+    "hindustani classical",
+    "hindustani classical music"
+   ]
+  },
+  {
+   "id": "w:Thumri",
+   "name": "Thumri",
+   "title": "Thumri",
+   "tier": "rare",
+   "accept": [
+    "thumri"
+   ]
+  },
+  {
+   "id": "w:Dhrupad",
+   "name": "Dhrupad",
+   "title": "Dhrupad",
+   "tier": "rare",
+   "accept": [
+    "dhrupad"
+   ]
+  },
+  {
+   "id": "w:Baul",
+   "name": "Baul",
+   "title": "Baul",
+   "tier": "rare",
+   "accept": [
+    "baul"
+   ]
+  },
+  {
+   "id": "w:Rabindra Sangeet",
+   "name": "Rabindra Sangeet",
+   "title": "Rabindra Sangeet",
+   "tier": "rare",
+   "accept": [
+    "rabindra sangeet"
+   ]
+  },
+  {
+   "id": "w:Sufi music",
+   "name": "Sufi music",
+   "title": "Sufi music",
+   "tier": "rare",
+   "accept": [
+    "sufi",
+    "sufi music"
+   ]
+  },
+  {
+   "id": "w:Nasheed",
+   "name": "Nasheed",
+   "title": "Nasheed",
+   "tier": "rare",
+   "accept": [
+    "nasheed"
+   ]
+  },
+  {
+   "id": "w:Maqam",
+   "name": "Maqam",
+   "title": "Maqam",
+   "tier": "rare",
+   "accept": [
+    "maqam"
+   ]
+  },
+  {
+   "id": "w:Dabke",
+   "name": "Dabke",
+   "title": "Dabke",
+   "tier": "rare",
+   "accept": [
+    "dabke"
+   ]
+  },
+  {
+   "id": "w:Tarab",
+   "name": "Tarab",
+   "title": "Tarab",
+   "tier": "rare",
+   "accept": [
+    "tarab"
+   ]
+  },
+  {
+   "id": "w:Rebetiko",
+   "name": "Rebetiko",
+   "title": "Rebetiko",
+   "tier": "rare",
+   "accept": [
+    "rebetiko"
+   ]
+  },
+  {
+   "id": "w:Klezmer",
+   "name": "Klezmer",
+   "title": "Klezmer",
+   "tier": "rare",
+   "accept": [
+    "klezmer"
+   ]
+  },
+  {
+   "id": "w:Polka",
+   "name": "Polka",
+   "title": "Polka",
+   "tier": "rare",
+   "accept": [
+    "polka"
+   ]
+  },
+  {
+   "id": "w:Schlager",
+   "name": "Schlager",
+   "title": "Schlager",
+   "tier": "rare",
+   "accept": [
+    "schlager"
+   ]
+  },
+  {
+   "id": "w:Neue Deutsche Welle",
+   "name": "Neue Deutsche Welle",
+   "title": "Neue Deutsche Welle",
+   "tier": "rare",
+   "accept": [
+    "neue deutsche welle"
+   ]
+  },
+  {
+   "id": "w:Krautrock",
+   "name": "Krautrock",
+   "title": "Krautrock",
+   "tier": "rare",
+   "accept": [
+    "krautrock"
+   ]
+  },
+  {
+   "id": "w:Chanson",
+   "name": "Chanson",
+   "title": "Chanson",
+   "tier": "rare",
+   "accept": [
+    "chanson"
+   ]
+  },
+  {
+   "id": "w:Yé-yé",
+   "name": "Yé-yé",
+   "title": "Yé-yé",
+   "tier": "rare",
+   "accept": [
+    "ye ye"
+   ]
+  },
+  {
+   "id": "w:Eurobeat",
+   "name": "Eurobeat",
+   "title": "Eurobeat",
+   "tier": "rare",
+   "accept": [
+    "eurobeat"
+   ]
+  },
+  {
+   "id": "w:Italo disco",
+   "name": "Italo disco",
+   "title": "Italo disco",
+   "tier": "rare",
+   "accept": [
+    "italo disco"
+   ]
+  },
+  {
+   "id": "w:Eurodance",
+   "name": "Eurodance",
+   "title": "Eurodance",
+   "tier": "rare",
+   "accept": [
+    "eurodance"
+   ]
+  },
+  {
+   "id": "w:Grime",
+   "name": "Grime",
+   "title": "Grime",
+   "tier": "buried",
+   "accept": [
+    "grime"
+   ]
+  },
+  {
+   "id": "w:UK garage",
+   "name": "UK garage",
+   "title": "UK garage",
+   "tier": "buried",
+   "accept": [
+    "uk garage"
+   ]
+  },
+  {
+   "id": "w:Jungle music",
+   "name": "Jungle music",
+   "title": "Jungle music",
+   "tier": "buried",
+   "accept": [
+    "jungle",
+    "jungle music"
+   ]
+  },
+  {
+   "id": "w:Breakbeat",
+   "name": "Breakbeat",
+   "title": "Breakbeat",
+   "tier": "buried",
+   "accept": [
+    "breakbeat"
+   ]
+  },
+  {
+   "id": "w:Hardcore techno",
+   "name": "Hardcore techno",
+   "title": "Hardcore techno",
+   "tier": "buried",
+   "accept": [
+    "hardcore techno"
+   ]
+  },
+  {
+   "id": "w:Gabber",
+   "name": "Gabber",
+   "title": "Gabber",
+   "tier": "buried",
+   "accept": [
+    "gabber"
+   ]
+  },
+  {
+   "id": "w:Hardstyle",
+   "name": "Hardstyle",
+   "title": "Hardstyle",
+   "tier": "buried",
+   "accept": [
+    "hard style",
+    "hardstyle"
+   ]
+  },
+  {
+   "id": "w:Psytrance",
+   "name": "Psytrance",
+   "title": "Psytrance",
+   "tier": "buried",
+   "accept": [
+    "psytrance"
+   ]
+  },
+  {
+   "id": "w:Vaporwave",
+   "name": "Vaporwave",
+   "title": "Vaporwave",
+   "tier": "buried",
+   "accept": [
+    "vaporwave"
+   ]
+  },
+  {
+   "id": "w:Chillwave",
+   "name": "Chillwave",
+   "title": "Chillwave",
+   "tier": "buried",
+   "accept": [
+    "chillwave"
+   ]
+  },
+  {
+   "id": "w:Witch house",
+   "name": "Witch house",
+   "title": "Witch house",
+   "tier": "buried",
+   "accept": [
+    "witch house"
+   ]
+  },
+  {
+   "id": "w:Hyperpop",
+   "name": "Hyperpop",
+   "title": "Hyperpop",
+   "tier": "buried",
+   "accept": [
+    "hyperpop"
+   ]
+  },
+  {
+   "id": "w:Glitch",
+   "name": "Glitch",
+   "title": "Glitch",
+   "tier": "buried",
+   "accept": [
+    "glitch"
+   ]
+  },
+  {
+   "id": "w:IDM",
+   "name": "IDM",
+   "title": "IDM",
+   "tier": "buried",
+   "accept": [
+    "idm"
+   ]
+  },
+  {
+   "id": "w:Trip hop",
+   "name": "Trip hop",
+   "title": "Trip hop",
+   "tier": "buried",
+   "accept": [
+    "trip hop",
+    "triphop"
+   ]
+  },
+  {
+   "id": "w:Downtempo",
+   "name": "Downtempo",
+   "title": "Downtempo",
+   "tier": "buried",
+   "accept": [
+    "downtempo"
+   ]
+  },
+  {
+   "id": "w:Chillout",
+   "name": "Chillout",
+   "title": "Chillout",
+   "tier": "buried",
+   "accept": [
+    "chillout"
+   ]
+  },
+  {
+   "id": "w:Acid jazz",
+   "name": "Acid jazz",
+   "title": "Acid jazz",
+   "tier": "buried",
+   "accept": [
+    "acid jazz"
+   ]
+  },
+  {
+   "id": "w:Nu jazz",
+   "name": "Nu jazz",
+   "title": "Nu jazz",
+   "tier": "buried",
+   "accept": [
+    "nu jazz"
+   ]
+  },
+  {
+   "id": "w:Free jazz",
+   "name": "Free jazz",
+   "title": "Free jazz",
+   "tier": "buried",
+   "accept": [
+    "free jazz"
+   ]
+  },
+  {
+   "id": "w:Fusion",
+   "name": "Fusion",
+   "title": "Fusion",
+   "tier": "buried",
+   "accept": [
+    "fusion"
+   ]
+  },
+  {
+   "id": "w:Math rock",
+   "name": "Math rock",
+   "title": "Math rock",
+   "tier": "buried",
+   "accept": [
+    "math rock"
+   ]
+  },
+  {
+   "id": "w:Post-rock",
+   "name": "Post-rock",
+   "title": "Post-rock",
+   "tier": "buried",
+   "accept": [
+    "post rock"
+   ]
+  },
+  {
+   "id": "w:Noise music",
+   "name": "Noise music",
+   "title": "Noise music",
+   "tier": "buried",
+   "accept": [
+    "noise",
+    "noise music"
+   ]
+  },
+  {
+   "id": "w:Drone music",
+   "name": "Drone music",
+   "title": "Drone music",
+   "tier": "buried",
+   "accept": [
+    "drone",
+    "drone music"
+   ]
+  },
+  {
+   "id": "w:Musique concrète",
+   "name": "Musique concrète",
+   "title": "Musique concrète",
+   "tier": "buried",
+   "accept": [
+    "musique concrete"
+   ]
+  },
+  {
+   "id": "w:Minimal music",
+   "name": "Minimal music",
+   "title": "Minimal music",
+   "tier": "buried",
+   "accept": [
+    "minimal",
+    "minimal music",
+    "minimalism"
+   ]
+  },
+  {
+   "id": "w:Zouk",
+   "name": "Zouk",
+   "title": "Zouk",
+   "tier": "gem",
+   "accept": [
+    "zouk"
+   ]
+  },
+  {
+   "id": "w:Kompa",
+   "name": "Kompa",
+   "title": "Kompa",
+   "tier": "gem",
+   "accept": [
+    "compas",
+    "kompa"
+   ]
+  },
+  {
+   "id": "w:Soca",
+   "name": "Soca",
+   "title": "Soca",
+   "tier": "gem",
+   "accept": [
+    "soca"
+   ]
+  },
+  {
+   "id": "w:Chutney music",
+   "name": "Chutney music",
+   "title": "Chutney music",
+   "tier": "gem",
+   "accept": [
+    "chutney",
+    "chutney music"
+   ]
+  },
+  {
+   "id": "w:Bouyon",
+   "name": "Bouyon",
+   "title": "Bouyon",
+   "tier": "gem",
+   "accept": [
+    "bouyon"
+   ]
+  },
+  {
+   "id": "w:Junkanoo",
+   "name": "Junkanoo",
+   "title": "Junkanoo",
+   "tier": "gem",
+   "accept": [
+    "junkanoo"
+   ]
+  },
+  {
+   "id": "w:Mento",
+   "name": "Mento",
+   "title": "Mento",
+   "tier": "gem",
+   "accept": [
+    "mento"
+   ]
+  },
+  {
+   "id": "w:Ska punk",
+   "name": "Ska punk",
+   "title": "Ska punk",
+   "tier": "gem",
+   "accept": [
+    "ska punk"
+   ]
+  },
+  {
+   "id": "w:Skate punk",
+   "name": "Skate punk",
+   "title": "Skate punk",
+   "tier": "gem",
+   "accept": [
+    "skate punk"
+   ]
+  },
+  {
+   "id": "w:Crust punk",
+   "name": "Crust punk",
+   "title": "Crust punk",
+   "tier": "gem",
+   "accept": [
+    "crust punk"
+   ]
+  },
+  {
+   "id": "w:Oi!",
+   "name": "Oi!",
+   "title": "Oi!",
+   "tier": "gem",
+   "accept": [
+    "oi"
+   ]
+  },
+  {
+   "id": "w:Anarcho-punk",
+   "name": "Anarcho-punk",
+   "title": "Anarcho-punk",
+   "tier": "gem",
+   "accept": [
+    "anarcho punk"
+   ]
+  },
+  {
+   "id": "w:Riot grrrl",
+   "name": "Riot grrrl",
+   "title": "Riot grrrl",
+   "tier": "gem",
+   "accept": [
+    "riot grrrl"
+   ]
+  },
+  {
+   "id": "w:Horror punk",
+   "name": "Horror punk",
+   "title": "Horror punk",
+   "tier": "gem",
+   "accept": [
+    "horror punk"
+   ]
+  },
+  {
+   "id": "w:Psychobilly",
+   "name": "Psychobilly",
+   "title": "Psychobilly",
+   "tier": "gem",
+   "accept": [
+    "psychobilly"
+   ]
+  }
+ ]
+}

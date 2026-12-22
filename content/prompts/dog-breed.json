@@ -1,0 +1,8982 @@
+{
+ "id": "dog-breed",
+ "prompt": "Name a breed of dog",
+ "answers": [
+  {
+   "id": "Q21082",
+   "name": "Cane Corso",
+   "title": "Cane Corso",
+   "tier": "uncommon",
+   "views": 1192368,
+   "accept": [
+    "cane corso",
+    "cane corso italiano",
+    "cane corsos",
+    "cane de macellaio",
+    "corso",
+    "italian cane corso",
+    "italian corso",
+    "italian corso dog",
+    "italian mastiff",
+    "italian molosso",
+    "sicilian branchiero"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q29099",
+   "name": "Dachshund",
+   "title": "Dachshund",
+   "tier": "common",
+   "views": 1042029,
+   "accept": [
+    "badger dog",
+    "dachsaund",
+    "dachshound",
+    "dachshuend",
+    "dachshund",
+    "dachshunds",
+    "dachsound",
+    "dachsund",
+    "dachsunds",
+    "dackel",
+    "dackle",
+    "dacshund",
+    "daschshund",
+    "daschund",
+    "daschunds",
+    "dashound",
+    "dashshund",
+    "dashund",
+    "daxon",
+    "doxen",
+    "doxin",
+    "liberty pups",
+    "longhaired dachshund",
+    "minature dachshund",
+    "mini dachshund",
+    "mini daschund",
+    "miniature dachshund",
+    "sausage",
+    "sausage dog",
+    "shaggy dachshund",
+    "teckel",
+    "teckels",
+    "teckle",
+    "weiner dog",
+    "wiener dog",
+    "wire hair dachshund",
+    "wire haired daschshund",
+    "wurst hund"
+   ]
+  },
+  {
+   "id": "Q38280",
+   "name": "German Shepherd",
+   "title": "German Shepherd",
+   "tier": "common",
+   "views": 761718,
+   "accept": [
+    "alsatian",
+    "alsatian dog",
+    "alsatian wolf dog",
+    "alsation dog",
+    "berger allemand",
+    "czech shepherd",
+    "deutscher schaferhund",
+    "german shepard",
+    "german shepard dog",
+    "german shepards",
+    "german sheperd",
+    "german sheperds in war",
+    "german shephard",
+    "german shephards",
+    "german shepherd",
+    "german shepherd dog",
+    "german shepherd dogs",
+    "german shepherds",
+    "german sheppard",
+    "german shpherd",
+    "panda shepherd",
+    "schaeferhund",
+    "schaferhund",
+    "schniebley"
+   ]
+  },
+  {
+   "id": "Q38686",
+   "name": "Golden Retriever",
+   "title": "Golden Retriever",
+   "tier": "common",
+   "views": 749325,
+   "accept": [
+    "english cream retriever",
+    "golden",
+    "golden retreiver",
+    "golden retriever",
+    "golden retriever dog",
+    "golden retrievers",
+    "golden retriver",
+    "golden retrivers",
+    "goldenretriever",
+    "goldie",
+    "red retriever",
+    "russian retriever",
+    "russian tracker"
+   ]
+  },
+  {
+   "id": "Q39093",
+   "name": "Rottweiler",
+   "title": "Rottweiler",
+   "tier": "common",
+   "views": 682649,
+   "accept": [
+    "rott weiler",
+    "rottie",
+    "rottweiler",
+    "rottweilers",
+    "rottweiller",
+    "rottwieler",
+    "rotweiler",
+    "rotweiller",
+    "weily"
+   ]
+  },
+  {
+   "id": "Q38726",
+   "name": "Labrador Retriever",
+   "title": "Labrador Retriever",
+   "tier": "common",
+   "views": 680810,
+   "accept": [
+    "black labrador",
+    "black labrador retriever",
+    "brown lab",
+    "chocolate lab",
+    "dudley",
+    "gold labrador",
+    "golden lab",
+    "golden labrador retriever",
+    "lab",
+    "lab dog",
+    "lab mix",
+    "lab retriever",
+    "labordor retreiver",
+    "labradog",
+    "labrador",
+    "labrador dog",
+    "labrador retreiver",
+    "labrador retriever",
+    "labrador retrievers",
+    "labradors",
+    "retriever",
+    "yellow labrador retriever",
+    "yellow labs"
+   ]
+  },
+  {
+   "id": "Q653",
+   "name": "Chihuahua",
+   "title": "Chihuahua (dog breed)",
+   "tier": "common",
+   "views": 657162,
+   "accept": [
+    "chichuachua",
+    "chichuachuas",
+    "chihuahas",
+    "chihuahua",
+    "chihuahua dog",
+    "chihuahua dogs",
+    "chihuahuas",
+    "chihuahueno",
+    "chiwahwah",
+    "chiwawau",
+    "chiwawaus",
+    "chiwhawha",
+    "deer head chihuahua",
+    "tea cup chihuahua",
+    "tea cup chihuahuas",
+    "teacup chihuahua"
+   ]
+  },
+  {
+   "id": "Q39315",
+   "name": "Shiba Inu",
+   "title": "Shiba Inu",
+   "tier": "uncommon",
+   "views": 562624,
+   "accept": [
+    "japanese shiba inu",
+    "sheba inu",
+    "shiba",
+    "shiba dog",
+    "shiba inu",
+    "shiba inu dog",
+    "shiba inus",
+    "shiba ken",
+    "shibainu",
+    "siba inu"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q39357",
+   "name": "Shih Tzu",
+   "title": "Shih Tzu",
+   "tier": "known",
+   "views": 560540,
+   "accept": [
+    "schitzu",
+    "shi tsu",
+    "shi tzu",
+    "shih tsoo",
+    "shih tsu",
+    "shih tzu",
+    "shih tzus",
+    "shiht tzu",
+    "shihtsu",
+    "shihtzu",
+    "shish tzu puppies",
+    "shit tzu",
+    "shit zoo",
+    "shitsu",
+    "shitzu",
+    "xi shi",
+    "xishi"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q37624",
+   "name": "Belgian Shepherd",
+   "title": "Belgian Shepherd",
+   "tier": "uncommon",
+   "views": 541299,
+   "accept": [
+    "belgian laekenois",
+    "belgian laekenois dog",
+    "belgian malinoises",
+    "belgian sheepdog",
+    "belgian shepherd",
+    "belgian shepherd dog",
+    "belgian shepherd groenendael",
+    "belgian shepherd laekenois",
+    "belgian shepherd malinois",
+    "belgian shepherd tervueren",
+    "belgian shepherd tervuren",
+    "belgian tervuren",
+    "terv"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q37608",
+   "name": "Bernese Mountain Dog",
+   "title": "Bernese Mountain Dog",
+   "tier": "uncommon",
+   "views": 514732,
+   "accept": [
+    "berner sennenhund",
+    "bernese cattle dog",
+    "bernese mountain",
+    "bernese mountain dog",
+    "bernese mountain dogs",
+    "bouvier bernois",
+    "burmese mountain dog"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q39579",
+   "name": "Pomeranian dog",
+   "title": "Pomeranian dog",
+   "tier": "known",
+   "views": 505664,
+   "accept": [
+    "dwarf spitz",
+    "german spitz zwerg",
+    "pom dog",
+    "pomeranian",
+    "pomeranian dog",
+    "zwergspitz"
+   ]
+  },
+  {
+   "id": "Q37710",
+   "name": "Border Collie",
+   "title": "Border Collie",
+   "tier": "known",
+   "views": 488307,
+   "accept": [
+    "australian red",
+    "border collie",
+    "border collier",
+    "border collies",
+    "bordercollie",
+    "brilliant border collies"
+   ]
+  },
+  {
+   "id": "Q37595",
+   "name": "Australian Cattle Dog",
+   "title": "Australian Cattle Dog",
+   "tier": "uncommon",
+   "views": 482044,
+   "accept": [
+    "aucado",
+    "australian cattle",
+    "australian cattle dog",
+    "australian cattle dogs",
+    "australian cattledog",
+    "australian dog",
+    "australian heeler",
+    "blue cattle dog",
+    "blue heeler",
+    "cattle dog",
+    "cattle dogs",
+    "cattledog",
+    "heeler",
+    "queensland blue heeler",
+    "queensland heeler",
+    "red heeler",
+    "redtick heeler"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q38508",
+   "name": "Kangal Shepherd Dog",
+   "title": "Kangal Shepherd Dog",
+   "tier": "rare",
+   "views": 477442,
+   "accept": [
+    "anatolian karabas",
+    "anatolian karabash",
+    "anatolian mastiff",
+    "anatolian shepard",
+    "anatolian shepherd dog",
+    "central anatolian shepherd dog",
+    "coban koepegi",
+    "coban kopegi",
+    "kangal",
+    "kangal dog",
+    "kangal shepherd",
+    "kangal shepherd dog",
+    "sivas kangal",
+    "sivas kangal dog",
+    "turkish dog",
+    "turkish kangal",
+    "turkish shepherd",
+    "turkish shepherd dog"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q39002",
+   "name": "Samoyed dog",
+   "title": "Samoyed dog",
+   "tier": "uncommon",
+   "views": 457263,
+   "accept": [
+    "bjelkier",
+    "sammy",
+    "samoiedskaia sabaka",
+    "samoyed",
+    "samoyed dog"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q21102",
+   "name": "Beagle",
+   "title": "Beagle",
+   "tier": "common",
+   "views": 439549,
+   "accept": [
+    "beagel",
+    "beagle",
+    "beagle dog",
+    "beagle dogs",
+    "beagle puppies",
+    "beagles",
+    "begle"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q5570",
+   "name": "American Bully",
+   "title": "American Bully",
+   "tier": "rare",
+   "views": 434904,
+   "accept": [
+    "american bully",
+    "american bully excel",
+    "american bully kennel club",
+    "american bully xl",
+    "american excel bully",
+    "american xl bully",
+    "american xl bully dogs",
+    "bully",
+    "bully excel",
+    "bully xl",
+    "excel bully",
+    "micro bully",
+    "pocket bully",
+    "toadline bully",
+    "xl bully",
+    "xl bully dog",
+    "xxl bully"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q5414",
+   "name": "Great Dane",
+   "title": "Great Dane",
+   "tier": "known",
+   "views": 426226,
+   "accept": [
+    "boarhound",
+    "deutsche dogge",
+    "german mastiff",
+    "grand danois",
+    "great daine",
+    "great dane",
+    "great danes"
+   ]
+  },
+  {
+   "id": "Q38904",
+   "name": "Poodle",
+   "title": "Poodle",
+   "tier": "common",
+   "views": 423113,
+   "accept": [
+    "caniche",
+    "french poodle",
+    "medium poodle",
+    "mini poodle",
+    "miniature poodle",
+    "party poodle",
+    "pomeranian poodle",
+    "poodle",
+    "poodle dog",
+    "poodles",
+    "pudelhund",
+    "standard poodle",
+    "standardpoodle",
+    "toy poodle",
+    "toy poodles"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q29013",
+   "name": "Chow Chow",
+   "title": "Chow Chow",
+   "tier": "uncommon",
+   "views": 416696,
+   "accept": [
+    "chow",
+    "chow chow",
+    "chowchow",
+    "songshi quan"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q39026",
+   "name": "Rhodesian Ridgeback",
+   "title": "Rhodesian Ridgeback",
+   "tier": "uncommon",
+   "views": 415948,
+   "accept": [
+    "african lion dog",
+    "african lion hound",
+    "african lionhound",
+    "rhodesian ridgeback",
+    "rodesian ridgeback",
+    "van rooyens lion dog",
+    "van rooyens lion dogs"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q38358",
+   "name": "Dobermann",
+   "title": "Dobermann",
+   "tier": "known",
+   "views": 412397,
+   "accept": [
+    "dobbermann",
+    "doberman",
+    "doberman pincher",
+    "doberman pinscher",
+    "doberman pinschers",
+    "dobermann",
+    "dobermann pinscher",
+    "red doberman"
+   ]
+  },
+  {
+   "id": "Q38287",
+   "name": "Jack Russell Terrier",
+   "title": "Jack Russell Terrier",
+   "tier": "known",
+   "views": 409836,
+   "accept": [
+    "atlas terrier",
+    "atlas terriers",
+    "australian jack russell terrier",
+    "english jack russell terrier",
+    "irish jack russell terrier",
+    "jack russel terrier",
+    "jack russell",
+    "jack russell terrier",
+    "jack russels",
+    "jack terrier",
+    "puddin jack",
+    "shorty jack russell terrier"
+   ]
+  },
+  {
+   "id": "Q38819",
+   "name": "Vizsla",
+   "title": "Vizsla",
+   "tier": "uncommon",
+   "views": 408403,
+   "accept": [
+    "hungarian pointer",
+    "hungarian viszla",
+    "hungarian vizsla",
+    "magyar vizsla",
+    "viszla",
+    "vizla",
+    "vizsla",
+    "vizslak"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q37612",
+   "name": "American Pit Bull Terrier",
+   "title": "American Pit Bull Terrier",
+   "tier": "known",
+   "views": 400426,
+   "accept": [
+    "american bull terrier",
+    "american pit bull",
+    "american pit bull terrier",
+    "american pit bull terriers",
+    "american pitbull terrier",
+    "apbt",
+    "old family red nose",
+    "pit bull",
+    "pit bull terrier",
+    "pitbull",
+    "pitbull terrier"
+   ]
+  },
+  {
+   "id": "Q37629",
+   "name": "Australian Shepherd",
+   "title": "Australian Shepherd",
+   "tier": "uncommon",
+   "views": 391812,
+   "accept": [
+    "aussie",
+    "austrailian shepard",
+    "australian shepard",
+    "australian shephard",
+    "australian shepherd",
+    "australian sheppard"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q39285",
+   "name": "Staffordshire Bull Terrier",
+   "title": "Staffordshire Bull Terrier",
+   "tier": "uncommon",
+   "views": 379974,
+   "accept": [
+    "blue staffordshire bull terrier",
+    "staffbull",
+    "staffie",
+    "staffies",
+    "staffodshire bull terrier",
+    "stafford shire bull terrier",
+    "staffordshire bull terrier",
+    "staffy"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q38072",
+   "name": "Cavalier King Charles Spaniel",
+   "title": "Cavalier King Charles Spaniel",
+   "tier": "uncommon",
+   "views": 379254,
+   "accept": [
+    "cavalier",
+    "cavalier kc spaniel",
+    "cavalier king charles",
+    "cavalier king charles spaniel",
+    "cavalier king charles spaniels",
+    "cavalier spaniel",
+    "cavi",
+    "ckcs",
+    "king charles cavalier",
+    "king charles cavalier spaniel",
+    "king charles cavaliers"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q38698",
+   "name": "Pug",
+   "title": "Pug",
+   "tier": "common",
+   "views": 362496,
+   "accept": [
+    "carlin",
+    "dutch bulldog",
+    "dutch mastiff",
+    "mops",
+    "mopshond",
+    "pug",
+    "pug breed information",
+    "pug dog",
+    "puggu",
+    "puglet",
+    "puglets",
+    "pugs",
+    "teacup pug"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q29149",
+   "name": "French Bulldog",
+   "title": "French Bulldog",
+   "tier": "known",
+   "views": 353088,
+   "accept": [
+    "bouledogue francais",
+    "french bulldog",
+    "french bulldogs",
+    "frenchie"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q37866",
+   "name": "Borzoi",
+   "title": "Borzoi",
+   "tier": "uncommon",
+   "views": 346331,
+   "accept": [
+    "barzoi",
+    "borzaya",
+    "borzoi",
+    "borzois",
+    "russian wolfhound",
+    "russian wolfhounds"
+   ]
+  },
+  {
+   "id": "Q38668",
+   "name": "Irish Wolfhound",
+   "title": "Irish Wolfhound",
+   "tier": "uncommon",
+   "views": 344483,
+   "accept": [
+    "celtic hound",
+    "celtic hounds",
+    "irish wolf hound",
+    "irish wolfhound",
+    "irish wolfshound"
+   ]
+  },
+  {
+   "id": "Q38856",
+   "name": "Xoloitzcuintle",
+   "title": "Xoloitzcuintle",
+   "tier": "rare",
+   "views": 342925,
+   "accept": [
+    "mexican hairless",
+    "mexican hairless dog",
+    "tepeizeuintli",
+    "xolo",
+    "xoloitzcuintle",
+    "xoloitzcuintles",
+    "xoloitzcuintli",
+    "xoloitzquintle",
+    "xoloizcuintles",
+    "xoloizcuintli"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q38322",
+   "name": "Bull Terrier",
+   "title": "Bull Terrier",
+   "tier": "uncommon",
+   "views": 336720,
+   "accept": [
+    "bull terrier",
+    "bullterrier",
+    "english bull terrier",
+    "hinks bull terrier",
+    "irish bull terriers",
+    "varkhond"
+   ]
+  },
+  {
+   "id": "Q38383",
+   "name": "Bulldog",
+   "title": "Bulldog",
+   "tier": "common",
+   "views": 330757,
+   "accept": [
+    "british bulldog",
+    "bull dog",
+    "bull dogs",
+    "bulldog",
+    "bulldogs",
+    "english bulldog",
+    "new english bulldog"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q29164",
+   "name": "Akita",
+   "title": "Akita (dog breed)",
+   "tier": "uncommon",
+   "views": 320778,
+   "accept": [
+    "akita",
+    "akita dog",
+    "akita inu",
+    "akita inu dog",
+    "akita shepherd",
+    "akitas",
+    "great japanese dog",
+    "japanese akita",
+    "japanese akita inu",
+    "japanese akitainu",
+    "kuma inu"
+   ]
+  },
+  {
+   "id": "Q37589",
+   "name": "Boerboel",
+   "title": "Boerboel",
+   "tier": "rare",
+   "views": 315263,
+   "accept": [
+    "african boerboel",
+    "african mastiff",
+    "boerboel",
+    "boerboels in nigeria",
+    "boerbol",
+    "boerbull",
+    "south african boerboel",
+    "south african mastiff"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q4227301",
+   "name": "Cocker Spaniel",
+   "title": "Cocker Spaniel",
+   "tier": "known",
+   "views": 313441,
+   "accept": [
+    "cocker spainell",
+    "cocker spaniel",
+    "cocker spaniels",
+    "cockerspaniel"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q39295",
+   "name": "Siberian Husky",
+   "title": "Siberian Husky",
+   "tier": "known",
+   "views": 297852,
+   "accept": [
+    "arctic husky",
+    "huskie",
+    "husky",
+    "husky dog",
+    "seppala husky",
+    "seppala siberian sleddogs",
+    "siberian huskies",
+    "siberian husky",
+    "siberian husky breed",
+    "siberianhusky"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q38090",
+   "name": "St. Bernard",
+   "title": "St. Bernard (dog breed)",
+   "tier": "known",
+   "views": 295526,
+   "accept": [
+    "alpine spaniel",
+    "bernhardiner",
+    "saint bernard",
+    "saint bernard dog",
+    "saint bernard dogs",
+    "st bernard",
+    "st bernard dog",
+    "st brenards"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q21206",
+   "name": "Alaskan Malamute",
+   "title": "Alaskan Malamute",
+   "tier": "uncommon",
+   "views": 281433,
+   "accept": [
+    "alaska malamutes",
+    "alaskan malamute",
+    "alaskan malamutes",
+    "alaskan malemute",
+    "malamute"
+   ]
+  },
+  {
+   "id": "Q38706",
+   "name": "Newfoundland dog",
+   "title": "Newfoundland dog",
+   "tier": "uncommon",
+   "views": 272580,
+   "accept": [
+    "newfoundland",
+    "newfoundland dog",
+    "newfoundland dogs"
+   ]
+  },
+  {
+   "id": "Q37750",
+   "name": "Presa Canario",
+   "title": "Presa Canario",
+   "tier": "rare",
+   "views": 268238,
+   "accept": [
+    "canary dog",
+    "canary island mastiffs",
+    "canary mastiff",
+    "dogo canario",
+    "perro de presa canario",
+    "perro presa de canario",
+    "presa",
+    "presa canario",
+    "presa canarios"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q38571",
+   "name": "Greyhound",
+   "title": "Greyhound",
+   "tier": "known",
+   "views": 266506,
+   "accept": [
+    "english greyhound",
+    "gray hound",
+    "grayhound",
+    "grey hound",
+    "grey hounds",
+    "greyhound",
+    "greyhounds",
+    "persian greyhound"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q858459",
+   "name": "Welsh Corgi",
+   "title": "Welsh Corgi",
+   "tier": "known",
+   "views": 264385,
+   "accept": [
+    "cor gi",
+    "corgi",
+    "corgi dog",
+    "corgiaid",
+    "corgie",
+    "corgis",
+    "corgwn",
+    "welsh corgi",
+    "welsh corgis"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q38449",
+   "name": "Havanese dog",
+   "title": "Havanese dog",
+   "tier": "uncommon",
+   "views": 264193,
+   "accept": [
+    "bichon havanais",
+    "havanese",
+    "havanese bichon",
+    "havanese dog"
+   ]
+  },
+  {
+   "id": "Q1535093",
+   "name": "Goldendoodle",
+   "title": "Goldendoodle",
+   "tier": "uncommon",
+   "views": 263475,
+   "accept": [
+    "black goldendoodle",
+    "curly golden",
+    "golden doodle",
+    "golden doodles",
+    "goldendoodle",
+    "goldendoodles",
+    "goldenoodle",
+    "goldenpoo",
+    "goldipoo",
+    "goldoodle",
+    "groodle",
+    "grudel",
+    "grudle"
+   ]
+  },
+  {
+   "id": "Q37600",
+   "name": "Bichon Frisé",
+   "title": "Bichon Frisé",
+   "tier": "uncommon",
+   "views": 261639,
+   "accept": [
+    "bichon a poil frise",
+    "bichon frise",
+    "bichon tenerife",
+    "bichons frises",
+    "bijon frise",
+    "bishon frise"
+   ]
+  },
+  {
+   "id": "Q37871",
+   "name": "Basenji",
+   "title": "Basenji",
+   "tier": "uncommon",
+   "views": 259190,
+   "accept": [
+    "avuvi",
+    "barroo",
+    "basengi",
+    "basenji",
+    "basenjis"
+   ]
+  },
+  {
+   "id": "Q38959",
+   "name": "Pekingese",
+   "title": "Pekingese",
+   "tier": "uncommon",
+   "views": 253690,
+   "accept": [
+    "jing ba",
+    "jingba",
+    "pekinese",
+    "pekingese",
+    "pekingese dog",
+    "pickanese"
+   ]
+  },
+  {
+   "id": "Q39330",
+   "name": "Yorkshire Terrier",
+   "title": "Yorkshire Terrier",
+   "tier": "known",
+   "views": 252274,
+   "accept": [
+    "brown yorkie",
+    "brown yorkshire terrier",
+    "chocolate yorkie",
+    "chocolate yorkshire terrier",
+    "red yorkie",
+    "red yorkshire terrier",
+    "scottish broken haired terrier",
+    "yorkie",
+    "yorkie dog",
+    "yorkie terrier",
+    "yorkie terriers",
+    "yorkshi terrier",
+    "yorkshire terrier",
+    "yorkshire terriers",
+    "yorkshire terrior",
+    "yorkshire terrirs"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q37909",
+   "name": "Dogo Argentino",
+   "title": "Dogo Argentino",
+   "tier": "rare",
+   "views": 250179,
+   "accept": [
+    "antonio nores martinez",
+    "argentine dogo",
+    "argentine mastiff",
+    "argentinian dogo",
+    "argentinian fighting dog",
+    "argentinian mastiff",
+    "dogo",
+    "dogo argentino"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q39108",
+   "name": "Saluki",
+   "title": "Saluki",
+   "tier": "uncommon",
+   "views": 249811,
+   "accept": [
+    "gazelle hound",
+    "salouki",
+    "saluki"
+   ]
+  },
+  {
+   "id": "Q37520",
+   "name": "Australian Kelpie",
+   "title": "Australian Kelpie",
+   "tier": "rare",
+   "views": 244862,
+   "accept": [
+    "austrailiankelpie",
+    "australian kelpie",
+    "australian kelpies",
+    "australian sheep dog",
+    "kelpie"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q17504",
+   "name": "Dalmatian dog",
+   "title": "Dalmatian dog",
+   "tier": "known",
+   "views": 244424,
+   "accept": [
+    "carriage dog",
+    "carriage dogs",
+    "dalmatian",
+    "dalmatian dog",
+    "dalmatian dogs",
+    "dalmation",
+    "dalmation dog",
+    "dalmation dogs",
+    "fire house dogs",
+    "firehouse dogs",
+    "plum pudding dog",
+    "plum pudding dogs",
+    "spotted coach dog",
+    "spotted coach dogs"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q37716",
+   "name": "Basset Hound",
+   "title": "Basset Hound",
+   "tier": "uncommon",
+   "views": 244147,
+   "accept": [
+    "basid hound",
+    "basset hound",
+    "basset hounds",
+    "bassett hound"
+   ]
+  },
+  {
+   "id": "Q39223",
+   "name": "Turnspit dog",
+   "title": "Turnspit dog",
+   "tier": "uncommon",
+   "views": 243736,
+   "accept": [
+    "canis vertigus",
+    "spit dog",
+    "turnespete",
+    "turnspit",
+    "turnspit dog",
+    "vernepator cur"
+   ]
+  },
+  {
+   "id": "Q38556",
+   "name": "Black Mouth Cur",
+   "title": "Black Mouth Cur",
+   "tier": "rare",
+   "views": 243695,
+   "accept": [
+    "black mouth cur",
+    "blackmouth cur",
+    "southern blackmouth cur",
+    "southern cur"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q38576",
+   "name": "Caucasian Shepherd Dog",
+   "title": "Caucasian Shepherd Dog",
+   "tier": "rare",
+   "views": 243318,
+   "accept": [
+    "caucasian dog",
+    "caucasian mountain dog",
+    "caucasian mountain shepherd",
+    "caucasian ovcharka",
+    "caucasian ovtcharka",
+    "caucasian owtcharka",
+    "caucasian sheepdog",
+    "caucasian shepherd",
+    "caucasian shepherd dog",
+    "kavkaski ovcar",
+    "kavkaz dog",
+    "kavkaz mastiff",
+    "kavkaz volkodav",
+    "kavkazskaya ovcharka",
+    "sage ghafghazi"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q37803",
+   "name": "Pyrenean Mountain Dog",
+   "title": "Pyrenean Mountain Dog",
+   "tier": "uncommon",
+   "views": 243250,
+   "accept": [
+    "chien de montagne des pyrenees",
+    "great pyreenes",
+    "great pyrenee",
+    "great pyrenees",
+    "pyrenean mountain",
+    "pyrenean mountain dog"
+   ]
+  },
+  {
+   "id": "Q38352",
+   "name": "Lhasa Apso",
+   "title": "Lhasa Apso",
+   "tier": "uncommon",
+   "views": 241090,
+   "accept": [
+    "apso",
+    "bhuteer terrier",
+    "kashmir terrier",
+    "kasmir terrier",
+    "lahsa apso",
+    "lasha apso",
+    "lhasa apso",
+    "lhassa terrier"
+   ]
+  },
+  {
+   "id": "Q21098",
+   "name": "Bloodhound",
+   "title": "Bloodhound",
+   "tier": "uncommon",
+   "views": 240560,
+   "accept": [
+    "blood hound",
+    "bloodhound",
+    "bloodhounds",
+    "chien de saint hubert",
+    "saint hubert hound",
+    "saint huberts dog",
+    "st hubert hound",
+    "st huberts hound"
+   ]
+  },
+  {
+   "id": "Q37688",
+   "name": "American Staffordshire Terrier",
+   "title": "American Staffordshire Terrier",
+   "tier": "uncommon",
+   "views": 238831,
+   "accept": [
+    "american staffordshire",
+    "american staffordshire terrier",
+    "american staffy",
+    "amstaff"
+   ]
+  },
+  {
+   "id": "Q38965",
+   "name": "Weimaraner",
+   "title": "Weimaraner",
+   "tier": "uncommon",
+   "views": 237883,
+   "accept": [
+    "braco de weimar",
+    "braque de weimar",
+    "grey ghost",
+    "weimarama",
+    "weimaramar",
+    "weimarana",
+    "weimaranar",
+    "weimaraner",
+    "weimaraners",
+    "weimararner",
+    "weimarener",
+    "weimeraner",
+    "weimerarner",
+    "wiemaraner",
+    "wiemararner",
+    "wiemeraner",
+    "wiemerarner"
+   ]
+  },
+  {
+   "id": "Q38751",
+   "name": "Maltese dog",
+   "title": "Maltese dog",
+   "tier": "rare",
+   "views": 235363,
+   "accept": [
+    "bichon maltais",
+    "maltese",
+    "maltese dog",
+    "maltese dogs",
+    "maltese lapdog",
+    "maltese lion dog",
+    "maltese teacup",
+    "maltese terrier",
+    "melitan"
+   ]
+  },
+  {
+   "id": "Q39322",
+   "name": "Tibetan Mastiff",
+   "title": "Tibetan Mastiff",
+   "tier": "rare",
+   "views": 235080,
+   "accept": [
+    "bhote kukkur",
+    "bhotekukur",
+    "do khyi",
+    "himalayan mastiff",
+    "tibetan mastiff",
+    "tibetan wolfhound",
+    "tibetian dog",
+    "tibetian mastiff",
+    "zang ao",
+    "zangao"
+   ]
+  },
+  {
+   "id": "Q38824",
+   "name": "Nova Scotia Duck Tolling Retriever",
+   "title": "Nova Scotia Duck Tolling Retriever",
+   "tier": "rare",
+   "views": 230636,
+   "accept": [
+    "duck dog",
+    "duck toller",
+    "duck tolling",
+    "duck tolling retriever",
+    "little river duck dog",
+    "nova scotia duck toller",
+    "nova scotia duck tolling retriever",
+    "nova scotian duck tolling retriever",
+    "nsdtr",
+    "yarmouth toller"
+   ]
+  },
+  {
+   "id": "Q11294205",
+   "name": "Catahoula Leopard Dog",
+   "title": "Catahoula Leopard Dog",
+   "tier": "rare",
+   "views": 230372,
+   "accept": [
+    "american leopard cur",
+    "catahoula bulldog",
+    "catahoula cur",
+    "catahoula hog dog",
+    "catahoula hound",
+    "catahoula leopard",
+    "catahoula leopard dog",
+    "catahoula leopard hound",
+    "catahoula leopard puppies",
+    "louisiana catahoula leopard dog",
+    "spotted leopard dog"
+   ]
+  },
+  {
+   "id": "Q39122",
+   "name": "Whippet",
+   "title": "Whippet",
+   "tier": "uncommon",
+   "views": 228883,
+   "accept": [
+    "english whippet",
+    "snap dog",
+    "whippet",
+    "whippets",
+    "wippet"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q38418",
+   "name": "English Mastiff",
+   "title": "English Mastiff",
+   "tier": "uncommon",
+   "views": 222664,
+   "accept": [
+    "british mastiff",
+    "english mastiff",
+    "lyme hall mastiff",
+    "lyme hall mastiffs",
+    "mastie",
+    "mastiff",
+    "mastiue",
+    "mastive",
+    "mastyue",
+    "mastyve",
+    "old english mastiff"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q38487",
+   "name": "Leonberger",
+   "title": "Leonberger",
+   "tier": "rare",
+   "views": 217719,
+   "accept": [
+    "leonberger"
+   ]
+  },
+  {
+   "id": "Q37550",
+   "name": "Boston Terrier",
+   "title": "Boston Terrier",
+   "tier": "uncommon",
+   "views": 217440,
+   "accept": [
+    "american gentleman",
+    "boston bull terrier",
+    "boston bulldog",
+    "boston terrier"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q38999",
+   "name": "Miniature Schnauzer",
+   "title": "Miniature Schnauzer",
+   "tier": "rare",
+   "views": 215509,
+   "accept": [
+    "minature schnauzer",
+    "mini schnauzer",
+    "miniature schnauzer",
+    "miniature schnauzers",
+    "miniature schnuazer",
+    "white schnauzer",
+    "white schnauzers",
+    "zwergschnauzer"
+   ]
+  },
+  {
+   "id": "Q14834025",
+   "name": "Indian pariah dog",
+   "title": "Indian pariah dog",
+   "tier": "rare",
+   "views": 214658,
+   "accept": [
+    "desi dog",
+    "desi kutta",
+    "indian feral dog",
+    "indian native dog",
+    "indian pariah",
+    "indian pariah dog",
+    "indian pye dog",
+    "indog",
+    "pie dog",
+    "pye dog",
+    "south asian pariah dog"
+   ]
+  },
+  {
+   "id": "Q38972",
+   "name": "Shar Pei",
+   "title": "Shar Pei",
+   "tier": "rare",
+   "views": 208093,
+   "accept": [
+    "bone mouth",
+    "chinese shar pei",
+    "mini pei",
+    "mini shar pei",
+    "shar pei",
+    "shar pei dog",
+    "sharpay",
+    "traditional shar pei",
+    "wrinkle dog"
+   ]
+  },
+  {
+   "id": "Q21080",
+   "name": "Afghan Hound",
+   "title": "Afghan Hound",
+   "tier": "rare",
+   "views": 199752,
+   "accept": [
+    "afghan dog",
+    "afghan hound",
+    "afghan wolfhound",
+    "baluchi hound",
+    "sage baluchi",
+    "tazi"
+   ]
+  },
+  {
+   "id": "Q3241878",
+   "name": "Cockapoo",
+   "title": "Cockapoo",
+   "tier": "rare",
+   "views": 198437,
+   "accept": [
+    "cock a poo",
+    "cockapoo",
+    "cockerdoodle",
+    "cockerpoo",
+    "spoodle"
+   ]
+  },
+  {
+   "id": "Q38651",
+   "name": "Czechoslovakian Wolfdog",
+   "title": "Czechoslovakian Wolfdog",
+   "tier": "rare",
+   "views": 186401,
+   "accept": [
+    "ceskoslovensky vlcak",
+    "cesky vlcak",
+    "czech wolfdog",
+    "czechoslovak wolf dog",
+    "czechoslovak wolfdog",
+    "czechoslovakian vlcak",
+    "czechoslovakian wolf dog",
+    "czechoslovakian wolfdog",
+    "vlcak"
+   ]
+  },
+  {
+   "id": "Q38910",
+   "name": "Lagotto Romagnolo",
+   "title": "Lagotto Romagnolo",
+   "tier": "rare",
+   "views": 183836,
+   "accept": [
+    "italian truffle dog",
+    "lagotto",
+    "lagotto romagnolo",
+    "romagna water dog"
+   ]
+  },
+  {
+   "id": "Q17510",
+   "name": "West Highland White Terrier",
+   "title": "West Highland White Terrier",
+   "tier": "rare",
+   "views": 182183,
+   "accept": [
+    "highland white terrier",
+    "poltalloch terrier",
+    "poltallock terrier",
+    "roseneath terrier",
+    "west highland terrier",
+    "west highland white terrier",
+    "west highland white terriers",
+    "west highland white terriors",
+    "westie"
+   ]
+  },
+  {
+   "id": "Q29022",
+   "name": "English Springer Spaniel",
+   "title": "English Springer Spaniel",
+   "tier": "rare",
+   "views": 180069,
+   "accept": [
+    "english springer",
+    "english springer spanial",
+    "english springer spaniel",
+    "english sprinter",
+    "spaniel",
+    "springer spaniel"
+   ]
+  },
+  {
+   "id": "Q38496",
+   "name": "Boxer",
+   "title": "Boxer (dog breed)",
+   "tier": "known",
+   "views": 179810,
+   "accept": [
+    "boxer",
+    "boxer dog",
+    "boxer dogs",
+    "deutscher boxer",
+    "german boxer"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q38084",
+   "name": "German Shorthaired Pointer",
+   "title": "German Shorthaired Pointer",
+   "tier": "rare",
+   "views": 179098,
+   "accept": [
+    "deutsch kurzhaar",
+    "german short haired pointer",
+    "german shorthair pointer",
+    "german shorthaired pointer",
+    "kurzhaar",
+    "vorsteh",
+    "vorsteher"
+   ]
+  },
+  {
+   "id": "Q37989",
+   "name": "Lurcher",
+   "title": "Lurcher",
+   "tier": "rare",
+   "views": 176582,
+   "accept": [
+    "lurcher",
+    "north american lurcher and longdog association"
+   ]
+  },
+  {
+   "id": "Q37617",
+   "name": "Airedale Terrier",
+   "title": "Airedale Terrier",
+   "tier": "rare",
+   "views": 176254,
+   "accept": [
+    "airdale terrier",
+    "airedale",
+    "airedale terrier",
+    "oorang airedale",
+    "waterside terrier"
+   ]
+  },
+  {
+   "id": "Q38080",
+   "name": "Bullmastiff",
+   "title": "Bullmastiff",
+   "tier": "rare",
+   "views": 173941,
+   "accept": [
+    "bull mastif",
+    "bull mastiff",
+    "bull mastiffs",
+    "bullmastiff",
+    "english bullmastiff"
+   ]
+  },
+  {
+   "id": "Q37888",
+   "name": "Cairn Terrier",
+   "title": "Cairn Terrier",
+   "tier": "rare",
+   "views": 171882,
+   "accept": [
+    "cairn terrier",
+    "cairn terriers"
+   ]
+  },
+  {
+   "id": "Q37720",
+   "name": "Beauceron",
+   "title": "Beauceron",
+   "tier": "rare",
+   "views": 169124,
+   "accept": [
+    "bas rouge",
+    "beaucenpaimenkoira",
+    "beauceron",
+    "berger de beauce",
+    "boseron",
+    "boseronas",
+    "cane da pastore di beauce",
+    "french shorthaired shepherd dog",
+    "pastor de beauce"
+   ]
+  },
+  {
+   "id": "Q38229",
+   "name": "Labradoodle",
+   "title": "Labradoodle",
+   "tier": "rare",
+   "views": 168398,
+   "accept": [
+    "doodle",
+    "laberdoodle",
+    "labradoodle",
+    "labradoodles",
+    "labrador poodle",
+    "poobrador",
+    "rutland manor labradoodle breeding and research center"
+   ]
+  },
+  {
+   "id": "Q37721",
+   "name": "Carolina Dog",
+   "title": "Carolina Dog",
+   "tier": "rare",
+   "views": 167942,
+   "accept": [
+    "american dingo",
+    "carolina",
+    "carolina dog",
+    "carolina dogs",
+    "carolina wild dog",
+    "carolina yellow dog",
+    "dixie dingo",
+    "north american native dog",
+    "yaller dog",
+    "yeller dog"
+   ]
+  },
+  {
+   "id": "Q38533",
+   "name": "English Cocker Spaniel",
+   "title": "English Cocker Spaniel",
+   "tier": "rare",
+   "views": 164001,
+   "accept": [
+    "english cocker spaniel",
+    "working cocker spaniel"
+   ]
+  },
+  {
+   "id": "Q38990",
+   "name": "Miniature Pinscher",
+   "title": "Miniature Pinscher",
+   "tier": "rare",
+   "views": 160901,
+   "accept": [
+    "min pin",
+    "minature pinscher",
+    "miniature pincher",
+    "miniature pinscher",
+    "miniature pinshers",
+    "minpin",
+    "zwergpinscher"
+   ]
+  },
+  {
+   "id": "Q21002365",
+   "name": "Cavapoo",
+   "title": "Cavapoo",
+   "tier": "rare",
+   "views": 158656,
+   "accept": [
+    "cavapoo",
+    "cavapoodle",
+    "cavoodle"
+   ]
+  },
+  {
+   "id": "Q38431",
+   "name": "Rat Terrier",
+   "title": "Rat Terrier",
+   "tier": "rare",
+   "views": 158334,
+   "accept": [
+    "american rat terrier",
+    "giant decker",
+    "rat dog",
+    "rat terrier"
+   ]
+  },
+  {
+   "id": "Q39035",
+   "name": "Scottish Terrier",
+   "title": "Scottish Terrier",
+   "tier": "rare",
+   "views": 157952,
+   "accept": [
+    "aberdeen terrier",
+    "scotch terrier",
+    "scottie",
+    "scottie dog",
+    "scottish highlands white terrier",
+    "scottish terrier",
+    "scottish terriers",
+    "scotty dog"
+   ]
+  },
+  {
+   "id": "Q38295",
+   "name": "Coton de Tulear",
+   "title": "Coton de Tulear",
+   "tier": "rare",
+   "views": 155597,
+   "accept": [
+    "coton de tulear"
+   ]
+  },
+  {
+   "id": "Q38570",
+   "name": "Central Asian Shepherd Dog",
+   "title": "Central Asian Shepherd Dog",
+   "tier": "rare",
+   "views": 154632,
+   "accept": [
+    "alabai",
+    "alabay",
+    "central asia ovcharka",
+    "central asia shepherd dog",
+    "central asian bear dog",
+    "central asian mastiff",
+    "central asian ovcharka",
+    "central asian ovtcharka",
+    "central asian sheepdog",
+    "central asian shepherd",
+    "central asian shepherd dog",
+    "nardicum muhtar",
+    "sredneasiatskaia ovtcharka",
+    "sredneaziatskaya ovtcharka",
+    "tobet",
+    "turkmen alabai",
+    "turkmen wolfhound",
+    "turkment wolfdog",
+    "volkodav"
+   ]
+  },
+  {
+   "id": "Q37604",
+   "name": "American Bulldog",
+   "title": "American Bulldog",
+   "tier": "rare",
+   "views": 154265,
+   "accept": [
+    "american bull dog",
+    "american bulldog",
+    "american bulldog association",
+    "american bulldogs",
+    "country bulldog",
+    "english white",
+    "hill bulldog",
+    "old southern white bulldog",
+    "scotts american bulldog"
+   ]
+  },
+  {
+   "id": "Q38761",
+   "name": "Irish Setter",
+   "title": "Irish Setter",
+   "tier": "rare",
+   "views": 153288,
+   "accept": [
+    "irish red setter",
+    "irish setter",
+    "irish settler",
+    "red setter",
+    "red setters"
+   ]
+  },
+  {
+   "id": "Q38688",
+   "name": "Giant Schnauzer",
+   "title": "Giant Schnauzer",
+   "tier": "rare",
+   "views": 151445,
+   "accept": [
+    "giant schnauzer",
+    "giant schnuazer",
+    "munich schnauzer",
+    "riesenschnauzer"
+   ]
+  },
+  {
+   "id": "Q38650",
+   "name": "Rough Collie",
+   "title": "Rough Collie",
+   "tier": "rare",
+   "views": 151115,
+   "accept": [
+    "rough collie",
+    "rough dog",
+    "scottish collie",
+    "tri color collie",
+    "tricolor collie"
+   ]
+  },
+  {
+   "id": "Q38559",
+   "name": "Portuguese Water Dog",
+   "title": "Portuguese Water Dog",
+   "tier": "rare",
+   "views": 150810,
+   "accept": [
+    "cao de agua portugues",
+    "portgagese water dogs",
+    "portie",
+    "portugese water dog",
+    "portugese water dogs",
+    "portuguese water",
+    "portuguese water dog",
+    "portuguese water dogs",
+    "splash"
+   ]
+  },
+  {
+   "id": "Q38783",
+   "name": "Pembroke Welsh Corgi",
+   "title": "Pembroke Welsh Corgi",
+   "tier": "rare",
+   "views": 149177,
+   "accept": [
+    "pembroke corgi",
+    "pembroke welsh corgi",
+    "welsh corgi pembroke"
+   ]
+  },
+  {
+   "id": "Q38884",
+   "name": "New Guinea singing dog",
+   "title": "New Guinea singing dog",
+   "tier": "rare",
+   "views": 148868,
+   "accept": [
+    "canis hallstromi",
+    "hallstrom dog",
+    "hallstromi",
+    "hallstroms dog",
+    "new guinea dingo",
+    "new guinea highland dog",
+    "new guinea highland wild dog",
+    "new guinea singing",
+    "new guinea singing dog",
+    "new guinea wild dog",
+    "ngsd",
+    "papua new guinea singing dog",
+    "singer",
+    "singing dog"
+   ]
+  },
+  {
+   "id": "Q39058",
+   "name": "Shetland Sheepdog",
+   "title": "Shetland Sheepdog",
+   "tier": "rare",
+   "views": 146563,
+   "accept": [
+    "bi blue",
+    "shelt",
+    "sheltie",
+    "shetland collie",
+    "shetland sheep dog",
+    "shetland sheepdog"
+   ]
+  },
+  {
+   "id": "Q38503",
+   "name": "Italian Greyhound",
+   "title": "Italian Greyhound",
+   "tier": "rare",
+   "views": 146373,
+   "accept": [
+    "italian greyhound",
+    "levriero italiano",
+    "potsdam greyhound"
+   ]
+  },
+  {
+   "id": "Q38152",
+   "name": "Alaskan Klee Kai",
+   "title": "Alaskan Klee Kai",
+   "tier": "rare",
+   "views": 141668,
+   "accept": [
+    "alaskan klee kai",
+    "klee kai"
+   ]
+  },
+  {
+   "id": "Q29114",
+   "name": "Dutch Shepherd",
+   "title": "Dutch Shepherd",
+   "tier": "rare",
+   "views": 140152,
+   "accept": [
+    "dutch shepherd",
+    "dutch shepherd dog",
+    "hollandse herder",
+    "hollandse herdershond",
+    "longhaired dutch shepherd"
+   ]
+  },
+  {
+   "id": "Q37878",
+   "name": "Dogue de Bordeaux",
+   "title": "Dogue de Bordeaux",
+   "tier": "rare",
+   "views": 137154,
+   "accept": [
+    "bordeaux bulldog",
+    "bordeaux dog",
+    "bordeaux french mastiffs",
+    "bordeaux mastiff",
+    "bordeauxdog",
+    "bordeuax mastiff",
+    "dog de bordeaux",
+    "dogue de bordeaux",
+    "french mastiff"
+   ]
+  },
+  {
+   "id": "Q37558",
+   "name": "Border Terrier",
+   "title": "Border Terrier",
+   "tier": "rare",
+   "views": 136937,
+   "accept": [
+    "border terrier",
+    "border terriers",
+    "reedwater terrier"
+   ]
+  },
+  {
+   "id": "Q38655",
+   "name": "German Spitz",
+   "title": "German Spitz",
+   "tier": "rare",
+   "views": 130895,
+   "accept": [
+    "deutscher spitz",
+    "german spitz",
+    "german spitz gross",
+    "grossspitz",
+    "mittelspitz"
+   ]
+  },
+  {
+   "id": "Q38132",
+   "name": "King Charles Spaniel",
+   "title": "King Charles Spaniel",
+   "tier": "rare",
+   "views": 129986,
+   "accept": [
+    "blenheim spaniel",
+    "charles spaniel",
+    "english toy spaniel",
+    "english toy spaniels",
+    "king charles spaniel",
+    "prince charles spaniel",
+    "ruby spaniel",
+    "toy spaniel"
+   ]
+  },
+  {
+   "id": "Q38843",
+   "name": "Keeshond",
+   "title": "Keeshond",
+   "tier": "rare",
+   "views": 127990,
+   "accept": [
+    "dutch barge dog",
+    "german spitz wolf",
+    "german spitz wolfs",
+    "keeshond",
+    "keeshonden",
+    "keeshund",
+    "wolfspitz",
+    "wolfsspitz"
+   ]
+  },
+  {
+   "id": "Q37851",
+   "name": "Clumber Spaniel",
+   "title": "Clumber Spaniel",
+   "tier": "rare",
+   "views": 127946,
+   "accept": [
+    "clumber spaniel",
+    "clumber spaniels"
+   ]
+  },
+  {
+   "id": "Q2594288",
+   "name": "Old English Bulldog",
+   "title": "Old English Bulldog",
+   "tier": "rare",
+   "views": 127138,
+   "accept": [
+    "bull baiter",
+    "old english bulldog"
+   ]
+  },
+  {
+   "id": "Q1196071",
+   "name": "Collie",
+   "title": "Collie",
+   "tier": "known",
+   "views": 126288,
+   "accept": [
+    "collie",
+    "collies"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q37582",
+   "name": "Bedlington Terrier",
+   "title": "Bedlington Terrier",
+   "tier": "rare",
+   "views": 125517,
+   "accept": [
+    "bedlington terrier",
+    "bedlington terriers",
+    "rodbery terrier",
+    "rothbury terrier"
+   ]
+  },
+  {
+   "id": "Q38800",
+   "name": "Patterdale Terrier",
+   "title": "Patterdale Terrier",
+   "tier": "rare",
+   "views": 123919,
+   "accept": [
+    "black fell terrier",
+    "patterdale terrier"
+   ]
+  },
+  {
+   "id": "Q39010",
+   "name": "Schipperke",
+   "title": "Schipperke",
+   "tier": "rare",
+   "views": 123794,
+   "accept": [
+    "schipperke"
+   ]
+  },
+  {
+   "id": "Q21074",
+   "name": "Maremmano-Abruzzese Sheepdog",
+   "title": "Maremmano-Abruzzese Sheepdog",
+   "tier": "rare",
+   "views": 123076,
+   "accept": [
+    "abruzzenhund",
+    "abruzzese mastiff",
+    "abruzzese sheepdog",
+    "abruzzese wolfdog",
+    "abruzzo maremma sheepdog",
+    "cane da pastore abruzzese",
+    "cane da pastore maremmano abbruzzese",
+    "maremma abruzzese sheepdog",
+    "maremma and abruzzes sheepdog",
+    "maremma sheepdog",
+    "maremmano abruzzese sheepdog",
+    "pastore abruzzese",
+    "pastore maremmano",
+    "pastore maremmano abruzzese"
+   ]
+  },
+  {
+   "id": "Q37704",
+   "name": "Old English Sheepdog",
+   "title": "Old English Sheepdog",
+   "tier": "rare",
+   "views": 117965,
+   "accept": [
+    "bob tail sheepdog",
+    "bob tailed sheep dog",
+    "bobtail",
+    "bobtail dog",
+    "bobtail sheepdog",
+    "bobtailed sheepdog",
+    "old english sheep dog",
+    "old english sheepdog",
+    "shepherds dog"
+   ]
+  },
+  {
+   "id": "Q1375787",
+   "name": "Askal",
+   "title": "Askal",
+   "tier": "rare",
+   "views": 115121,
+   "accept": [
+    "askal",
+    "askal dog",
+    "aspin",
+    "aspin dog",
+    "irong bisaya",
+    "street dogs in the philippines",
+    "street dogs of the philippines"
+   ]
+  },
+  {
+   "id": "Q38889",
+   "name": "Griffon Bruxellois",
+   "title": "Griffon Bruxellois",
+   "tier": "rare",
+   "views": 112107,
+   "accept": [
+    "belgian griffon",
+    "brabancon griffon",
+    "brussels griffin",
+    "brussels griffon",
+    "brussels gryphon",
+    "griffon belge",
+    "griffon bruxellois",
+    "petit brabancon",
+    "petite brabancon"
+   ]
+  },
+  {
+   "id": "Q38529",
+   "name": "Neapolitan Mastiff",
+   "title": "Neapolitan Mastiff",
+   "tier": "rare",
+   "views": 109894,
+   "accept": [
+    "cane da presa meridionale",
+    "mastino napoletano",
+    "napolitan mastiff",
+    "neapolitan mastiff"
+   ]
+  },
+  {
+   "id": "Q29200",
+   "name": "Flat-coated Retriever",
+   "title": "Flat-coated Retriever",
+   "tier": "buried",
+   "views": 109142,
+   "accept": [
+    "flat coat",
+    "flat coated retriever",
+    "flatcoat",
+    "flatcoat retriever",
+    "flatcoated retriever"
+   ]
+  },
+  {
+   "id": "Q37892",
+   "name": "Chinese Crested Dog",
+   "title": "Chinese Crested Dog",
+   "tier": "buried",
+   "views": 101566,
+   "accept": [
+    "chinese crested",
+    "chinese crested dog",
+    "chinese crested terrier",
+    "chinese hairless crested dog",
+    "guanmao"
+   ]
+  },
+  {
+   "id": "Q6865130",
+   "name": "Miniature American Shepherd",
+   "title": "Miniature American Shepherd",
+   "tier": "buried",
+   "views": 100435,
+   "accept": [
+    "american shepherd",
+    "mini american",
+    "mini aussie",
+    "miniature american shepherd",
+    "north american shepherd"
+   ]
+  },
+  {
+   "id": "Q38047",
+   "name": "Soft-coated Wheaten Terrier",
+   "title": "Soft-coated Wheaten Terrier",
+   "tier": "buried",
+   "views": 99873,
+   "accept": [
+    "scwt",
+    "soft coated wheaten terrier",
+    "wheaten terrier",
+    "wheaten terriers",
+    "wheaton terrier"
+   ]
+  },
+  {
+   "id": "Q37929",
+   "name": "Scottish Deerhound",
+   "title": "Scottish Deerhound",
+   "tier": "buried",
+   "views": 97901,
+   "accept": [
+    "deer hound",
+    "deerhound",
+    "deerhound scottish",
+    "deerhounds",
+    "scotch deerhounds",
+    "scottish deerhound"
+   ]
+  },
+  {
+   "id": "Q65229742",
+   "name": "Australian Cobberdog",
+   "title": "Australian Cobberdog",
+   "tier": "buried",
+   "views": 96023,
+   "accept": [
+    "australian cobberdog"
+   ]
+  },
+  {
+   "id": "Q37848",
+   "name": "Boykin Spaniel",
+   "title": "Boykin Spaniel",
+   "tier": "buried",
+   "views": 95297,
+   "accept": [
+    "boykin spaniel",
+    "boykin spaniels"
+   ]
+  },
+  {
+   "id": "Q769804",
+   "name": "Pointer",
+   "title": "Pointer (dog breed)",
+   "tier": "buried",
+   "views": 95178,
+   "accept": [
+    "english pointer",
+    "pointer"
+   ]
+  },
+  {
+   "id": "Q38675",
+   "name": "Komondor",
+   "title": "Komondor",
+   "tier": "buried",
+   "views": 94923,
+   "accept": [
+    "hungarian sheepdog",
+    "komondor",
+    "komondorok",
+    "mop dog",
+    "rope dog"
+   ]
+  },
+  {
+   "id": "Q29170",
+   "name": "Korean Jindo",
+   "title": "Korean Jindo",
+   "tier": "buried",
+   "views": 94756,
+   "accept": [
+    "chindo",
+    "chindokkae",
+    "jindo",
+    "jindo dog",
+    "jindo gae",
+    "korea jindo dog",
+    "korean jindo",
+    "korean jindo dog"
+   ]
+  },
+  {
+   "id": "Q37699",
+   "name": "American Eskimo Dog",
+   "title": "American Eskimo Dog",
+   "tier": "buried",
+   "views": 94643,
+   "accept": [
+    "amarican eskimo",
+    "american eskimo",
+    "american eskimo dog",
+    "american eskimo spitz"
+   ]
+  },
+  {
+   "id": "Q37680",
+   "name": "Bully Kutta",
+   "title": "Bully Kutta",
+   "tier": "buried",
+   "views": 94529,
+   "accept": [
+    "alangu mastiff",
+    "bully cutha",
+    "bully dog",
+    "bully kutta",
+    "indian bully kutta",
+    "indian mastiff",
+    "pakistani bully",
+    "pakistani mastiff",
+    "punjabi mastiff",
+    "sindh mastiff"
+   ]
+  },
+  {
+   "id": "Q7254",
+   "name": "Affenpinscher",
+   "title": "Affenpinscher",
+   "tier": "buried",
+   "views": 93805,
+   "accept": [
+    "affenpinscher",
+    "monkey dog"
+   ]
+  },
+  {
+   "id": "Q38880",
+   "name": "Parson Russell Terrier",
+   "title": "Parson Russell Terrier",
+   "tier": "buried",
+   "views": 92666,
+   "accept": [
+    "parson jack russell terrier",
+    "parson russel terrier",
+    "parson russell",
+    "parson russell terrier",
+    "parson terrier"
+   ]
+  },
+  {
+   "id": "Q39249",
+   "name": "St. John's water dog",
+   "title": "St. John's water dog",
+   "tier": "buried",
+   "views": 92249,
+   "accept": [
+    "lesser newfoundland",
+    "st john dog",
+    "st john water dog",
+    "st johns dog",
+    "st johns water",
+    "st johns water dog"
+   ]
+  },
+  {
+   "id": "Q39195",
+   "name": "Plott Hound",
+   "title": "Plott Hound",
+   "tier": "buried",
+   "views": 91708,
+   "accept": [
+    "platt hound",
+    "plot hound",
+    "plott",
+    "plott hound",
+    "pot hound"
+   ]
+  },
+  {
+   "id": "Q37793",
+   "name": "German Pinscher",
+   "title": "German Pinscher",
+   "tier": "buried",
+   "views": 90950,
+   "accept": [
+    "deutscher pinscher",
+    "german pinscher"
+   ]
+  },
+  {
+   "id": "Q38803",
+   "name": "Norwegian Elkhound",
+   "title": "Norwegian Elkhound",
+   "tier": "buried",
+   "views": 86606,
+   "accept": [
+    "elk hound",
+    "norwegian elk hound",
+    "norwegian elkhound",
+    "norwegian moose dog"
+   ]
+  },
+  {
+   "id": "Q39207",
+   "name": "Silken Windhound",
+   "title": "Silken Windhound",
+   "tier": "buried",
+   "views": 85852,
+   "accept": [
+    "silken windhound"
+   ]
+  },
+  {
+   "id": "Q38716",
+   "name": "Kooikerhondje",
+   "title": "Kooikerhondje",
+   "tier": "buried",
+   "views": 84595,
+   "accept": [
+    "dutch decoy dog",
+    "kooiker dog",
+    "kooiker hound",
+    "kooikerhond",
+    "kooikerhondje",
+    "nederlandse kooikerhondje",
+    "small dutch waterfowl dog"
+   ]
+  },
+  {
+   "id": "Q38309",
+   "name": "English Setter",
+   "title": "English Setter",
+   "tier": "rare",
+   "views": 83630,
+   "accept": [
+    "english setter",
+    "laverack",
+    "lawerack",
+    "llewellin setter",
+    "llewellyn setter",
+    "setter"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q37811",
+   "name": "German Wirehaired Pointer",
+   "title": "German Wirehaired Pointer",
+   "tier": "buried",
+   "views": 83014,
+   "accept": [
+    "deutsch drahthaar",
+    "drahthaar",
+    "drathaar",
+    "german wire haired pointer",
+    "german wirehaired pointer",
+    "wirehaired pointer"
+   ]
+  },
+  {
+   "id": "Q29084",
+   "name": "Chesapeake Bay Retriever",
+   "title": "Chesapeake Bay Retriever",
+   "tier": "buried",
+   "views": 82632,
+   "accept": [
+    "chesapeak bay retriever",
+    "chesapeake bay retriever"
+   ]
+  },
+  {
+   "id": "Q39220",
+   "name": "Fox Terrier",
+   "title": "Fox Terrier",
+   "tier": "rare",
+   "views": 82489,
+   "accept": [
+    "fox terrier",
+    "fox terriers"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q37575",
+   "name": "Biewer Terrier",
+   "title": "Biewer Terrier",
+   "tier": "buried",
+   "views": 82439,
+   "accept": [
+    "biewer",
+    "biewer terrier"
+   ]
+  },
+  {
+   "id": "Q37568",
+   "name": "Bluetick Coonhound",
+   "title": "Bluetick Coonhound",
+   "tier": "buried",
+   "views": 81121,
+   "accept": [
+    "blue tick",
+    "blue tick coon hound",
+    "blue tick hound",
+    "bluetick",
+    "bluetick coonhound",
+    "bluetick dog",
+    "bluetick hound"
+   ]
+  },
+  {
+   "id": "Q37950",
+   "name": "Karelian Bear Dog",
+   "title": "Karelian Bear Dog",
+   "tier": "buried",
+   "views": 81106,
+   "accept": [
+    "carelian bear dog",
+    "karelian bear",
+    "karelian bear dog",
+    "karelian bear laika",
+    "karelian beardog"
+   ]
+  },
+  {
+   "id": "Q38126",
+   "name": "Japanese Spitz",
+   "title": "Japanese Spitz",
+   "tier": "buried",
+   "views": 80758,
+   "accept": [
+    "jap spitz",
+    "japanese spitz"
+   ]
+  },
+  {
+   "id": "Q38796",
+   "name": "Tibetan Terrier",
+   "title": "Tibetan Terrier",
+   "tier": "buried",
+   "views": 80392,
+   "accept": [
+    "tibetan terrier"
+   ]
+  },
+  {
+   "id": "Q38063",
+   "name": "American Cocker Spaniel",
+   "title": "American Cocker Spaniel",
+   "tier": "buried",
+   "views": 79910,
+   "accept": [
+    "am cocker spaniel",
+    "american cocker",
+    "american cocker spaniel",
+    "american cocker spaniel puppies"
+   ]
+  },
+  {
+   "id": "Q39491",
+   "name": "Wire Fox Terrier",
+   "title": "Wire Fox Terrier",
+   "tier": "buried",
+   "views": 79526,
+   "accept": [
+    "fox terrier wire",
+    "shaggy fox terrier",
+    "wire fox terrier",
+    "wire hair fox terrier",
+    "wire haired fox terrier",
+    "wired fox terrier",
+    "wirehair fox terrier",
+    "wirehaired fox terrier",
+    "wirehaired terrier"
+   ]
+  },
+  {
+   "id": "Q38156",
+   "name": "Brittany Spaniel",
+   "title": "Brittany Spaniel",
+   "tier": "buried",
+   "views": 79150,
+   "accept": [
+    "bretagnenspanieli",
+    "breton",
+    "breton spaniel",
+    "bretoni",
+    "brittany",
+    "brittany dog",
+    "brittany spaniel",
+    "epagneul breton",
+    "french brittany",
+    "spaniel bretao",
+    "spaniel breton"
+   ]
+  },
+  {
+   "id": "Q38510",
+   "name": "Bull and terrier",
+   "title": "Bull and terrier",
+   "tier": "buried",
+   "views": 78960,
+   "accept": [
+    "blue paul terrier",
+    "blue poll",
+    "blue poll bulldog",
+    "blue poll terrier",
+    "bull and terrier",
+    "bull type terrier",
+    "bull type terriers",
+    "half and half",
+    "scottish blue paul bullterrier"
+   ]
+  },
+  {
+   "id": "Q37896",
+   "name": "Bouvier des Flandres",
+   "title": "Bouvier des Flandres",
+   "tier": "buried",
+   "views": 78918,
+   "accept": [
+    "bouvier des flandres",
+    "flanders cattle dog"
+   ]
+  },
+  {
+   "id": "Q38864",
+   "name": "Puli dog",
+   "title": "Puli dog",
+   "tier": "buried",
+   "views": 78291,
+   "accept": [
+    "puli",
+    "puli dog"
+   ]
+  },
+  {
+   "id": "Q38355",
+   "name": "Cur",
+   "title": "Cur",
+   "tier": "buried",
+   "views": 73692,
+   "accept": [
+    "cur"
+   ]
+  },
+  {
+   "id": "Q38820",
+   "name": "Redbone Coonhound",
+   "title": "Redbone Coonhound",
+   "tier": "buried",
+   "views": 71094,
+   "accept": [
+    "redbone coonhound",
+    "redbone hound"
+   ]
+  },
+  {
+   "id": "Q39408",
+   "name": "Šarplaninac",
+   "title": "Šarplaninac",
+   "tier": "buried",
+   "views": 70206,
+   "accept": [
+    "charplaninatz",
+    "karaman",
+    "qen i sharrit",
+    "sar mountain dog",
+    "sarac",
+    "sarec",
+    "sarko",
+    "sarplaninac",
+    "sarplaninec",
+    "serbian shepherd dog",
+    "shar mountain dog",
+    "sharko",
+    "sharplanina",
+    "sharplaninac",
+    "sharplaninats",
+    "sharplaninatz",
+    "sharplaninec",
+    "sharplaninets",
+    "sharplaninetz",
+    "sharr dog",
+    "sharr mountain dog",
+    "sharrplaninatz",
+    "shepherd dog sar planina",
+    "shepherd dog sarplanina",
+    "shepherd dog shar planina",
+    "shepherd dog sharplanina",
+    "yugoslavian shepherd",
+    "yugoslavian shepherd dog"
+   ]
+  },
+  {
+   "id": "Q38255",
+   "name": "Bracco Italiano",
+   "title": "Bracco Italiano",
+   "tier": "buried",
+   "views": 69880,
+   "accept": [
+    "bracco italiano",
+    "braque italien",
+    "italian pointer",
+    "italian pointing dog"
+   ]
+  },
+  {
+   "id": "Q38991",
+   "name": "Tosa",
+   "title": "Tosa (dog breed)",
+   "tier": "buried",
+   "views": 69387,
+   "accept": [
+    "japanese fighting dog",
+    "japanese mastiff",
+    "japanese tosa",
+    "tosa",
+    "tosa dog",
+    "tosa fighting dog",
+    "tosa inu",
+    "tosa ken",
+    "tosa token"
+   ]
+  },
+  {
+   "id": "Q1135818",
+   "name": "Nureongi",
+   "title": "Nureongi",
+   "tier": "buried",
+   "views": 67948,
+   "accept": [
+    "korean edible dog",
+    "korean meat dog",
+    "korean yellow dog",
+    "korean yellow spitz",
+    "noo rung yee",
+    "nu rung i",
+    "nureongi"
+   ]
+  },
+  {
+   "id": "Q38336",
+   "name": "Dandie Dinmont Terrier",
+   "title": "Dandie Dinmont Terrier",
+   "tier": "buried",
+   "views": 67944,
+   "accept": [
+    "dandie",
+    "dandie dinmont",
+    "dandie dinmont terrier",
+    "dandy dinmont",
+    "dinmont"
+   ]
+  },
+  {
+   "id": "Q37934",
+   "name": "White Swiss Shepherd Dog",
+   "title": "White Swiss Shepherd Dog",
+   "tier": "buried",
+   "views": 67556,
+   "accept": [
+    "berger blanc suisse",
+    "swiss shepherd",
+    "white swiss shepherd",
+    "white swiss shepherd dog"
+   ]
+  },
+  {
+   "id": "Q38634",
+   "name": "Black Russian Terrier",
+   "title": "Black Russian Terrier",
+   "tier": "buried",
+   "views": 67423,
+   "accept": [
+    "black russian terrier",
+    "chornyi terrier",
+    "russian black terrier",
+    "tchiorny terrier"
+   ]
+  },
+  {
+   "id": "Q38892",
+   "name": "Mountain Cur",
+   "title": "Mountain Cur",
+   "tier": "buried",
+   "views": 66859,
+   "accept": [
+    "mountain cur"
+   ]
+  },
+  {
+   "id": "Q7234779",
+   "name": "Potcake dog",
+   "title": "Potcake dog",
+   "tier": "buried",
+   "views": 66791,
+   "accept": [
+    "american village dog",
+    "island dog",
+    "potcake",
+    "potcake dog"
+   ]
+  },
+  {
+   "id": "Q38175",
+   "name": "Akbash",
+   "title": "Akbash",
+   "tier": "buried",
+   "views": 66232,
+   "accept": [
+    "akbas",
+    "akbas dog",
+    "akbash",
+    "akbash dog"
+   ]
+  },
+  {
+   "id": "Q38602",
+   "name": "Canaan Dog",
+   "title": "Canaan Dog",
+   "tier": "buried",
+   "views": 65536,
+   "accept": [
+    "canaan",
+    "canaan dog"
+   ]
+  },
+  {
+   "id": "Q38808",
+   "name": "Pharaoh Hound",
+   "title": "Pharaoh Hound",
+   "tier": "buried",
+   "views": 65412,
+   "accept": [
+    "kelb tal fenek",
+    "pharao hound",
+    "pharaoh dog",
+    "pharaoh hound",
+    "pharaoh hounds",
+    "pharoah breed",
+    "pharoah hound"
+   ]
+  },
+  {
+   "id": "Q39244",
+   "name": "Treeing Walker Coonhound",
+   "title": "Treeing Walker Coonhound",
+   "tier": "buried",
+   "views": 64750,
+   "accept": [
+    "treeing walker",
+    "treeing walker coonhound",
+    "treeing walker coonhounds",
+    "walker hound"
+   ]
+  },
+  {
+   "id": "Q38467",
+   "name": "Kuvasz",
+   "title": "Kuvasz",
+   "tier": "buried",
+   "views": 64545,
+   "accept": [
+    "hungarian kuvasz",
+    "hungarian mastiff",
+    "kuvasz",
+    "kuvaszok"
+   ]
+  },
+  {
+   "id": "Q29188",
+   "name": "Finnish Lapphund",
+   "title": "Finnish Lapphund",
+   "tier": "buried",
+   "views": 64136,
+   "accept": [
+    "finnish lapphund",
+    "finnish lapponian dog",
+    "lapphund"
+   ]
+  },
+  {
+   "id": "Q29040",
+   "name": "Canadian Eskimo Dog",
+   "title": "Canadian Eskimo Dog",
+   "tier": "buried",
+   "views": 63968,
+   "accept": [
+    "canadian eskimo",
+    "canadian eskimo dog",
+    "canadian inuit dog",
+    "canis familiaris borealis",
+    "inuit dog",
+    "kingmik",
+    "qimmiq",
+    "qimmit",
+    "qinmmik"
+   ]
+  },
+  {
+   "id": "Q37946",
+   "name": "Eurasier",
+   "title": "Eurasier",
+   "tier": "buried",
+   "views": 62963,
+   "accept": [
+    "eurasian",
+    "eurasian dog",
+    "eurasier"
+   ]
+  },
+  {
+   "id": "Q38515",
+   "name": "Greenland Dog",
+   "title": "Greenland Dog",
+   "tier": "buried",
+   "views": 62792,
+   "accept": [
+    "esquimaux dog",
+    "greenland",
+    "greenland dog",
+    "greenland dogs",
+    "greenland huskeys",
+    "greenland huskies",
+    "greenland husky",
+    "greenland sled dogs",
+    "greenlandic sled dog",
+    "gronlandshund",
+    "gruenlandshund",
+    "grunlandshund"
+   ]
+  },
+  {
+   "id": "Q38121",
+   "name": "Greater Swiss Mountain Dog",
+   "title": "Greater Swiss Mountain Dog",
+   "tier": "buried",
+   "views": 62551,
+   "accept": [
+    "gran boyero suizo",
+    "grand bouvier suisse",
+    "grande bovaro svizzero",
+    "great swiss mountain dog",
+    "greater swiss mountain",
+    "greater swiss mountain dog",
+    "greater swiss mountain dogs",
+    "grosse",
+    "grosser schweizer sennenhund",
+    "isosveitsinpaimenkoira",
+    "swissy"
+   ]
+  },
+  {
+   "id": "Q37808",
+   "name": "Fila Brasileiro",
+   "title": "Fila Brasileiro",
+   "tier": "buried",
+   "views": 62421,
+   "accept": [
+    "brazilian mastiff",
+    "cabecudo boiadeiro",
+    "fila brasileiro",
+    "fila brasiliero",
+    "fila braziliero",
+    "fila dog"
+   ]
+  },
+  {
+   "id": "Q39075",
+   "name": "Swedish Vallhund",
+   "title": "Swedish Vallhund",
+   "tier": "buried",
+   "views": 62118,
+   "accept": [
+    "lansigootanmaanpystykorva",
+    "spitz dos visigodos",
+    "swedish vallhund",
+    "vaestgoetaspets",
+    "vallhund",
+    "vallhund sueco",
+    "vallhund suedois",
+    "vastgotaspets"
+   ]
+  },
+  {
+   "id": "Q37579",
+   "name": "Blue Lacy",
+   "title": "Blue Lacy",
+   "tier": "buried",
+   "views": 61605,
+   "accept": [
+    "blue lacey",
+    "blue lacy",
+    "lacey",
+    "lacey dog",
+    "lacy",
+    "lacy dog"
+   ]
+  },
+  {
+   "id": "Q38644",
+   "name": "Irish Terrier",
+   "title": "Irish Terrier",
+   "tier": "buried",
+   "views": 61457,
+   "accept": [
+    "irish terrier"
+   ]
+  },
+  {
+   "id": "Q37978",
+   "name": "Hamiltonstövare",
+   "title": "Hamiltonstövare",
+   "tier": "buried",
+   "views": 59649,
+   "accept": [
+    "hamilton hound",
+    "hamiltonstoevare",
+    "hamiltonstovare",
+    "swedish foxhound"
+   ]
+  },
+  {
+   "id": "Q39063",
+   "name": "Portuguese Podengo",
+   "title": "Portuguese Podengo",
+   "tier": "buried",
+   "views": 59421,
+   "accept": [
+    "podengo",
+    "podengo portugues",
+    "podengo portugueso",
+    "portuguese podengo",
+    "portuguese podengo medio",
+    "portuguese podengo pequeno",
+    "portuguese warren hound"
+   ]
+  },
+  {
+   "id": "Q29072",
+   "name": "Cardigan Welsh Corgi",
+   "title": "Cardigan Welsh Corgi",
+   "tier": "buried",
+   "views": 59221,
+   "accept": [
+    "cardigan corgi",
+    "cardigan welsh corgi",
+    "welsh corgi cardigan"
+   ]
+  },
+  {
+   "id": "Q516079",
+   "name": "Africanis",
+   "title": "Africanis",
+   "tier": "buried",
+   "views": 59195,
+   "accept": [
+    "africanis",
+    "bantu hound",
+    "hottentot hunting dog",
+    "hottentott hound",
+    "kafir hound",
+    "khoikhoi dog",
+    "khoikhoi hound",
+    "zulu hound"
+   ]
+  },
+  {
+   "id": "Q11698316",
+   "name": "White Shepherd",
+   "title": "White Shepherd",
+   "tier": "buried",
+   "views": 59139,
+   "accept": [
+    "american white shepherd",
+    "berger blanc swiss",
+    "snowy shepherd",
+    "weisse schaeferhunde",
+    "weisse schaferhunde",
+    "weisser schweizer schaeferhund",
+    "weisser schweizer schaferhund",
+    "white canadian shepherd",
+    "white german shepard",
+    "white german shepherd",
+    "white german shepherd dog",
+    "white shepherd",
+    "white shepherd dog"
+   ]
+  },
+  {
+   "id": "Q37514",
+   "name": "American Foxhound",
+   "title": "American Foxhound",
+   "tier": "buried",
+   "views": 59057,
+   "accept": [
+    "american fox hound",
+    "american foxhound",
+    "trigg hound"
+   ]
+  },
+  {
+   "id": "Q39052",
+   "name": "Skye Terrier",
+   "title": "Skye Terrier",
+   "tier": "buried",
+   "views": 59047,
+   "accept": [
+    "skye terrier"
+   ]
+  },
+  {
+   "id": "Q38312",
+   "name": "Rajapalayam dog",
+   "title": "Rajapalayam dog",
+   "tier": "buried",
+   "views": 58832,
+   "accept": [
+    "paleiyakaran",
+    "poligar hound",
+    "polygar hound",
+    "rajapalayam",
+    "rajapalayam dog",
+    "rajapalayam hound"
+   ]
+  },
+  {
+   "id": "Q38168",
+   "name": "Olde English Bulldogge",
+   "title": "Olde English Bulldogge",
+   "tier": "buried",
+   "views": 58665,
+   "accept": [
+    "bulldogge",
+    "olde english bulldog",
+    "olde english bulldoge",
+    "olde english bulldogge",
+    "olde englishe bulldogge"
+   ]
+  },
+  {
+   "id": "Q38921",
+   "name": "Indian Spitz",
+   "title": "Indian Spitz",
+   "tier": "buried",
+   "views": 58203,
+   "accept": [
+    "indian spitz"
+   ]
+  },
+  {
+   "id": "Q39605",
+   "name": "Standard Schnauzer",
+   "title": "Standard Schnauzer",
+   "tier": "uncommon",
+   "views": 57979,
+   "accept": [
+    "mittelschnauzer",
+    "schnauzer",
+    "standard schnauzer",
+    "standard schnuazer"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q38940",
+   "name": "Norfolk Terrier",
+   "title": "Norfolk Terrier",
+   "tier": "buried",
+   "views": 57835,
+   "accept": [
+    "norfolk terrier",
+    "norfork terrier"
+   ]
+  },
+  {
+   "id": "Q38874",
+   "name": "Peruvian Hairless Dog",
+   "title": "Peruvian Hairless Dog",
+   "tier": "buried",
+   "views": 57554,
+   "accept": [
+    "canis aegyptius",
+    "peruvian hairless",
+    "peruvian hairless dog",
+    "peruvian inca orchid",
+    "peruvian inca orchid dog",
+    "viringo"
+   ]
+  },
+  {
+   "id": "Q38951",
+   "name": "Koolie",
+   "title": "Koolie",
+   "tier": "buried",
+   "views": 57505,
+   "accept": [
+    "australian coolie dog",
+    "australian koolie",
+    "coolie",
+    "coolie dog",
+    "coolie dogs",
+    "german coolie",
+    "german coolie dog",
+    "german coolies",
+    "german koolie",
+    "koolie"
+   ]
+  },
+  {
+   "id": "Q39182",
+   "name": "Kokoni",
+   "title": "Kokoni",
+   "tier": "buried",
+   "views": 56691,
+   "accept": [
+    "kokoni",
+    "kokoni dog",
+    "small greek domestic dog"
+   ]
+  },
+  {
+   "id": "Q39205",
+   "name": "Tamaskan Dog",
+   "title": "Tamaskan Dog",
+   "tier": "buried",
+   "views": 56319,
+   "accept": [
+    "tamaskan",
+    "tamaskan dog"
+   ]
+  },
+  {
+   "id": "Q38115",
+   "name": "Continental Toy Spaniel",
+   "title": "Continental Toy Spaniel",
+   "tier": "buried",
+   "views": 55991,
+   "accept": [
+    "continental toy spaniel",
+    "continental toy spaniel papillon",
+    "continental toy spaniels",
+    "epagneul nain continental",
+    "papillion",
+    "papillon",
+    "papillon dog"
+   ]
+  },
+  {
+   "id": "Q856794",
+   "name": "Bichon",
+   "title": "Bichon",
+   "tier": "buried",
+   "views": 55913,
+   "accept": [
+    "bichon"
+   ]
+  },
+  {
+   "id": "Q6072879",
+   "name": "Fuegian dog",
+   "title": "Fuegian dog",
+   "tier": "buried",
+   "views": 55590,
+   "accept": [
+    "domesticated culpeo",
+    "fuegian",
+    "fuegian dog",
+    "fuegian dogs",
+    "fuegian fox",
+    "lycalopex culpaeus domesticus",
+    "yagan",
+    "yaghan"
+   ]
+  },
+  {
+   "id": "Q39188",
+   "name": "Tweed Water Spaniel",
+   "title": "Tweed Water Spaniel",
+   "tier": "buried",
+   "views": 55540,
+   "accept": [
+    "tweed water spaniel"
+   ]
+  },
+  {
+   "id": "Q38452",
+   "name": "Karakachan dog",
+   "title": "Karakachan dog",
+   "tier": "buried",
+   "views": 55489,
+   "accept": [
+    "bulgarian shepherd",
+    "bulgarian shepherd dog",
+    "karakachan",
+    "karakachan dog",
+    "karakachan shepherd"
+   ]
+  },
+  {
+   "id": "Q38263",
+   "name": "Bolonka",
+   "title": "Bolonka",
+   "tier": "buried",
+   "views": 55022,
+   "accept": [
+    "bolonka",
+    "russian tsvetnaya bolonka",
+    "russkaya tsvetnaya bolonka"
+   ]
+  },
+  {
+   "id": "Q38934",
+   "name": "Norwich Terrier",
+   "title": "Norwich Terrier",
+   "tier": "buried",
+   "views": 54599,
+   "accept": [
+    "jones terrier",
+    "norwich terrier",
+    "norwich terriers"
+   ]
+  },
+  {
+   "id": "Q1106478",
+   "name": "Bull Arab",
+   "title": "Bull Arab",
+   "tier": "buried",
+   "views": 54535,
+   "accept": [
+    "bull arab"
+   ]
+  },
+  {
+   "id": "Q21205",
+   "name": "Alaskan husky",
+   "title": "Alaskan husky",
+   "tier": "buried",
+   "views": 54049,
+   "accept": [
+    "alaskan huskies",
+    "alaskan husky"
+   ]
+  },
+  {
+   "id": "Q99253458",
+   "name": "Caramelo",
+   "title": "Caramelo (dog)",
+   "tier": "buried",
+   "views": 53535,
+   "accept": [
+    "caramelo",
+    "caramelo dog"
+   ]
+  },
+  {
+   "id": "Q38869",
+   "name": "Wirehaired Pointing Griffon",
+   "title": "Wirehaired Pointing Griffon",
+   "tier": "buried",
+   "views": 53473,
+   "accept": [
+    "french wire haired pointing griffon",
+    "french wirehaired pointing griffon",
+    "griffon korthals",
+    "korthals griffon",
+    "russian setter",
+    "wire haired pointing griffon",
+    "wirehaired pointing griffon"
+   ]
+  },
+  {
+   "id": "Q37899",
+   "name": "Jagdterrier",
+   "title": "Jagdterrier",
+   "tier": "buried",
+   "views": 53216,
+   "accept": [
+    "deutscher jagdterrier",
+    "german hunting terrier",
+    "jagdterrier"
+   ]
+  },
+  {
+   "id": "Q9356247",
+   "name": "Techichi",
+   "title": "Techichi",
+   "tier": "buried",
+   "views": 52587,
+   "accept": [
+    "techichi"
+   ]
+  },
+  {
+   "id": "Q37670",
+   "name": "Mudhol Hound",
+   "title": "Mudhol Hound",
+   "tier": "buried",
+   "views": 51726,
+   "accept": [
+    "caravan hound",
+    "mudhol dog",
+    "mudhol hound",
+    "pashmi"
+   ]
+  },
+  {
+   "id": "Q38790",
+   "name": "Smooth Collie",
+   "title": "Smooth Collie",
+   "tier": "buried",
+   "views": 51566,
+   "accept": [
+    "smooth collie",
+    "smooth collies"
+   ]
+  },
+  {
+   "id": "Q13217219",
+   "name": "Molossian hound",
+   "title": "Molossian hound",
+   "tier": "buried",
+   "views": 50980,
+   "accept": [
+    "assyrian dog",
+    "epirus mastiff",
+    "molosser",
+    "molossers",
+    "molossian hound",
+    "molossoid",
+    "molossos",
+    "molossus"
+   ]
+  },
+  {
+   "id": "Q38387",
+   "name": "Manchester Terrier",
+   "title": "Manchester Terrier",
+   "tier": "buried",
+   "views": 50612,
+   "accept": [
+    "manchester terrier",
+    "manchester terriers"
+   ]
+  },
+  {
+   "id": "Q38301",
+   "name": "Gordon Setter",
+   "title": "Gordon Setter",
+   "tier": "buried",
+   "views": 50511,
+   "accept": [
+    "gordon setter"
+   ]
+  },
+  {
+   "id": "Q37821",
+   "name": "Briard",
+   "title": "Briard",
+   "tier": "buried",
+   "views": 50282,
+   "accept": [
+    "berger de brie",
+    "briard"
+   ]
+  },
+  {
+   "id": "Q1147739",
+   "name": "Alaunt",
+   "title": "Alaunt",
+   "tier": "buried",
+   "views": 49387,
+   "accept": [
+    "alaunt"
+   ]
+  },
+  {
+   "id": "Q37755",
+   "name": "Ibizan Hound",
+   "title": "Ibizan Hound",
+   "tier": "buried",
+   "views": 49371,
+   "accept": [
+    "ca eivissenc",
+    "charnegue",
+    "charnegui",
+    "chien de baleares",
+    "ibizan hound",
+    "ibizan podenco",
+    "ibizan warren hound",
+    "ibizian hound",
+    "mallorqui",
+    "mayorquais",
+    "podenco ibicenco",
+    "podenco ibizenco",
+    "xarnelo"
+   ]
+  },
+  {
+   "id": "Q38189",
+   "name": "Glen of Imaal Terrier",
+   "title": "Glen of Imaal Terrier",
+   "tier": "buried",
+   "views": 49063,
+   "accept": [
+    "glen of imaal terrier",
+    "irish glen of imaal terrier"
+   ]
+  },
+  {
+   "id": "Q37537",
+   "name": "Black and Tan Coonhound",
+   "title": "Black and Tan Coonhound",
+   "tier": "buried",
+   "views": 48996,
+   "accept": [
+    "american black and tan coonhound",
+    "black and tan coon hound",
+    "black and tan coonhound",
+    "coonhound"
+   ]
+  },
+  {
+   "id": "Q38425",
+   "name": "Huntaway",
+   "title": "Huntaway",
+   "tier": "buried",
+   "views": 48864,
+   "accept": [
+    "huntaway",
+    "new zealand huntaway",
+    "new zealand sheep dog",
+    "new zealand sheepdog"
+   ]
+  },
+  {
+   "id": "Q37619",
+   "name": "Bearded Collie",
+   "title": "Bearded Collie",
+   "tier": "buried",
+   "views": 48395,
+   "accept": [
+    "bearded collie",
+    "bearded collies",
+    "hairy moued collie",
+    "highland collie",
+    "mountain collie"
+   ]
+  },
+  {
+   "id": "Q37967",
+   "name": "Miniature Bull Terrier",
+   "title": "Miniature Bull Terrier",
+   "tier": "buried",
+   "views": 48198,
+   "accept": [
+    "miniature bull terrier",
+    "minitature bull terrier"
+   ]
+  },
+  {
+   "id": "Q39412",
+   "name": "Teddy Roosevelt Terrier",
+   "title": "Teddy Roosevelt Terrier",
+   "tier": "buried",
+   "views": 47685,
+   "accept": [
+    "teddy roosevelt terrier"
+   ]
+  },
+  {
+   "id": "Q39306",
+   "name": "Saarloos wolfdog",
+   "title": "Saarloos wolfdog",
+   "tier": "buried",
+   "views": 46640,
+   "accept": [
+    "perro enojon",
+    "saarloos wolf dog",
+    "saarloos wolf dogs",
+    "saarloos wolfdog",
+    "saarloos wolfdogs",
+    "saarloos wolfhond",
+    "saarloos wolfhound",
+    "saarlooswolfdog",
+    "saarlooswolfhond",
+    "saarlooswolfhound",
+    "sarloos",
+    "sarloos wolfdog"
+   ]
+  },
+  {
+   "id": "Q39161",
+   "name": "Spinone Italiano",
+   "title": "Spinone Italiano",
+   "tier": "buried",
+   "views": 46633,
+   "accept": [
+    "italian spinone",
+    "italiano spinone",
+    "spinone",
+    "spinone italiano",
+    "spinoni",
+    "spinoni italiani"
+   ]
+  },
+  {
+   "id": "Q38766",
+   "name": "Pyrenean Mastiff",
+   "title": "Pyrenean Mastiff",
+   "tier": "buried",
+   "views": 46416,
+   "accept": [
+    "mastin del pirineo",
+    "mastin pirineo",
+    "pyrenean mastiff"
+   ]
+  },
+  {
+   "id": "Q29028",
+   "name": "Kombai dog",
+   "title": "Kombai dog",
+   "tier": "buried",
+   "views": 46007,
+   "accept": [
+    "combai",
+    "kombai",
+    "kombai dog"
+   ]
+  },
+  {
+   "id": "Q57257840",
+   "name": "Calupoh",
+   "title": "Calupoh",
+   "tier": "buried",
+   "views": 45976,
+   "accept": [
+    "calupoh",
+    "mexican wolf dog",
+    "mexican wolfdog",
+    "perro lobo mexicano"
+   ]
+  },
+  {
+   "id": "Q37920",
+   "name": "Galgo Español",
+   "title": "Galgo Español",
+   "tier": "buried",
+   "views": 45948,
+   "accept": [
+    "galgo espanol",
+    "spanish galgo",
+    "spanish greyhound"
+   ]
+  },
+  {
+   "id": "Q38110",
+   "name": "Lakeland Terrier",
+   "title": "Lakeland Terrier",
+   "tier": "buried",
+   "views": 45748,
+   "accept": [
+    "lakeland terrier"
+   ]
+  },
+  {
+   "id": "Q38938",
+   "name": "Himalayan Sheepdog",
+   "title": "Himalayan Sheepdog",
+   "tier": "buried",
+   "views": 45508,
+   "accept": [
+    "bhote kukur",
+    "bhotia dog",
+    "gaddi dog",
+    "gaddi kutta",
+    "himalayan sheepdog",
+    "kumaon mastiff",
+    "kumaun mastiff"
+   ]
+  },
+  {
+   "id": "Q38922",
+   "name": "Otterhound",
+   "title": "Otterhound",
+   "tier": "buried",
+   "views": 44997,
+   "accept": [
+    "otter hound",
+    "otterhound"
+   ]
+  },
+  {
+   "id": "Q38273",
+   "name": "Hawaiian Poi Dog",
+   "title": "Hawaiian Poi Dog",
+   "tier": "buried",
+   "views": 44761,
+   "accept": [
+    "dogs of hawaii",
+    "hawaiian poi",
+    "hawaiian poi dog",
+    "ilio",
+    "poi dog",
+    "sandwich island dog",
+    "sandwich island dogs"
+   ]
+  },
+  {
+   "id": "Q37939",
+   "name": "Spanish Mastiff",
+   "title": "Spanish Mastiff",
+   "tier": "buried",
+   "views": 44754,
+   "accept": [
+    "mastin espanol",
+    "mastin espanol de campo y trabajo",
+    "mastin extremeno",
+    "mastin ganadero",
+    "mastin leones",
+    "spanish mastiff"
+   ]
+  },
+  {
+   "id": "Q37524",
+   "name": "Australian Silky Terrier",
+   "title": "Australian Silky Terrier",
+   "tier": "buried",
+   "views": 44687,
+   "accept": [
+    "australian silky",
+    "australian silky terrier",
+    "silky terrier",
+    "sydney silky",
+    "sydney silky terrier"
+   ]
+  },
+  {
+   "id": "Q39068",
+   "name": "Sealyham Terrier",
+   "title": "Sealyham Terrier",
+   "tier": "buried",
+   "views": 43870,
+   "accept": [
+    "sealyham",
+    "sealyham terrier"
+   ]
+  },
+  {
+   "id": "Q39047",
+   "name": "Welsh Springer Spaniel",
+   "title": "Welsh Springer Spaniel",
+   "tier": "buried",
+   "views": 43667,
+   "accept": [
+    "welsh cocker spaniel",
+    "welsh spaniel",
+    "welsh springer",
+    "welsh springer spaniel"
+   ]
+  },
+  {
+   "id": "Q38787",
+   "name": "Smooth Fox Terrier",
+   "title": "Smooth Fox Terrier",
+   "tier": "buried",
+   "views": 43357,
+   "accept": [
+    "fox terrier smooth",
+    "smooth coated fox terrier",
+    "smooth fox terrier"
+   ]
+  },
+  {
+   "id": "Q37859",
+   "name": "Azawakh",
+   "title": "Azawakh",
+   "tier": "buried",
+   "views": 43334,
+   "accept": [
+    "azawakh",
+    "azawakh hound",
+    "azawkh",
+    "tuareg sloughi"
+   ]
+  },
+  {
+   "id": "Q39200",
+   "name": "Spanish Water Dog",
+   "title": "Spanish Water Dog",
+   "tier": "buried",
+   "views": 43282,
+   "accept": [
+    "perro de agua espanol",
+    "spanish water",
+    "spanish water dog",
+    "spanish water dogs"
+   ]
+  },
+  {
+   "id": "Q2620608",
+   "name": "Puggle",
+   "title": "Puggle",
+   "tier": "buried",
+   "views": 42710,
+   "accept": [
+    "puggle",
+    "puggles"
+   ]
+  },
+  {
+   "id": "Q39041",
+   "name": "Welsh Terrier",
+   "title": "Welsh Terrier",
+   "tier": "buried",
+   "views": 42589,
+   "accept": [
+    "welsh terrier"
+   ]
+  },
+  {
+   "id": "Q39172",
+   "name": "Thai Ridgeback",
+   "title": "Thai Ridgeback",
+   "tier": "buried",
+   "views": 42513,
+   "accept": [
+    "mah thai lang ahn",
+    "siamese ridgeback",
+    "thai lang an",
+    "thai ridgeback",
+    "thai ridgeback dog",
+    "thai ridgebag dog"
+   ]
+  },
+  {
+   "id": "Q38162",
+   "name": "Irish Water Spaniel",
+   "title": "Irish Water Spaniel",
+   "tier": "buried",
+   "views": 41301,
+   "accept": [
+    "irish water spaniel"
+   ]
+  },
+  {
+   "id": "Q38895",
+   "name": "Norwegian Lundehund",
+   "title": "Norwegian Lundehund",
+   "tier": "buried",
+   "views": 41073,
+   "accept": [
+    "lundehund",
+    "norsk lundehund",
+    "norwegian lundehund",
+    "norwegian puffin dog",
+    "puffin dog",
+    "vogelhund"
+   ]
+  },
+  {
+   "id": "Q38666",
+   "name": "Bullenbeisser",
+   "title": "Bullenbeisser",
+   "tier": "buried",
+   "views": 40921,
+   "accept": [
+    "bullenbeisser",
+    "german bulldog"
+   ]
+  },
+  {
+   "id": "Q38146",
+   "name": "Japanese Chin",
+   "title": "Japanese Chin",
+   "tier": "buried",
+   "views": 40866,
+   "accept": [
+    "chin",
+    "japanese chin",
+    "japanese chin dog",
+    "japanese chin dogs",
+    "japanese pug",
+    "japanese spaniel"
+   ]
+  },
+  {
+   "id": "Q37925",
+   "name": "Sloughi",
+   "title": "Sloughi",
+   "tier": "buried",
+   "views": 40423,
+   "accept": [
+    "arabian greyhound",
+    "sloughi"
+   ]
+  },
+  {
+   "id": "Q38566",
+   "name": "Córdoba fighting dog",
+   "title": "Córdoba fighting dog",
+   "tier": "buried",
+   "views": 40382,
+   "accept": [
+    "cordoba fighting",
+    "cordoba fighting dog",
+    "old cordoba fighting dog",
+    "perro de pelea cordobes"
+   ]
+  },
+  {
+   "id": "Q37830",
+   "name": "English Shepherd",
+   "title": "English Shepherd",
+   "tier": "buried",
+   "views": 40285,
+   "accept": [
+    "english shepherd",
+    "english shepherd dog"
+   ]
+  },
+  {
+   "id": "Q29177",
+   "name": "Field Spaniel",
+   "title": "Field Spaniel",
+   "tier": "buried",
+   "views": 39786,
+   "accept": [
+    "field spaniel"
+   ]
+  },
+  {
+   "id": "Q39073",
+   "name": "Rafeiro do Alentejo",
+   "title": "Rafeiro do Alentejo",
+   "tier": "buried",
+   "views": 39552,
+   "accept": [
+    "alentejo herder",
+    "alentejo mastiff",
+    "portuguese mastiff",
+    "rafeiro do alentejo",
+    "rafeiro of alentejo"
+   ]
+  },
+  {
+   "id": "Q37489",
+   "name": "Alapaha Blue Blood Bulldog",
+   "title": "Alapaha Blue Blood Bulldog",
+   "tier": "buried",
+   "views": 39432,
+   "accept": [
+    "alapaha blue blood bulldog",
+    "otto"
+   ]
+  },
+  {
+   "id": "Q38025",
+   "name": "Kerry Blue Terrier",
+   "title": "Kerry Blue Terrier",
+   "tier": "buried",
+   "views": 39238,
+   "accept": [
+    "irish blue terrier",
+    "kerry blue",
+    "kerry blue terrier",
+    "spiculosis"
+   ]
+  },
+  {
+   "id": "Q29195",
+   "name": "Finnish Spitz",
+   "title": "Finnish Spitz",
+   "tier": "buried",
+   "views": 38604,
+   "accept": [
+    "finnish hunting dog",
+    "finnish pom",
+    "finnish spitz"
+   ]
+  },
+  {
+   "id": "Q37570",
+   "name": "Basset Fauve de Bretagne",
+   "title": "Basset Fauve de Bretagne",
+   "tier": "buried",
+   "views": 38330,
+   "accept": [
+    "basset fauve de bretagne",
+    "fauve",
+    "fawn brittany basset"
+   ]
+  },
+  {
+   "id": "Q37789",
+   "name": "English Foxhound",
+   "title": "English Foxhound",
+   "tier": "buried",
+   "views": 37389,
+   "accept": [
+    "english foxhound",
+    "foxhound",
+    "international foxhound association"
+   ]
+  },
+  {
+   "id": "Q37635",
+   "name": "Berger Picard",
+   "title": "Berger Picard",
+   "tier": "buried",
+   "views": 36850,
+   "accept": [
+    "berger picard",
+    "picardy sheepdog",
+    "picardy shepherd"
+   ]
+  },
+  {
+   "id": "Q10520346",
+   "name": "Greek Shepherd",
+   "title": "Greek Shepherd",
+   "tier": "buried",
+   "views": 36652,
+   "accept": [
+    "greek sheepdodg",
+    "greek shepherd"
+   ]
+  },
+  {
+   "id": "Q38172",
+   "name": "English White Terrier",
+   "title": "English White Terrier",
+   "tier": "buried",
+   "views": 35822,
+   "accept": [
+    "english white terrier",
+    "english white terriers",
+    "white english terrier"
+   ]
+  },
+  {
+   "id": "Q39181",
+   "name": "Tibetan spaniel",
+   "title": "Tibetan spaniel",
+   "tier": "buried",
+   "views": 35261,
+   "accept": [
+    "tibetan spaniel",
+    "tibetian spaniel"
+   ]
+  },
+  {
+   "id": "Q38930",
+   "name": "Pudelpointer",
+   "title": "Pudelpointer",
+   "tier": "buried",
+   "views": 35127,
+   "accept": [
+    "pudelpointer"
+   ]
+  },
+  {
+   "id": "Q38368",
+   "name": "Hovawart",
+   "title": "Hovawart",
+   "tier": "buried",
+   "views": 34896,
+   "accept": [
+    "hovawart"
+   ]
+  },
+  {
+   "id": "Q37667",
+   "name": "Chippiparai",
+   "title": "Chippiparai",
+   "tier": "buried",
+   "views": 34691,
+   "accept": [
+    "chippiparai"
+   ]
+  },
+  {
+   "id": "Q38223",
+   "name": "Kai Ken",
+   "title": "Kai Ken",
+   "tier": "buried",
+   "views": 34234,
+   "accept": [
+    "kai ken",
+    "tora inu"
+   ]
+  },
+  {
+   "id": "Q37986",
+   "name": "Entlebucher Mountain Dog",
+   "title": "Entlebucher Mountain Dog",
+   "tier": "buried",
+   "views": 34104,
+   "accept": [
+    "entelbuch mountain dog",
+    "entelbuch mountain dogs",
+    "entelbucher cattle dog",
+    "entelbucher cattle dogs",
+    "entlebuch cattle dog",
+    "entlebuch mountain dogs",
+    "entlebucher",
+    "entlebucher cattle dogs",
+    "entlebucher mountain",
+    "entlebucher mountain dog",
+    "entlebucher mountain dogs",
+    "entlebucher sennenhund"
+   ]
+  },
+  {
+   "id": "Q37697",
+   "name": "Appenzeller Sennenhund",
+   "title": "Appenzeller Sennenhund",
+   "tier": "buried",
+   "views": 34090,
+   "accept": [
+    "appenzell cattle dog",
+    "appenzell mountain dog",
+    "appenzeller cattle dog",
+    "appenzeller mountain dog",
+    "appenzeller sennenhund",
+    "blackberry pink justice"
+   ]
+  },
+  {
+   "id": "Q124528217",
+   "name": "Philippine Forest Dog",
+   "title": "Philippine Forest Dog",
+   "tier": "buried",
+   "views": 33988,
+   "accept": [
+    "philippine forest",
+    "philippine forest dog"
+   ]
+  },
+  {
+   "id": "Q39278",
+   "name": "Welsh Sheepdog",
+   "title": "Welsh Sheepdog",
+   "tier": "buried",
+   "views": 33795,
+   "accept": [
+    "welsh collie",
+    "welsh sheepdog"
+   ]
+  },
+  {
+   "id": "Q37576",
+   "name": "Bavarian Mountain Hound",
+   "title": "Bavarian Mountain Hound",
+   "tier": "buried",
+   "views": 33329,
+   "accept": [
+    "bavarian hound",
+    "bavarian mountain hound",
+    "bavarian mountain scenthound",
+    "bayerischer gebirgsschweisshund"
+   ]
+  },
+  {
+   "id": "Q37690",
+   "name": "Alano Español",
+   "title": "Alano Español",
+   "tier": "buried",
+   "views": 32842,
+   "accept": [
+    "alano espanol",
+    "perro de toro",
+    "spanish alano",
+    "spanish bulldog"
+   ]
+  },
+  {
+   "id": "Q38710",
+   "name": "Icelandic Sheepdog",
+   "title": "Icelandic Sheepdog",
+   "tier": "buried",
+   "views": 32756,
+   "accept": [
+    "iceland dog",
+    "icelandic dog",
+    "icelandic sheepdog",
+    "icelandic spitz",
+    "islenskur fjarhundur"
+   ]
+  },
+  {
+   "id": "Q38494",
+   "name": "Malinois dog",
+   "title": "Malinois dog",
+   "tier": "uncommon",
+   "views": 32364,
+   "accept": [
+    "belgian malinois",
+    "malinois",
+    "malinois dog"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "buried"
+  },
+  {
+   "id": "Q39192",
+   "name": "Stabyhoun",
+   "title": "Stabyhoun",
+   "tier": "buried",
+   "views": 31975,
+   "accept": [
+    "beike",
+    "cao de aponte frisao",
+    "frisian pointer",
+    "frisian pointers",
+    "frisian pointing dog",
+    "perdiguero frison",
+    "stabij",
+    "stabijhoun",
+    "staby",
+    "stabyhoun"
+   ]
+  },
+  {
+   "id": "Q16245559",
+   "name": "Aksaray Malaklisi",
+   "title": "Aksaray Malaklisi",
+   "tier": "buried",
+   "views": 31857,
+   "accept": [
+    "aksaray malaklisi",
+    "aksaray malaklisi dog",
+    "anatolian lion",
+    "malakli",
+    "malakli karabas",
+    "turkish mastiff"
+   ]
+  },
+  {
+   "id": "Q3343819",
+   "name": "Bankhar dog",
+   "title": "Bankhar dog",
+   "tier": "buried",
+   "views": 31841,
+   "accept": [
+    "bankhar",
+    "bankhar dog",
+    "buryat mongolian wolfhound"
+   ]
+  },
+  {
+   "id": "Q39145",
+   "name": "Toy Bulldog",
+   "title": "Toy Bulldog",
+   "tier": "buried",
+   "views": 31539,
+   "accept": [
+    "miniature bulldog",
+    "toy bulldog"
+   ]
+  },
+  {
+   "id": "Q39608",
+   "name": "Wirehaired Vizsla",
+   "title": "Wirehaired Vizsla",
+   "tier": "buried",
+   "views": 31501,
+   "accept": [
+    "drotzoru magyar vizsla",
+    "hungarian wirehaired vizsla",
+    "wire haired vizsla",
+    "wirehaired hungarian vizsla",
+    "wirehaired vizsla"
+   ]
+  },
+  {
+   "id": "Q37673",
+   "name": "Chongqing dog",
+   "title": "Chongqing dog",
+   "tier": "buried",
+   "views": 31441,
+   "accept": [
+    "chinese chongqing",
+    "chinese chongqing dog",
+    "chongqing",
+    "chongqing dog",
+    "chuandong hound"
+   ]
+  },
+  {
+   "id": "Q39147",
+   "name": "Shikoku dog",
+   "title": "Shikoku dog",
+   "tier": "buried",
+   "views": 31068,
+   "accept": [
+    "japanese wolfdog",
+    "kochi ken",
+    "shikoku",
+    "shikoku dog",
+    "shikoku inu",
+    "shikoku ken"
+   ]
+  },
+  {
+   "id": "Q29212",
+   "name": "Taiwan Dog",
+   "title": "Taiwan Dog",
+   "tier": "buried",
+   "views": 31039,
+   "accept": [
+    "formosa mountain dog",
+    "formosan dog",
+    "formosan mountain",
+    "formosan mountain dog",
+    "huling bale",
+    "huling seediq",
+    "national dog",
+    "taiwan",
+    "taiwan canis",
+    "taiwan dog",
+    "taiwanese canis",
+    "taiwanese dog",
+    "taiwanese native dog",
+    "takasago dog"
+   ]
+  },
+  {
+   "id": "Q38262",
+   "name": "Cirneco dell'Etna",
+   "title": "Cirneco dell'Etna",
+   "tier": "buried",
+   "views": 30956,
+   "accept": [
+    "cirneco dell etna",
+    "cirneco delletna",
+    "etnahund",
+    "sicilian greyhound"
+   ]
+  },
+  {
+   "id": "Q38196",
+   "name": "Volpino Italiano",
+   "title": "Volpino Italiano",
+   "tier": "buried",
+   "views": 30724,
+   "accept": [
+    "italian volpino",
+    "volpino italiano"
+   ]
+  },
+  {
+   "id": "Q39239",
+   "name": "Taigan",
+   "title": "Taigan",
+   "tier": "buried",
+   "views": 30289,
+   "accept": [
+    "kyrgyz taighany",
+    "kyrgyzskaya borzaya taigan",
+    "taigan"
+   ]
+  },
+  {
+   "id": "Q38690",
+   "name": "Mudi",
+   "title": "Mudi",
+   "tier": "buried",
+   "views": 30252,
+   "accept": [
+    "mudi",
+    "mudi dog"
+   ]
+  },
+  {
+   "id": "Q37972",
+   "name": "Lancashire Heeler",
+   "title": "Lancashire Heeler",
+   "tier": "buried",
+   "views": 30172,
+   "accept": [
+    "lancashire heeler",
+    "ormskirk heeler"
+   ]
+  },
+  {
+   "id": "Q39080",
+   "name": "Petit Basset Griffon Vendéen",
+   "title": "Petit Basset Griffon Vendéen",
+   "tier": "buried",
+   "views": 29991,
+   "accept": [
+    "pbgv",
+    "petit basset griffon vendeen",
+    "petite basset griffon vendeen",
+    "pgbv"
+   ]
+  },
+  {
+   "id": "Q37904",
+   "name": "Aidi",
+   "title": "Aidi",
+   "tier": "buried",
+   "views": 29981,
+   "accept": [
+    "aidi",
+    "atlas mountain dog",
+    "atlas shepherd dog",
+    "chien de latlas"
+   ]
+  },
+  {
+   "id": "Q37530",
+   "name": "Australian Terrier",
+   "title": "Australian Terrier",
+   "tier": "buried",
+   "views": 29898,
+   "accept": [
+    "australian terrier"
+   ]
+  },
+  {
+   "id": "Q38504",
+   "name": "East European Shepherd",
+   "title": "East European Shepherd",
+   "tier": "buried",
+   "views": 29836,
+   "accept": [
+    "belarusian ovcharka",
+    "byelorussian ovcharka",
+    "east european ovcharka",
+    "east european ovtcharka",
+    "east european shepherd",
+    "east european shepherd dog",
+    "vostochno evropeiskaya ovcharka"
+   ]
+  },
+  {
+   "id": "Q38036",
+   "name": "Small Münsterländer",
+   "title": "Small Münsterländer",
+   "tier": "buried",
+   "views": 29789,
+   "accept": [
+    "kleiner munsterlander",
+    "small muensterlaender",
+    "small munsterlander"
+   ]
+  },
+  {
+   "id": "Q39232",
+   "name": "Sakhalin Husky",
+   "title": "Sakhalin Husky",
+   "tier": "buried",
+   "views": 29658,
+   "accept": [
+    "karafuto ken",
+    "sakhalin husky"
+   ]
+  },
+  {
+   "id": "Q123030292",
+   "name": "Laizhou Hong",
+   "title": "Laizhou Hong",
+   "tier": "buried",
+   "views": 29238,
+   "accept": [
+    "laizhou hong",
+    "laizhou red",
+    "laizhou red dog"
+   ]
+  },
+  {
+   "id": "Q37585",
+   "name": "Barbet",
+   "title": "Barbet (dog breed)",
+   "tier": "buried",
+   "views": 29141,
+   "accept": [
+    "barbet",
+    "barbet dog",
+    "french water dog"
+   ]
+  },
+  {
+   "id": "Q1092646",
+   "name": "Carpathian Shepherd Dog",
+   "title": "Carpathian Shepherd Dog",
+   "tier": "buried",
+   "views": 28900,
+   "accept": [
+    "caine ciobanesc carpatian",
+    "caine ciobanesc carpatin",
+    "carpathian sheepdog",
+    "carpathian shepherd",
+    "carpathian shepherd dog",
+    "carpatin",
+    "ciobanesc romanesc carpatin",
+    "romanian carpathian shepherd",
+    "romanian carpathian shepherd dog",
+    "romanian carpatin herder",
+    "rumanian carpathian"
+   ]
+  },
+  {
+   "id": "Q29174",
+   "name": "Pungsan dog",
+   "title": "Pungsan dog",
+   "tier": "buried",
+   "views": 28900,
+   "accept": [
+    "poongsan",
+    "pungsan",
+    "pungsan dog"
+   ]
+  },
+  {
+   "id": "Q133854503",
+   "name": "Mexican lapdog",
+   "title": "Mexican lapdog",
+   "tier": "buried",
+   "views": 28897,
+   "accept": [
+    "mexican lap dog",
+    "mexican lapdog",
+    "mexican mopsey",
+    "ytzcuinte potzotli"
+   ]
+  },
+  {
+   "id": "Q37503",
+   "name": "Australian Stumpy Tail Cattle Dog",
+   "title": "Australian Stumpy Tail Cattle Dog",
+   "tier": "buried",
+   "views": 28759,
+   "accept": [
+    "australian stumpy tail cattle",
+    "australian stumpy tail cattle dog",
+    "stumpy tail cattle dog"
+   ]
+  },
+  {
+   "id": "Q38947",
+   "name": "Kurī",
+   "title": "Kurī",
+   "tier": "buried",
+   "views": 28718,
+   "accept": [
+    "kuri",
+    "maori dog"
+   ]
+  },
+  {
+   "id": "Q38777",
+   "name": "Large Münsterländer",
+   "title": "Large Münsterländer",
+   "tier": "buried",
+   "views": 28317,
+   "accept": [
+    "large muensterlaender",
+    "large munsterlander"
+   ]
+  },
+  {
+   "id": "Q38219",
+   "name": "Armenian Gampr",
+   "title": "Armenian Gampr",
+   "tier": "buried",
+   "views": 28068,
+   "accept": [
+    "armenian gampr",
+    "armenian gampr dog",
+    "gampr"
+   ]
+  },
+  {
+   "id": "Q37856",
+   "name": "American Water Spaniel",
+   "title": "American Water Spaniel",
+   "tier": "buried",
+   "views": 28061,
+   "accept": [
+    "american water spaniel"
+   ]
+  },
+  {
+   "id": "Q3399365",
+   "name": "Alpine Mastiff",
+   "title": "Alpine Mastiff",
+   "tier": "buried",
+   "views": 28044,
+   "accept": [
+    "alpine mastiff"
+   ]
+  },
+  {
+   "id": "Q38020",
+   "name": "Yakutian Laika",
+   "title": "Yakutian Laika",
+   "tier": "buried",
+   "views": 27975,
+   "accept": [
+    "yakutian laika"
+   ]
+  },
+  {
+   "id": "Q37578",
+   "name": "American English Coonhound",
+   "title": "American English Coonhound",
+   "tier": "buried",
+   "views": 27860,
+   "accept": [
+    "american english coonhound",
+    "english coonhound",
+    "red tick hound",
+    "redtick coonhound",
+    "redtick coonhounds"
+   ]
+  },
+  {
+   "id": "Q38932",
+   "name": "Podenco Canario",
+   "title": "Podenco Canario",
+   "tier": "buried",
+   "views": 27484,
+   "accept": [
+    "canary island podenco",
+    "podenco canario"
+   ]
+  },
+  {
+   "id": "Q37510",
+   "name": "Toy Fox Terrier",
+   "title": "Toy Fox Terrier",
+   "tier": "buried",
+   "views": 27187,
+   "accept": [
+    "american toy terrier",
+    "fox terrier toy",
+    "toy fox terrier"
+   ]
+  },
+  {
+   "id": "Q38919",
+   "name": "Pumi dog",
+   "title": "Pumi dog",
+   "tier": "buried",
+   "views": 27107,
+   "accept": [
+    "hungarian herding terrier",
+    "pumi",
+    "pumi dog"
+   ]
+  },
+  {
+   "id": "Q39176",
+   "name": "Russian Toy",
+   "title": "Russian Toy",
+   "tier": "buried",
+   "views": 27025,
+   "accept": [
+    "moscovian miniature terrier",
+    "moscow toy terrier",
+    "russian terrier",
+    "russian toy",
+    "russian toy terrier",
+    "russkiy toy"
+   ]
+  },
+  {
+   "id": "Q465537",
+   "name": "American Leopard Hound",
+   "title": "American Leopard Hound",
+   "tier": "buried",
+   "views": 26500,
+   "accept": [
+    "american leopard hound",
+    "leopard cur"
+   ]
+  },
+  {
+   "id": "Q38027",
+   "name": "Löwchen",
+   "title": "Löwchen",
+   "tier": "buried",
+   "views": 26346,
+   "accept": [
+    "little lion dog",
+    "loewchen",
+    "lowchen",
+    "petit chien lion"
+   ]
+  },
+  {
+   "id": "Q39133",
+   "name": "Tornjak",
+   "title": "Tornjak",
+   "tier": "buried",
+   "views": 26308,
+   "accept": [
+    "bosanski tornjak",
+    "bosnian mountain dog",
+    "bosnian shepard",
+    "bosnian tornjak",
+    "tornjak"
+   ]
+  },
+  {
+   "id": "Q37676",
+   "name": "Ca de Bou",
+   "title": "Ca de Bou",
+   "tier": "buried",
+   "views": 25822,
+   "accept": [
+    "ca de bou",
+    "majorca mastiff",
+    "majorcan bulldog",
+    "mallorca mastiff",
+    "mallorcan bulldog",
+    "mallorquin bulldog",
+    "perro de presa mallorquin",
+    "perro dogo mallorquin",
+    "presa mallorquin"
+   ]
+  },
+  {
+   "id": "Q38446",
+   "name": "Dogo Cubano",
+   "title": "Dogo Cubano",
+   "tier": "buried",
+   "views": 25750,
+   "accept": [
+    "cuban bloodhound",
+    "cuban bull mastiff",
+    "cuban dog",
+    "cuban dogge",
+    "cuban mastiff",
+    "dogo cubano"
+   ]
+  },
+  {
+   "id": "Q1806071",
+   "name": "Abyssinian sand terrier",
+   "title": "Abyssinian sand terrier",
+   "tier": "buried",
+   "views": 25356,
+   "accept": [
+    "abyssinian hairless dog",
+    "abyssinian sand terrier",
+    "african hairless dog"
+   ]
+  },
+  {
+   "id": "Q130313860",
+   "name": "Laconian",
+   "title": "Laconian (dog)",
+   "tier": "buried",
+   "views": 25319,
+   "accept": [
+    "laconian"
+   ]
+  },
+  {
+   "id": "Q38550",
+   "name": "English Water Spaniel",
+   "title": "English Water Spaniel",
+   "tier": "buried",
+   "views": 25139,
+   "accept": [
+    "english water spaniel"
+   ]
+  },
+  {
+   "id": "Q37508",
+   "name": "American Hairless Terrier",
+   "title": "American Hairless Terrier",
+   "tier": "buried",
+   "views": 24912,
+   "accept": [
+    "american hairless",
+    "american hairless terrier"
+   ]
+  },
+  {
+   "id": "Q1800312",
+   "name": "Black and Tan Terrier",
+   "title": "Black and Tan Terrier",
+   "tier": "buried",
+   "views": 24856,
+   "accept": [
+    "black and tan terrier",
+    "old english black and tan",
+    "old english black and tan terrier",
+    "old english terrier"
+   ]
+  },
+  {
+   "id": "Q37917",
+   "name": "Bucovina Shepherd Dog",
+   "title": "Bucovina Shepherd Dog",
+   "tier": "buried",
+   "views": 24800,
+   "accept": [
+    "bucovina shepherd",
+    "bucovina shepherd dog",
+    "ciobanesc de bucovina",
+    "ciobanescu de bucovina",
+    "romanian bucovina shepherd dog"
+   ]
+  },
+  {
+   "id": "Q39138",
+   "name": "Sussex Spaniel",
+   "title": "Sussex Spaniel",
+   "tier": "buried",
+   "views": 24674,
+   "accept": [
+    "sussex spaniel"
+   ]
+  },
+  {
+   "id": "Q23853",
+   "name": "Hokkaido",
+   "title": "Hokkaido (dog breed)",
+   "tier": "buried",
+   "views": 24629,
+   "accept": [
+    "ainu dog",
+    "ainu ken",
+    "hokkaido",
+    "hokkaido dog",
+    "hokkaido inu",
+    "seta"
+   ]
+  },
+  {
+   "id": "Q10874713",
+   "name": "Xigou",
+   "title": "Xigou",
+   "tier": "buried",
+   "views": 24187,
+   "accept": [
+    "xigou"
+   ]
+  },
+  {
+   "id": "Q29127",
+   "name": "Danish–Swedish Farmdog",
+   "title": "Danish–Swedish Farmdog",
+   "tier": "buried",
+   "views": 24007,
+   "accept": [
+    "danish chicken dog",
+    "danish farmdog",
+    "danish pinscher",
+    "danish swedish farm dog",
+    "danish swedish farmdog",
+    "swedish farmdog"
+   ]
+  },
+  {
+   "id": "Q38107",
+   "name": "Harrier",
+   "title": "Harrier (dog breed)",
+   "tier": "buried",
+   "views": 23886,
+   "accept": [
+    "harrier",
+    "harrier dog"
+   ]
+  },
+  {
+   "id": "Q7381819",
+   "name": "Russell Terrier",
+   "title": "Russell Terrier",
+   "tier": "buried",
+   "views": 23807,
+   "accept": [
+    "russell terrier"
+   ]
+  },
+  {
+   "id": "Q54869543",
+   "name": "Kurdish Mastiff",
+   "title": "Kurdish Mastiff",
+   "tier": "buried",
+   "views": 23805,
+   "accept": [
+    "assyrian shepherd",
+    "kurd mastiff",
+    "kurdish dog",
+    "kurdish mastiff",
+    "mesopotamian mastiff",
+    "pshdar dog"
+   ]
+  },
+  {
+   "id": "Q6865135",
+   "name": "Miniature Fox Terrier",
+   "title": "Miniature Fox Terrier",
+   "tier": "buried",
+   "views": 23684,
+   "accept": [
+    "mini foxie",
+    "miniature fox terrier"
+   ]
+  },
+  {
+   "id": "Q38737",
+   "name": "Gull Terrier",
+   "title": "Gull Terrier",
+   "tier": "buried",
+   "views": 23668,
+   "accept": [
+    "gull terr",
+    "gull terrier",
+    "indian bull terrier"
+   ]
+  },
+  {
+   "id": "Q19775816",
+   "name": "Sarabi dog",
+   "title": "Sarabi dog",
+   "tier": "buried",
+   "views": 23628,
+   "accept": [
+    "iranian mastiff",
+    "persian mastiff",
+    "sarabi",
+    "sarabi dog",
+    "sarabi mastiff",
+    "sarabi shepherd dog"
+   ]
+  },
+  {
+   "id": "Q3438758",
+   "name": "Nenets Herding Laika",
+   "title": "Nenets Herding Laika",
+   "tier": "buried",
+   "views": 22993,
+   "accept": [
+    "nenets herding laika"
+   ]
+  },
+  {
+   "id": "Q37786",
+   "name": "Pyrenean Sheepdog",
+   "title": "Pyrenean Sheepdog",
+   "tier": "buried",
+   "views": 22957,
+   "accept": [
+    "berger de pyrenees",
+    "berger des pyrenees",
+    "berger des pyrenese",
+    "petit berger",
+    "pyrenean sheepdog",
+    "pyrenean shepherd",
+    "pyrenean shepherd dog",
+    "pyrenees sheepdog"
+   ]
+  },
+  {
+   "id": "Q39116",
+   "name": "Phu Quoc Ridgeback",
+   "title": "Phu Quoc Ridgeback",
+   "tier": "buried",
+   "views": 22825,
+   "accept": [
+    "phu quoc dog",
+    "phu quoc ridgeback",
+    "phu quoc ridgeback dog"
+   ]
+  },
+  {
+   "id": "Q38375",
+   "name": "Curly-coated Retriever",
+   "title": "Curly-coated Retriever",
+   "tier": "buried",
+   "views": 22547,
+   "accept": [
+    "curly coated retriever"
+   ]
+  },
+  {
+   "id": "Q101002797",
+   "name": "Kars dog",
+   "title": "Kars dog",
+   "tier": "buried",
+   "views": 22375,
+   "accept": [
+    "kars",
+    "kars dog"
+   ]
+  },
+  {
+   "id": "Q37722",
+   "name": "Chinook",
+   "title": "Chinook (dog breed)",
+   "tier": "buried",
+   "views": 22160,
+   "accept": [
+    "chinook",
+    "chinook dog"
+   ]
+  },
+  {
+   "id": "Q4353411",
+   "name": "Kuchi dog",
+   "title": "Kuchi dog",
+   "tier": "buried",
+   "views": 22071,
+   "accept": [
+    "afghan kuchi",
+    "afghan mastiff",
+    "afghan shepherd",
+    "koochee",
+    "koochee dog",
+    "kuchi",
+    "kuchi dog",
+    "sage koochee",
+    "sage kuczi"
+   ]
+  },
+  {
+   "id": "Q17023476",
+   "name": "Tang Dog",
+   "title": "Tang Dog",
+   "tier": "buried",
+   "views": 22057,
+   "accept": [
+    "chinese dog",
+    "tang",
+    "tang dog",
+    "tang gou",
+    "tong gau",
+    "village dog"
+   ]
+  },
+  {
+   "id": "Q38342",
+   "name": "Kishu",
+   "title": "Kishu",
+   "tier": "buried",
+   "views": 22052,
+   "accept": [
+    "kishu",
+    "kishu inu",
+    "kishu ken",
+    "kumano ken",
+    "taichi ken"
+   ]
+  },
+  {
+   "id": "Q38209",
+   "name": "Andalusian Terrier",
+   "title": "Andalusian Terrier",
+   "tier": "buried",
+   "views": 22048,
+   "accept": [
+    "andalusian mouse hunting terrier",
+    "andalusian terrier",
+    "ratonero",
+    "ratonero bodeguero andaluz",
+    "ratonero bodeguero andaluz cooper"
+   ]
+  },
+  {
+   "id": "Q38836",
+   "name": "Polish Lowland Sheepdog",
+   "title": "Polish Lowland Sheepdog",
+   "tier": "buried",
+   "views": 21913,
+   "accept": [
+    "polish lowland sheepdog",
+    "polish lowland shepherd",
+    "polski owczarek nizinny",
+    "valee sheepdog"
+   ]
+  },
+  {
+   "id": "Q37746",
+   "name": "Bohemian Shepherd",
+   "title": "Bohemian Shepherd",
+   "tier": "buried",
+   "views": 21761,
+   "accept": [
+    "bohemian shepherd",
+    "chodenhund",
+    "chodsky pes",
+    "czech sheepdog"
+   ]
+  },
+  {
+   "id": "Q37653",
+   "name": "Bakharwal dog",
+   "title": "Bakharwal dog",
+   "tier": "buried",
+   "views": 21251,
+   "accept": [
+    "bakarwal dog",
+    "bakarwal mastiff",
+    "bakharwal",
+    "bakharwal dog",
+    "gujjar",
+    "gujjar watchdog",
+    "kashmir mastiff",
+    "kashmir sheepdog",
+    "kashmiri bakharwal dog",
+    "kashmiri sheepdog"
+   ]
+  },
+  {
+   "id": "Q39390",
+   "name": "Talbot",
+   "title": "Talbot (dog breed)",
+   "tier": "buried",
+   "views": 21037,
+   "accept": [
+    "talbot",
+    "talbot dog",
+    "talbot hound"
+   ]
+  },
+  {
+   "id": "Q38289",
+   "name": "Irish Red and White Setter",
+   "title": "Irish Red and White Setter",
+   "tier": "buried",
+   "views": 21024,
+   "accept": [
+    "irish red and white setter",
+    "irish white setter",
+    "rossmore setter"
+   ]
+  },
+  {
+   "id": "Q37834",
+   "name": "German Longhaired Pointer",
+   "title": "German Longhaired Pointer",
+   "tier": "buried",
+   "views": 20311,
+   "accept": [
+    "deutsch langhaar",
+    "deutscher langhaariger",
+    "deutscher langhaariger vorstehhund",
+    "german long haired pointer",
+    "german longhaired pointer",
+    "langhaar"
+   ]
+  },
+  {
+   "id": "Q1072469",
+   "name": "Belgian Mastiff",
+   "title": "Belgian Mastiff",
+   "tier": "buried",
+   "views": 20310,
+   "accept": [
+    "belgian draft dog",
+    "belgian drafting dog",
+    "belgian mastiff"
+   ]
+  },
+  {
+   "id": "Q37566",
+   "name": "Bolognese",
+   "title": "Bolognese (dog breed)",
+   "tier": "buried",
+   "views": 20278,
+   "accept": [
+    "bichon bolognese",
+    "bolognese",
+    "bolognese dog"
+   ]
+  },
+  {
+   "id": "Q38691",
+   "name": "Georgian Shepherd",
+   "title": "Georgian Shepherd",
+   "tier": "buried",
+   "views": 20213,
+   "accept": [
+    "georgian dog",
+    "georgian mountain dog",
+    "georgian nagazi",
+    "georgian shepherd",
+    "georgian shepherd dog",
+    "nagazi",
+    "nagazi dog"
+   ]
+  },
+  {
+   "id": "Q37498",
+   "name": "Alpine Dachsbracke",
+   "title": "Alpine Dachsbracke",
+   "tier": "buried",
+   "views": 20198,
+   "accept": [
+    "alpenlandische dachsbracke",
+    "alpine dachsbracke"
+   ]
+  },
+  {
+   "id": "Q38958",
+   "name": "Kanni",
+   "title": "Kanni",
+   "tier": "buried",
+   "views": 20066,
+   "accept": [
+    "kanni"
+   ]
+  },
+  {
+   "id": "Q39096",
+   "name": "Tatra Shepherd Dog",
+   "title": "Tatra Shepherd Dog",
+   "tier": "buried",
+   "views": 19942,
+   "accept": [
+    "owczarek podhalanski",
+    "polish tatra sheepdog",
+    "polski owczarek podhalanski",
+    "polski owerzarek podralanski",
+    "tatra mountain sheepdog",
+    "tatra shepherd",
+    "tatra shepherd dog"
+   ]
+  },
+  {
+   "id": "Q9058633",
+   "name": "Argentine polar dog",
+   "title": "Argentine polar dog",
+   "tier": "buried",
+   "views": 19932,
+   "accept": [
+    "argentine polar",
+    "argentine polar dog"
+   ]
+  },
+  {
+   "id": "Q37737",
+   "name": "Broholmer",
+   "title": "Broholmer",
+   "tier": "buried",
+   "views": 19883,
+   "accept": [
+    "broholmer",
+    "danish broholmer",
+    "danish mastiff"
+   ]
+  },
+  {
+   "id": "Q39262",
+   "name": "Podenco Andaluz",
+   "title": "Podenco Andaluz",
+   "tier": "buried",
+   "views": 19800,
+   "accept": [
+    "andalusian hound",
+    "andalusian podenco",
+    "andalusian warren hound",
+    "podenco andaluz"
+   ]
+  },
+  {
+   "id": "Q38653",
+   "name": "Basque Shepherd Dog",
+   "title": "Basque Shepherd Dog",
+   "tier": "buried",
+   "views": 19798,
+   "accept": [
+    "basque herder",
+    "basque sheep dog",
+    "basque sheepdog",
+    "basque shepherd",
+    "basque shepherd dog",
+    "euskal ardi txakur",
+    "euskal artzain txakurra",
+    "pastor vasco",
+    "perro de pastor vasco",
+    "perro de vasco"
+   ]
+  },
+  {
+   "id": "Q37782",
+   "name": "English Toy Terrier",
+   "title": "English Toy Terrier (Black & Tan)",
+   "tier": "buried",
+   "views": 19784,
+   "accept": [
+    "english toy terrier"
+   ]
+  },
+  {
+   "id": "Q38440",
+   "name": "Chukotka sled dog",
+   "title": "Chukotka sled dog",
+   "tier": "buried",
+   "views": 19493,
+   "accept": [
+    "chukotka sled",
+    "chukotka sled dog"
+   ]
+  },
+  {
+   "id": "Q39141",
+   "name": "Tahltan Bear Dog",
+   "title": "Tahltan Bear Dog",
+   "tier": "buried",
+   "views": 19482,
+   "accept": [
+    "tahltan bear",
+    "tahltan bear dog"
+   ]
+  },
+  {
+   "id": "Q39435",
+   "name": "West Siberian Laika",
+   "title": "West Siberian Laika",
+   "tier": "buried",
+   "views": 19472,
+   "accept": [
+    "west siberian laika",
+    "zapadno sibirskaia laika"
+   ]
+  },
+  {
+   "id": "Q29058",
+   "name": "Catalan Sheepdog",
+   "title": "Catalan Sheepdog",
+   "tier": "buried",
+   "views": 19232,
+   "accept": [
+    "catalan sheepdog",
+    "catalan sheepdogs",
+    "catalonian sheepdog",
+    "catalonian sheepdogs",
+    "catalonian shepherd",
+    "catalonian shepherds",
+    "gos datura",
+    "gos datura catala",
+    "pastor catala",
+    "perro de pastor catalan"
+   ]
+  },
+  {
+   "id": "Q38105",
+   "name": "Jämthund",
+   "title": "Jämthund",
+   "tier": "buried",
+   "views": 19228,
+   "accept": [
+    "jaemthund",
+    "jamthund",
+    "jamthundt",
+    "swedish elkhound",
+    "swedish jamthund"
+   ]
+  },
+  {
+   "id": "Q37832",
+   "name": "Romanian Mioritic Shepherd Dog",
+   "title": "Romanian Mioritic Shepherd Dog",
+   "tier": "buried",
+   "views": 19208,
+   "accept": [
+    "mioritic",
+    "romanian mioritic shepherd",
+    "romanian mioritic shepherd dog"
+   ]
+  },
+  {
+   "id": "Q38000",
+   "name": "Grand Basset Griffon Vendéen",
+   "title": "Grand Basset Griffon Vendéen",
+   "tier": "buried",
+   "views": 18885,
+   "accept": [
+    "gbgv",
+    "grand basset griffon vendeen",
+    "griffon vendeen",
+    "large vendeen griffon basset"
+   ]
+  },
+  {
+   "id": "Q38948",
+   "name": "Kunming dog",
+   "title": "Kunming dog",
+   "tier": "buried",
+   "views": 18869,
+   "accept": [
+    "kunming",
+    "kunming dog",
+    "kunming wolfdog"
+   ]
+  },
+  {
+   "id": "Q38362",
+   "name": "Lapponian Herder",
+   "title": "Lapponian Herder",
+   "tier": "buried",
+   "views": 18787,
+   "accept": [
+    "lapinporokoira",
+    "lapland reindeer dog",
+    "lapponian herder",
+    "reindeer herder"
+   ]
+  },
+  {
+   "id": "Q4353517",
+   "name": "Chiribaya Dog",
+   "title": "Chiribaya Dog",
+   "tier": "buried",
+   "views": 18746,
+   "accept": [
+    "chiribaya",
+    "chiribaya dog",
+    "chiribaya shepherd"
+   ]
+  },
+  {
+   "id": "Q38096",
+   "name": "Estrela Mountain Dog",
+   "title": "Estrela Mountain Dog",
+   "tier": "buried",
+   "views": 18732,
+   "accept": [
+    "cao da serra da estrela",
+    "estrela mountain",
+    "estrela mountain dog",
+    "portuguese mountain dog",
+    "serra da estrela dog"
+   ]
+  },
+  {
+   "id": "Q3635150",
+   "name": "Alopekis",
+   "title": "Alopekis",
+   "tier": "buried",
+   "views": 18510,
+   "accept": [
+    "alopekis"
+   ]
+  },
+  {
+   "id": "Q38008",
+   "name": "Markiesje",
+   "title": "Markiesje",
+   "tier": "buried",
+   "views": 18456,
+   "accept": [
+    "dutch tulip",
+    "dutch tulip dog",
+    "dutch tulip hound",
+    "dutch tullip hound",
+    "markiesje"
+   ]
+  },
+  {
+   "id": "Q39407",
+   "name": "Toy Manchester Terrier",
+   "title": "Toy Manchester Terrier",
+   "tier": "buried",
+   "views": 18439,
+   "accept": [
+    "toy manchester terrier"
+   ]
+  },
+  {
+   "id": "Q30594645",
+   "name": "Polynesian Dog",
+   "title": "Polynesian Dog",
+   "tier": "buried",
+   "views": 18259,
+   "accept": [
+    "canis pacificus",
+    "dogs of polynesia",
+    "pacific dog",
+    "polynesian",
+    "polynesian dog",
+    "polynesian dogs"
+   ]
+  },
+  {
+   "id": "Q4355059",
+   "name": "Double-nosed Andean tiger hound",
+   "title": "Double-nosed Andean tiger hound",
+   "tier": "buried",
+   "views": 18164,
+   "accept": [
+    "double nosed andean tiger hound"
+   ]
+  },
+  {
+   "id": "Q38478",
+   "name": "Norwegian Buhund",
+   "title": "Norwegian Buhund",
+   "tier": "buried",
+   "views": 18148,
+   "accept": [
+    "buhund",
+    "norsk buhund",
+    "norwegian buhund"
+   ]
+  },
+  {
+   "id": "Q1000049",
+   "name": "Xiasi Dog",
+   "title": "Xiasi Dog",
+   "tier": "buried",
+   "views": 17920,
+   "accept": [
+    "xiasi",
+    "xiasi dog"
+   ]
+  },
+  {
+   "id": "Q38546",
+   "name": "South Russian Ovcharka",
+   "title": "South Russian Ovcharka",
+   "tier": "buried",
+   "views": 17865,
+   "accept": [
+    "russian owtchar",
+    "south russia sheepdog",
+    "south russian ovcharka",
+    "south russian ovtcharka",
+    "south russian sheep dog",
+    "south russian sheepdog",
+    "south russian shepherd",
+    "south russian shepherd dog",
+    "south russian shepherd dogs",
+    "ukrainian ovcharka",
+    "ukrainian ovtcharka",
+    "ukrainian vivcharka",
+    "yuzhak"
+   ]
+  },
+  {
+   "id": "Q39187",
+   "name": "Tesem",
+   "title": "Tesem",
+   "tier": "buried",
+   "views": 17858,
+   "accept": [
+    "tesem"
+   ]
+  },
+  {
+   "id": "Q38518",
+   "name": "Moscow Watchdog",
+   "title": "Moscow Watchdog",
+   "tier": "buried",
+   "views": 17668,
+   "accept": [
+    "moscow watchdog",
+    "moskovskaya storozhevaya sobaka"
+   ]
+  },
+  {
+   "id": "Q29178",
+   "name": "Sapsali",
+   "title": "Sapsali",
+   "tier": "buried",
+   "views": 17621,
+   "accept": [
+    "sabsal gae",
+    "sapsal",
+    "sapsalgae",
+    "sapsali",
+    "sapsaree",
+    "sapsari"
+   ]
+  },
+  {
+   "id": "Q37824",
+   "name": "German Spaniel",
+   "title": "German Spaniel",
+   "tier": "buried",
+   "views": 17523,
+   "accept": [
+    "deutscher wachtelhund",
+    "german quail",
+    "german quail dog",
+    "german spaniel"
+   ]
+  },
+  {
+   "id": "Q37464",
+   "name": "Telomian",
+   "title": "Telomian",
+   "tier": "buried",
+   "views": 17515,
+   "accept": [
+    "telemonian",
+    "telomian"
+   ]
+  },
+  {
+   "id": "Q38018",
+   "name": "Longdog",
+   "title": "Longdog",
+   "tier": "buried",
+   "views": 17493,
+   "accept": [
+    "long dog",
+    "longdog"
+   ]
+  },
+  {
+   "id": "Q38394",
+   "name": "Transylvanian Hound",
+   "title": "Transylvanian Hound",
+   "tier": "buried",
+   "views": 17340,
+   "accept": [
+    "erdelyi kopo",
+    "hungarian hound",
+    "transylvania hound",
+    "transylvanian bloodhound",
+    "transylvanian hound",
+    "transylvanian scenthound"
+   ]
+  },
+  {
+   "id": "Q38074",
+   "name": "Cretan Hound",
+   "title": "Cretan Hound",
+   "tier": "buried",
+   "views": 17175,
+   "accept": [
+    "cretan harehound",
+    "cretan hound",
+    "cretan tracker",
+    "kritikos ichnilatis",
+    "kritikos lagonikos"
+   ]
+  },
+  {
+   "id": "Q38537",
+   "name": "Croatian Sheepdog",
+   "title": "Croatian Sheepdog",
+   "tier": "buried",
+   "views": 16946,
+   "accept": [
+    "croatian sheepdog",
+    "croatian shepherd",
+    "hrvatski ovcar"
+   ]
+  },
+  {
+   "id": "Q39185",
+   "name": "Tenterfield Terrier",
+   "title": "Tenterfield Terrier",
+   "tier": "buried",
+   "views": 16857,
+   "accept": [
+    "tenterfield terrier"
+   ]
+  },
+  {
+   "id": "Q38403",
+   "name": "Kromfohrländer",
+   "title": "Kromfohrländer",
+   "tier": "buried",
+   "views": 16731,
+   "accept": [
+    "kromfohlanders",
+    "kromfohrlander"
+   ]
+  },
+  {
+   "id": "Q38233",
+   "name": "Greek Harehound",
+   "title": "Greek Harehound",
+   "tier": "buried",
+   "views": 16719,
+   "accept": [
+    "greek harehound",
+    "hellenic hound"
+   ]
+  },
+  {
+   "id": "Q38552",
+   "name": "Hare Indian Dog",
+   "title": "Hare Indian Dog",
+   "tier": "buried",
+   "views": 16542,
+   "accept": [
+    "c familiaris lagopus",
+    "hare indian",
+    "hare indian dog"
+   ]
+  },
+  {
+   "id": "Q37795",
+   "name": "Romanian Raven Shepherd Dog",
+   "title": "Romanian Raven Shepherd Dog",
+   "tier": "buried",
+   "views": 16390,
+   "accept": [
+    "corb shepherd",
+    "romanian raven shepherd",
+    "romanian raven shepherd dog"
+   ]
+  },
+  {
+   "id": "Q3092983",
+   "name": "Argentine Pila",
+   "title": "Argentine Pila",
+   "tier": "buried",
+   "views": 16358,
+   "accept": [
+    "argentine pila",
+    "argentine pila dog",
+    "hairless khala"
+   ]
+  },
+  {
+   "id": "Q16861551",
+   "name": "Smithfield",
+   "title": "Smithfield (dog)",
+   "tier": "buried",
+   "views": 16225,
+   "accept": [
+    "smithfield",
+    "smithfield cattle dog",
+    "smithfield collie",
+    "smithfield dog",
+    "smithfield sheep dog",
+    "smithfield sheepdog"
+   ]
+  },
+  {
+   "id": "Q13551303",
+   "name": "New Zealand Heading Dog",
+   "title": "New Zealand Heading Dog",
+   "tier": "buried",
+   "views": 16169,
+   "accept": [
+    "new zealand heading",
+    "new zealand heading dog"
+   ]
+  },
+  {
+   "id": "Q1780869",
+   "name": "Dogue Brasileiro",
+   "title": "Dogue Brasileiro",
+   "tier": "buried",
+   "views": 16128,
+   "accept": [
+    "brazilian dogge",
+    "brazilian dogo",
+    "dogue brasileiro"
+   ]
+  },
+  {
+   "id": "Q38426",
+   "name": "Austrian Pinscher",
+   "title": "Austrian Pinscher",
+   "tier": "buried",
+   "views": 16076,
+   "accept": [
+    "austrian pinscher",
+    "austrian short haired pinscher",
+    "austrian shorthaired pinscher",
+    "osterreichischen kurzhaanigen pinscher",
+    "osterreichischer kurzhaariger pinscher",
+    "osterreichischer kurzhaarpinscher",
+    "osterreichischer pinscher"
+   ]
+  },
+  {
+   "id": "Q37478",
+   "name": "Beagle-Harrier",
+   "title": "Beagle-Harrier",
+   "tier": "buried",
+   "views": 15990,
+   "accept": [
+    "beagle harrier"
+   ]
+  },
+  {
+   "id": "Q38179",
+   "name": "Rampur Greyhound",
+   "title": "Rampur Greyhound",
+   "tier": "buried",
+   "views": 15929,
+   "accept": [
+    "north indian greyhound",
+    "rampur greyhound",
+    "rampur hound"
+   ]
+  },
+  {
+   "id": "Q37741",
+   "name": "Bouvier des Ardennes",
+   "title": "Bouvier des Ardennes",
+   "tier": "buried",
+   "views": 15795,
+   "accept": [
+    "ardennes cattle dog",
+    "bouvier des ardennes"
+   ]
+  },
+  {
+   "id": "Q38051",
+   "name": "Gończy Polski",
+   "title": "Gończy Polski",
+   "tier": "buried",
+   "views": 15743,
+   "accept": [
+    "gonczy polski",
+    "polish hunting",
+    "polish hunting dog",
+    "polish scenthound"
+   ]
+  },
+  {
+   "id": "Q37730",
+   "name": "Saint Miguel Cattle Dog",
+   "title": "Saint Miguel Cattle Dog",
+   "tier": "buried",
+   "views": 15575,
+   "accept": [
+    "azores cattle",
+    "azores cattle dog",
+    "azores cow dog",
+    "cao de fila de sao miguel",
+    "cao fila de sao miguel",
+    "saint miguel cattle",
+    "saint miguel cattle dog",
+    "sao miguel catch dog",
+    "sao miguel cattle dog",
+    "st miguel cattle dog"
+   ]
+  },
+  {
+   "id": "Q29160",
+   "name": "French Spaniel",
+   "title": "French Spaniel",
+   "tier": "buried",
+   "views": 15566,
+   "accept": [
+    "epagneul francais",
+    "french spaniel"
+   ]
+  },
+  {
+   "id": "Q38744",
+   "name": "Gull Dong",
+   "title": "Gull Dong",
+   "tier": "buried",
+   "views": 15496,
+   "accept": [
+    "gull dong",
+    "gull dongs"
+   ]
+  },
+  {
+   "id": "Q12599182",
+   "name": "Bulgae",
+   "title": "Bulgae",
+   "tier": "buried",
+   "views": 15465,
+   "accept": [
+    "boolgae",
+    "bul gae",
+    "bulgae",
+    "jeongeup boolgae",
+    "korean fire dog",
+    "korean flame dog"
+   ]
+  },
+  {
+   "id": "Q38013",
+   "name": "Jonangi",
+   "title": "Jonangi",
+   "tier": "buried",
+   "views": 15378,
+   "accept": [
+    "jonangi"
+   ]
+  },
+  {
+   "id": "Q113714849",
+   "name": "Hmong bobtail dog",
+   "title": "Hmong bobtail dog",
+   "tier": "buried",
+   "views": 15163,
+   "accept": [
+    "hmong bobtail",
+    "hmong bobtail dog"
+   ]
+  },
+  {
+   "id": "Q37728",
+   "name": "Braque Français",
+   "title": "Braque Français",
+   "tier": "buried",
+   "views": 15110,
+   "accept": [
+    "braque francais",
+    "braque francais type gascogne",
+    "braque francais type pyrenees",
+    "french gascony pointer",
+    "french pyrenean pointer"
+   ]
+  },
+  {
+   "id": "Q6915548",
+   "name": "Moscow Water Dog",
+   "title": "Moscow Water Dog",
+   "tier": "buried",
+   "views": 15042,
+   "accept": [
+    "moscow diver",
+    "moscow retriever",
+    "moscow water",
+    "moscow water dog",
+    "moskovsky vodolaz"
+   ]
+  },
+  {
+   "id": "Q37644",
+   "name": "Cimarrón Uruguayo",
+   "title": "Cimarrón Uruguayo",
+   "tier": "buried",
+   "views": 14729,
+   "accept": [
+    "cimarron uruguayo",
+    "perro cimarron",
+    "uroguayan feral dog",
+    "uroguyan feral dog",
+    "uruguayan cimarron"
+   ]
+  },
+  {
+   "id": "Q39103",
+   "name": "Russian Spaniel",
+   "title": "Russian Spaniel",
+   "tier": "buried",
+   "views": 14641,
+   "accept": [
+    "rosyjski spaniel",
+    "russian spaniel"
+   ]
+  },
+  {
+   "id": "Q38980",
+   "name": "Paisley Terrier",
+   "title": "Paisley Terrier",
+   "tier": "buried",
+   "views": 14627,
+   "accept": [
+    "clydesdale terrier",
+    "paisley terrier"
+   ]
+  },
+  {
+   "id": "Q3815586",
+   "name": "Carea Leonés",
+   "title": "Carea Leonés",
+   "tier": "buried",
+   "views": 14623,
+   "accept": [
+    "carea leones",
+    "perro leones de pastor"
+   ]
+  },
+  {
+   "id": "Q38642",
+   "name": "Cesky Terrier",
+   "title": "Cesky Terrier",
+   "tier": "buried",
+   "views": 14393,
+   "accept": [
+    "cesky terier",
+    "cesky terrier",
+    "czech terrier"
+   ]
+  },
+  {
+   "id": "Q37880",
+   "name": "Thai Bangkaew Dog",
+   "title": "Thai Bangkaew Dog",
+   "tier": "buried",
+   "views": 14384,
+   "accept": [
+    "bangkaew",
+    "bangkaew dog",
+    "thai bangkaew",
+    "thai bangkaew dog"
+   ]
+  },
+  {
+   "id": "Q37969",
+   "name": "Dutch Smoushond",
+   "title": "Dutch Smoushond",
+   "tier": "buried",
+   "views": 14339,
+   "accept": [
+    "dutch smoushond",
+    "hollandse smoushond"
+   ]
+  },
+  {
+   "id": "Q3182968",
+   "name": "Kangaroo dog",
+   "title": "Kangaroo dog",
+   "tier": "buried",
+   "views": 14236,
+   "accept": [
+    "kangaroo",
+    "kangaroo dog"
+   ]
+  },
+  {
+   "id": "Q38443",
+   "name": "Treeing Tennessee Brindle",
+   "title": "Treeing Tennessee Brindle",
+   "tier": "buried",
+   "views": 14188,
+   "accept": [
+    "tennessee treeing brindle",
+    "treeing tennessee brindle"
+   ]
+  },
+  {
+   "id": "Q38621",
+   "name": "Brazilian Terrier",
+   "title": "Brazilian Terrier",
+   "tier": "buried",
+   "views": 14109,
+   "accept": [
+    "brazilian terrier",
+    "fox paulistinha",
+    "terrier brasileiro"
+   ]
+  },
+  {
+   "id": "Q37976",
+   "name": "Japanese Terrier",
+   "title": "Japanese Terrier",
+   "tier": "buried",
+   "views": 14038,
+   "accept": [
+    "japanese terrier",
+    "kobe terrier",
+    "mikado terrier",
+    "nihon teria",
+    "nippon terrier",
+    "oyuki terrier"
+   ]
+  },
+  {
+   "id": "Q37764",
+   "name": "Continental Bulldog",
+   "title": "Continental Bulldog",
+   "tier": "buried",
+   "views": 13998,
+   "accept": [
+    "continental bulldog"
+   ]
+  },
+  {
+   "id": "Q326532",
+   "name": "Cão de Gado Transmontano",
+   "title": "Cão de Gado Transmontano",
+   "tier": "buried",
+   "views": 13993,
+   "accept": [
+    "cao de gado transmontano",
+    "transmontano cattle dog",
+    "transmontano mastiff"
+   ]
+  },
+  {
+   "id": "Q38092",
+   "name": "Kazakh Tazy",
+   "title": "Kazakh Tazy",
+   "tier": "buried",
+   "views": 13926,
+   "accept": [
+    "central asian tazi",
+    "kazakh tazy",
+    "middleasian greyhound",
+    "tazy"
+   ]
+  },
+  {
+   "id": "Q37473",
+   "name": "American Staghound",
+   "title": "American Staghound",
+   "tier": "buried",
+   "views": 13575,
+   "accept": [
+    "american lurcher",
+    "american staghound",
+    "cold blooded greyhound",
+    "longdog of the prairie"
+   ]
+  },
+  {
+   "id": "Q29033666",
+   "name": "Tahitian Dog",
+   "title": "Tahitian Dog",
+   "tier": "buried",
+   "views": 13437,
+   "accept": [
+    "dogs of tahiti",
+    "society island dog",
+    "society islands dog",
+    "tahitian",
+    "tahitian dog",
+    "tahitian dogs",
+    "tahitian poi dog",
+    "uri mahoi",
+    "uri maohi"
+   ]
+  },
+  {
+   "id": "Q37552",
+   "name": "Basset Bleu de Gascogne",
+   "title": "Basset Bleu de Gascogne",
+   "tier": "buried",
+   "views": 13426,
+   "accept": [
+    "basset bleu de gascogne",
+    "blue gascony basset"
+   ]
+  },
+  {
+   "id": "Q5429",
+   "name": "Polish Greyhound",
+   "title": "Polish Greyhound",
+   "tier": "buried",
+   "views": 13410,
+   "accept": [
+    "chart polski",
+    "polish greyhound"
+   ]
+  },
+  {
+   "id": "Q38509",
+   "name": "Campeiro Bulldog",
+   "title": "Campeiro Bulldog",
+   "tier": "buried",
+   "views": 13367,
+   "accept": [
+    "buldogue campeiro",
+    "campeiro bulldog",
+    "pampas bulldog"
+   ]
+  },
+  {
+   "id": "Q37692",
+   "name": "Barak hound",
+   "title": "Barak hound",
+   "tier": "buried",
+   "views": 13354,
+   "accept": [
+    "barak",
+    "barak dog",
+    "barak hound",
+    "bosanski ostrodlaki gonic",
+    "bosanski ostrodlaki gonic barak",
+    "bosnian barak",
+    "bosnian broken haired hound",
+    "bosnian coarse haired hound",
+    "bosnian hound",
+    "bosnian rough coated hound",
+    "bosnian rough haired hound",
+    "bosnian roughhaired hound",
+    "illyrian hound"
+   ]
+  },
+  {
+   "id": "Q59540",
+   "name": "Podenco Valenciano",
+   "title": "Podenco Valenciano",
+   "tier": "buried",
+   "views": 13223,
+   "accept": [
+    "podenco valenciano",
+    "xarnego valenciano"
+   ]
+  },
+  {
+   "id": "Q37632",
+   "name": "Braque du Bourbonnais",
+   "title": "Braque du Bourbonnais",
+   "tier": "buried",
+   "views": 13186,
+   "accept": [
+    "bourbonnais pointer",
+    "bourbonnais pointing dog",
+    "bourbonnaiser vorstehhund",
+    "bourbonnaisnseisoja",
+    "bracco del bourbonnais",
+    "braco del borbonesado",
+    "braque de bourbon",
+    "braque du bourbonnais"
+   ]
+  },
+  {
+   "id": "Q37958",
+   "name": "Eurohound",
+   "title": "Eurohound",
+   "tier": "buried",
+   "views": 13102,
+   "accept": [
+    "eurohound"
+   ]
+  },
+  {
+   "id": "Q38217",
+   "name": "Polish Hound",
+   "title": "Polish Hound",
+   "tier": "buried",
+   "views": 12988,
+   "accept": [
+    "ogar polski",
+    "polish hound"
+   ]
+  },
+  {
+   "id": "Q37561",
+   "name": "Basset Artésien Normand",
+   "title": "Basset Artésien Normand",
+   "tier": "buried",
+   "views": 12973,
+   "accept": [
+    "basset artesien normand",
+    "norman artesian basset"
+   ]
+  },
+  {
+   "id": "Q38041",
+   "name": "Hanover Hound",
+   "title": "Hanover Hound",
+   "tier": "buried",
+   "views": 12944,
+   "accept": [
+    "hanover hound",
+    "hanoverian hound",
+    "hanoverian scenthound",
+    "hanoverian schweisshund",
+    "schweisshund"
+   ]
+  },
+  {
+   "id": "Q37678",
+   "name": "Chortai",
+   "title": "Chortai",
+   "tier": "buried",
+   "views": 12924,
+   "accept": [
+    "chortai",
+    "chortaj",
+    "hortaya borzaya"
+   ]
+  },
+  {
+   "id": "Q5643151",
+   "name": "Halls Heeler",
+   "title": "Halls Heeler",
+   "tier": "buried",
+   "views": 12916,
+   "accept": [
+    "halls heeler"
+   ]
+  },
+  {
+   "id": "Q37798",
+   "name": "Blue Picardy Spaniel",
+   "title": "Blue Picardy Spaniel",
+   "tier": "buried",
+   "views": 12908,
+   "accept": [
+    "bleu picard",
+    "blue picardy spaniel",
+    "epagneul bleu de picardi",
+    "epagneul bleu de picardie"
+   ]
+  },
+  {
+   "id": "Q137596607",
+   "name": "Havapoo",
+   "title": "Havapoo",
+   "tier": "buried",
+   "views": 12819,
+   "accept": [
+    "havapoo"
+   ]
+  },
+  {
+   "id": "Q113640408",
+   "name": "Bắc Hà dog",
+   "title": "Bắc Hà dog",
+   "tier": "buried",
+   "views": 12814,
+   "accept": [
+    "bac ha",
+    "bac ha dog",
+    "cho bac ha",
+    "vietspitz"
+   ]
+  },
+  {
+   "id": "Q37769",
+   "name": "Grand Bleu de Gascogne",
+   "title": "Grand Bleu de Gascogne",
+   "tier": "buried",
+   "views": 12697,
+   "accept": [
+    "bleu de gascogne",
+    "grand bleu de gascogne",
+    "great gascony blue",
+    "great gascony hound"
+   ]
+  },
+  {
+   "id": "Q39587",
+   "name": "Scotch Collie",
+   "title": "Scotch Collie",
+   "tier": "buried",
+   "views": 12695,
+   "accept": [
+    "scotch collie"
+   ]
+  },
+  {
+   "id": "Q37838",
+   "name": "German Hound",
+   "title": "German Hound",
+   "tier": "buried",
+   "views": 12693,
+   "accept": [
+    "deutsche bracke",
+    "german bracke",
+    "german hound"
+   ]
+  },
+  {
+   "id": "Q38961",
+   "name": "Black Norwegian Elkhound",
+   "title": "Black Norwegian Elkhound",
+   "tier": "buried",
+   "views": 12681,
+   "accept": [
+    "black elkhound",
+    "black norwegian elkhound",
+    "norsk elghund black",
+    "norsk elghund sort",
+    "norwegian elkhound black",
+    "norwegian elkhound sort"
+   ]
+  },
+  {
+   "id": "Q6003137",
+   "name": "Zerdava",
+   "title": "Zerdava",
+   "tier": "buried",
+   "views": 12540,
+   "accept": [
+    "kapi kopegi",
+    "zerdava",
+    "zerdeva"
+   ]
+  },
+  {
+   "id": "Q5401146",
+   "name": "Ryukyu dog",
+   "title": "Ryukyu dog",
+   "tier": "buried",
+   "views": 12508,
+   "accept": [
+    "okinawa native dog",
+    "ryukyu",
+    "ryukyu dog",
+    "ryukyu inu"
+   ]
+  },
+  {
+   "id": "Q11385",
+   "name": "Austrian Black and Tan Hound",
+   "title": "Austrian Black and Tan Hound",
+   "tier": "buried",
+   "views": 12490,
+   "accept": [
+    "austrian black and tan hound",
+    "austrian brandlbracke",
+    "brandlbracke"
+   ]
+  },
+  {
+   "id": "Q37827",
+   "name": "Drentse Patrijshond",
+   "title": "Drentse Patrijshond",
+   "tier": "buried",
+   "views": 12451,
+   "accept": [
+    "drentsche partridge dog",
+    "drentsche patrijshond",
+    "drentse patrijshond",
+    "dutch partridge dog",
+    "hollanninpeltopyykoira",
+    "perdiguero de drenthe",
+    "spaniel perdigueiro de drente"
+   ]
+  },
+  {
+   "id": "Q38925",
+   "name": "Norrbottenspets",
+   "title": "Norrbottenspets",
+   "tier": "buried",
+   "views": 12427,
+   "accept": [
+    "norbottenspets",
+    "norbottenspetz",
+    "norbottenspitz",
+    "nordic spitz",
+    "norrbottenspets",
+    "pohjanpystykorva",
+    "spitz de norboten"
+   ]
+  },
+  {
+   "id": "Q37954",
+   "name": "Karst Shepherd",
+   "title": "Karst Shepherd",
+   "tier": "buried",
+   "views": 12203,
+   "accept": [
+    "karst shepherd",
+    "karst shepherd dog",
+    "krasevec",
+    "kraski ovcar",
+    "krasky ovcar"
+   ]
+  },
+  {
+   "id": "Q20860",
+   "name": "Wetterhoun",
+   "title": "Wetterhoun",
+   "tier": "buried",
+   "views": 12183,
+   "accept": [
+    "dutch spaniel",
+    "dutch spaniels",
+    "dutch water dog",
+    "frisian water dog",
+    "otterhoun",
+    "wetterhoun"
+   ]
+  },
+  {
+   "id": "Q5313816",
+   "name": "Dumfriesshire hound",
+   "title": "Dumfriesshire hound",
+   "tier": "buried",
+   "views": 12180,
+   "accept": [
+    "dumfriesshire hound"
+   ]
+  },
+  {
+   "id": "Q38023",
+   "name": "Lupo Italiano",
+   "title": "Lupo Italiano",
+   "tier": "buried",
+   "views": 12176,
+   "accept": [
+    "lupo italiano"
+   ]
+  },
+  {
+   "id": "Q38871",
+   "name": "Magyar Agár",
+   "title": "Magyar Agár",
+   "tier": "buried",
+   "views": 12138,
+   "accept": [
+    "agar",
+    "hungarian greyhound",
+    "hungarian sighthound",
+    "magyar agar"
+   ]
+  },
+  {
+   "id": "Q39130",
+   "name": "Swedish Lapphund",
+   "title": "Swedish Lapphund",
+   "tier": "buried",
+   "views": 11966,
+   "accept": [
+    "swedish lapphund"
+   ]
+  },
+  {
+   "id": "Q39126",
+   "name": "Sabueso Español",
+   "title": "Sabueso Español",
+   "tier": "buried",
+   "views": 11755,
+   "accept": [
+    "cantabrian scenthound",
+    "large spanish hound",
+    "sabueso cantabro",
+    "sabueso espanol",
+    "sabueso hound",
+    "spanish beagle",
+    "spanish hound"
+   ]
+  },
+  {
+   "id": "Q38463",
+   "name": "Cumberland Sheepdog",
+   "title": "Cumberland Sheepdog",
+   "tier": "buried",
+   "views": 11726,
+   "accept": [
+    "cumberland sheepdog"
+   ]
+  },
+  {
+   "id": "Q30896831",
+   "name": "Pastore della Lessinia e del Lagorai",
+   "title": "Pastore della Lessinia e del Lagorai",
+   "tier": "buried",
+   "views": 11671,
+   "accept": [
+    "lessinia and lagorai shepherd",
+    "pastore della lessinia e del lagorai"
+   ]
+  },
+  {
+   "id": "Q3398688",
+   "name": "Welsh Hound",
+   "title": "Welsh Hound",
+   "tier": "buried",
+   "views": 11584,
+   "accept": [
+    "welsh hound"
+   ]
+  },
+  {
+   "id": "Q37541",
+   "name": "Anatolian Shepherd",
+   "title": "Anatolian Shepherd",
+   "tier": "buried",
+   "views": 11260,
+   "accept": [
+    "anatolian shepherd"
+   ]
+  },
+  {
+   "id": "Q38030",
+   "name": "Picardy Spaniel",
+   "title": "Picardy Spaniel",
+   "tier": "buried",
+   "views": 11059,
+   "accept": [
+    "epagneul picard",
+    "picardy spaniel"
+   ]
+  },
+  {
+   "id": "Q37775",
+   "name": "Drever",
+   "title": "Drever",
+   "tier": "buried",
+   "views": 10938,
+   "accept": [
+    "drever",
+    "swedish beagle",
+    "swedish dachsbracke"
+   ]
+  },
+  {
+   "id": "Q37758",
+   "name": "Artois Hound",
+   "title": "Artois Hound",
+   "tier": "buried",
+   "views": 10907,
+   "accept": [
+    "artois hound",
+    "chien dartois"
+   ]
+  },
+  {
+   "id": "Q38202",
+   "name": "Rastreador Brasileiro",
+   "title": "Rastreador Brasileiro",
+   "tier": "buried",
+   "views": 10907,
+   "accept": [
+    "rastreador brasileiro"
+   ]
+  },
+  {
+   "id": "Q12593214",
+   "name": "Donggyeongi",
+   "title": "Donggyeongi",
+   "tier": "buried",
+   "views": 10820,
+   "accept": [
+    "daeng gyeong",
+    "dong gyeong",
+    "donggyeongi"
+   ]
+  },
+  {
+   "id": "Q39283",
+   "name": "Limer",
+   "title": "Limer",
+   "tier": "buried",
+   "views": 10794,
+   "accept": [
+    "lime hound",
+    "limer",
+    "limier",
+    "lyam",
+    "lymer"
+   ]
+  },
+  {
+   "id": "Q39332",
+   "name": "Russo-European Laika",
+   "title": "Russo-European Laika",
+   "tier": "buried",
+   "views": 10763,
+   "accept": [
+    "russian european laika",
+    "russo european laika"
+   ]
+  },
+  {
+   "id": "Q1753948",
+   "name": "Mackenzie River husky",
+   "title": "Mackenzie River husky",
+   "tier": "buried",
+   "views": 10763,
+   "accept": [
+    "freight husky",
+    "mackenzie freight husky",
+    "mackenzie husky",
+    "mackenzie river husky"
+   ]
+  },
+  {
+   "id": "Q39113",
+   "name": "Northern Inuit Dog",
+   "title": "Northern Inuit Dog",
+   "tier": "buried",
+   "views": 10697,
+   "accept": [
+    "northern inuit",
+    "northern inuit dog"
+   ]
+  },
+  {
+   "id": "Q39225",
+   "name": "Southern Hound",
+   "title": "Southern Hound",
+   "tier": "buried",
+   "views": 10678,
+   "accept": [
+    "southern hound"
+   ]
+  },
+  {
+   "id": "Q38416",
+   "name": "East Siberian Laika",
+   "title": "East Siberian Laika",
+   "tier": "buried",
+   "views": 10644,
+   "accept": [
+    "east siberian laika",
+    "vostotchno sibirskaia laika"
+   ]
+  },
+  {
+   "id": "Q10437609",
+   "name": "Serrano Bulldog",
+   "title": "Serrano Bulldog",
+   "tier": "buried",
+   "views": 10577,
+   "accept": [
+    "buldogue serrano",
+    "serrano bulldog"
+   ]
+  },
+  {
+   "id": "Q15618573",
+   "name": "Lucas Terrier",
+   "title": "Lucas Terrier",
+   "tier": "buried",
+   "views": 10573,
+   "accept": [
+    "lucas terrier"
+   ]
+  },
+  {
+   "id": "Q37482",
+   "name": "Anglo-Français de Petite Vénerie",
+   "title": "Anglo-Français de Petite Vénerie",
+   "tier": "buried",
+   "views": 10429,
+   "accept": [
+    "anglo francais de moyen venerie",
+    "anglo francais de petit venerie",
+    "anglo francais de petite venerie",
+    "medium sized anglo french hound"
+   ]
+  },
+  {
+   "id": "Q107303989",
+   "name": "Buckhound",
+   "title": "Buckhound",
+   "tier": "buried",
+   "views": 10382,
+   "accept": [
+    "buckhound"
+   ]
+  },
+  {
+   "id": "Q39095",
+   "name": "Westphalian Dachsbracke",
+   "title": "Westphalian Dachsbracke",
+   "tier": "buried",
+   "views": 10329,
+   "accept": [
+    "westfalische dachsbracke",
+    "westphalian dachsbracke"
+   ]
+  },
+  {
+   "id": "Q37771",
+   "name": "Corsican Dog",
+   "title": "Corsican Dog",
+   "tier": "buried",
+   "views": 10328,
+   "accept": [
+    "corsican",
+    "corsican dog",
+    "cursinu"
+   ]
+  },
+  {
+   "id": "Q6924947",
+   "name": "Treeing Feist",
+   "title": "Treeing Feist",
+   "tier": "buried",
+   "views": 10271,
+   "accept": [
+    "mountain feist",
+    "treeing feist"
+   ]
+  },
+  {
+   "id": "Q123807528",
+   "name": "Fu Quan",
+   "title": "Fu Quan",
+   "tier": "buried",
+   "views": 10232,
+   "accept": [
+    "fu quan"
+   ]
+  },
+  {
+   "id": "Q39106",
+   "name": "North Country Beagle",
+   "title": "North Country Beagle",
+   "tier": "buried",
+   "views": 10232,
+   "accept": [
+    "north country beagle",
+    "northern beagle",
+    "northern hound"
+   ]
+  },
+  {
+   "id": "Q37637",
+   "name": "Billy",
+   "title": "Billy (dog breed)",
+   "tier": "buried",
+   "views": 10176,
+   "accept": [
+    "billy",
+    "billy dog"
+   ]
+  },
+  {
+   "id": "Q492644",
+   "name": "Jeju dog",
+   "title": "Jeju dog",
+   "tier": "buried",
+   "views": 10110,
+   "accept": [
+    "chaeju",
+    "cheju dog",
+    "jeju",
+    "jeju dog",
+    "jejugae"
+   ]
+  },
+  {
+   "id": "Q3955667",
+   "name": "Seppala Siberian Sleddog",
+   "title": "Seppala Siberian Sleddog",
+   "tier": "buried",
+   "views": 10071,
+   "accept": [
+    "seppala siberian sleddog"
+   ]
+  },
+  {
+   "id": "Q37941",
+   "name": "Grand Griffon Vendéen",
+   "title": "Grand Griffon Vendéen",
+   "tier": "buried",
+   "views": 9965,
+   "accept": [
+    "french griffon vendeen",
+    "grand griffon vendeen"
+   ]
+  },
+  {
+   "id": "Q22286569",
+   "name": "Old Spanish Pointer",
+   "title": "Old Spanish Pointer",
+   "tier": "buried",
+   "views": 9940,
+   "accept": [
+    "old spanish pointer",
+    "perro de punta espanol"
+   ]
+  },
+  {
+   "id": "Q12908317",
+   "name": "Macedonian Shepherd Dog",
+   "title": "Macedonian Shepherd Dog",
+   "tier": "buried",
+   "views": 9900,
+   "accept": [
+    "macedonian karaman",
+    "macedonian shepherd",
+    "macedonian shepherd dog",
+    "makedonsko ovcharko kuche"
+   ]
+  },
+  {
+   "id": "Q38963",
+   "name": "Slovak Cuvac",
+   "title": "Slovak Cuvac",
+   "tier": "buried",
+   "views": 9826,
+   "accept": [
+    "slovac cuvac",
+    "slovak chuvach",
+    "slovak cuvac",
+    "slovakian chuvach",
+    "slovensky cuvac",
+    "tatra chuvach",
+    "tatra tchouvatch"
+   ]
+  },
+  {
+   "id": "Q37974",
+   "name": "Kerry Beagle",
+   "title": "Kerry Beagle",
+   "tier": "buried",
+   "views": 9819,
+   "accept": [
+    "kerry beagle",
+    "kerry beagles"
+   ]
+  },
+  {
+   "id": "Q16892010",
+   "name": "Tibetan Kyi Apso",
+   "title": "Tibetan Kyi Apso",
+   "tier": "buried",
+   "views": 9776,
+   "accept": [
+    "kinnaur sheepdog",
+    "tibetan kyi apso"
+   ]
+  },
+  {
+   "id": "Q37645",
+   "name": "Briquet Griffon Vendéen",
+   "title": "Briquet Griffon Vendéen",
+   "tier": "buried",
+   "views": 9760,
+   "accept": [
+    "briquet griffon vendeen",
+    "briquette griffon vendeen"
+   ]
+  },
+  {
+   "id": "Q39078",
+   "name": "Posavac Hound",
+   "title": "Posavac Hound",
+   "tier": "buried",
+   "views": 9717,
+   "accept": [
+    "posavac hound",
+    "posavaski gonici",
+    "posavaz hound",
+    "posavian hound",
+    "posavski gonic"
+   ]
+  },
+  {
+   "id": "Q38165",
+   "name": "Portuguese Pointer",
+   "title": "Portuguese Pointer",
+   "tier": "buried",
+   "views": 9548,
+   "accept": [
+    "perdigueiro portugues",
+    "portuguese pointer"
+   ]
+  },
+  {
+   "id": "Q37574",
+   "name": "Serbian Hound",
+   "title": "Serbian Hound",
+   "tier": "buried",
+   "views": 9532,
+   "accept": [
+    "balkan hound",
+    "serbian hound"
+   ]
+  },
+  {
+   "id": "Q37840",
+   "name": "Finnish Hound",
+   "title": "Finnish Hound",
+   "tier": "buried",
+   "views": 9440,
+   "accept": [
+    "finnish bracke",
+    "finnish hound"
+   ]
+  },
+  {
+   "id": "Q1779696",
+   "name": "Danish Spitz",
+   "title": "Danish Spitz",
+   "tier": "buried",
+   "views": 9213,
+   "accept": [
+    "danish spitz"
+   ]
+  },
+  {
+   "id": "Q39084",
+   "name": "Tyrolean Hound",
+   "title": "Tyrolean Hound",
+   "tier": "buried",
+   "views": 9207,
+   "accept": [
+    "tiroler bracke",
+    "tyrolean hound"
+   ]
+  },
+  {
+   "id": "Q37664",
+   "name": "Ariège Pointer",
+   "title": "Ariège Pointer",
+   "tier": "buried",
+   "views": 9198,
+   "accept": [
+    "ariege pointer",
+    "ariege pointing dog",
+    "braque dariege",
+    "braque de lariege",
+    "braque de toulouse",
+    "braque du midi"
+   ]
+  },
+  {
+   "id": "Q38434",
+   "name": "Chien-gris",
+   "title": "Chien-gris",
+   "tier": "buried",
+   "views": 9176,
+   "accept": [
+    "chien gris",
+    "chien gris de saint louis",
+    "dun hound",
+    "gris de saint louis"
+   ]
+  },
+  {
+   "id": "Q39254",
+   "name": "Phalène",
+   "title": "Phalène",
+   "tier": "buried",
+   "views": 9123,
+   "accept": [
+    "phalene"
+   ]
+  },
+  {
+   "id": "Q39157",
+   "name": "Schapendoes",
+   "title": "Schapendoes",
+   "tier": "buried",
+   "views": 9116,
+   "accept": [
+    "dutch schapendoes",
+    "schapendoes"
+   ]
+  },
+  {
+   "id": "Q39334",
+   "name": "Pachón Navarro",
+   "title": "Pachón Navarro",
+   "tier": "buried",
+   "views": 9021,
+   "accept": [
+    "nafar eper txakurra",
+    "nafarroako eper txakur",
+    "navarran pointer",
+    "navarro pointer",
+    "pachon",
+    "pachon de victoria",
+    "pachon de vitoria",
+    "pachon espanol",
+    "pachon navarro",
+    "pachones navarros",
+    "perdiguero comun",
+    "perdiguero navarro"
+   ]
+  },
+  {
+   "id": "Q39210",
+   "name": "Slovak Rough-haired Pointer",
+   "title": "Slovak Rough-haired Pointer",
+   "tier": "buried",
+   "views": 9016,
+   "accept": [
+    "slovak rough haired pointer",
+    "slovakian rough haired pointer",
+    "slovakian wire haired pointer",
+    "slovakian wire haired pointing dog",
+    "slovakian wirehaired pointer"
+   ]
+  },
+  {
+   "id": "Q9053651",
+   "name": "Patagonian Sheepdog",
+   "title": "Patagonian Sheepdog",
+   "tier": "buried",
+   "views": 8991,
+   "accept": [
+    "magellan sheep dog",
+    "ovejero magallanico",
+    "patagonian sheepdog"
+   ]
+  },
+  {
+   "id": "Q17446281",
+   "name": "Colombian Fino Hound",
+   "title": "Colombian Fino Hound",
+   "tier": "buried",
+   "views": 8987,
+   "accept": [
+    "colombian fino hound",
+    "perro fino colombiano"
+   ]
+  },
+  {
+   "id": "Q37993",
+   "name": "Griffon Fauve de Bretagne",
+   "title": "Griffon Fauve de Bretagne",
+   "tier": "buried",
+   "views": 8971,
+   "accept": [
+    "fauve de bretagne",
+    "fawn brittany griffon",
+    "griffon fauve de bretagne"
+   ]
+  },
+  {
+   "id": "Q2642504",
+   "name": "Karelo-Finnish Laika",
+   "title": "Karelo-Finnish Laika",
+   "tier": "buried",
+   "views": 8891,
+   "accept": [
+    "karelo finnish laika",
+    "karelo finskaya laika",
+    "karero finnish laika",
+    "karjalais suomalainen laika",
+    "laika karelo finskaya",
+    "suomenpystykorva"
+   ]
+  },
+  {
+   "id": "Q38038",
+   "name": "Bruno Jura Hound",
+   "title": "Bruno Jura Hound",
+   "tier": "buried",
+   "views": 8875,
+   "accept": [
+    "bruno jura hound",
+    "bruno saint hubert francais",
+    "jura type st hubert"
+   ]
+  },
+  {
+   "id": "Q2410835",
+   "name": "Sardinian Shepherd Dog",
+   "title": "Sardinian Shepherd Dog",
+   "tier": "buried",
+   "views": 8813,
+   "accept": [
+    "pastore fonnese",
+    "sardinian sheperd dog",
+    "sardinian shepherd",
+    "sardinian shepherd dog"
+   ]
+  },
+  {
+   "id": "Q37727",
+   "name": "Braque d'Auvergne",
+   "title": "Braque d'Auvergne",
+   "tier": "buried",
+   "views": 8783,
+   "accept": [
+    "auvergne pointer",
+    "braque dauvergne"
+   ]
+  },
+  {
+   "id": "Q39083",
+   "name": "Porcelaine",
+   "title": "Porcelaine",
+   "tier": "buried",
+   "views": 8678,
+   "accept": [
+    "briquet franc comtois",
+    "chien de franche comte",
+    "chien de franche comtee",
+    "franche comte dog",
+    "franche comte dog breed",
+    "franche comte dogbreed",
+    "franche comtee dog",
+    "franche comtee dog breed",
+    "franche comtee dogbreed",
+    "porcelaine"
+   ]
+  },
+  {
+   "id": "Q37656",
+   "name": "Braque Dupuy",
+   "title": "Braque Dupuy",
+   "tier": "buried",
+   "views": 8555,
+   "accept": [
+    "braque du puy",
+    "braque dupuy",
+    "braque dupy",
+    "dupuy pointer"
+   ]
+  },
+  {
+   "id": "Q38199",
+   "name": "Burgos Pointer",
+   "title": "Burgos Pointer",
+   "tier": "buried",
+   "views": 8521,
+   "accept": [
+    "burgalese pointer",
+    "burgos pointer",
+    "burgos pointing dog",
+    "burgos retriever",
+    "perdiguero de burgos"
+   ]
+  },
+  {
+   "id": "Q107210039",
+   "name": "Mi-Ki",
+   "title": "Mi-Ki",
+   "tier": "buried",
+   "views": 8441,
+   "accept": [
+    "mi ki",
+    "miki"
+   ]
+  },
+  {
+   "id": "Q168788",
+   "name": "Barbado da Terceira",
+   "title": "Barbado da Terceira",
+   "tier": "buried",
+   "views": 8397,
+   "accept": [
+    "barbado da terceira",
+    "terceira cattle dog"
+   ]
+  },
+  {
+   "id": "Q1752116",
+   "name": "Segugio Maremmano",
+   "title": "Segugio Maremmano",
+   "tier": "buried",
+   "views": 8358,
+   "accept": [
+    "segugio maremmano"
+   ]
+  },
+  {
+   "id": "Q3322296",
+   "name": "Can de Palleiro",
+   "title": "Can de Palleiro",
+   "tier": "buried",
+   "views": 8350,
+   "accept": [
+    "can de palleiro",
+    "galician cattledog",
+    "galician palleiro dog",
+    "palleiro",
+    "palleiro shepherd dog"
+   ]
+  },
+  {
+   "id": "Q7051108",
+   "name": "Norfolk Spaniel",
+   "title": "Norfolk Spaniel",
+   "tier": "buried",
+   "views": 8332,
+   "accept": [
+    "norfolk spaniel"
+   ]
+  },
+  {
+   "id": "Q113570342",
+   "name": "Assyrian Mastiff",
+   "title": "Assyrian Mastiff",
+   "tier": "buried",
+   "views": 8329,
+   "accept": [
+    "assyrian mastiff"
+   ]
+  },
+  {
+   "id": "Q37650",
+   "name": "Dunker",
+   "title": "Dunker",
+   "tier": "buried",
+   "views": 8279,
+   "accept": [
+    "dunker",
+    "norwegian hound"
+   ]
+  },
+  {
+   "id": "Q37487",
+   "name": "Ariégeois",
+   "title": "Ariégeois",
+   "tier": "buried",
+   "views": 8184,
+   "accept": [
+    "ariegeois"
+   ]
+  },
+  {
+   "id": "Q38729",
+   "name": "Estonian Hound",
+   "title": "Estonian Hound",
+   "tier": "buried",
+   "views": 8172,
+   "accept": [
+    "estonian hound"
+   ]
+  },
+  {
+   "id": "Q113697158",
+   "name": "Lài dog",
+   "title": "Lài dog",
+   "tier": "buried",
+   "views": 8169,
+   "accept": [
+    "lai dog"
+   ]
+  },
+  {
+   "id": "Q38099",
+   "name": "Castro Laboreiro Dog",
+   "title": "Castro Laboreiro Dog",
+   "tier": "buried",
+   "views": 8156,
+   "accept": [
+    "cao de castro laboreiro",
+    "castro laboreiro",
+    "castro laboreiro dog",
+    "dog of castro laboreiro",
+    "portuguese cattle",
+    "portuguese cattle dog",
+    "portuguese cattledog",
+    "portuguese watch dog",
+    "portuguese watchdog"
+   ]
+  },
+  {
+   "id": "Q38409",
+   "name": "Griffon Nivernais",
+   "title": "Griffon Nivernais",
+   "tier": "buried",
+   "views": 8063,
+   "accept": [
+    "griffon nervais",
+    "griffon nivernais"
+   ]
+  },
+  {
+   "id": "Q125867201",
+   "name": "Langqing Quan",
+   "title": "Langqing Quan",
+   "tier": "buried",
+   "views": 8051,
+   "accept": [
+    "langqing quan"
+   ]
+  },
+  {
+   "id": "Q11288588",
+   "name": "Welsh Hillman",
+   "title": "Welsh Hillman",
+   "tier": "buried",
+   "views": 7967,
+   "accept": [
+    "welsh hillman",
+    "welsh hillman dog"
+   ]
+  },
+  {
+   "id": "Q29047",
+   "name": "Cantabrian Water Dog",
+   "title": "Cantabrian Water Dog",
+   "tier": "buried",
+   "views": 7963,
+   "accept": [
+    "cantabrian water",
+    "cantabrian water dog",
+    "perro de agua cantabrico",
+    "perro de agua del cantabrico"
+   ]
+  },
+  {
+   "id": "Q10466096",
+   "name": "Dalbo dog",
+   "title": "Dalbo dog",
+   "tier": "buried",
+   "views": 7912,
+   "accept": [
+    "dalbo",
+    "dalbo dog",
+    "dalbohund"
+   ]
+  },
+  {
+   "id": "Q38102",
+   "name": "Slovenský kopov",
+   "title": "Slovenský kopov",
+   "tier": "buried",
+   "views": 7812,
+   "accept": [
+    "black forest hound",
+    "kopov",
+    "slovakian hound",
+    "slovensky kopov"
+   ]
+  },
+  {
+   "id": "Q120207747",
+   "name": "Ramanadhapuram Mandai",
+   "title": "Ramanadhapuram Mandai",
+   "tier": "buried",
+   "views": 7796,
+   "accept": [
+    "ramanadhapuram mandai"
+   ]
+  },
+  {
+   "id": "Q107804694",
+   "name": "Sarail Hound",
+   "title": "Sarail Hound",
+   "tier": "buried",
+   "views": 7713,
+   "accept": [
+    "bangladesh hound",
+    "bengal hound",
+    "sarail hound",
+    "soriala greyhound"
+   ]
+  },
+  {
+   "id": "Q38631",
+   "name": "Montenegrin Mountain Hound",
+   "title": "Montenegrin Mountain Hound",
+   "tier": "buried",
+   "views": 7708,
+   "accept": [
+    "crnogorski planinski gonic",
+    "montenegrin mountain hound",
+    "serbian mountain hound",
+    "yugoslavian hound",
+    "yugoslavian mountain hound"
+   ]
+  },
+  {
+   "id": "Q16893163",
+   "name": "Terceira Mastiff",
+   "title": "Terceira Mastiff",
+   "tier": "buried",
+   "views": 7697,
+   "accept": [
+    "cao de fila da terceira",
+    "terceira mastiff"
+   ]
+  },
+  {
+   "id": "Q7279114",
+   "name": "Rache",
+   "title": "Rache",
+   "tier": "buried",
+   "views": 7665,
+   "accept": [
+    "rache",
+    "running hound"
+   ]
+  },
+  {
+   "id": "Q111913522",
+   "name": "Liangshan Dog",
+   "title": "Liangshan Dog",
+   "tier": "buried",
+   "views": 7599,
+   "accept": [
+    "liangshan",
+    "liangshan dog"
+   ]
+  },
+  {
+   "id": "Q96379844",
+   "name": "Grand Fauve de Bretagne",
+   "title": "Grand Fauve de Bretagne",
+   "tier": "buried",
+   "views": 7578,
+   "accept": [
+    "grand fauve de bretagne"
+   ]
+  },
+  {
+   "id": "Q37659",
+   "name": "Ca Rater Mallorquí",
+   "title": "Ca Rater Mallorquí",
+   "tier": "buried",
+   "views": 7502,
+   "accept": [
+    "ca rater mallorqui",
+    "majorca ratter",
+    "mallorcan ratter",
+    "ratonero mallorquin"
+   ]
+  },
+  {
+   "id": "Q4354350",
+   "name": "Gaucho sheepdog",
+   "title": "Gaucho sheepdog",
+   "tier": "buried",
+   "views": 7483,
+   "accept": [
+    "brazilian collie",
+    "brazilian gaucho sheepdog",
+    "gaucho sheepdog",
+    "ovelheiro gaucho"
+   ]
+  },
+  {
+   "id": "Q38563",
+   "name": "Chilean Terrier",
+   "title": "Chilean Terrier",
+   "tier": "buried",
+   "views": 7460,
+   "accept": [
+    "chilean fox terrier",
+    "chilean foxterrier",
+    "chilean rat terrier",
+    "chilean terrier"
+   ]
+  },
+  {
+   "id": "Q37991",
+   "name": "Griffon Bleu de Gascogne",
+   "title": "Griffon Bleu de Gascogne",
+   "tier": "buried",
+   "views": 7343,
+   "accept": [
+    "blue gascony griffon",
+    "griffon bleu de gascogne"
+   ]
+  },
+  {
+   "id": "Q107444456",
+   "name": "King's White Hound",
+   "title": "King's White Hound",
+   "tier": "buried",
+   "views": 7300,
+   "accept": [
+    "chien blanc du roi",
+    "kings white hound"
+   ]
+  },
+  {
+   "id": "Q38182",
+   "name": "Pastor Garafiano",
+   "title": "Pastor Garafiano",
+   "tier": "buried",
+   "views": 7235,
+   "accept": [
+    "garafian shepherd",
+    "pastor garafiano",
+    "perro de pastor garafiano"
+   ]
+  },
+  {
+   "id": "Q38901",
+   "name": "Lithuanian Hound",
+   "title": "Lithuanian Hound",
+   "tier": "buried",
+   "views": 7220,
+   "accept": [
+    "lithuanian hound"
+   ]
+  },
+  {
+   "id": "Q4353804",
+   "name": "Hällefors Elkhound",
+   "title": "Hällefors Elkhound",
+   "tier": "buried",
+   "views": 7167,
+   "accept": [
+    "hallefors elkhound",
+    "halleforshund"
+   ]
+  },
+  {
+   "id": "Q17521154",
+   "name": "Segugio Italiano",
+   "title": "Segugio Italiano",
+   "tier": "buried",
+   "views": 7161,
+   "accept": [
+    "italian hound",
+    "segugio italiano"
+   ]
+  },
+  {
+   "id": "Q37649",
+   "name": "Ca de Bestiar",
+   "title": "Ca de Bestiar",
+   "tier": "buried",
+   "views": 7123,
+   "accept": [
+    "ca de bestiar",
+    "ca de bestiar perro de pastor mallorquin",
+    "majorca sheepdog",
+    "majorca shepherd",
+    "majorca shepherd dog",
+    "perro de pastor mallorquin"
+   ]
+  },
+  {
+   "id": "Q38638",
+   "name": "Istrian Shorthaired Hound",
+   "title": "Istrian Shorthaired Hound",
+   "tier": "buried",
+   "views": 7104,
+   "accept": [
+    "istarski kratkodlaki gonic",
+    "istrian short haired hound",
+    "istrian shorthaired hound"
+   ]
+  },
+  {
+   "id": "Q3270663",
+   "name": "Bohemian Spotted Dog",
+   "title": "Bohemian Spotted Dog",
+   "tier": "buried",
+   "views": 7097,
+   "accept": [
+    "bohemian spotted",
+    "bohemian spotted dog",
+    "cesky strakaty pes",
+    "czech spotted dog",
+    "horaks laboratory dog",
+    "horakuv laboratorni pes",
+    "strakac"
+   ]
+  },
+  {
+   "id": "Q5758089",
+   "name": "Tarsus çatalburun",
+   "title": "Tarsus çatalburun",
+   "tier": "buried",
+   "views": 7046,
+   "accept": [
+    "catalburun",
+    "catalburun pointer",
+    "tarsus catalburun",
+    "tarsus fork nose",
+    "tarsus pointer",
+    "turkish fork nose",
+    "turkish pointer",
+    "turkish split nosed pointer"
+   ]
+  },
+  {
+   "id": "Q37997",
+   "name": "Gascon Saintongeois",
+   "title": "Gascon Saintongeois",
+   "tier": "buried",
+   "views": 7043,
+   "accept": [
+    "gascon de saintonge",
+    "gascon saintongeois",
+    "grand gascon sainongeois",
+    "grand gascon saintongeois",
+    "petit gascon saintongeois",
+    "verelade",
+    "virelade",
+    "virelade hound"
+   ]
+  },
+  {
+   "id": "Q122181710",
+   "name": "Haofa Tangkhul Hui",
+   "title": "Haofa Tangkhul Hui",
+   "tier": "buried",
+   "views": 7035,
+   "accept": [
+    "haofa tangkhul hui",
+    "haofa tangkhul hui dog"
+   ]
+  },
+  {
+   "id": "Q5032220",
+   "name": "Cane Paratore",
+   "title": "Cane Paratore",
+   "tier": "buried",
+   "views": 6890,
+   "accept": [
+    "cane paratore",
+    "cane toccatore"
+   ]
+  },
+  {
+   "id": "Q1762702",
+   "name": "Segugio dell'Appennino",
+   "title": "Segugio dell'Appennino",
+   "tier": "buried",
+   "views": 6849,
+   "accept": [
+    "piccolo lepraiolo italiano",
+    "segugio dellappennino"
+   ]
+  },
+  {
+   "id": "Q37494",
+   "name": "Old Danish Pointer",
+   "title": "Old Danish Pointer",
+   "tier": "buried",
+   "views": 6848,
+   "accept": [
+    "gammel dansk honsehund",
+    "old danish pointer"
+   ]
+  },
+  {
+   "id": "Q29866828",
+   "name": "Marquesan Dog",
+   "title": "Marquesan Dog",
+   "tier": "buried",
+   "views": 6837,
+   "accept": [
+    "dog of the marquesas",
+    "dog of the marquesas islands",
+    "dogs of the marquesas",
+    "dogs of the marquesas islands",
+    "marquesan",
+    "marquesan dog",
+    "marquesan dogs",
+    "marquesas island dog",
+    "marquesas islands dog",
+    "nuhe",
+    "tiki maki i tau a pepe"
+   ]
+  },
+  {
+   "id": "Q118996448",
+   "name": "Kamchatka Sled Dog",
+   "title": "Kamchatka Sled Dog",
+   "tier": "buried",
+   "views": 6831,
+   "accept": [
+    "kamchatka sled",
+    "kamchatka sled dog"
+   ]
+  },
+  {
+   "id": "Q37657",
+   "name": "Braque Saint-Germain",
+   "title": "Braque Saint-Germain",
+   "tier": "buried",
+   "views": 6789,
+   "accept": [
+    "braque saint germain",
+    "saint germain pointer",
+    "st germain pointer"
+   ]
+  },
+  {
+   "id": "Q39148",
+   "name": "Treeing Cur",
+   "title": "Treeing Cur",
+   "tier": "buried",
+   "views": 6709,
+   "accept": [
+    "treeing cur"
+   ]
+  },
+  {
+   "id": "Q39118",
+   "name": "Old Croatian Sighthound",
+   "title": "Old Croatian Sighthound",
+   "tier": "buried",
+   "views": 6705,
+   "accept": [
+    "old croatian sighthound"
+   ]
+  },
+  {
+   "id": "Q37572",
+   "name": "Perro Majorero",
+   "title": "Perro Majorero",
+   "tier": "buried",
+   "views": 6444,
+   "accept": [
+    "bardino majorero",
+    "perro majorero"
+   ]
+  },
+  {
+   "id": "Q124022669",
+   "name": "Mojee",
+   "title": "Mojee",
+   "tier": "buried",
+   "views": 6431,
+   "accept": [
+    "mojee"
+   ]
+  },
+  {
+   "id": "Q11698989",
+   "name": "Lobito Herreño",
+   "title": "Lobito Herreño",
+   "tier": "buried",
+   "views": 6383,
+   "accept": [
+    "hierran wolfdog",
+    "lobito herreno"
+   ]
+  },
+  {
+   "id": "Q38731",
+   "name": "Schweizerischer Niederlaufhund",
+   "title": "Schweizerischer Niederlaufhund",
+   "tier": "buried",
+   "views": 6357,
+   "accept": [
+    "schweizer niederlaufhund",
+    "schweizerischer niederlaufhund",
+    "small swiss hound"
+   ]
+  },
+  {
+   "id": "Q10587816",
+   "name": "Molossus of Epirus",
+   "title": "Molossus of Epirus",
+   "tier": "buried",
+   "views": 6284,
+   "accept": [
+    "epirus molosser",
+    "molossus of epirus"
+   ]
+  },
+  {
+   "id": "Q3621454",
+   "name": "Bulgarian Scenthound",
+   "title": "Bulgarian Scenthound",
+   "tier": "buried",
+   "views": 6279,
+   "accept": [
+    "bulgarian scenthound"
+   ]
+  },
+  {
+   "id": "Q39251",
+   "name": "Villano de Las Encartaciones",
+   "title": "Villano de Las Encartaciones",
+   "tier": "buried",
+   "views": 6145,
+   "accept": [
+    "villano de carranza",
+    "villano de las encartaciones"
+   ]
+  },
+  {
+   "id": "Q39152",
+   "name": "Segugio Italiano a Pelo Raso",
+   "title": "Segugio Italiano a Pelo Raso",
+   "tier": "buried",
+   "views": 6132,
+   "accept": [
+    "italian short haired segugio",
+    "segugio italiano a pelo raso"
+   ]
+  },
+  {
+   "id": "Q37734",
+   "name": "Portuguese Sheepdog",
+   "title": "Portuguese Sheepdog",
+   "tier": "buried",
+   "views": 6091,
+   "accept": [
+    "cao da serra de aires",
+    "portugese sheepdog",
+    "portuguese sheepdog",
+    "portuguese shepherd"
+   ]
+  },
+  {
+   "id": "Q12257588",
+   "name": "Erbi Txakur",
+   "title": "Erbi Txakur",
+   "tier": "buried",
+   "views": 6039,
+   "accept": [
+    "braco navarro",
+    "braco vasco",
+    "braco vizcaino",
+    "erbi txakur",
+    "erbi txakurrra",
+    "sabueso navarro"
+   ]
+  },
+  {
+   "id": "Q6535837",
+   "name": "Levriero Sardo",
+   "title": "Levriero Sardo",
+   "tier": "buried",
+   "views": 6034,
+   "accept": [
+    "levriero sardo"
+   ]
+  },
+  {
+   "id": "Q7540182",
+   "name": "Sleuth hound",
+   "title": "Sleuth hound",
+   "tier": "buried",
+   "views": 5962,
+   "accept": [
+    "sleuth hound",
+    "sleuthhound"
+   ]
+  },
+  {
+   "id": "Q2503464",
+   "name": "Bulgarian Hound",
+   "title": "Bulgarian Hound",
+   "tier": "buried",
+   "views": 5939,
+   "accept": [
+    "bulgarian barak",
+    "bulgarian hound"
+   ]
+  },
+  {
+   "id": "Q2943769",
+   "name": "Small Međimurje Dog",
+   "title": "Small Međimurje Dog",
+   "tier": "buried",
+   "views": 5914,
+   "accept": [
+    "small medimurje",
+    "small medimurje dog"
+   ]
+  },
+  {
+   "id": "Q39214",
+   "name": "Styrian Coarse-haired Hound",
+   "title": "Styrian Coarse-haired Hound",
+   "tier": "buried",
+   "views": 5896,
+   "accept": [
+    "steirische rauhhaarbracke",
+    "styrian coarse haired hound",
+    "styrian coarsehaired hound",
+    "styrian roughhaired mountain hound",
+    "wirehair styrian mountain"
+   ]
+  },
+  {
+   "id": "Q18345166",
+   "name": "Lapponian Shepherd",
+   "title": "Lapponian Shepherd",
+   "tier": "buried",
+   "views": 5877,
+   "accept": [
+    "cockhills finnish lapphound",
+    "lapponian shepherd"
+   ]
+  },
+  {
+   "id": "Q59537",
+   "name": "Ca Mè Mallorquí",
+   "title": "Ca Mè Mallorquí",
+   "tier": "buried",
+   "views": 5852,
+   "accept": [
+    "ca me mallorqui"
+   ]
+  },
+  {
+   "id": "Q123367149",
+   "name": "Dikkulak",
+   "title": "Dikkulak",
+   "tier": "buried",
+   "views": 5825,
+   "accept": [
+    "civikulak",
+    "dikkulak",
+    "turkish dikkulak"
+   ]
+  },
+  {
+   "id": "Q38103",
+   "name": "Maneto",
+   "title": "Maneto",
+   "tier": "buried",
+   "views": 5745,
+   "accept": [
+    "andalusian hound maneto",
+    "maneto"
+   ]
+  },
+  {
+   "id": "Q7579584",
+   "name": "Sporting Lucas Terrier",
+   "title": "Sporting Lucas Terrier",
+   "tier": "buried",
+   "views": 5671,
+   "accept": [
+    "sporting lucas terrier"
+   ]
+  },
+  {
+   "id": "Q38975",
+   "name": "Schweizer Laufhund",
+   "title": "Schweizer Laufhund",
+   "tier": "buried",
+   "views": 5647,
+   "accept": [
+    "schweizer laufhund",
+    "swiss hound"
+   ]
+  },
+  {
+   "id": "Q135885052",
+   "name": "Kunma Dog",
+   "title": "Kunma Dog",
+   "tier": "buried",
+   "views": 5561,
+   "accept": [
+    "kunma",
+    "kunma dog"
+   ]
+  },
+  {
+   "id": "Q38211",
+   "name": "Istrian Coarse-haired Hound",
+   "title": "Istrian Coarse-haired Hound",
+   "tier": "buried",
+   "views": 5493,
+   "accept": [
+    "istarski ostrodlaki gonic",
+    "istrian coarse haired hound",
+    "istrian rough coated hound",
+    "istrski ostrodlaki gonic",
+    "wirehaired istrian hound"
+   ]
+  },
+  {
+   "id": "Q37780",
+   "name": "Serbian Tricolour Hound",
+   "title": "Serbian Tricolour Hound",
+   "tier": "buried",
+   "views": 5483,
+   "accept": [
+    "serbian tri color hound",
+    "serbian tri colour hound",
+    "serbian tricolor hound",
+    "serbian tricolour hound",
+    "yugoslavian tricolour hound"
+   ]
+  },
+  {
+   "id": "Q39273",
+   "name": "Segugio Italiano a Pelo Forte",
+   "title": "Segugio Italiano a Pelo Forte",
+   "tier": "buried",
+   "views": 5386,
+   "accept": [
+    "italian rough haired segugio",
+    "segugio italiano a pelo forte"
+   ]
+  },
+  {
+   "id": "Q38468",
+   "name": "Chien Français Blanc et Noir",
+   "title": "Chien Français Blanc et Noir",
+   "tier": "buried",
+   "views": 5383,
+   "accept": [
+    "chien francais blanc et noir",
+    "francais blanc et noir"
+   ]
+  },
+  {
+   "id": "Q37844",
+   "name": "Pont-Audemer Spaniel",
+   "title": "Pont-Audemer Spaniel",
+   "tier": "buried",
+   "views": 5322,
+   "accept": [
+    "epagneul de pont audemer",
+    "epagneul pont audemer",
+    "pont audemer spaniel"
+   ]
+  },
+  {
+   "id": "Q107448371",
+   "name": "Norman Hound",
+   "title": "Norman Hound",
+   "tier": "buried",
+   "views": 5320,
+   "accept": [
+    "norman hound"
+   ]
+  },
+  {
+   "id": "Q38724",
+   "name": "Grand Anglo-Français Tricolore",
+   "title": "Grand Anglo-Français Tricolore",
+   "tier": "buried",
+   "views": 5146,
+   "accept": [
+    "anglo francais tricolor",
+    "french tricolor hound",
+    "grand anglo francais tricolor hound",
+    "grand anglo francais tricolore",
+    "great anglo french hound",
+    "great anglo french tricolour hound"
+   ]
+  },
+  {
+   "id": "Q39139",
+   "name": "Stephens Stock",
+   "title": "Stephens Stock",
+   "tier": "buried",
+   "views": 5127,
+   "accept": [
+    "stephens cur",
+    "stephens stock",
+    "stephens stock cur"
+   ]
+  },
+  {
+   "id": "Q38738",
+   "name": "Smaland Hound",
+   "title": "Smaland Hound",
+   "tier": "buried",
+   "views": 5125,
+   "accept": [
+    "smaland hound",
+    "smalands hound",
+    "smalandsstoevare",
+    "smalandsstovare"
+   ]
+  },
+  {
+   "id": "Q38950",
+   "name": "Landseer",
+   "title": "Landseer (dog breed)",
+   "tier": "buried",
+   "views": 5101,
+   "accept": [
+    "ect landseer",
+    "landseer",
+    "landseer dog",
+    "newfoundland landseer"
+   ]
+  },
+  {
+   "id": "Q38728",
+   "name": "Schillerstövare",
+   "title": "Schillerstövare",
+   "tier": "buried",
+   "views": 5088,
+   "accept": [
+    "schiller hound",
+    "schillerstovare"
+   ]
+  },
+  {
+   "id": "Q37773",
+   "name": "German Roughhaired Pointer",
+   "title": "German Roughhaired Pointer",
+   "tier": "buried",
+   "views": 5064,
+   "accept": [
+    "german rough haired pointer",
+    "german roughhaired pointer",
+    "stichelhaar"
+   ]
+  },
+  {
+   "id": "Q38206",
+   "name": "Ratonero Valenciano",
+   "title": "Ratonero Valenciano",
+   "tier": "buried",
+   "views": 5054,
+   "accept": [
+    "gos rater valencia",
+    "ratonero valenciano",
+    "valencian terrier"
+   ]
+  },
+  {
+   "id": "Q7085403",
+   "name": "Old Welsh Grey Sheepdog",
+   "title": "Old Welsh Grey Sheepdog",
+   "tier": "buried",
+   "views": 4967,
+   "accept": [
+    "old welsh grey sheepdog"
+   ]
+  },
+  {
+   "id": "Q113403824",
+   "name": "Valdueza",
+   "title": "Valdueza",
+   "tier": "buried",
+   "views": 4891,
+   "accept": [
+    "valdueza"
+   ]
+  },
+  {
+   "id": "Q3574099",
+   "name": "Can de Chira",
+   "title": "Can de Chira",
+   "tier": "buried",
+   "views": 4886,
+   "accept": [
+    "can de chira",
+    "pastor altoaragones"
+   ]
+  },
+  {
+   "id": "Q109535791",
+   "name": "Tonya Finosu",
+   "title": "Tonya Finosu",
+   "tier": "buried",
+   "views": 4829,
+   "accept": [
+    "fino of tonya",
+    "kobi",
+    "tonya finosu"
+   ]
+  },
+  {
+   "id": "Q38906",
+   "name": "Prague Ratter",
+   "title": "Prague Ratter",
+   "tier": "buried",
+   "views": 4700,
+   "accept": [
+    "prager rattler",
+    "prague ratter",
+    "praszky krysarik",
+    "prazsky krysarik",
+    "prazsky krysavik",
+    "ratier de prague"
+   ]
+  },
+  {
+   "id": "Q107448399",
+   "name": "West Country Harrier",
+   "title": "West Country Harrier",
+   "tier": "buried",
+   "views": 4553,
+   "accept": [
+    "somerset harrier",
+    "west country harrier"
+   ]
+  },
+  {
+   "id": "Q38722",
+   "name": "Grand Anglo-Français Blanc et Noir",
+   "title": "Grand Anglo-Français Blanc et Noir",
+   "tier": "buried",
+   "views": 4408,
+   "accept": [
+    "grand anglo francais blanc et noir",
+    "grand anglo francais white and black hound",
+    "great anglo french white and black hound"
+   ]
+  },
+  {
+   "id": "Q38899",
+   "name": "King Shepherd",
+   "title": "King Shepherd",
+   "tier": "buried",
+   "views": 4392,
+   "accept": [
+    "king shepherd",
+    "king shepherd dog"
+   ]
+  },
+  {
+   "id": "Q38176",
+   "name": "Petit Bleu de Gascogne",
+   "title": "Petit Bleu de Gascogne",
+   "tier": "buried",
+   "views": 4177,
+   "accept": [
+    "petit bleu de gascogne",
+    "petit griffon bleu de gascogne",
+    "petite bleu de gascogne"
+   ]
+  },
+  {
+   "id": "Q37711",
+   "name": "Villanuco de Las Encartaciones",
+   "title": "Villanuco de Las Encartaciones",
+   "tier": "buried",
+   "views": 4128,
+   "accept": [
+    "basque ratter",
+    "enkarterriko billanuko",
+    "ratonero basco",
+    "villanuco de las encartaciones"
+   ]
+  },
+  {
+   "id": "Q60792414",
+   "name": "Denmark Feist",
+   "title": "Denmark Feist",
+   "tier": "buried",
+   "views": 4114,
+   "accept": [
+    "denmark feist"
+   ]
+  },
+  {
+   "id": "Q15789896",
+   "name": "Briquet de Provence",
+   "title": "Briquet de Provence",
+   "tier": "buried",
+   "views": 4108,
+   "accept": [
+    "briquet de provence"
+   ]
+  },
+  {
+   "id": "Q38472",
+   "name": "Chien Français Blanc et Orange",
+   "title": "Chien Français Blanc et Orange",
+   "tier": "buried",
+   "views": 4097,
+   "accept": [
+    "chien francais blanc et orange",
+    "francais blanc et orange"
+   ]
+  },
+  {
+   "id": "Q57258179",
+   "name": "Original Fila Brasileiro",
+   "title": "Original Fila Brasileiro",
+   "tier": "buried",
+   "views": 4084,
+   "accept": [
+    "old brazilian fila",
+    "old brazilian mastiff",
+    "old fila brasileiro",
+    "old fila dog",
+    "original fila brasileiro"
+   ]
+  },
+  {
+   "id": "Q38475",
+   "name": "Chien Français Tricolore",
+   "title": "Chien Français Tricolore",
+   "tier": "buried",
+   "views": 4000,
+   "accept": [
+    "chien francais tricolore",
+    "francais tricolore",
+    "french tricolour hound"
+   ]
+  },
+  {
+   "id": "Q11477572",
+   "name": "Kawakami Inu",
+   "title": "Kawakami Inu",
+   "tier": "buried",
+   "views": 3988,
+   "accept": [
+    "kawakami inu",
+    "kawakami ken"
+   ]
+  },
+  {
+   "id": "Q37982",
+   "name": "Halden Hound",
+   "title": "Halden Hound",
+   "tier": "buried",
+   "views": 3876,
+   "accept": [
+    "halden hound",
+    "haldenstoever",
+    "haldenstovare",
+    "haldenstover"
+   ]
+  },
+  {
+   "id": "Q4898",
+   "name": "Saint-Usuge Spaniel",
+   "title": "Saint-Usuge Spaniel",
+   "tier": "buried",
+   "views": 3848,
+   "accept": [
+    "saint usuge spaniel",
+    "st usuge spaniel"
+   ]
+  },
+  {
+   "id": "Q11314828",
+   "name": "St. Hubert Jura Hound",
+   "title": "St. Hubert Jura Hound",
+   "tier": "buried",
+   "views": 3781,
+   "accept": [
+    "st hubert jura hound"
+   ]
+  },
+  {
+   "id": "Q15128787",
+   "name": "Perdigueiro Galego",
+   "title": "Perdigueiro Galego",
+   "tier": "buried",
+   "views": 3725,
+   "accept": [
+    "perdigueiro galego"
+   ]
+  },
+  {
+   "id": "Q38016",
+   "name": "Hygen Hound",
+   "title": "Hygen Hound",
+   "tier": "buried",
+   "views": 3624,
+   "accept": [
+    "hygen hound",
+    "hygenhund"
+   ]
+  },
+  {
+   "id": "Q38238",
+   "name": "Bergamasco Shepherd Dog",
+   "title": "Bergamasco Shepherd Dog",
+   "tier": "buried",
+   "views": 3559,
+   "accept": [
+    "bergamasco sheepdog",
+    "bergamasco shepherd",
+    "bergamasco shepherd dog",
+    "cane da pastore bergamasco"
+   ]
+  },
+  {
+   "id": "Q38734",
+   "name": "Grand Anglo-Français Blanc et Orange",
+   "title": "Grand Anglo-Français Blanc et Orange",
+   "tier": "buried",
+   "views": 3548,
+   "accept": [
+    "grand anglo francais blanc et orange",
+    "grand anglo francais white and orange hound",
+    "great anglo french white and orange hound"
+   ]
+  },
+  {
+   "id": "Q6734878",
+   "name": "Mahratta Hound",
+   "title": "Mahratta Hound",
+   "tier": "buried",
+   "views": 3516,
+   "accept": [
+    "mahratta greyhound",
+    "mahratta hound"
+   ]
+  },
+  {
+   "id": "Q37666",
+   "name": "Český Fousek",
+   "title": "Český Fousek",
+   "tier": "buried",
+   "views": 3497,
+   "accept": [
+    "bohemian wirehaired griffon",
+    "bohemian wirehaired pointer",
+    "bohemian wirehaired pointing griffon",
+    "cesky fousek",
+    "cesky fouska"
+   ]
+  },
+  {
+   "id": "Q2165917",
+   "name": "Sulimov dog",
+   "title": "Sulimov dog",
+   "tier": "buried",
+   "views": 3337,
+   "accept": [
+    "sulimov",
+    "sulimov dog"
+   ]
+  },
+  {
+   "id": "Q1742290",
+   "name": "Kintamani",
+   "title": "Kintamani (dog breed)",
+   "tier": "buried",
+   "views": 3250,
+   "accept": [
+    "bali berghund",
+    "bali dog",
+    "balinese kintamani",
+    "kintamani",
+    "kintamani dog"
+   ]
+  },
+  {
+   "id": "Q4353907",
+   "name": "Ecuadorian Hairless Dog",
+   "title": "Ecuadorian Hairless Dog",
+   "tier": "buried",
+   "views": 3121,
+   "accept": [
+    "ecuadorian hairless",
+    "ecuadorian hairless dog"
+   ]
+  },
+  {
+   "id": "Q18343866",
+   "name": "Rize Koyun",
+   "title": "Rize Koyun",
+   "tier": "buried",
+   "views": 3114,
+   "accept": [
+    "koyun dog",
+    "rize koyan",
+    "rize koyun"
+   ]
+  },
+  {
+   "id": "Q44116",
+   "name": "Ca de Conills",
+   "title": "Ca de Conills",
+   "tier": "buried",
+   "views": 3109,
+   "accept": [
+    "ca de conills",
+    "ca de conills de menorca",
+    "can de conejos de menorca"
+   ]
+  },
+  {
+   "id": "Q39258",
+   "name": "Czech Mountain Dog",
+   "title": "Czech Mountain Dog",
+   "tier": "buried",
+   "views": 3059,
+   "accept": [
+    "bohemian mountain dog",
+    "cesky horsky pes",
+    "czech mountain",
+    "czech mountain dog",
+    "tschechischer berghund"
+   ]
+  },
+  {
+   "id": "Q37534",
+   "name": "American Akita",
+   "title": "American Akita",
+   "tier": "buried",
+   "views": 3055,
+   "accept": [
+    "american akita"
+   ]
+  },
+  {
+   "id": "Q38459",
+   "name": "Dogo Sardesco",
+   "title": "Dogo Sardesco",
+   "tier": "buried",
+   "views": 2987,
+   "accept": [
+    "dogo sardesco",
+    "dogo sardo",
+    "sardinian dogo",
+    "sardinian mastiff"
+   ]
+  },
+  {
+   "id": "Q38399",
+   "name": "Groenendael dog",
+   "title": "Groenendael dog",
+   "tier": "gem",
+   "views": 2986,
+   "accept": [
+    "belgian shepherd dog groenendael",
+    "groenendael",
+    "groenendael dog"
+   ]
+  },
+  {
+   "id": "Q6737720",
+   "name": "Majestic Tree Hound",
+   "title": "Majestic Tree Hound",
+   "tier": "gem",
+   "views": 2679,
+   "accept": [
+    "majestic tree hound"
+   ]
+  },
+  {
+   "id": "Q9649372",
+   "name": "Cão do Barrocal Algarvio",
+   "title": "Cão do Barrocal Algarvio",
+   "tier": "gem",
+   "views": 2640,
+   "accept": [
+    "algarvian barrocal dog",
+    "barrocal algarvio",
+    "cao do barrocal algarvio"
+   ]
+  },
+  {
+   "id": "Q20735288",
+   "name": "Ratonero Murciano",
+   "title": "Ratonero Murciano",
+   "tier": "gem",
+   "views": 2379,
+   "accept": [
+    "murcian ratter",
+    "ratonero murciano",
+    "ratonero murciano de huerta"
+   ]
+  },
+  {
+   "id": "Q12390229",
+   "name": "Guicho",
+   "title": "Guicho",
+   "tier": "gem",
+   "views": 2315,
+   "accept": [
+    "guicho"
+   ]
+  },
+  {
+   "id": "Q25865",
+   "name": "Boca-preta sertanejo",
+   "title": "Boca-preta sertanejo",
+   "tier": "gem",
+   "views": 2214,
+   "accept": [
+    "boca preta sertanejo",
+    "brazilian black mouth dog",
+    "brazilian cowboy dog",
+    "sertanejo",
+    "sertanejo dog"
+   ]
+  },
+  {
+   "id": "Q10346001",
+   "name": "Mantiqueira Shepherd",
+   "title": "Mantiqueira Shepherd",
+   "tier": "gem",
+   "views": 2115,
+   "accept": [
+    "mantiqueira shepherd",
+    "pastor da mantiqueira"
+   ]
+  },
+  {
+   "id": "Q38185",
+   "name": "Poitevin",
+   "title": "Poitevin (dog breed)",
+   "tier": "gem",
+   "views": 2100,
+   "accept": [
+    "poitevin",
+    "poitevin hound"
+   ]
+  },
+  {
+   "id": "Q37815",
+   "name": "Laekenois dog",
+   "title": "Laekenois dog",
+   "tier": "gem",
+   "views": 2010,
+   "accept": [
+    "laekenois",
+    "laekenois dog"
+   ]
+  },
+  {
+   "id": "Q1796295",
+   "name": "Königsberger Paukenhund",
+   "title": "Königsberger Paukenhund",
+   "tier": "gem",
+   "views": 1913,
+   "accept": [
+    "konigsberger paukenhund"
+   ]
+  },
+  {
+   "id": "Q38679",
+   "name": "Tervuren dog",
+   "title": "Tervuren dog",
+   "tier": "gem",
+   "views": 1847,
+   "accept": [
+    "tervuren",
+    "tervuren dog"
+   ]
+  },
+  {
+   "id": "Q11349773",
+   "name": "Red Decoy Dog",
+   "title": "Red Decoy Dog",
+   "tier": "gem",
+   "views": 1745,
+   "accept": [
+    "red decoy",
+    "red decoy dog"
+   ]
+  },
+  {
+   "id": "Q11860269",
+   "name": "Podengo Galego",
+   "title": "Podengo Galego",
+   "tier": "gem",
+   "views": 1616,
+   "accept": [
+    "coeillero galego",
+    "galician warren hound",
+    "galicianpodenco",
+    "podenco galego",
+    "podenco gallego",
+    "podengo galego"
+   ]
+  },
+  {
+   "id": "Q39229",
+   "name": "Shiloh Shepherd dog",
+   "title": "Shiloh Shepherd dog",
+   "tier": "gem",
+   "views": 1364,
+   "accept": [
+    "shiloh shepherd",
+    "shiloh shepherd dog"
+   ]
+  },
+  {
+   "id": "Q11139299",
+   "name": "Beskydský bundáš",
+   "title": "Beskydský bundáš",
+   "tier": "gem",
+   "views": 1267,
+   "accept": [
+    "beskydsky bundas"
+   ]
+  },
+  {
+   "id": "Q37872",
+   "name": "Armant",
+   "title": "Armant (dog breed)",
+   "tier": "gem",
+   "views": 1220,
+   "accept": [
+    "armant",
+    "armant dog",
+    "egyptian sheepdog",
+    "ermenti",
+    "hawara dog"
+   ]
+  },
+  {
+   "id": "Q4152281",
+   "name": "Qurdbasar",
+   "title": "Qurdbasar",
+   "tier": "gem",
+   "views": 1066,
+   "accept": [
+    "azerbaijan wolfhound",
+    "gurdbasar",
+    "qurdbasar"
+   ]
+  },
+  {
+   "id": "Q38004",
+   "name": "Miniature Australian Shepherd",
+   "title": "Miniature Australian Shepherd",
+   "tier": "gem",
+   "views": 1035,
+   "accept": [
+    "miniature australian shepherd"
+   ]
+  },
+  {
+   "id": "Q137826232",
+   "name": "Meitei Hui",
+   "title": "Meitei Hui",
+   "tier": "gem",
+   "views": 961,
+   "accept": [
+    "meitei hui"
+   ]
+  },
+  {
+   "id": "Q5408020",
+   "name": "German Spitz Mittel",
+   "title": "German Spitz Mittel",
+   "tier": "gem",
+   "views": 781,
+   "accept": [
+    "german spitz mittel"
+   ]
+  },
+  {
+   "id": "Q1770291",
+   "name": "Bakhmull",
+   "title": "Bakhmull",
+   "tier": "gem",
+   "views": 762,
+   "accept": [
+    "bakhmull"
+   ]
+  },
+  {
+   "id": "Q24702349",
+   "name": "Spanish dogo",
+   "title": "Spanish dogo",
+   "tier": "gem",
+   "views": 735,
+   "accept": [
+    "dogo espanol",
+    "spanish dogo"
+   ]
+  },
+  {
+   "id": "Q8413492",
+   "name": "Illyrian dog",
+   "title": "Illyrian dog",
+   "tier": "gem",
+   "views": 592,
+   "accept": [
+    "albanian sheepdog",
+    "ilirski ovcar",
+    "illyrian",
+    "illyrian dog",
+    "illyrian sheepdog",
+    "illyrian shepherd",
+    "illyrian shepherd dog",
+    "ilyrian sheepdog",
+    "ilyrian shepherd"
+   ]
+  },
+  {
+   "id": "Q38784",
+   "name": "German Spitz Klein",
+   "title": "German Spitz Klein",
+   "tier": "gem",
+   "views": 535,
+   "accept": [
+    "german spitz klein",
+    "kleinspitz",
+    "miniature spitz",
+    "small spitz"
+   ]
+  },
+  {
+   "id": "w:Roman war dog",
+   "name": "Roman war dog",
+   "title": "Roman war dog",
+   "tier": "gem",
+   "views": 512,
+   "accept": [
+    "roman war",
+    "roman war dog"
+   ]
+  },
+  {
+   "id": "Q15444134",
+   "name": "Leavitt Bulldog",
+   "title": "Leavitt Bulldog",
+   "tier": "gem",
+   "views": 439,
+   "accept": [
+    "leavitt bulldog"
+   ]
+  },
+  {
+   "id": "Q111780168",
+   "name": "Tatra Hound",
+   "title": "Tatra Hound",
+   "tier": "gem",
+   "views": 272,
+   "accept": [
+    "tatra hound",
+    "tatransky duric"
+   ]
+  },
+  {
+   "id": "Q14533392",
+   "name": "Miniature Shar Pei",
+   "title": "Miniature Shar Pei",
+   "tier": "gem",
+   "views": 198,
+   "accept": [
+    "miniature shar pei"
+   ]
+  },
+  {
+   "id": "Q22286992",
+   "name": "Carea Castellano Manchego",
+   "title": "Carea Castellano Manchego",
+   "tier": "gem",
+   "views": 197,
+   "accept": [
+    "carea castellano manchego"
+   ]
+  },
+  {
+   "id": "Q21170233",
+   "name": "Irish bull terrier",
+   "title": "Irish bull terrier",
+   "tier": "gem",
+   "views": 90,
+   "accept": [
+    "irish bull terrier",
+    "irish staffordshire bull terrier"
+   ]
+  },
+  {
+   "id": "Q7190591",
+   "name": "Piccolo Segugio dell'Appennino",
+   "title": "Piccolo Segugio dell'Appennino",
+   "tier": "gem",
+   "views": 35,
+   "accept": [
+    "piccolo segugio dellappennino"
+   ]
+  },
+  {
+   "id": "Q7446356",
+   "name": "Segugio Cravin",
+   "title": "Segugio Cravin",
+   "tier": "gem",
+   "views": 35,
+   "accept": [
+    "segugio cravin"
+   ]
+  },
+  {
+   "id": "Q38773",
+   "name": "Berner Niederlaufhund",
+   "title": "Berner Niederlaufhund",
+   "tier": "gem",
+   "views": 32,
+   "accept": [
+    "berner laufhund",
+    "berner niederlaufhund"
+   ]
+  }
+ ]
+}

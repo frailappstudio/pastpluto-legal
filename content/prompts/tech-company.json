@@ -1,0 +1,1164 @@
+{
+ "id": "tech-company",
+ "prompt": "Name a tech company",
+ "answers": [
+  {
+   "id": "w:Apple Inc.",
+   "name": "Apple Inc.",
+   "title": "Apple Inc.",
+   "tier": "common",
+   "accept": [
+    "apple",
+    "apple inc"
+   ]
+  },
+  {
+   "id": "w:Google",
+   "name": "Google",
+   "title": "Google",
+   "tier": "common",
+   "accept": [
+    "google"
+   ]
+  },
+  {
+   "id": "w:Microsoft",
+   "name": "Microsoft",
+   "title": "Microsoft",
+   "tier": "common",
+   "accept": [
+    "microsoft"
+   ]
+  },
+  {
+   "id": "w:Amazon (company)",
+   "name": "Amazon",
+   "title": "Amazon (company)",
+   "tier": "common",
+   "accept": [
+    "amazon"
+   ]
+  },
+  {
+   "id": "w:Meta Platforms",
+   "name": "Meta Platforms",
+   "title": "Meta Platforms",
+   "tier": "common",
+   "accept": [
+    "meta",
+    "meta platforms"
+   ]
+  },
+  {
+   "id": "w:Samsung",
+   "name": "Samsung",
+   "title": "Samsung",
+   "tier": "common",
+   "accept": [
+    "samsung"
+   ]
+  },
+  {
+   "id": "w:Tesla, Inc.",
+   "name": "Tesla, Inc.",
+   "title": "Tesla, Inc.",
+   "tier": "common",
+   "accept": [
+    "tesla",
+    "tesla inc"
+   ]
+  },
+  {
+   "id": "w:Netflix",
+   "name": "Netflix",
+   "title": "Netflix",
+   "tier": "common",
+   "accept": [
+    "netflix"
+   ]
+  },
+  {
+   "id": "w:Intel",
+   "name": "Intel",
+   "title": "Intel",
+   "tier": "common",
+   "accept": [
+    "intel"
+   ]
+  },
+  {
+   "id": "w:IBM",
+   "name": "IBM",
+   "title": "IBM",
+   "tier": "common",
+   "accept": [
+    "ibm"
+   ]
+  },
+  {
+   "id": "w:Sony",
+   "name": "Sony",
+   "title": "Sony",
+   "tier": "common",
+   "accept": [
+    "sony"
+   ]
+  },
+  {
+   "id": "w:Nvidia",
+   "name": "Nvidia",
+   "title": "Nvidia",
+   "tier": "common",
+   "accept": [
+    "nvidia"
+   ]
+  },
+  {
+   "id": "w:Facebook",
+   "name": "Facebook",
+   "title": "Facebook",
+   "tier": "known",
+   "accept": [
+    "facebook"
+   ]
+  },
+  {
+   "id": "w:Twitter",
+   "name": "Twitter",
+   "title": "Twitter",
+   "tier": "known",
+   "accept": [
+    "twitter"
+   ]
+  },
+  {
+   "id": "w:Uber",
+   "name": "Uber",
+   "title": "Uber",
+   "tier": "known",
+   "accept": [
+    "uber"
+   ]
+  },
+  {
+   "id": "w:Airbnb",
+   "name": "Airbnb",
+   "title": "Airbnb",
+   "tier": "known",
+   "accept": [
+    "airbnb"
+   ]
+  },
+  {
+   "id": "w:Spotify",
+   "name": "Spotify",
+   "title": "Spotify",
+   "tier": "known",
+   "accept": [
+    "spotify"
+   ]
+  },
+  {
+   "id": "w:Adobe Inc.",
+   "name": "Adobe Inc.",
+   "title": "Adobe Inc.",
+   "tier": "known",
+   "accept": [
+    "adobe",
+    "adobe inc"
+   ]
+  },
+  {
+   "id": "w:Oracle Corporation",
+   "name": "Oracle Corporation",
+   "title": "Oracle Corporation",
+   "tier": "known",
+   "accept": [
+    "oracle",
+    "oracle corporation"
+   ]
+  },
+  {
+   "id": "w:Cisco",
+   "name": "Cisco",
+   "title": "Cisco",
+   "tier": "known",
+   "accept": [
+    "cisco",
+    "cisco systems"
+   ]
+  },
+  {
+   "id": "w:Dell",
+   "name": "Dell",
+   "title": "Dell",
+   "tier": "known",
+   "accept": [
+    "dell"
+   ]
+  },
+  {
+   "id": "w:HP Inc.",
+   "name": "HP Inc.",
+   "title": "HP Inc.",
+   "tier": "known",
+   "accept": [
+    "hewlett packard",
+    "hp",
+    "hp inc"
+   ]
+  },
+  {
+   "id": "w:Nokia",
+   "name": "Nokia",
+   "title": "Nokia",
+   "tier": "known",
+   "accept": [
+    "nokia"
+   ]
+  },
+  {
+   "id": "w:Huawei",
+   "name": "Huawei",
+   "title": "Huawei",
+   "tier": "known",
+   "accept": [
+    "huawei"
+   ]
+  },
+  {
+   "id": "w:Xiaomi",
+   "name": "Xiaomi",
+   "title": "Xiaomi",
+   "tier": "known",
+   "accept": [
+    "xiaomi"
+   ]
+  },
+  {
+   "id": "w:Alibaba Group",
+   "name": "Alibaba Group",
+   "title": "Alibaba Group",
+   "tier": "known",
+   "accept": [
+    "alibaba",
+    "alibaba group"
+   ]
+  },
+  {
+   "id": "w:Tencent",
+   "name": "Tencent",
+   "title": "Tencent",
+   "tier": "known",
+   "accept": [
+    "tencent"
+   ]
+  },
+  {
+   "id": "w:Baidu",
+   "name": "Baidu",
+   "title": "Baidu",
+   "tier": "known",
+   "accept": [
+    "baidu"
+   ]
+  },
+  {
+   "id": "w:ByteDance",
+   "name": "ByteDance",
+   "title": "ByteDance",
+   "tier": "known",
+   "accept": [
+    "bytedance"
+   ]
+  },
+  {
+   "id": "w:PayPal",
+   "name": "PayPal",
+   "title": "PayPal",
+   "tier": "known",
+   "accept": [
+    "paypal"
+   ]
+  },
+  {
+   "id": "w:Salesforce",
+   "name": "Salesforce",
+   "title": "Salesforce",
+   "tier": "known",
+   "accept": [
+    "salesforce"
+   ]
+  },
+  {
+   "id": "w:Snap Inc.",
+   "name": "Snap Inc.",
+   "title": "Snap Inc.",
+   "tier": "known",
+   "accept": [
+    "snap",
+    "snap inc",
+    "snapchat"
+   ]
+  },
+  {
+   "id": "w:Pinterest",
+   "name": "Pinterest",
+   "title": "Pinterest",
+   "tier": "known",
+   "accept": [
+    "pinterest"
+   ]
+  },
+  {
+   "id": "w:LinkedIn",
+   "name": "LinkedIn",
+   "title": "LinkedIn",
+   "tier": "known",
+   "accept": [
+    "linkedin"
+   ]
+  },
+  {
+   "id": "w:Dropbox",
+   "name": "Dropbox",
+   "title": "Dropbox",
+   "tier": "known",
+   "accept": [
+    "dropbox"
+   ]
+  },
+  {
+   "id": "w:Shopify",
+   "name": "Shopify",
+   "title": "Shopify",
+   "tier": "known",
+   "accept": [
+    "shopify"
+   ]
+  },
+  {
+   "id": "w:AMD",
+   "name": "AMD",
+   "title": "AMD",
+   "tier": "known",
+   "accept": [
+    "amd"
+   ]
+  },
+  {
+   "id": "w:Qualcomm",
+   "name": "Qualcomm",
+   "title": "Qualcomm",
+   "tier": "known",
+   "accept": [
+    "qualcomm"
+   ]
+  },
+  {
+   "id": "w:Lenovo",
+   "name": "Lenovo",
+   "title": "Lenovo",
+   "tier": "known",
+   "accept": [
+    "lenovo"
+   ]
+  },
+  {
+   "id": "w:Asus",
+   "name": "Asus",
+   "title": "Asus",
+   "tier": "known",
+   "accept": [
+    "asus"
+   ]
+  },
+  {
+   "id": "w:Acer",
+   "name": "Acer",
+   "title": "Acer",
+   "tier": "known",
+   "accept": [
+    "acer"
+   ]
+  },
+  {
+   "id": "w:Canon",
+   "name": "Canon",
+   "title": "Canon",
+   "tier": "known",
+   "accept": [
+    "canon"
+   ]
+  },
+  {
+   "id": "w:Panasonic",
+   "name": "Panasonic",
+   "title": "Panasonic",
+   "tier": "known",
+   "accept": [
+    "panasonic"
+   ]
+  },
+  {
+   "id": "w:LG Electronics",
+   "name": "LG Electronics",
+   "title": "LG Electronics",
+   "tier": "known",
+   "accept": [
+    "lg",
+    "lg electronics"
+   ]
+  },
+  {
+   "id": "w:OpenAI",
+   "name": "OpenAI",
+   "title": "OpenAI",
+   "tier": "known",
+   "accept": [
+    "openai"
+   ]
+  },
+  {
+   "id": "w:SpaceX",
+   "name": "SpaceX",
+   "title": "SpaceX",
+   "tier": "known",
+   "accept": [
+    "spacex"
+   ]
+  },
+  {
+   "id": "w:YouTube",
+   "name": "YouTube",
+   "title": "YouTube",
+   "tier": "known",
+   "accept": [
+    "youtube"
+   ]
+  },
+  {
+   "id": "w:WhatsApp",
+   "name": "WhatsApp",
+   "title": "WhatsApp",
+   "tier": "known",
+   "accept": [
+    "whatsapp"
+   ]
+  },
+  {
+   "id": "w:Instagram",
+   "name": "Instagram",
+   "title": "Instagram",
+   "tier": "known",
+   "accept": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "w:Yahoo!",
+   "name": "Yahoo!",
+   "title": "Yahoo!",
+   "tier": "uncommon",
+   "accept": [
+    "yahoo"
+   ]
+  },
+  {
+   "id": "w:AOL",
+   "name": "AOL",
+   "title": "AOL",
+   "tier": "uncommon",
+   "accept": [
+    "aol"
+   ]
+  },
+  {
+   "id": "w:Atari",
+   "name": "Atari",
+   "title": "Atari",
+   "tier": "uncommon",
+   "accept": [
+    "atari"
+   ]
+  },
+  {
+   "id": "w:Sun Microsystems",
+   "name": "Sun Microsystems",
+   "title": "Sun Microsystems",
+   "tier": "uncommon",
+   "accept": [
+    "sun microsystems"
+   ]
+  },
+  {
+   "id": "w:Motorola",
+   "name": "Motorola",
+   "title": "Motorola",
+   "tier": "uncommon",
+   "accept": [
+    "motorola"
+   ]
+  },
+  {
+   "id": "w:BlackBerry Limited",
+   "name": "BlackBerry Limited",
+   "title": "BlackBerry Limited",
+   "tier": "uncommon",
+   "accept": [
+    "blackberry",
+    "blackberry limited",
+    "research in motion",
+    "rim"
+   ]
+  },
+  {
+   "id": "w:Sega",
+   "name": "Sega",
+   "title": "Sega",
+   "tier": "uncommon",
+   "accept": [
+    "sega"
+   ]
+  },
+  {
+   "id": "w:Nintendo",
+   "name": "Nintendo",
+   "title": "Nintendo",
+   "tier": "uncommon",
+   "accept": [
+    "nintendo"
+   ]
+  },
+  {
+   "id": "w:Epic Games",
+   "name": "Epic Games",
+   "title": "Epic Games",
+   "tier": "uncommon",
+   "accept": [
+    "epic",
+    "epic games"
+   ]
+  },
+  {
+   "id": "w:Valve Corporation",
+   "name": "Valve Corporation",
+   "title": "Valve Corporation",
+   "tier": "uncommon",
+   "accept": [
+    "valve",
+    "valve corporation"
+   ]
+  },
+  {
+   "id": "w:Electronic Arts",
+   "name": "Electronic Arts",
+   "title": "Electronic Arts",
+   "tier": "uncommon",
+   "accept": [
+    "ea",
+    "electronic arts"
+   ]
+  },
+  {
+   "id": "w:Ubisoft",
+   "name": "Ubisoft",
+   "title": "Ubisoft",
+   "tier": "uncommon",
+   "accept": [
+    "ubisoft"
+   ]
+  },
+  {
+   "id": "w:Twitch",
+   "name": "Twitch",
+   "title": "Twitch",
+   "tier": "uncommon",
+   "accept": [
+    "twitch"
+   ]
+  },
+  {
+   "id": "w:Reddit",
+   "name": "Reddit",
+   "title": "Reddit",
+   "tier": "uncommon",
+   "accept": [
+    "reddit"
+   ]
+  },
+  {
+   "id": "w:Discord",
+   "name": "Discord",
+   "title": "Discord",
+   "tier": "uncommon",
+   "accept": [
+    "discord"
+   ]
+  },
+  {
+   "id": "w:Zoom Video Communications",
+   "name": "Zoom Video Communications",
+   "title": "Zoom Video Communications",
+   "tier": "uncommon",
+   "accept": [
+    "zoom",
+    "zoom video communications"
+   ]
+  },
+  {
+   "id": "w:Slack Technologies",
+   "name": "Slack Technologies",
+   "title": "Slack Technologies",
+   "tier": "uncommon",
+   "accept": [
+    "slack",
+    "slack technologies"
+   ]
+  },
+  {
+   "id": "w:Stripe, Inc.",
+   "name": "Stripe, Inc.",
+   "title": "Stripe, Inc.",
+   "tier": "uncommon",
+   "accept": [
+    "stripe",
+    "stripe inc"
+   ]
+  },
+  {
+   "id": "w:Palantir Technologies",
+   "name": "Palantir Technologies",
+   "title": "Palantir Technologies",
+   "tier": "uncommon",
+   "accept": [
+    "palantir",
+    "palantir technologies"
+   ]
+  },
+  {
+   "id": "w:Atlassian",
+   "name": "Atlassian",
+   "title": "Atlassian",
+   "tier": "uncommon",
+   "accept": [
+    "atlassian"
+   ]
+  },
+  {
+   "id": "w:GitHub",
+   "name": "GitHub",
+   "title": "GitHub",
+   "tier": "uncommon",
+   "accept": [
+    "github"
+   ]
+  },
+  {
+   "id": "w:Mozilla",
+   "name": "Mozilla",
+   "title": "Mozilla",
+   "tier": "uncommon",
+   "accept": [
+    "mozilla"
+   ]
+  },
+  {
+   "id": "w:Cloudflare",
+   "name": "Cloudflare",
+   "title": "Cloudflare",
+   "tier": "uncommon",
+   "accept": [
+    "cloudflare"
+   ]
+  },
+  {
+   "id": "w:GoDaddy",
+   "name": "GoDaddy",
+   "title": "GoDaddy",
+   "tier": "uncommon",
+   "accept": [
+    "godaddy"
+   ]
+  },
+  {
+   "id": "w:Wix.com",
+   "name": "Wix.com",
+   "title": "Wix.com",
+   "tier": "uncommon",
+   "accept": [
+    "wixcom"
+   ]
+  },
+  {
+   "id": "w:Squarespace",
+   "name": "Squarespace",
+   "title": "Squarespace",
+   "tier": "uncommon",
+   "accept": [
+    "squarespace"
+   ]
+  },
+  {
+   "id": "w:WordPress",
+   "name": "WordPress",
+   "title": "WordPress",
+   "tier": "uncommon",
+   "accept": [
+    "wordpress"
+   ]
+  },
+  {
+   "id": "w:Logitech",
+   "name": "Logitech",
+   "title": "Logitech",
+   "tier": "uncommon",
+   "accept": [
+    "logitech"
+   ]
+  },
+  {
+   "id": "w:Western Digital",
+   "name": "Western Digital",
+   "title": "Western Digital",
+   "tier": "uncommon",
+   "accept": [
+    "wd",
+    "western digital"
+   ]
+  },
+  {
+   "id": "w:Seagate Technology",
+   "name": "Seagate Technology",
+   "title": "Seagate Technology",
+   "tier": "uncommon",
+   "accept": [
+    "seagate",
+    "seagate technology"
+   ]
+  },
+  {
+   "id": "w:Compaq",
+   "name": "Compaq",
+   "title": "Compaq",
+   "tier": "rare",
+   "accept": [
+    "compaq"
+   ]
+  },
+  {
+   "id": "w:Commodore International",
+   "name": "Commodore International",
+   "title": "Commodore International",
+   "tier": "rare",
+   "accept": [
+    "commodore international"
+   ]
+  },
+  {
+   "id": "w:Netscape",
+   "name": "Netscape",
+   "title": "Netscape",
+   "tier": "rare",
+   "accept": [
+    "netscape"
+   ]
+  },
+  {
+   "id": "w:Novell",
+   "name": "Novell",
+   "title": "Novell",
+   "tier": "rare",
+   "accept": [
+    "novell"
+   ]
+  },
+  {
+   "id": "w:Borland",
+   "name": "Borland",
+   "title": "Borland",
+   "tier": "rare",
+   "accept": [
+    "borland"
+   ]
+  },
+  {
+   "id": "w:Silicon Graphics",
+   "name": "Silicon Graphics",
+   "title": "Silicon Graphics",
+   "tier": "rare",
+   "accept": [
+    "silicon graphics"
+   ]
+  },
+  {
+   "id": "w:Cray Research",
+   "name": "Cray Research",
+   "title": "Cray Research",
+   "tier": "rare",
+   "accept": [
+    "cray research"
+   ]
+  },
+  {
+   "id": "w:Micron Technology",
+   "name": "Micron Technology",
+   "title": "Micron Technology",
+   "tier": "rare",
+   "accept": [
+    "micron",
+    "micron technology"
+   ]
+  },
+  {
+   "id": "w:Broadcom",
+   "name": "Broadcom",
+   "title": "Broadcom",
+   "tier": "rare",
+   "accept": [
+    "broadcom"
+   ]
+  },
+  {
+   "id": "w:Texas Instruments",
+   "name": "Texas Instruments",
+   "title": "Texas Instruments",
+   "tier": "rare",
+   "accept": [
+    "texas instruments"
+   ]
+  },
+  {
+   "id": "w:TSMC",
+   "name": "TSMC",
+   "title": "TSMC",
+   "tier": "rare",
+   "accept": [
+    "taiwan semiconductor",
+    "tsmc"
+   ]
+  },
+  {
+   "id": "w:ARM Holdings",
+   "name": "ARM Holdings",
+   "title": "ARM Holdings",
+   "tier": "rare",
+   "accept": [
+    "arm",
+    "arm holdings"
+   ]
+  },
+  {
+   "id": "w:ASML Holding",
+   "name": "ASML Holding",
+   "title": "ASML Holding",
+   "tier": "rare",
+   "accept": [
+    "asml",
+    "asml holding"
+   ]
+  },
+  {
+   "id": "w:Red Hat",
+   "name": "Red Hat",
+   "title": "Red Hat",
+   "tier": "rare",
+   "accept": [
+    "red hat"
+   ]
+  },
+  {
+   "id": "w:Canonical (company)",
+   "name": "Canonical",
+   "title": "Canonical (company)",
+   "tier": "rare",
+   "accept": [
+    "canonical"
+   ]
+  },
+  {
+   "id": "w:Akamai Technologies",
+   "name": "Akamai Technologies",
+   "title": "Akamai Technologies",
+   "tier": "rare",
+   "accept": [
+    "akamai technologies"
+   ]
+  },
+  {
+   "id": "w:Rackspace",
+   "name": "Rackspace",
+   "title": "Rackspace",
+   "tier": "rare",
+   "accept": [
+    "rackspace"
+   ]
+  },
+  {
+   "id": "w:Netgear",
+   "name": "Netgear",
+   "title": "Netgear",
+   "tier": "rare",
+   "accept": [
+    "netgear"
+   ]
+  },
+  {
+   "id": "w:TP-Link",
+   "name": "TP-Link",
+   "title": "TP-Link",
+   "tier": "rare",
+   "accept": [
+    "tp link"
+   ]
+  },
+  {
+   "id": "w:Razer Inc.",
+   "name": "Razer Inc.",
+   "title": "Razer Inc.",
+   "tier": "rare",
+   "accept": [
+    "razer",
+    "razer inc"
+   ]
+  },
+  {
+   "id": "w:Corsair Components",
+   "name": "Corsair Components",
+   "title": "Corsair Components",
+   "tier": "rare",
+   "accept": [
+    "corsair",
+    "corsair components"
+   ]
+  },
+  {
+   "id": "w:MySpace",
+   "name": "MySpace",
+   "title": "MySpace",
+   "tier": "buried",
+   "accept": [
+    "myspace"
+   ]
+  },
+  {
+   "id": "w:Friendster",
+   "name": "Friendster",
+   "title": "Friendster",
+   "tier": "buried",
+   "accept": [
+    "friendster"
+   ]
+  },
+  {
+   "id": "w:Orkut",
+   "name": "Orkut",
+   "title": "Orkut",
+   "tier": "buried",
+   "accept": [
+    "orkut"
+   ]
+  },
+  {
+   "id": "w:Napster",
+   "name": "Napster",
+   "title": "Napster",
+   "tier": "buried",
+   "accept": [
+    "napster"
+   ]
+  },
+  {
+   "id": "w:AltaVista",
+   "name": "AltaVista",
+   "title": "AltaVista",
+   "tier": "buried",
+   "accept": [
+    "altavista"
+   ]
+  },
+  {
+   "id": "w:Lycos",
+   "name": "Lycos",
+   "title": "Lycos",
+   "tier": "buried",
+   "accept": [
+    "lycos"
+   ]
+  },
+  {
+   "id": "w:GeoCities",
+   "name": "GeoCities",
+   "title": "GeoCities",
+   "tier": "buried",
+   "accept": [
+    "geocities"
+   ]
+  },
+  {
+   "id": "w:Digg",
+   "name": "Digg",
+   "title": "Digg",
+   "tier": "buried",
+   "accept": [
+    "digg"
+   ]
+  },
+  {
+   "id": "w:Be Inc.",
+   "name": "Be Inc.",
+   "title": "Be Inc.",
+   "tier": "buried",
+   "accept": [
+    "be inc"
+   ]
+  },
+  {
+   "id": "w:Palm, Inc.",
+   "name": "Palm, Inc.",
+   "title": "Palm, Inc.",
+   "tier": "buried",
+   "accept": [
+    "palm",
+    "palm inc"
+   ]
+  },
+  {
+   "id": "w:Handspring",
+   "name": "Handspring",
+   "title": "Handspring",
+   "tier": "buried",
+   "accept": [
+    "handspring"
+   ]
+  },
+  {
+   "id": "w:General Magic",
+   "name": "General Magic",
+   "title": "General Magic",
+   "tier": "buried",
+   "accept": [
+    "general magic"
+   ]
+  },
+  {
+   "id": "w:Xerox PARC",
+   "name": "Xerox PARC",
+   "title": "Xerox PARC",
+   "tier": "buried",
+   "accept": [
+    "xerox parc"
+   ]
+  },
+  {
+   "id": "w:Wang Laboratories",
+   "name": "Wang Laboratories",
+   "title": "Wang Laboratories",
+   "tier": "buried",
+   "accept": [
+    "wang laboratories"
+   ]
+  },
+  {
+   "id": "w:Digital Equipment Corporation",
+   "name": "Digital Equipment Corporation",
+   "title": "Digital Equipment Corporation",
+   "tier": "buried",
+   "accept": [
+    "digital equipment corporation"
+   ]
+  },
+  {
+   "id": "w:Lotus Software",
+   "name": "Lotus Software",
+   "title": "Lotus Software",
+   "tier": "gem",
+   "accept": [
+    "lotus software"
+   ]
+  },
+  {
+   "id": "w:WordPerfect",
+   "name": "WordPerfect",
+   "title": "WordPerfect",
+   "tier": "gem",
+   "accept": [
+    "wordperfect"
+   ]
+  },
+  {
+   "id": "w:Ashton-Tate",
+   "name": "Ashton-Tate",
+   "title": "Ashton-Tate",
+   "tier": "gem",
+   "accept": [
+    "ashton tate"
+   ]
+  },
+  {
+   "id": "w:Visicalc",
+   "name": "Visicalc",
+   "title": "Visicalc",
+   "tier": "gem",
+   "accept": [
+    "visicalc"
+   ]
+  },
+  {
+   "id": "w:Tandy Corporation",
+   "name": "Tandy Corporation",
+   "title": "Tandy Corporation",
+   "tier": "gem",
+   "accept": [
+    "radio shack",
+    "tandy",
+    "tandy corporation"
+   ]
+  },
+  {
+   "id": "w:Osborne Computer Corporation",
+   "name": "Osborne Computer Corporation",
+   "title": "Osborne Computer Corporation",
+   "tier": "gem",
+   "accept": [
+    "osborne computer corporation"
+   ]
+  },
+  {
+   "id": "w:Amiga Corporation",
+   "name": "Amiga Corporation",
+   "title": "Amiga Corporation",
+   "tier": "gem",
+   "accept": [
+    "amiga corporation"
+   ]
+  },
+  {
+   "id": "w:Acorn Computers",
+   "name": "Acorn Computers",
+   "title": "Acorn Computers",
+   "tier": "gem",
+   "accept": [
+    "acorn computers"
+   ]
+  },
+  {
+   "id": "w:Sinclair Research",
+   "name": "Sinclair Research",
+   "title": "Sinclair Research",
+   "tier": "gem",
+   "accept": [
+    "sinclair research"
+   ]
+  },
+  {
+   "id": "w:Psion",
+   "name": "Psion",
+   "title": "Psion",
+   "tier": "gem",
+   "accept": [
+    "psion"
+   ]
+  }
+ ]
+}

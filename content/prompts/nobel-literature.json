@@ -1,0 +1,1686 @@
+{
+ "id": "nobel-literature",
+ "prompt": "Name a winner of the Nobel Prize in Literature",
+ "answers": [
+  {
+   "id": "Q392",
+   "name": "Bob Dylan",
+   "title": "Bob Dylan",
+   "tier": "common",
+   "views": 3702312,
+   "accept": [
+    "bob dillan",
+    "bob dylan",
+    "bob dylon",
+    "bobby dylan",
+    "dylan",
+    "rob dylan"
+   ]
+  },
+  {
+   "id": "Q8016",
+   "name": "Winston Churchill",
+   "title": "Winston Churchill",
+   "tier": "common",
+   "views": 3493120,
+   "accept": [
+    "captain winston churchill",
+    "churchill",
+    "colonel winston churchill",
+    "major winston churchill",
+    "sir winston churchill",
+    "sir winston s churchill",
+    "w s churchill",
+    "winnie churchill",
+    "winston churchhill",
+    "winston churchil",
+    "winston churchill",
+    "winston churchilll",
+    "winston leonard churchill",
+    "winston spencer churchill"
+   ]
+  },
+  {
+   "id": "Q23434",
+   "name": "Ernest Hemingway",
+   "title": "Ernest Hemingway",
+   "tier": "common",
+   "views": 2256020,
+   "accept": [
+    "e hemingway",
+    "earnest hemingway",
+    "earnest hemmingway",
+    "ernest hemingway",
+    "ernest heminway",
+    "ernest hemmingway",
+    "ernest m hemingway",
+    "ernest m hemmingway",
+    "ernest miller hemingway",
+    "ernest miller hemmingway",
+    "ernesthemingway",
+    "hemingway"
+   ]
+  },
+  {
+   "id": "Q39212",
+   "name": "John Steinbeck",
+   "title": "John Steinbeck",
+   "tier": "common",
+   "views": 1586584,
+   "accept": [
+    "j steinbeck",
+    "john ernst steinbeck",
+    "john steinback",
+    "john steinbeck",
+    "john steinbeck iii",
+    "john stienbeck",
+    "steinbeck"
+   ]
+  },
+  {
+   "id": "Q34670",
+   "name": "Albert Camus",
+   "title": "Albert Camus",
+   "tier": "common",
+   "views": 1063012,
+   "accept": [
+    "alber cami",
+    "albert camee",
+    "albert cami",
+    "albert cammi",
+    "albert cammy",
+    "albert camu",
+    "albert camus",
+    "albert kamu",
+    "camus"
+   ]
+  },
+  {
+   "id": "Q7241",
+   "name": "Rabindranath Tagore",
+   "title": "Rabindranath Tagore",
+   "tier": "known",
+   "views": 879175,
+   "accept": [
+    "gurudev rabindranath tagore",
+    "life of rabindra nath tagore",
+    "life of rabindranath tagore",
+    "rabidranath tagore",
+    "rabindra nath tagore",
+    "rabindra nath thakur",
+    "rabindranat tagore",
+    "rabindranath tagore",
+    "rabindranath thakur",
+    "rabindrantath tagore",
+    "rabindranth tagore",
+    "rabindrath tagore",
+    "rabindrnath tagore",
+    "ravindra nath tagore",
+    "ravindranath tagore",
+    "robindronath tagore",
+    "samindranath tagore",
+    "sir rabindranath tagore",
+    "sir rabindrantath tagore",
+    "tagore"
+   ],
+   "note": "famous, but less often as a laureate, or a recent-winner spike",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q34743",
+   "name": "Rudyard Kipling",
+   "title": "Rudyard Kipling",
+   "tier": "common",
+   "views": 862604,
+   "accept": [
+    "joseph rudyard kipling",
+    "kipling",
+    "rudy kipling",
+    "rudyard kipling",
+    "ruyard kipling"
+   ]
+  },
+  {
+   "id": "Q272855",
+   "name": "Kazuo Ishiguro",
+   "title": "Kazuo Ishiguro",
+   "tier": "known",
+   "views": 781819,
+   "accept": [
+    "ishiguro",
+    "kazuo ishiguro",
+    "kazuo isiguro",
+    "sir kazuo ishiguro"
+   ],
+   "note": "famous, but less often as a laureate, or a recent-winner spike",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q72334",
+   "name": "Toni Morrison",
+   "title": "Toni Morrison",
+   "tier": "common",
+   "views": 759086,
+   "accept": [
+    "morrison",
+    "toni morison",
+    "toni morisson",
+    "toni morrison",
+    "toni morrisson"
+   ]
+  },
+  {
+   "id": "Q2633699",
+   "name": "Anne Carson",
+   "title": "Anne Carson",
+   "tier": "known",
+   "views": 743359,
+   "accept": [
+    "anne carson",
+    "carson"
+   ],
+   "note": "famous, but less often as a laureate, or a recent-winner spike",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q38392",
+   "name": "William Faulkner",
+   "title": "William Faulkner",
+   "tier": "known",
+   "views": 718092,
+   "accept": [
+    "faulkner",
+    "wililam faulkner",
+    "william faulkner"
+   ]
+  },
+  {
+   "id": "Q33760",
+   "name": "Bertrand Russell",
+   "title": "Bertrand Russell",
+   "tier": "uncommon",
+   "views": 715350,
+   "accept": [
+    "bertram russell",
+    "bertrand arthur russell",
+    "bertrand earl russell",
+    "bertrand russel",
+    "bertrand russell",
+    "betrand russel",
+    "betrand russell",
+    "lord bertrand russell",
+    "russell"
+   ],
+   "note": "famous, but less often as a laureate, or a recent-winner spike",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q9364",
+   "name": "Jean-Paul Sartre",
+   "title": "Jean-Paul Sartre",
+   "tier": "known",
+   "views": 695936,
+   "accept": [
+    "jean paul sarte",
+    "jean paul sartre",
+    "jean paul satre",
+    "jean sartre",
+    "john paul satre",
+    "paul sartre",
+    "sartre"
+   ]
+  },
+  {
+   "id": "Q37767",
+   "name": "T. S. Eliot",
+   "title": "T. S. Eliot",
+   "tier": "known",
+   "views": 645069,
+   "accept": [
+    "eliot",
+    "t eliot",
+    "t s eliot",
+    "t s eliott",
+    "t s elliot",
+    "t s elliott",
+    "ts eliot",
+    "ts eliott",
+    "ts elliot",
+    "tseliot"
+   ]
+  },
+  {
+   "id": "Q37030",
+   "name": "Thomas Mann",
+   "title": "Thomas Mann",
+   "tier": "known",
+   "views": 595909,
+   "accept": [
+    "mann",
+    "paul thomas mann",
+    "thomas mann"
+   ]
+  },
+  {
+   "id": "Q5878",
+   "name": "Gabriel García Márquez",
+   "title": "Gabriel García Márquez",
+   "tier": "common",
+   "views": 539015,
+   "accept": [
+    "gabriel garcaa ma rquez",
+    "gabriel garcia maquez",
+    "gabriel garcia marques",
+    "gabriel garcia marquez",
+    "gabriel garcia mirquez",
+    "gabriel jose garcia marquez",
+    "gabriel marquez",
+    "garcia marquez",
+    "marquez"
+   ],
+   "note": "famous, but less often as a laureate, or a recent-winner spike",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q19185",
+   "name": "George Bernard Shaw",
+   "title": "George Bernard Shaw",
+   "tier": "known",
+   "views": 533643,
+   "accept": [
+    "g bernard shaw",
+    "george barnard shaw",
+    "george bernard shaw",
+    "george bernhard shaw",
+    "shaw"
+   ]
+  },
+  {
+   "id": "Q37327",
+   "name": "Samuel Beckett",
+   "title": "Samuel Beckett",
+   "tier": "known",
+   "views": 518640,
+   "accept": [
+    "beckett",
+    "samuel becket",
+    "samuel beckett"
+   ]
+  },
+  {
+   "id": "Q93157",
+   "name": "Eugene O'Neill",
+   "title": "Eugene O'Neill",
+   "tier": "uncommon",
+   "views": 469454,
+   "accept": [
+    "eugene o neill",
+    "eugene oneal",
+    "eugene oneil",
+    "eugene oneill",
+    "oneill"
+   ],
+   "note": "famous, but less often as a laureate, or a recent-winner spike",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q40213",
+   "name": "W. B. Yeats",
+   "title": "W. B. Yeats",
+   "tier": "known",
+   "views": 469429,
+   "accept": [
+    "w b yates",
+    "w b yeats",
+    "wb yeats",
+    "wbyeats",
+    "william b yeats",
+    "william butler yeats",
+    "yeats"
+   ]
+  },
+  {
+   "id": "Q34474",
+   "name": "Aleksandr Solzhenitsyn",
+   "title": "Aleksandr Solzhenitsyn",
+   "tier": "known",
+   "views": 419080,
+   "accept": [
+    "aleksander solzhenicin",
+    "aleksander solzhenitsyn",
+    "aleksandr i solzhenitsyn",
+    "aleksandr isaevich solzhenitsyn",
+    "aleksandr isayevich solzhenitsyn",
+    "aleksandr solzehnitsen",
+    "aleksandr solzenicyn",
+    "aleksandr solzenitsyn",
+    "aleksandr solzhenitsen",
+    "aleksandr solzhenitsyn",
+    "aleksandr solzhenitysn",
+    "aleksandr solzjenitsyn",
+    "alexander i solzhenitsyn",
+    "alexander solzenitsen",
+    "alexander solzhenitsin",
+    "alexander solzhenitsyen",
+    "alexander solzhenitsyn",
+    "alexander solzhenytsin",
+    "alexander solzhynitsyn",
+    "alexander sozhenitsyn",
+    "alexandr solzhenitsyn",
+    "alexsandr solzhenitsyn",
+    "oleksander solzhenicin",
+    "oleksandr solzhen cin",
+    "solzhenitsyn"
+   ]
+  },
+  {
+   "id": "Q25973",
+   "name": "Hermann Hesse",
+   "title": "Hermann Hesse",
+   "tier": "known",
+   "views": 418142,
+   "accept": [
+    "herman hess",
+    "herman hesse",
+    "hermann hess",
+    "hermann hesse",
+    "hermann karl hesse",
+    "hermman hesse",
+    "hesse"
+   ]
+  },
+  {
+   "id": "Q44183",
+   "name": "William Golding",
+   "title": "William Golding",
+   "tier": "known",
+   "views": 321056,
+   "accept": [
+    "golding",
+    "sir william golding",
+    "william g golding",
+    "william gerald golding",
+    "william golding"
+   ]
+  },
+  {
+   "id": "Q34189",
+   "name": "Pablo Neruda",
+   "title": "Pablo Neruda",
+   "tier": "known",
+   "views": 311379,
+   "accept": [
+    "neruda",
+    "pablo neruda",
+    "paul neruda"
+   ]
+  },
+  {
+   "id": "Q40874",
+   "name": "Doris Lessing",
+   "title": "Doris Lessing",
+   "tier": "known",
+   "views": 290624,
+   "accept": [
+    "doris lessig",
+    "doris lessing",
+    "doris may lessing",
+    "lessing"
+   ]
+  },
+  {
+   "id": "Q41042",
+   "name": "Harold Pinter",
+   "title": "Harold Pinter",
+   "tier": "known",
+   "views": 261173,
+   "accept": [
+    "harold pinter",
+    "harold pintner",
+    "pinter"
+   ]
+  },
+  {
+   "id": "Q512062",
+   "name": "László Krasznahorkai",
+   "title": "László Krasznahorkai",
+   "tier": "uncommon",
+   "views": 246190,
+   "accept": [
+    "krasznahorkai",
+    "laszlo krasznahorkai"
+   ],
+   "note": "famous, but less often as a laureate, or a recent-winner spike",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q5646626",
+   "name": "Han Kang",
+   "title": "Han Kang",
+   "tier": "known",
+   "views": 237566,
+   "accept": [
+    "han kang",
+    "kang"
+   ]
+  },
+  {
+   "id": "Q254032",
+   "name": "Olga Tokarczuk",
+   "title": "Olga Tokarczuk",
+   "tier": "known",
+   "views": 232176,
+   "accept": [
+    "olga n tokarczuk",
+    "olga nawoja tokarczuk",
+    "olga tokarczuk",
+    "olga tokorczuk",
+    "tokarczuk"
+   ]
+  },
+  {
+   "id": "Q40826",
+   "name": "Knut Hamsun",
+   "title": "Knut Hamsun",
+   "tier": "uncommon",
+   "views": 225236,
+   "accept": [
+    "hamsun",
+    "knut hamsen",
+    "knut hamsun",
+    "knut hamsund"
+   ],
+   "note": "famous, but less often as a laureate, or a recent-winner spike",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q123469",
+   "name": "Sinclair Lewis",
+   "title": "Sinclair Lewis",
+   "tier": "uncommon",
+   "views": 214573,
+   "accept": [
+    "harry sinclair lewis",
+    "lewis",
+    "sinclair lewis",
+    "sinclair lewiss"
+   ]
+  },
+  {
+   "id": "Q39803",
+   "name": "Mario Vargas Llosa",
+   "title": "Mario Vargas Llosa",
+   "tier": "uncommon",
+   "views": 213655,
+   "accept": [
+    "j mario pedro vargas llosa",
+    "llosa",
+    "mario vargas",
+    "mario vargas llosa",
+    "mario vargos llosa",
+    "vargas llosa",
+    "vargas llosa mario"
+   ]
+  },
+  {
+   "id": "Q41223",
+   "name": "Boris Pasternak",
+   "title": "Boris Pasternak",
+   "tier": "uncommon",
+   "views": 197847,
+   "accept": [
+    "boris pasternak",
+    "pasternak"
+   ]
+  },
+  {
+   "id": "Q80900",
+   "name": "Pearl S. Buck",
+   "title": "Pearl S. Buck",
+   "tier": "uncommon",
+   "views": 197285,
+   "accept": [
+    "buck",
+    "pearl buck",
+    "pearl s buck",
+    "pearl s buck house"
+   ]
+  },
+  {
+   "id": "Q234819",
+   "name": "Alice Munro",
+   "title": "Alice Munro",
+   "tier": "uncommon",
+   "views": 195548,
+   "accept": [
+    "alice ann munro",
+    "alice monroe",
+    "alice munro",
+    "munro"
+   ]
+  },
+  {
+   "id": "Q93356",
+   "name": "Seamus Heaney",
+   "title": "Seamus Heaney",
+   "tier": "uncommon",
+   "views": 192366,
+   "accept": [
+    "heaney",
+    "seamus haney",
+    "seamus heaney"
+   ]
+  },
+  {
+   "id": "Q241248",
+   "name": "Orhan Pamuk",
+   "title": "Orhan Pamuk",
+   "tier": "uncommon",
+   "views": 179124,
+   "accept": [
+    "orhan pamuk",
+    "orhan parmuk",
+    "pamuk"
+   ]
+  },
+  {
+   "id": "Q43293",
+   "name": "J. M. Coetzee",
+   "title": "J. M. Coetzee",
+   "tier": "uncommon",
+   "views": 179079,
+   "accept": [
+    "coetzee",
+    "j coetzee",
+    "j m coatzee",
+    "j m coetzee",
+    "jm coatzee",
+    "jm coetzee",
+    "john m coetzee"
+   ]
+  },
+  {
+   "id": "Q83059",
+   "name": "Saul Bellow",
+   "title": "Saul Bellow",
+   "tier": "uncommon",
+   "views": 164421,
+   "accept": [
+    "bellow",
+    "saul bellow",
+    "saul bellows"
+   ]
+  },
+  {
+   "id": "Q1153825",
+   "name": "Annie Ernaux",
+   "title": "Annie Ernaux",
+   "tier": "uncommon",
+   "views": 162846,
+   "accept": [
+    "annie ernaux",
+    "ernaux"
+   ]
+  },
+  {
+   "id": "Q44593",
+   "name": "V. S. Naipaul",
+   "title": "V. S. Naipaul",
+   "tier": "uncommon",
+   "views": 160881,
+   "accept": [
+    "naipaul",
+    "sir v s naipaul",
+    "sir vs naipaul",
+    "v naipaul",
+    "v s naipaul",
+    "vs naipaul",
+    "vs naipul",
+    "vsnaipaul"
+   ]
+  },
+  {
+   "id": "Q41488",
+   "name": "Wole Soyinka",
+   "title": "Wole Soyinka",
+   "tier": "uncommon",
+   "views": 150068,
+   "accept": [
+    "oluwole soyinka",
+    "soyinka",
+    "wola soyinka",
+    "wole soyinka",
+    "woly soyinka"
+   ]
+  },
+  {
+   "id": "Q42156",
+   "name": "Henri Bergson",
+   "title": "Henri Bergson",
+   "tier": "uncommon",
+   "views": 140762,
+   "accept": [
+    "bergson",
+    "h bergson",
+    "henri bergson",
+    "henri l bergson",
+    "henri louis bergson",
+    "henry bergson"
+   ]
+  },
+  {
+   "id": "Q37060",
+   "name": "José Saramago",
+   "title": "José Saramago",
+   "tier": "uncommon",
+   "views": 137496,
+   "accept": [
+    "jose samago",
+    "jose saramago",
+    "saramago"
+   ]
+  },
+  {
+   "id": "Q47484",
+   "name": "André Gide",
+   "title": "André Gide",
+   "tier": "uncommon",
+   "views": 136821,
+   "accept": [
+    "andre gide",
+    "gide"
+   ]
+  },
+  {
+   "id": "Q82248",
+   "name": "John Galsworthy",
+   "title": "John Galsworthy",
+   "tier": "uncommon",
+   "views": 127834,
+   "accept": [
+    "galsworthy",
+    "john galsworthy",
+    "john galsworthy om"
+   ]
+  },
+  {
+   "id": "Q2344210",
+   "name": "Louise Glück",
+   "title": "Louise Glück",
+   "tier": "uncommon",
+   "views": 125237,
+   "accept": [
+    "gluck",
+    "louise e gluck",
+    "louise glick",
+    "louise gluck",
+    "louise glueck"
+   ]
+  },
+  {
+   "id": "Q43736",
+   "name": "Yasunari Kawabata",
+   "title": "Yasunari Kawabata",
+   "tier": "uncommon",
+   "views": 120229,
+   "accept": [
+    "kawabata",
+    "yasunari kawabata"
+   ]
+  },
+  {
+   "id": "Q6538",
+   "name": "Günter Grass",
+   "title": "Günter Grass",
+   "tier": "uncommon",
+   "views": 99598,
+   "accept": [
+    "grass",
+    "guenter grass",
+    "guenther grass",
+    "gunter grass",
+    "gunther grass"
+   ]
+  },
+  {
+   "id": "Q7176",
+   "name": "Naguib Mahfouz",
+   "title": "Naguib Mahfouz",
+   "tier": "uncommon",
+   "views": 99495,
+   "accept": [
+    "mahfouz",
+    "naghib mahfouz",
+    "naghib mahfuz",
+    "nagib mahfooz",
+    "nagib mahfouz",
+    "nagib mahfuz",
+    "naguib mahfooz",
+    "naguib mahfouz",
+    "naguib mahfuz",
+    "najib mafouz",
+    "najib mafuz",
+    "najib mahfooz",
+    "najib mahfouz",
+    "najib mahfuz",
+    "najuib mahfuz"
+   ]
+  },
+  {
+   "id": "Q75612",
+   "name": "Isaac Bashevis Singer",
+   "title": "Isaac Bashevis Singer",
+   "tier": "uncommon",
+   "views": 98500,
+   "accept": [
+    "isaac b singer",
+    "isaac bashevis",
+    "isaac bashevis singer",
+    "isaac bashevitz singer",
+    "issac bashevis singer",
+    "singer"
+   ]
+  },
+  {
+   "id": "Q862",
+   "name": "Joseph Brodsky",
+   "title": "Joseph Brodsky",
+   "tier": "uncommon",
+   "views": 87754,
+   "accept": [
+    "brodsky",
+    "iosip brodsky",
+    "josef brodsky",
+    "joseph brodsky"
+   ]
+  },
+  {
+   "id": "Q274334",
+   "name": "Svetlana Alexievich",
+   "title": "Svetlana Alexievich",
+   "tier": "uncommon",
+   "views": 87406,
+   "accept": [
+    "alexievich",
+    "svetlana aleksievich",
+    "svetlana aleksijevits",
+    "svetlana aleksiyevich",
+    "svetlana alexievich",
+    "svetlana alexievitch"
+   ]
+  },
+  {
+   "id": "Q80095",
+   "name": "Kenzaburō Ōe",
+   "title": "Kenzaburō Ōe",
+   "tier": "uncommon",
+   "views": 85716,
+   "accept": [
+    "kenzaburo oe",
+    "kenzaburo ohe",
+    "kenzaburoh oe",
+    "kenzaburoh ohe",
+    "kenzaburoo oe",
+    "kenzaburoo ooe",
+    "kenzaburou oe",
+    "kenzaburou ooe"
+   ]
+  },
+  {
+   "id": "Q443868",
+   "name": "Jon Fosse",
+   "title": "Jon Fosse",
+   "tier": "uncommon",
+   "views": 82074,
+   "accept": [
+    "fosse",
+    "jon fosse"
+   ]
+  },
+  {
+   "id": "Q44107",
+   "name": "Peter Handke",
+   "title": "Peter Handke",
+   "tier": "uncommon",
+   "views": 78783,
+   "accept": [
+    "handke",
+    "peter handke"
+   ]
+  },
+  {
+   "id": "Q47243",
+   "name": "Elfriede Jelinek",
+   "title": "Elfriede Jelinek",
+   "tier": "uncommon",
+   "views": 77054,
+   "accept": [
+    "elfride jelinek",
+    "elfriede jelinek",
+    "elfriede jellinek",
+    "elfriende jelinek",
+    "jelinek"
+   ]
+  },
+  {
+   "id": "Q132701",
+   "name": "Derek Walcott",
+   "title": "Derek Walcott",
+   "tier": "uncommon",
+   "views": 76569,
+   "accept": [
+    "derek a walcott",
+    "derek alton walcott",
+    "derek walcott",
+    "derek wolcott",
+    "walcott"
+   ]
+  },
+  {
+   "id": "Q44519",
+   "name": "Selma Lagerlöf",
+   "title": "Selma Lagerlöf",
+   "tier": "uncommon",
+   "views": 75941,
+   "accept": [
+    "lagerlof",
+    "selma lagerloef",
+    "selma lagerlof"
+   ]
+  },
+  {
+   "id": "Q47561",
+   "name": "Ivo Andrić",
+   "title": "Ivo Andrić",
+   "tier": "uncommon",
+   "views": 72113,
+   "accept": [
+    "andric",
+    "ivan andric",
+    "ivo andri",
+    "ivo andric",
+    "ivo andrid"
+   ]
+  },
+  {
+   "id": "Q1403",
+   "name": "Luigi Pirandello",
+   "title": "Luigi Pirandello",
+   "tier": "uncommon",
+   "views": 71753,
+   "accept": [
+    "luigi pirandello",
+    "pirandello"
+   ]
+  },
+  {
+   "id": "Q317877",
+   "name": "Abdulrazak Gurnah",
+   "title": "Abdulrazak Gurnah",
+   "tier": "rare",
+   "views": 71537,
+   "accept": [
+    "abdulrazak gurnah",
+    "gurnah"
+   ]
+  },
+  {
+   "id": "Q46739",
+   "name": "Octavio Paz",
+   "title": "Octavio Paz",
+   "tier": "rare",
+   "views": 71535,
+   "accept": [
+    "octavio paz"
+   ]
+  },
+  {
+   "id": "Q41502",
+   "name": "Henryk Sienkiewicz",
+   "title": "Henryk Sienkiewicz",
+   "tier": "rare",
+   "views": 71158,
+   "accept": [
+    "henry sienkiewicz",
+    "henryck sienkiewicz",
+    "henryk sienkiewicz",
+    "sienkiewicz"
+   ]
+  },
+  {
+   "id": "Q42443",
+   "name": "Anatole France",
+   "title": "Anatole France",
+   "tier": "rare",
+   "views": 70117,
+   "accept": [
+    "anatole france",
+    "france"
+   ]
+  },
+  {
+   "id": "Q47619",
+   "name": "Nadine Gordimer",
+   "title": "Nadine Gordimer",
+   "tier": "rare",
+   "views": 69270,
+   "accept": [
+    "gordimer",
+    "nadine gordimer"
+   ]
+  },
+  {
+   "id": "Q45970",
+   "name": "Czesław Miłosz",
+   "title": "Czesław Miłosz",
+   "tier": "rare",
+   "views": 68202,
+   "accept": [
+    "csezlaw milosz",
+    "czesaw miosz",
+    "czeslaw milosz",
+    "milosz"
+   ]
+  },
+  {
+   "id": "Q80889",
+   "name": "Sigrid Undset",
+   "title": "Sigrid Undset",
+   "tier": "rare",
+   "views": 62567,
+   "accept": [
+    "sigrid undset",
+    "undset"
+   ]
+  },
+  {
+   "id": "Q80871",
+   "name": "Gabriela Mistral",
+   "title": "Gabriela Mistral",
+   "tier": "rare",
+   "views": 62138,
+   "accept": [
+    "gabriel mistral",
+    "gabriela mistral",
+    "gabriella mistral"
+   ]
+  },
+  {
+   "id": "Q8998",
+   "name": "Mo Yan",
+   "title": "Mo Yan",
+   "tier": "rare",
+   "views": 61700,
+   "accept": [
+    "mo yan"
+   ]
+  },
+  {
+   "id": "Q129187",
+   "name": "Patrick White",
+   "title": "Patrick White",
+   "tier": "rare",
+   "views": 56761,
+   "accept": [
+    "patrick white",
+    "white"
+   ]
+  },
+  {
+   "id": "Q42747",
+   "name": "Heinrich Böll",
+   "title": "Heinrich Böll",
+   "tier": "rare",
+   "views": 55676,
+   "accept": [
+    "boll",
+    "heinrich boll",
+    "henrich boll"
+   ]
+  },
+  {
+   "id": "Q80064",
+   "name": "Elias Canetti",
+   "title": "Elias Canetti",
+   "tier": "rare",
+   "views": 55405,
+   "accept": [
+    "canetti",
+    "elias canetti"
+   ]
+  },
+  {
+   "id": "Q47162",
+   "name": "Romain Rolland",
+   "title": "Romain Rolland",
+   "tier": "rare",
+   "views": 53027,
+   "accept": [
+    "rolland",
+    "romain roland",
+    "romain rolland",
+    "romaine rolland"
+   ]
+  },
+  {
+   "id": "Q42552",
+   "name": "Wisława Szymborska",
+   "title": "Wisława Szymborska",
+   "tier": "rare",
+   "views": 52010,
+   "accept": [
+    "szymborska",
+    "wislava syzmborska",
+    "wislawa szymborska",
+    "wyslawa szymborska"
+   ]
+  },
+  {
+   "id": "Q80321",
+   "name": "Halldór Laxness",
+   "title": "Halldór Laxness",
+   "tier": "rare",
+   "views": 50095,
+   "accept": [
+    "haldor laxness",
+    "halldor kiljan laxness",
+    "halldor laxness",
+    "laxness"
+   ]
+  },
+  {
+   "id": "Q49747",
+   "name": "Maurice Maeterlinck",
+   "title": "Maurice Maeterlinck",
+   "tier": "rare",
+   "views": 48399,
+   "accept": [
+    "m maeterlinck",
+    "maeterlinck",
+    "maurice maeterlinck",
+    "maurice maetterlinck"
+   ]
+  },
+  {
+   "id": "Q42398",
+   "name": "Mikhail Sholokhov",
+   "title": "Mikhail Sholokhov",
+   "tier": "rare",
+   "views": 45889,
+   "accept": [
+    "michail a sholokhov",
+    "michail sholokhov",
+    "mikhail a sholokhov",
+    "mikhail sholokhov",
+    "mikhail sholokov",
+    "sholokhov"
+   ]
+  },
+  {
+   "id": "Q765",
+   "name": "Dario Fo",
+   "title": "Dario Fo",
+   "tier": "rare",
+   "views": 44574,
+   "accept": [
+    "dario fo"
+   ]
+  },
+  {
+   "id": "Q38049",
+   "name": "Herta Müller",
+   "title": "Herta Müller",
+   "tier": "rare",
+   "views": 43566,
+   "accept": [
+    "herta mueller",
+    "herta muler",
+    "herta muller",
+    "muller"
+   ]
+  },
+  {
+   "id": "Q46602",
+   "name": "Ivan Bunin",
+   "title": "Ivan Bunin",
+   "tier": "rare",
+   "views": 43197,
+   "accept": [
+    "bunin",
+    "ivan bunin"
+   ]
+  },
+  {
+   "id": "Q222944",
+   "name": "Patrick Modiano",
+   "title": "Patrick Modiano",
+   "tier": "rare",
+   "views": 42296,
+   "accept": [
+    "modiano",
+    "patric modiano",
+    "patrick modiano"
+   ]
+  },
+  {
+   "id": "Q25351",
+   "name": "Theodor Mommsen",
+   "title": "Theodor Mommsen",
+   "tier": "rare",
+   "views": 41328,
+   "accept": [
+    "c theodor mommsen",
+    "mommsen",
+    "theodor mommsen",
+    "theodore mommsen"
+   ]
+  },
+  {
+   "id": "Q47755",
+   "name": "Imre Kertész",
+   "title": "Imre Kertész",
+   "tier": "rare",
+   "views": 38246,
+   "accept": [
+    "imre kertes",
+    "imre kertesz",
+    "kertesz"
+   ]
+  },
+  {
+   "id": "Q75603",
+   "name": "Miguel Ángel Asturias",
+   "title": "Miguel Ángel Asturias",
+   "tier": "rare",
+   "views": 36646,
+   "accept": [
+    "asturias",
+    "miguel angel asturias",
+    "miguel angel asturias rosales",
+    "miguel asturias"
+   ]
+  },
+  {
+   "id": "Q81685",
+   "name": "François Mauriac",
+   "title": "François Mauriac",
+   "tier": "rare",
+   "views": 33535,
+   "accept": [
+    "francois charles mauriac",
+    "francois mauriac",
+    "mauriac"
+   ]
+  },
+  {
+   "id": "Q7728",
+   "name": "Grazia Deledda",
+   "title": "Grazia Deledda",
+   "tier": "rare",
+   "views": 33272,
+   "accept": [
+    "deledda",
+    "grazia deledda"
+   ]
+  },
+  {
+   "id": "Q18143",
+   "name": "Gao Xingjian",
+   "title": "Gao Xingjian",
+   "tier": "rare",
+   "views": 32575,
+   "accept": [
+    "gao xingjian",
+    "xingjian"
+   ]
+  },
+  {
+   "id": "Q133042",
+   "name": "Shmuel Yosef Agnon",
+   "title": "Shmuel Yosef Agnon",
+   "tier": "rare",
+   "views": 28862,
+   "accept": [
+    "agnon",
+    "samuel joseph agnon",
+    "schmuel yosef agnon",
+    "shmuel agnon",
+    "shmuel yosef agnon"
+   ]
+  },
+  {
+   "id": "Q42037",
+   "name": "J. M. G. Le Clézio",
+   "title": "J. M. G. Le Clézio",
+   "tier": "rare",
+   "views": 27412,
+   "accept": [
+    "clezio",
+    "j m g le clezio",
+    "jean marie gustave le clezio",
+    "jean marie le clezio",
+    "jmg le clezio",
+    "le clezio",
+    "leclezio"
+   ]
+  },
+  {
+   "id": "Q46405",
+   "name": "Bjørnstjerne Bjørnson",
+   "title": "Bjørnstjerne Bjørnson",
+   "tier": "rare",
+   "views": 25536,
+   "accept": [
+    "bjoernstjerne bjoernso",
+    "bjoernstjerne bjoernson",
+    "bjornson",
+    "bjornstjerne bjornso",
+    "bjornstjerne bjornson",
+    "bjornstjerne martinius bjornson",
+    "bjornstjerne martinus bjornson"
+   ]
+  },
+  {
+   "id": "Q57074",
+   "name": "Nelly Sachs",
+   "title": "Nelly Sachs",
+   "tier": "rare",
+   "views": 25303,
+   "accept": [
+    "nellie sachs",
+    "nelly sachs",
+    "sachs"
+   ]
+  },
+  {
+   "id": "Q43523",
+   "name": "Gerhart Hauptmann",
+   "title": "Gerhart Hauptmann",
+   "tier": "buried",
+   "views": 24883,
+   "accept": [
+    "gerhard hauptmann",
+    "gerhardt hauptmann",
+    "gerhart hauptmann",
+    "gerhart johann hauptmann",
+    "gerhart jr hauptmann",
+    "hauptmann"
+   ]
+  },
+  {
+   "id": "Q132589",
+   "name": "Camilo José Cela",
+   "title": "Camilo José Cela",
+   "tier": "buried",
+   "views": 24533,
+   "accept": [
+    "camilo jose cela",
+    "camilo jose cela trulock",
+    "cela"
+   ]
+  },
+  {
+   "id": "Q121180",
+   "name": "Władysław Reymont",
+   "title": "Władysław Reymont",
+   "tier": "buried",
+   "views": 23929,
+   "accept": [
+    "reymont",
+    "wladislaw reymont",
+    "wladyslaw reymont"
+   ]
+  },
+  {
+   "id": "Q131318",
+   "name": "Juan Ramón Jiménez",
+   "title": "Juan Ramón Jiménez",
+   "tier": "buried",
+   "views": 22582,
+   "accept": [
+    "jimenez",
+    "juan ramon jimenez",
+    "juan ramon jimenez mantecon"
+   ]
+  },
+  {
+   "id": "Q165823",
+   "name": "Giorgos Seferis",
+   "title": "Giorgos Seferis",
+   "tier": "buried",
+   "views": 21262,
+   "accept": [
+    "george seferis",
+    "giorgios seferiades",
+    "giorgos seferiades",
+    "giorgos seferis",
+    "giorgos sefiriades",
+    "seferis",
+    "yorgos seferis"
+   ]
+  },
+  {
+   "id": "Q160478",
+   "name": "Odysseas Elytis",
+   "title": "Odysseas Elytis",
+   "tier": "buried",
+   "views": 21123,
+   "accept": [
+    "elytis",
+    "odysseas elitis",
+    "odysseas elytis",
+    "odysseus el2tis",
+    "odysseus elyits",
+    "odysseus elytis"
+   ]
+  },
+  {
+   "id": "Q42122",
+   "name": "Tomas Tranströmer",
+   "title": "Tomas Tranströmer",
+   "tier": "buried",
+   "views": 20028,
+   "accept": [
+    "thomas transtormer",
+    "thomas transtromer",
+    "tomas transtroemer",
+    "tomas transtroemmer",
+    "tomas transtromer",
+    "tomas transtrommer",
+    "transtromer"
+   ]
+  },
+  {
+   "id": "Q43440",
+   "name": "Giosuè Carducci",
+   "title": "Giosuè Carducci",
+   "tier": "buried",
+   "views": 19765,
+   "accept": [
+    "carducci",
+    "giosua carducci",
+    "giosuae carducci",
+    "giosue carducci"
+   ]
+  },
+  {
+   "id": "Q42247",
+   "name": "Sully Prudhomme",
+   "title": "Sully Prudhomme",
+   "tier": "buried",
+   "views": 18721,
+   "accept": [
+    "prudhomme",
+    "r f sully prudhomme",
+    "rene sully prudhomme",
+    "sully prudhomme"
+   ]
+  },
+  {
+   "id": "Q132684",
+   "name": "Saint-John Perse",
+   "title": "Saint-John Perse",
+   "tier": "buried",
+   "views": 18145,
+   "accept": [
+    "perse",
+    "saint john perse",
+    "st john perse"
+   ]
+  },
+  {
+   "id": "Q93137",
+   "name": "Pär Lagerkvist",
+   "title": "Pär Lagerkvist",
+   "tier": "buried",
+   "views": 18066,
+   "accept": [
+    "lagerkvist",
+    "paer lagerkvist",
+    "par fabian lagerkvist",
+    "par lagerkvist",
+    "per lagerkvist"
+   ]
+  },
+  {
+   "id": "Q132695",
+   "name": "Harry Martinson",
+   "title": "Harry Martinson",
+   "tier": "buried",
+   "views": 17806,
+   "accept": [
+    "harry edmund martinson",
+    "harry martinson",
+    "harry martinsson",
+    "martinson"
+   ]
+  },
+  {
+   "id": "Q83174",
+   "name": "Eugenio Montale",
+   "title": "Eugenio Montale",
+   "tier": "buried",
+   "views": 17563,
+   "accept": [
+    "eugene montale",
+    "eugenio montale",
+    "montale"
+   ]
+  },
+  {
+   "id": "Q131549",
+   "name": "Claude Simon",
+   "title": "Claude Simon",
+   "tier": "buried",
+   "views": 17018,
+   "accept": [
+    "claude simon",
+    "simon"
+   ]
+  },
+  {
+   "id": "Q127349",
+   "name": "José Echegaray",
+   "title": "José Echegaray",
+   "tier": "buried",
+   "views": 16798,
+   "accept": [
+    "echegaray",
+    "jose de echegaray",
+    "jose echegaray"
+   ]
+  },
+  {
+   "id": "Q42596",
+   "name": "Frédéric Mistral",
+   "title": "Frédéric Mistral",
+   "tier": "buried",
+   "views": 16590,
+   "accept": [
+    "frederic mistral",
+    "frederick mistral"
+   ]
+  },
+  {
+   "id": "Q83038",
+   "name": "Salvatore Quasimodo",
+   "title": "Salvatore Quasimodo",
+   "tier": "buried",
+   "views": 14651,
+   "accept": [
+    "quasimodo",
+    "salvatore quasimodo"
+   ]
+  },
+  {
+   "id": "Q225554",
+   "name": "Henrik Pontoppidan",
+   "title": "Henrik Pontoppidan",
+   "tier": "buried",
+   "views": 13018,
+   "accept": [
+    "henrik pontoppidan",
+    "pontoppidan"
+   ]
+  },
+  {
+   "id": "Q102483",
+   "name": "Jaroslav Seifert",
+   "title": "Jaroslav Seifert",
+   "tier": "buried",
+   "views": 11777,
+   "accept": [
+    "jaroslav seifert",
+    "seifert"
+   ]
+  },
+  {
+   "id": "Q132723",
+   "name": "Frans Eemil Sillanpää",
+   "title": "Frans Eemil Sillanpää",
+   "tier": "buried",
+   "views": 9790,
+   "accept": [
+    "frans eemil sillanpaa",
+    "frans eemil sillanpaeae",
+    "frans emil sillanpaa",
+    "frans emil sillanpaeae",
+    "frans sillanpaa",
+    "sillanpaa"
+   ]
+  },
+  {
+   "id": "Q131326",
+   "name": "Eyvind Johnson",
+   "title": "Eyvind Johnson",
+   "tier": "buried",
+   "views": 9337,
+   "accept": [
+    "eyvind johnson",
+    "eyvind o v johnson",
+    "johnson"
+   ]
+  },
+  {
+   "id": "Q134644",
+   "name": "Vicente Aleixandre",
+   "title": "Vicente Aleixandre",
+   "tier": "buried",
+   "views": 9031,
+   "accept": [
+    "aleixandre",
+    "vicente aleixandre",
+    "vicente aleixandre merlot",
+    "vicente aleixandre y merlo"
+   ]
+  },
+  {
+   "id": "Q76487",
+   "name": "Paul Heyse",
+   "title": "Paul Heyse",
+   "tier": "buried",
+   "views": 8806,
+   "accept": [
+    "heyse",
+    "paul heyse",
+    "paul von heyse"
+   ]
+  },
+  {
+   "id": "Q47695",
+   "name": "Rudolf Christoph Eucken",
+   "title": "Rudolf Christoph Eucken",
+   "tier": "buried",
+   "views": 8525,
+   "accept": [
+    "eucken",
+    "rudolf christoph eucken"
+   ]
+  },
+  {
+   "id": "Q129155",
+   "name": "Roger Martin du Gard",
+   "title": "Roger Martin du Gard",
+   "tier": "buried",
+   "views": 8489,
+   "accept": [
+    "gard",
+    "martin du gard",
+    "roger martin du gard"
+   ]
+  },
+  {
+   "id": "Q83184",
+   "name": "Jacinto Benavente",
+   "title": "Jacinto Benavente",
+   "tier": "gem",
+   "views": 8077,
+   "accept": [
+    "benavente",
+    "jacinto benavente",
+    "jacinto benevente"
+   ]
+  },
+  {
+   "id": "Q159552",
+   "name": "Johannes V. Jensen",
+   "title": "Johannes V. Jensen",
+   "tier": "gem",
+   "views": 7292,
+   "accept": [
+    "jensen",
+    "johannes v jensen",
+    "johannes vilhelm jensen"
+   ]
+  },
+  {
+   "id": "Q129173",
+   "name": "Verner von Heidenstam",
+   "title": "Verner von Heidenstam",
+   "tier": "gem",
+   "views": 6834,
+   "accept": [
+    "heidenstam",
+    "verner heidenstam",
+    "verner von heidenstam"
+   ]
+  },
+  {
+   "id": "Q134641",
+   "name": "Erik Axel Karlfeldt",
+   "title": "Erik Axel Karlfeldt",
+   "tier": "gem",
+   "views": 6604,
+   "accept": [
+    "e a karlfeldt",
+    "erik axel karlfeldt",
+    "erik karlfeldt",
+    "karlfeldt"
+   ]
+  },
+  {
+   "id": "Q226525",
+   "name": "Carl Spitteler",
+   "title": "Carl Spitteler",
+   "tier": "gem",
+   "views": 5834,
+   "accept": [
+    "carl spitteler",
+    "spitteler"
+   ]
+  },
+  {
+   "id": "Q131487",
+   "name": "Karl Adolph Gjellerup",
+   "title": "Karl Adolph Gjellerup",
+   "tier": "gem",
+   "views": 4648,
+   "accept": [
+    "gjellerup",
+    "karl adolf gjellerup",
+    "karl adolph gjellerup",
+    "karl gjellerup"
+   ]
+  }
+ ]
+}

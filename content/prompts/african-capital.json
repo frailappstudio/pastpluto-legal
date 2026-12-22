@@ -1,0 +1,540 @@
+{
+ "id": "african-capital",
+ "prompt": "Name a capital city in Africa",
+ "answers": [
+  {
+   "id": "w:Cairo",
+   "name": "Cairo",
+   "title": "Cairo",
+   "tier": "common",
+   "accept": [
+    "cairo"
+   ]
+  },
+  {
+   "id": "w:Nairobi",
+   "name": "Nairobi",
+   "title": "Nairobi",
+   "tier": "common",
+   "accept": [
+    "nairobi"
+   ]
+  },
+  {
+   "id": "w:Cape Town",
+   "name": "Cape Town",
+   "title": "Cape Town",
+   "tier": "common",
+   "accept": [
+    "cape town"
+   ]
+  },
+  {
+   "id": "w:Pretoria",
+   "name": "Pretoria",
+   "title": "Pretoria",
+   "tier": "common",
+   "accept": [
+    "pretoria"
+   ]
+  },
+  {
+   "id": "w:Tripoli, Libya",
+   "name": "Tripoli, Libya",
+   "title": "Tripoli, Libya",
+   "tier": "known",
+   "accept": [
+    "tripoli",
+    "tripoli libya"
+   ]
+  },
+  {
+   "id": "w:Addis Ababa",
+   "name": "Addis Ababa",
+   "title": "Addis Ababa",
+   "tier": "known",
+   "accept": [
+    "addis ababa"
+   ]
+  },
+  {
+   "id": "w:Accra",
+   "name": "Accra",
+   "title": "Accra",
+   "tier": "known",
+   "accept": [
+    "accra"
+   ]
+  },
+  {
+   "id": "w:Tunis",
+   "name": "Tunis",
+   "title": "Tunis",
+   "tier": "known",
+   "accept": [
+    "tunis"
+   ]
+  },
+  {
+   "id": "w:Algiers",
+   "name": "Algiers",
+   "title": "Algiers",
+   "tier": "known",
+   "accept": [
+    "algiers"
+   ]
+  },
+  {
+   "id": "w:Rabat",
+   "name": "Rabat",
+   "title": "Rabat",
+   "tier": "known",
+   "accept": [
+    "rabat"
+   ]
+  },
+  {
+   "id": "w:Abuja",
+   "name": "Abuja",
+   "title": "Abuja",
+   "tier": "known",
+   "accept": [
+    "abuja"
+   ]
+  },
+  {
+   "id": "w:Khartoum",
+   "name": "Khartoum",
+   "title": "Khartoum",
+   "tier": "known",
+   "accept": [
+    "khartoum"
+   ]
+  },
+  {
+   "id": "w:Dakar",
+   "name": "Dakar",
+   "title": "Dakar",
+   "tier": "known",
+   "accept": [
+    "dakar"
+   ]
+  },
+  {
+   "id": "w:Mogadishu",
+   "name": "Mogadishu",
+   "title": "Mogadishu",
+   "tier": "known",
+   "accept": [
+    "mogadishu"
+   ]
+  },
+  {
+   "id": "w:Kampala",
+   "name": "Kampala",
+   "title": "Kampala",
+   "tier": "known",
+   "accept": [
+    "kampala"
+   ]
+  },
+  {
+   "id": "w:Harare",
+   "name": "Harare",
+   "title": "Harare",
+   "tier": "known",
+   "accept": [
+    "harare"
+   ]
+  },
+  {
+   "id": "w:Kigali",
+   "name": "Kigali",
+   "title": "Kigali",
+   "tier": "uncommon",
+   "accept": [
+    "kigali"
+   ]
+  },
+  {
+   "id": "w:Kinshasa",
+   "name": "Kinshasa",
+   "title": "Kinshasa",
+   "tier": "uncommon",
+   "accept": [
+    "kinshasa"
+   ]
+  },
+  {
+   "id": "w:Freetown",
+   "name": "Freetown",
+   "title": "Freetown",
+   "tier": "uncommon",
+   "accept": [
+    "freetown"
+   ]
+  },
+  {
+   "id": "w:Monrovia",
+   "name": "Monrovia",
+   "title": "Monrovia",
+   "tier": "uncommon",
+   "accept": [
+    "monrovia"
+   ]
+  },
+  {
+   "id": "w:Luanda",
+   "name": "Luanda",
+   "title": "Luanda",
+   "tier": "uncommon",
+   "accept": [
+    "luanda"
+   ]
+  },
+  {
+   "id": "w:Bamako",
+   "name": "Bamako",
+   "title": "Bamako",
+   "tier": "uncommon",
+   "accept": [
+    "bamako"
+   ]
+  },
+  {
+   "id": "w:Lusaka",
+   "name": "Lusaka",
+   "title": "Lusaka",
+   "tier": "uncommon",
+   "accept": [
+    "lusaka"
+   ]
+  },
+  {
+   "id": "w:Windhoek",
+   "name": "Windhoek",
+   "title": "Windhoek",
+   "tier": "uncommon",
+   "accept": [
+    "windhoek"
+   ]
+  },
+  {
+   "id": "w:Maputo",
+   "name": "Maputo",
+   "title": "Maputo",
+   "tier": "uncommon",
+   "accept": [
+    "maputo"
+   ]
+  },
+  {
+   "id": "w:Yaoundé",
+   "name": "Yaoundé",
+   "title": "Yaoundé",
+   "tier": "uncommon",
+   "accept": [
+    "yaounde"
+   ]
+  },
+  {
+   "id": "w:Antananarivo",
+   "name": "Antananarivo",
+   "title": "Antananarivo",
+   "tier": "uncommon",
+   "accept": [
+    "antananarivo"
+   ]
+  },
+  {
+   "id": "w:Dodoma",
+   "name": "Dodoma",
+   "title": "Dodoma",
+   "tier": "uncommon",
+   "accept": [
+    "dodoma"
+   ]
+  },
+  {
+   "id": "w:Bloemfontein",
+   "name": "Bloemfontein",
+   "title": "Bloemfontein",
+   "tier": "uncommon",
+   "accept": [
+    "bloemfontein"
+   ]
+  },
+  {
+   "id": "w:Gaborone",
+   "name": "Gaborone",
+   "title": "Gaborone",
+   "tier": "rare",
+   "accept": [
+    "gaborone"
+   ]
+  },
+  {
+   "id": "w:Lilongwe",
+   "name": "Lilongwe",
+   "title": "Lilongwe",
+   "tier": "rare",
+   "accept": [
+    "lilongwe"
+   ]
+  },
+  {
+   "id": "w:Brazzaville",
+   "name": "Brazzaville",
+   "title": "Brazzaville",
+   "tier": "rare",
+   "accept": [
+    "brazzaville"
+   ]
+  },
+  {
+   "id": "w:Asmara",
+   "name": "Asmara",
+   "title": "Asmara",
+   "tier": "rare",
+   "accept": [
+    "asmara"
+   ]
+  },
+  {
+   "id": "w:Niamey",
+   "name": "Niamey",
+   "title": "Niamey",
+   "tier": "rare",
+   "accept": [
+    "niamey"
+   ]
+  },
+  {
+   "id": "w:Djibouti (city)",
+   "name": "Djibouti",
+   "title": "Djibouti (city)",
+   "tier": "rare",
+   "accept": [
+    "djibouti"
+   ]
+  },
+  {
+   "id": "w:N'Djamena",
+   "name": "N'Djamena",
+   "title": "N'Djamena",
+   "tier": "rare",
+   "accept": [
+    "ndjamena"
+   ]
+  },
+  {
+   "id": "w:Lomé",
+   "name": "Lomé",
+   "title": "Lomé",
+   "tier": "rare",
+   "accept": [
+    "lome"
+   ]
+  },
+  {
+   "id": "w:Yamoussoukro",
+   "name": "Yamoussoukro",
+   "title": "Yamoussoukro",
+   "tier": "rare",
+   "accept": [
+    "yamoussoukro"
+   ]
+  },
+  {
+   "id": "w:Port Louis",
+   "name": "Port Louis",
+   "title": "Port Louis",
+   "tier": "rare",
+   "accept": [
+    "port louis"
+   ]
+  },
+  {
+   "id": "w:Juba",
+   "name": "Juba",
+   "title": "Juba",
+   "tier": "rare",
+   "accept": [
+    "juba"
+   ]
+  },
+  {
+   "id": "w:Victoria, Seychelles",
+   "name": "Victoria, Seychelles",
+   "title": "Victoria, Seychelles",
+   "tier": "rare",
+   "accept": [
+    "victoria",
+    "victoria seychelles"
+   ]
+  },
+  {
+   "id": "w:Conakry",
+   "name": "Conakry",
+   "title": "Conakry",
+   "tier": "rare",
+   "accept": [
+    "conakry"
+   ]
+  },
+  {
+   "id": "w:Libreville",
+   "name": "Libreville",
+   "title": "Libreville",
+   "tier": "rare",
+   "accept": [
+    "libreville"
+   ]
+  },
+  {
+   "id": "w:Banjul",
+   "name": "Banjul",
+   "title": "Banjul",
+   "tier": "rare",
+   "accept": [
+    "banjul"
+   ]
+  },
+  {
+   "id": "w:Ouagadougou",
+   "name": "Ouagadougou",
+   "title": "Ouagadougou",
+   "tier": "rare",
+   "accept": [
+    "ouagadougou"
+   ]
+  },
+  {
+   "id": "w:Bangui",
+   "name": "Bangui",
+   "title": "Bangui",
+   "tier": "buried",
+   "accept": [
+    "bangui"
+   ]
+  },
+  {
+   "id": "w:Nouakchott",
+   "name": "Nouakchott",
+   "title": "Nouakchott",
+   "tier": "buried",
+   "accept": [
+    "nouakchott"
+   ]
+  },
+  {
+   "id": "w:Praia",
+   "name": "Praia",
+   "title": "Praia",
+   "tier": "buried",
+   "accept": [
+    "praia"
+   ]
+  },
+  {
+   "id": "w:Porto-Novo",
+   "name": "Porto-Novo",
+   "title": "Porto-Novo",
+   "tier": "buried",
+   "accept": [
+    "porto novo"
+   ]
+  },
+  {
+   "id": "w:Maseru",
+   "name": "Maseru",
+   "title": "Maseru",
+   "tier": "buried",
+   "accept": [
+    "maseru"
+   ]
+  },
+  {
+   "id": "w:Mbabane",
+   "name": "Mbabane",
+   "title": "Mbabane",
+   "tier": "buried",
+   "accept": [
+    "mbabane"
+   ]
+  },
+  {
+   "id": "w:Malabo",
+   "name": "Malabo",
+   "title": "Malabo",
+   "tier": "buried",
+   "accept": [
+    "malabo"
+   ]
+  },
+  {
+   "id": "w:Bujumbura",
+   "name": "Bujumbura",
+   "title": "Bujumbura",
+   "tier": "buried",
+   "accept": [
+    "bujumbura"
+   ]
+  },
+  {
+   "id": "w:Gitega",
+   "name": "Gitega",
+   "title": "Gitega",
+   "tier": "buried",
+   "accept": [
+    "gitega"
+   ]
+  },
+  {
+   "id": "w:Bissau",
+   "name": "Bissau",
+   "title": "Bissau",
+   "tier": "buried",
+   "accept": [
+    "bissau"
+   ]
+  },
+  {
+   "id": "w:Moroni, Comoros",
+   "name": "Moroni, Comoros",
+   "title": "Moroni, Comoros",
+   "tier": "gem",
+   "accept": [
+    "moroni",
+    "moroni comoros"
+   ]
+  },
+  {
+   "id": "w:São Tomé",
+   "name": "São Tomé",
+   "title": "São Tomé",
+   "tier": "gem",
+   "accept": [
+    "sao tome"
+   ]
+  },
+  {
+   "id": "w:Lobamba",
+   "name": "Lobamba",
+   "title": "Lobamba",
+   "tier": "gem",
+   "accept": [
+    "lobamba"
+   ]
+  },
+  {
+   "id": "w:Ciudad de la Paz",
+   "name": "Ciudad de la Paz",
+   "title": "Ciudad de la Paz",
+   "tier": "gem",
+   "accept": [
+    "ciudad de la paz"
+   ]
+  }
+ ]
+}

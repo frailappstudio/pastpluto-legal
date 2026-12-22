@@ -1,0 +1,1319 @@
+{
+ "id": "bird-of-prey",
+ "prompt": "Name a bird of prey",
+ "answers": [
+  {
+   "id": "w:Bald eagle",
+   "name": "Bald eagle",
+   "title": "Bald eagle",
+   "tier": "common",
+   "accept": [
+    "bald eagle"
+   ]
+  },
+  {
+   "id": "w:Owl",
+   "name": "Owl",
+   "title": "Owl",
+   "tier": "common",
+   "accept": [
+    "owl"
+   ]
+  },
+  {
+   "id": "w:Falcon",
+   "name": "Falcon",
+   "title": "Falcon",
+   "tier": "common",
+   "accept": [
+    "falcon"
+   ]
+  },
+  {
+   "id": "w:Vulture",
+   "name": "Vulture",
+   "title": "Vulture",
+   "tier": "common",
+   "accept": [
+    "vulture"
+   ]
+  },
+  {
+   "id": "w:Eagle",
+   "name": "Eagle",
+   "title": "Eagle",
+   "tier": "common",
+   "accept": [
+    "eagle"
+   ]
+  },
+  {
+   "id": "w:Hawk",
+   "name": "Hawk",
+   "title": "Hawk",
+   "tier": "common",
+   "accept": [
+    "hawk"
+   ]
+  },
+  {
+   "id": "w:Peregrine falcon",
+   "name": "Peregrine falcon",
+   "title": "Peregrine falcon",
+   "tier": "known",
+   "accept": [
+    "peregrine falcon"
+   ]
+  },
+  {
+   "id": "w:Golden eagle",
+   "name": "Golden eagle",
+   "title": "Golden eagle",
+   "tier": "known",
+   "accept": [
+    "golden eagle"
+   ]
+  },
+  {
+   "id": "w:Barn owl",
+   "name": "Barn owl",
+   "title": "Barn owl",
+   "tier": "known",
+   "accept": [
+    "barn owl"
+   ]
+  },
+  {
+   "id": "w:Snowy owl",
+   "name": "Snowy owl",
+   "title": "Snowy owl",
+   "tier": "known",
+   "accept": [
+    "snowy owl"
+   ]
+  },
+  {
+   "id": "w:Osprey",
+   "name": "Osprey",
+   "title": "Osprey",
+   "tier": "known",
+   "accept": [
+    "osprey"
+   ]
+  },
+  {
+   "id": "w:Red kite",
+   "name": "Red kite",
+   "title": "Red kite",
+   "tier": "known",
+   "accept": [
+    "red kite"
+   ]
+  },
+  {
+   "id": "w:Kite (bird)",
+   "name": "Kite",
+   "title": "Kite (bird)",
+   "tier": "known",
+   "accept": [
+    "kite"
+   ]
+  },
+  {
+   "id": "w:Kestrel",
+   "name": "Kestrel",
+   "title": "Kestrel",
+   "tier": "known",
+   "accept": [
+    "kestrel"
+   ]
+  },
+  {
+   "id": "w:Common buzzard",
+   "name": "Common buzzard",
+   "title": "Common buzzard",
+   "tier": "known",
+   "accept": [
+    "buzzard",
+    "common buzzard"
+   ]
+  },
+  {
+   "id": "w:Condor",
+   "name": "Condor",
+   "title": "Condor",
+   "tier": "known",
+   "accept": [
+    "condor"
+   ]
+  },
+  {
+   "id": "w:Harpy eagle",
+   "name": "Harpy eagle",
+   "title": "Harpy eagle",
+   "tier": "uncommon",
+   "accept": [
+    "harpy eagle"
+   ]
+  },
+  {
+   "id": "w:Red-tailed hawk",
+   "name": "Red-tailed hawk",
+   "title": "Red-tailed hawk",
+   "tier": "uncommon",
+   "accept": [
+    "red tailed hawk"
+   ]
+  },
+  {
+   "id": "w:Secretarybird",
+   "name": "Secretary bird",
+   "title": "Secretarybird",
+   "tier": "uncommon",
+   "accept": [
+    "secretary bird",
+    "secretarybird"
+   ]
+  },
+  {
+   "id": "w:Andean condor",
+   "name": "Andean condor",
+   "title": "Andean condor",
+   "tier": "uncommon",
+   "accept": [
+    "andean condor"
+   ]
+  },
+  {
+   "id": "w:California condor",
+   "name": "California condor",
+   "title": "California condor",
+   "tier": "uncommon",
+   "accept": [
+    "california condor"
+   ]
+  },
+  {
+   "id": "w:Tawny owl",
+   "name": "Tawny owl",
+   "title": "Tawny owl",
+   "tier": "uncommon",
+   "accept": [
+    "tawny owl"
+   ]
+  },
+  {
+   "id": "w:Great horned owl",
+   "name": "Great horned owl",
+   "title": "Great horned owl",
+   "tier": "uncommon",
+   "accept": [
+    "great horned owl"
+   ]
+  },
+  {
+   "id": "w:White-tailed eagle",
+   "name": "White-tailed eagle",
+   "title": "White-tailed eagle",
+   "tier": "uncommon",
+   "accept": [
+    "white tailed eagle"
+   ]
+  },
+  {
+   "id": "w:Eurasian eagle-owl",
+   "name": "Eurasian eagle-owl",
+   "title": "Eurasian eagle-owl",
+   "tier": "uncommon",
+   "accept": [
+    "eagle owl",
+    "eurasian eagle owl"
+   ]
+  },
+  {
+   "id": "w:Merlin (bird)",
+   "name": "Merlin",
+   "title": "Merlin (bird)",
+   "tier": "uncommon",
+   "accept": [
+    "merlin"
+   ]
+  },
+  {
+   "id": "w:Turkey vulture",
+   "name": "Turkey vulture",
+   "title": "Turkey vulture",
+   "tier": "uncommon",
+   "accept": [
+    "turkey vulture"
+   ]
+  },
+  {
+   "id": "w:Little owl",
+   "name": "Little owl",
+   "title": "Little owl",
+   "tier": "uncommon",
+   "accept": [
+    "little owl"
+   ]
+  },
+  {
+   "id": "w:Bearded vulture",
+   "name": "Bearded vulture",
+   "title": "Bearded vulture",
+   "tier": "uncommon",
+   "accept": [
+    "bearded vulture",
+    "lammergeier"
+   ]
+  },
+  {
+   "id": "w:Harrier (bird)",
+   "name": "Harrier",
+   "title": "Harrier (bird)",
+   "tier": "uncommon",
+   "accept": [
+    "harrier"
+   ]
+  },
+  {
+   "id": "w:Eurasian goshawk",
+   "name": "Eurasian goshawk",
+   "title": "Eurasian goshawk",
+   "tier": "uncommon",
+   "accept": [
+    "eurasian goshawk",
+    "goshawk"
+   ]
+  },
+  {
+   "id": "w:Eurasian sparrowhawk",
+   "name": "Eurasian sparrowhawk",
+   "title": "Eurasian sparrowhawk",
+   "tier": "uncommon",
+   "accept": [
+    "eurasian sparrowhawk",
+    "sparrowhawk"
+   ]
+  },
+  {
+   "id": "w:Gyrfalcon",
+   "name": "Gyrfalcon",
+   "title": "Gyrfalcon",
+   "tier": "rare",
+   "accept": [
+    "gyrfalcon"
+   ]
+  },
+  {
+   "id": "w:Harris's hawk",
+   "name": "Harris's hawk",
+   "title": "Harris's hawk",
+   "tier": "rare",
+   "accept": [
+    "harriss hawk"
+   ]
+  },
+  {
+   "id": "w:Hen harrier",
+   "name": "Hen harrier",
+   "title": "Hen harrier",
+   "tier": "rare",
+   "accept": [
+    "hen harrier"
+   ]
+  },
+  {
+   "id": "w:Steller's sea eagle",
+   "name": "Steller's sea eagle",
+   "title": "Steller's sea eagle",
+   "tier": "rare",
+   "accept": [
+    "stellers sea eagle"
+   ]
+  },
+  {
+   "id": "w:Cooper's hawk",
+   "name": "Cooper's hawk",
+   "title": "Cooper's hawk",
+   "tier": "rare",
+   "accept": [
+    "coopers hawk"
+   ]
+  },
+  {
+   "id": "w:Griffon vulture",
+   "name": "Griffon vulture",
+   "title": "Griffon vulture",
+   "tier": "rare",
+   "accept": [
+    "griffon vulture"
+   ]
+  },
+  {
+   "id": "w:Wedge-tailed eagle",
+   "name": "Wedge-tailed eagle",
+   "title": "Wedge-tailed eagle",
+   "tier": "rare",
+   "accept": [
+    "wedge tailed eagle"
+   ]
+  },
+  {
+   "id": "w:Burrowing owl",
+   "name": "Burrowing owl",
+   "title": "Burrowing owl",
+   "tier": "rare",
+   "accept": [
+    "burrowing owl"
+   ]
+  },
+  {
+   "id": "w:Great grey owl",
+   "name": "Great grey owl",
+   "title": "Great grey owl",
+   "tier": "rare",
+   "accept": [
+    "great grey owl"
+   ]
+  },
+  {
+   "id": "w:Short-eared owl",
+   "name": "Short-eared owl",
+   "title": "Short-eared owl",
+   "tier": "rare",
+   "accept": [
+    "short eared owl"
+   ]
+  },
+  {
+   "id": "w:Long-eared owl",
+   "name": "Long-eared owl",
+   "title": "Long-eared owl",
+   "tier": "rare",
+   "accept": [
+    "long eared owl"
+   ]
+  },
+  {
+   "id": "w:Black kite",
+   "name": "Black kite",
+   "title": "Black kite",
+   "tier": "rare",
+   "accept": [
+    "black kite"
+   ]
+  },
+  {
+   "id": "w:Martial eagle",
+   "name": "Martial eagle",
+   "title": "Martial eagle",
+   "tier": "rare",
+   "accept": [
+    "martial eagle"
+   ]
+  },
+  {
+   "id": "w:Philippine eagle",
+   "name": "Philippine eagle",
+   "title": "Philippine eagle",
+   "tier": "rare",
+   "accept": [
+    "philippine eagle"
+   ]
+  },
+  {
+   "id": "w:Cinereous vulture",
+   "name": "Cinereous vulture",
+   "title": "Cinereous vulture",
+   "tier": "rare",
+   "accept": [
+    "cinereous vulture"
+   ]
+  },
+  {
+   "id": "w:King vulture",
+   "name": "King vulture",
+   "title": "King vulture",
+   "tier": "rare",
+   "accept": [
+    "king vulture"
+   ]
+  },
+  {
+   "id": "w:Egyptian vulture",
+   "name": "Egyptian vulture",
+   "title": "Egyptian vulture",
+   "tier": "rare",
+   "accept": [
+    "egyptian vulture"
+   ]
+  },
+  {
+   "id": "w:Eurasian hobby",
+   "name": "Eurasian hobby",
+   "title": "Eurasian hobby",
+   "tier": "rare",
+   "accept": [
+    "eurasian hobby",
+    "hobby"
+   ]
+  },
+  {
+   "id": "w:Saker falcon",
+   "name": "Saker falcon",
+   "title": "Saker falcon",
+   "tier": "rare",
+   "accept": [
+    "saker falcon"
+   ]
+  },
+  {
+   "id": "w:Bateleur",
+   "name": "Bateleur",
+   "title": "Bateleur",
+   "tier": "rare",
+   "accept": [
+    "bateleur"
+   ]
+  },
+  {
+   "id": "w:Booted eagle",
+   "name": "Booted eagle",
+   "title": "Booted eagle",
+   "tier": "rare",
+   "accept": [
+    "booted eagle"
+   ]
+  },
+  {
+   "id": "w:African fish eagle",
+   "name": "African fish eagle",
+   "title": "African fish eagle",
+   "tier": "rare",
+   "accept": [
+    "african fish eagle"
+   ]
+  },
+  {
+   "id": "w:Elf owl",
+   "name": "Elf owl",
+   "title": "Elf owl",
+   "tier": "rare",
+   "accept": [
+    "elf owl"
+   ]
+  },
+  {
+   "id": "w:Crested caracara",
+   "name": "Crested caracara",
+   "title": "Crested caracara",
+   "tier": "rare",
+   "accept": [
+    "crested caracara"
+   ]
+  },
+  {
+   "id": "w:Tawny eagle",
+   "name": "Tawny eagle",
+   "title": "Tawny eagle",
+   "tier": "rare",
+   "accept": [
+    "tawny eagle"
+   ]
+  },
+  {
+   "id": "w:Lesser kestrel",
+   "name": "Lesser kestrel",
+   "title": "Lesser kestrel",
+   "tier": "rare",
+   "accept": [
+    "lesser kestrel"
+   ]
+  },
+  {
+   "id": "w:American kestrel",
+   "name": "American kestrel",
+   "title": "American kestrel",
+   "tier": "rare",
+   "accept": [
+    "american kestrel"
+   ]
+  },
+  {
+   "id": "w:Sharp-shinned hawk",
+   "name": "Sharp-shinned hawk",
+   "title": "Sharp-shinned hawk",
+   "tier": "rare",
+   "accept": [
+    "sharp shinned hawk"
+   ]
+  },
+  {
+   "id": "w:Barred owl",
+   "name": "Barred owl",
+   "title": "Barred owl",
+   "tier": "rare",
+   "accept": [
+    "barred owl"
+   ]
+  },
+  {
+   "id": "w:Spotted owl",
+   "name": "Spotted owl",
+   "title": "Spotted owl",
+   "tier": "rare",
+   "accept": [
+    "spotted owl"
+   ]
+  },
+  {
+   "id": "w:Western marsh harrier",
+   "name": "Western marsh harrier",
+   "title": "Western marsh harrier",
+   "tier": "rare",
+   "accept": [
+    "marsh harrier",
+    "western marsh harrier"
+   ]
+  },
+  {
+   "id": "w:Black vulture",
+   "name": "Black vulture",
+   "title": "Black vulture",
+   "tier": "rare",
+   "accept": [
+    "black vulture"
+   ]
+  },
+  {
+   "id": "w:Montagu's harrier",
+   "name": "Montagu's harrier",
+   "title": "Montagu's harrier",
+   "tier": "buried",
+   "accept": [
+    "montagus harrier"
+   ]
+  },
+  {
+   "id": "w:Pallid harrier",
+   "name": "Pallid harrier",
+   "title": "Pallid harrier",
+   "tier": "buried",
+   "accept": [
+    "pallid harrier"
+   ]
+  },
+  {
+   "id": "w:Red-shouldered hawk",
+   "name": "Red-shouldered hawk",
+   "title": "Red-shouldered hawk",
+   "tier": "buried",
+   "accept": [
+    "red shouldered hawk"
+   ]
+  },
+  {
+   "id": "w:Swainson's hawk",
+   "name": "Swainson's hawk",
+   "title": "Swainson's hawk",
+   "tier": "buried",
+   "accept": [
+    "swainsons hawk"
+   ]
+  },
+  {
+   "id": "w:Ferruginous hawk",
+   "name": "Ferruginous hawk",
+   "title": "Ferruginous hawk",
+   "tier": "buried",
+   "accept": [
+    "ferruginous hawk"
+   ]
+  },
+  {
+   "id": "w:Lanner falcon",
+   "name": "Lanner falcon",
+   "title": "Lanner falcon",
+   "tier": "buried",
+   "accept": [
+    "lanner falcon"
+   ]
+  },
+  {
+   "id": "w:Laggar falcon",
+   "name": "Laggar falcon",
+   "title": "Laggar falcon",
+   "tier": "buried",
+   "accept": [
+    "laggar falcon"
+   ]
+  },
+  {
+   "id": "w:Bonelli's eagle",
+   "name": "Bonelli's eagle",
+   "title": "Bonelli's eagle",
+   "tier": "buried",
+   "accept": [
+    "bonellis eagle"
+   ]
+  },
+  {
+   "id": "w:Spanish imperial eagle",
+   "name": "Spanish imperial eagle",
+   "title": "Spanish imperial eagle",
+   "tier": "buried",
+   "accept": [
+    "spanish imperial eagle"
+   ]
+  },
+  {
+   "id": "w:Eastern imperial eagle",
+   "name": "Eastern imperial eagle",
+   "title": "Eastern imperial eagle",
+   "tier": "buried",
+   "accept": [
+    "eastern imperial eagle"
+   ]
+  },
+  {
+   "id": "w:Lesser spotted eagle",
+   "name": "Lesser spotted eagle",
+   "title": "Lesser spotted eagle",
+   "tier": "buried",
+   "accept": [
+    "lesser spotted eagle"
+   ]
+  },
+  {
+   "id": "w:Greater spotted eagle",
+   "name": "Greater spotted eagle",
+   "title": "Greater spotted eagle",
+   "tier": "buried",
+   "accept": [
+    "greater spotted eagle"
+   ]
+  },
+  {
+   "id": "w:Steppe eagle",
+   "name": "Steppe eagle",
+   "title": "Steppe eagle",
+   "tier": "buried",
+   "accept": [
+    "steppe eagle"
+   ]
+  },
+  {
+   "id": "w:Crowned eagle",
+   "name": "Crowned eagle",
+   "title": "Crowned eagle",
+   "tier": "buried",
+   "accept": [
+    "crowned eagle"
+   ]
+  },
+  {
+   "id": "w:Long-crested eagle",
+   "name": "Long-crested eagle",
+   "title": "Long-crested eagle",
+   "tier": "buried",
+   "accept": [
+    "long crested eagle"
+   ]
+  },
+  {
+   "id": "w:Verreaux's eagle",
+   "name": "Verreaux's eagle",
+   "title": "Verreaux's eagle",
+   "tier": "buried",
+   "accept": [
+    "verreauxs eagle"
+   ]
+  },
+  {
+   "id": "w:Ornate hawk-eagle",
+   "name": "Ornate hawk-eagle",
+   "title": "Ornate hawk-eagle",
+   "tier": "buried",
+   "accept": [
+    "ornate hawk eagle"
+   ]
+  },
+  {
+   "id": "w:Black-and-white hawk-eagle",
+   "name": "Black-and-white hawk-eagle",
+   "title": "Black-and-white hawk-eagle",
+   "tier": "buried",
+   "accept": [
+    "black and white hawk eagle"
+   ]
+  },
+  {
+   "id": "w:Brahminy kite",
+   "name": "Brahminy kite",
+   "title": "Brahminy kite",
+   "tier": "buried",
+   "accept": [
+    "brahminy kite"
+   ]
+  },
+  {
+   "id": "w:Mississippi kite",
+   "name": "Mississippi kite",
+   "title": "Mississippi kite",
+   "tier": "buried",
+   "accept": [
+    "mississippi kite"
+   ]
+  },
+  {
+   "id": "w:Swallow-tailed kite",
+   "name": "Swallow-tailed kite",
+   "title": "Swallow-tailed kite",
+   "tier": "buried",
+   "accept": [
+    "swallow tailed kite"
+   ]
+  },
+  {
+   "id": "w:Snail kite",
+   "name": "Snail kite",
+   "title": "Snail kite",
+   "tier": "buried",
+   "accept": [
+    "snail kite"
+   ]
+  },
+  {
+   "id": "w:Black-winged kite",
+   "name": "Black-winged kite",
+   "title": "Black-winged kite",
+   "tier": "buried",
+   "accept": [
+    "black winged kite"
+   ]
+  },
+  {
+   "id": "w:Aplomado falcon",
+   "name": "Aplomado falcon",
+   "title": "Aplomado falcon",
+   "tier": "buried",
+   "accept": [
+    "aplomado falcon"
+   ]
+  },
+  {
+   "id": "w:Prairie falcon",
+   "name": "Prairie falcon",
+   "title": "Prairie falcon",
+   "tier": "buried",
+   "accept": [
+    "prairie falcon"
+   ]
+  },
+  {
+   "id": "w:Red-footed falcon",
+   "name": "Red-footed falcon",
+   "title": "Red-footed falcon",
+   "tier": "buried",
+   "accept": [
+    "red footed falcon"
+   ]
+  },
+  {
+   "id": "w:Amur falcon",
+   "name": "Amur falcon",
+   "title": "Amur falcon",
+   "tier": "buried",
+   "accept": [
+    "amur falcon"
+   ]
+  },
+  {
+   "id": "w:Eleonora's falcon",
+   "name": "Eleonora's falcon",
+   "title": "Eleonora's falcon",
+   "tier": "buried",
+   "accept": [
+    "eleonoras falcon"
+   ]
+  },
+  {
+   "id": "w:Bat falcon",
+   "name": "Bat falcon",
+   "title": "Bat falcon",
+   "tier": "buried",
+   "accept": [
+    "bat falcon"
+   ]
+  },
+  {
+   "id": "w:Barking owl",
+   "name": "Barking owl",
+   "title": "Barking owl",
+   "tier": "buried",
+   "accept": [
+    "barking owl"
+   ]
+  },
+  {
+   "id": "w:Boreal owl",
+   "name": "Boreal owl",
+   "title": "Boreal owl",
+   "tier": "buried",
+   "accept": [
+    "boreal owl"
+   ]
+  },
+  {
+   "id": "w:Spectacled owl",
+   "name": "Spectacled owl",
+   "title": "Spectacled owl",
+   "tier": "buried",
+   "accept": [
+    "spectacled owl"
+   ]
+  },
+  {
+   "id": "w:Ural owl",
+   "name": "Ural owl",
+   "title": "Ural owl",
+   "tier": "buried",
+   "accept": [
+    "ural owl"
+   ]
+  },
+  {
+   "id": "w:Eurasian scops owl",
+   "name": "Eurasian scops owl",
+   "title": "Eurasian scops owl",
+   "tier": "buried",
+   "accept": [
+    "eurasian scops owl"
+   ]
+  },
+  {
+   "id": "w:Eurasian pygmy owl",
+   "name": "Eurasian pygmy owl",
+   "title": "Eurasian pygmy owl",
+   "tier": "buried",
+   "accept": [
+    "eurasian pygmy owl"
+   ]
+  },
+  {
+   "id": "w:Northern hawk-owl",
+   "name": "Northern hawk-owl",
+   "title": "Northern hawk-owl",
+   "tier": "buried",
+   "accept": [
+    "northern hawk owl"
+   ]
+  },
+  {
+   "id": "w:Blakiston's fish owl",
+   "name": "Blakiston's fish owl",
+   "title": "Blakiston's fish owl",
+   "tier": "buried",
+   "accept": [
+    "blakistons fish owl"
+   ]
+  },
+  {
+   "id": "w:Verreaux's eagle-owl",
+   "name": "Verreaux's eagle-owl",
+   "title": "Verreaux's eagle-owl",
+   "tier": "buried",
+   "accept": [
+    "verreauxs eagle owl"
+   ]
+  },
+  {
+   "id": "w:Southern boobook",
+   "name": "Southern boobook",
+   "title": "Southern boobook",
+   "tier": "buried",
+   "accept": [
+    "southern boobook"
+   ]
+  },
+  {
+   "id": "w:White-backed vulture",
+   "name": "White-backed vulture",
+   "title": "White-backed vulture",
+   "tier": "buried",
+   "accept": [
+    "white backed vulture"
+   ]
+  },
+  {
+   "id": "w:Lappet-faced vulture",
+   "name": "Lappet-faced vulture",
+   "title": "Lappet-faced vulture",
+   "tier": "buried",
+   "accept": [
+    "lappet faced vulture"
+   ]
+  },
+  {
+   "id": "w:Hooded vulture",
+   "name": "Hooded vulture",
+   "title": "Hooded vulture",
+   "tier": "buried",
+   "accept": [
+    "hooded vulture"
+   ]
+  },
+  {
+   "id": "w:Palm-nut vulture",
+   "name": "Palm-nut vulture",
+   "title": "Palm-nut vulture",
+   "tier": "buried",
+   "accept": [
+    "palm nut vulture"
+   ]
+  },
+  {
+   "id": "w:Cape vulture",
+   "name": "Cape vulture",
+   "title": "Cape vulture",
+   "tier": "buried",
+   "accept": [
+    "cape vulture"
+   ]
+  },
+  {
+   "id": "w:Himalayan vulture",
+   "name": "Himalayan vulture",
+   "title": "Himalayan vulture",
+   "tier": "buried",
+   "accept": [
+    "himalayan vulture"
+   ]
+  },
+  {
+   "id": "w:White-bellied sea eagle",
+   "name": "White-bellied sea eagle",
+   "title": "White-bellied sea eagle",
+   "tier": "buried",
+   "accept": [
+    "white bellied sea eagle"
+   ]
+  },
+  {
+   "id": "w:Pallas's fish eagle",
+   "name": "Pallas's fish eagle",
+   "title": "Pallas's fish eagle",
+   "tier": "buried",
+   "accept": [
+    "pallass fish eagle"
+   ]
+  },
+  {
+   "id": "w:Crested serpent eagle",
+   "name": "Crested serpent eagle",
+   "title": "Crested serpent eagle",
+   "tier": "buried",
+   "accept": [
+    "crested serpent eagle"
+   ]
+  },
+  {
+   "id": "w:Changeable hawk-eagle",
+   "name": "Changeable hawk-eagle",
+   "title": "Changeable hawk-eagle",
+   "tier": "buried",
+   "accept": [
+    "changeable hawk eagle"
+   ]
+  },
+  {
+   "id": "w:Rough-legged buzzard",
+   "name": "Rough-legged buzzard",
+   "title": "Rough-legged buzzard",
+   "tier": "buried",
+   "accept": [
+    "rough legged buzzard"
+   ]
+  },
+  {
+   "id": "w:Long-legged buzzard",
+   "name": "Long-legged buzzard",
+   "title": "Long-legged buzzard",
+   "tier": "buried",
+   "accept": [
+    "long legged buzzard"
+   ]
+  },
+  {
+   "id": "w:Augur buzzard",
+   "name": "Augur buzzard",
+   "title": "Augur buzzard",
+   "tier": "buried",
+   "accept": [
+    "augur buzzard"
+   ]
+  },
+  {
+   "id": "w:Powerful owl",
+   "name": "Powerful owl",
+   "title": "Powerful owl",
+   "tier": "buried",
+   "accept": [
+    "powerful owl"
+   ]
+  },
+  {
+   "id": "w:Oriental bay owl",
+   "name": "Oriental bay owl",
+   "title": "Oriental bay owl",
+   "tier": "buried",
+   "accept": [
+    "oriental bay owl"
+   ]
+  },
+  {
+   "id": "w:Northern saw-whet owl",
+   "name": "Northern saw-whet owl",
+   "title": "Northern saw-whet owl",
+   "tier": "buried",
+   "accept": [
+    "northern saw whet owl"
+   ]
+  },
+  {
+   "id": "w:Little eagle",
+   "name": "Little eagle",
+   "title": "Little eagle",
+   "tier": "buried",
+   "accept": [
+    "little eagle"
+   ]
+  },
+  {
+   "id": "w:Shikra",
+   "name": "Shikra",
+   "title": "Shikra",
+   "tier": "buried",
+   "accept": [
+    "shikra"
+   ]
+  },
+  {
+   "id": "w:New Guinea harpy eagle",
+   "name": "New Guinea harpy eagle",
+   "title": "New Guinea harpy eagle",
+   "tier": "gem",
+   "accept": [
+    "new guinea harpy eagle"
+   ]
+  },
+  {
+   "id": "w:Galápagos hawk",
+   "name": "Galápagos hawk",
+   "title": "Galápagos hawk",
+   "tier": "gem",
+   "accept": [
+    "galapagos hawk"
+   ]
+  },
+  {
+   "id": "w:Ridgway's hawk",
+   "name": "Ridgway's hawk",
+   "title": "Ridgway's hawk",
+   "tier": "gem",
+   "accept": [
+    "ridgways hawk"
+   ]
+  },
+  {
+   "id": "w:Pygmy falcon",
+   "name": "Pygmy falcon",
+   "title": "Pygmy falcon",
+   "tier": "gem",
+   "accept": [
+    "pygmy falcon"
+   ]
+  },
+  {
+   "id": "w:Laughing falcon",
+   "name": "Laughing falcon",
+   "title": "Laughing falcon",
+   "tier": "gem",
+   "accept": [
+    "laughing falcon"
+   ]
+  },
+  {
+   "id": "w:Barred forest falcon",
+   "name": "Barred forest falcon",
+   "title": "Barred forest falcon",
+   "tier": "gem",
+   "accept": [
+    "barred forest falcon"
+   ]
+  },
+  {
+   "id": "w:Hook-billed kite",
+   "name": "Hook-billed kite",
+   "title": "Hook-billed kite",
+   "tier": "gem",
+   "accept": [
+    "hook billed kite"
+   ]
+  },
+  {
+   "id": "w:Lizard buzzard",
+   "name": "Lizard buzzard",
+   "title": "Lizard buzzard",
+   "tier": "gem",
+   "accept": [
+    "lizard buzzard"
+   ]
+  },
+  {
+   "id": "w:Madagascar serpent eagle",
+   "name": "Madagascar serpent eagle",
+   "title": "Madagascar serpent eagle",
+   "tier": "gem",
+   "accept": [
+    "madagascar serpent eagle"
+   ]
+  },
+  {
+   "id": "w:Papuan hawk-owl",
+   "name": "Papuan hawk-owl",
+   "title": "Papuan hawk-owl",
+   "tier": "gem",
+   "accept": [
+    "papuan hawk owl"
+   ]
+  },
+  {
+   "id": "w:Bat hawk",
+   "name": "Bat hawk",
+   "title": "Bat hawk",
+   "tier": "gem",
+   "accept": [
+    "bat hawk"
+   ]
+  },
+  {
+   "id": "w:Crane hawk",
+   "name": "Crane hawk",
+   "title": "Crane hawk",
+   "tier": "gem",
+   "accept": [
+    "crane hawk"
+   ]
+  },
+  {
+   "id": "w:Plumbeous kite",
+   "name": "Plumbeous kite",
+   "title": "Plumbeous kite",
+   "tier": "gem",
+   "accept": [
+    "plumbeous kite"
+   ]
+  },
+  {
+   "id": "w:Cuban kite",
+   "name": "Cuban kite",
+   "title": "Cuban kite",
+   "tier": "gem",
+   "accept": [
+    "cuban kite"
+   ]
+  },
+  {
+   "id": "w:Letter-winged kite",
+   "name": "Letter-winged kite",
+   "title": "Letter-winged kite",
+   "tier": "gem",
+   "accept": [
+    "letter winged kite"
+   ]
+  },
+  {
+   "id": "w:Square-tailed kite",
+   "name": "Square-tailed kite",
+   "title": "Square-tailed kite",
+   "tier": "gem",
+   "accept": [
+    "square tailed kite"
+   ]
+  },
+  {
+   "id": "w:Grey falcon",
+   "name": "Grey falcon",
+   "title": "Grey falcon",
+   "tier": "gem",
+   "accept": [
+    "grey falcon"
+   ]
+  },
+  {
+   "id": "w:Madagascar fish eagle",
+   "name": "Madagascar fish eagle",
+   "title": "Madagascar fish eagle",
+   "tier": "gem",
+   "accept": [
+    "madagascar fish eagle"
+   ]
+  },
+  {
+   "id": "w:Flores hawk-eagle",
+   "name": "Flores hawk-eagle",
+   "title": "Flores hawk-eagle",
+   "tier": "gem",
+   "accept": [
+    "flores hawk eagle"
+   ]
+  },
+  {
+   "id": "w:Collared falconet",
+   "name": "Collared falconet",
+   "title": "Collared falconet",
+   "tier": "gem",
+   "accept": [
+    "collared falconet"
+   ]
+  },
+  {
+   "id": "w:Teita falcon",
+   "name": "Teita falcon",
+   "title": "Teita falcon",
+   "tier": "gem",
+   "accept": [
+    "teita falcon"
+   ]
+  },
+  {
+   "id": "w:Mauritius kestrel",
+   "name": "Mauritius kestrel",
+   "title": "Mauritius kestrel",
+   "tier": "gem",
+   "accept": [
+    "mauritius kestrel"
+   ]
+  },
+  {
+   "id": "w:African harrier-hawk",
+   "name": "African harrier-hawk",
+   "title": "African harrier-hawk",
+   "tier": "gem",
+   "accept": [
+    "african harrier hawk"
+   ]
+  },
+  {
+   "id": "w:Rufous crab hawk",
+   "name": "Rufous crab hawk",
+   "title": "Rufous crab hawk",
+   "tier": "gem",
+   "accept": [
+    "rufous crab hawk"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1705 @@
+{
+ "id": "candy",
+ "prompt": "Name a candy or sweet",
+ "answers": [
+  {
+   "id": "w:Chocolate",
+   "name": "Chocolate",
+   "title": "Chocolate",
+   "tier": "common",
+   "accept": [
+    "chocolate"
+   ]
+  },
+  {
+   "id": "w:Lollipop",
+   "name": "Lollipop",
+   "title": "Lollipop",
+   "tier": "common",
+   "accept": [
+    "lollipop"
+   ]
+  },
+  {
+   "id": "w:Gummy bear",
+   "name": "Gummy bear",
+   "title": "Gummy bear",
+   "tier": "common",
+   "accept": [
+    "gummi bear",
+    "gummi bears",
+    "gummies",
+    "gummy bear",
+    "gummy bears"
+   ]
+  },
+  {
+   "id": "w:Jelly beans",
+   "name": "Jelly beans",
+   "title": "Jelly beans",
+   "tier": "common",
+   "accept": [
+    "jelly bean",
+    "jelly beans",
+    "jellybean",
+    "jellybeans"
+   ]
+  },
+  {
+   "id": "w:Bubble gum",
+   "name": "Bubble gum",
+   "title": "Bubble gum",
+   "tier": "common",
+   "accept": [
+    "bubble gum",
+    "bubblegum"
+   ]
+  },
+  {
+   "id": "w:Candy cane",
+   "name": "Candy cane",
+   "title": "Candy cane",
+   "tier": "common",
+   "accept": [
+    "candy cane",
+    "candy canes"
+   ]
+  },
+  {
+   "id": "w:Toffee",
+   "name": "Toffee",
+   "title": "Toffee",
+   "tier": "common",
+   "accept": [
+    "toffee"
+   ]
+  },
+  {
+   "id": "w:Marshmallow",
+   "name": "Marshmallow",
+   "title": "Marshmallow",
+   "tier": "common",
+   "accept": [
+    "marshmallow"
+   ]
+  },
+  {
+   "id": "w:Skittles",
+   "name": "Skittles",
+   "title": "Skittles",
+   "tier": "common",
+   "accept": [
+    "skittles"
+   ]
+  },
+  {
+   "id": "w:M&M's",
+   "name": "M&M's",
+   "title": "M&M's",
+   "tier": "common",
+   "accept": [
+    "m and m",
+    "m and ms",
+    "mms"
+   ]
+  },
+  {
+   "id": "w:Snickers",
+   "name": "Snickers",
+   "title": "Snickers",
+   "tier": "common",
+   "accept": [
+    "snickers",
+    "snickers bar"
+   ]
+  },
+  {
+   "id": "w:Kit Kat",
+   "name": "Kit Kat",
+   "title": "Kit Kat",
+   "tier": "common",
+   "accept": [
+    "kit kat",
+    "kitkat"
+   ]
+  },
+  {
+   "id": "w:Twix",
+   "name": "Twix",
+   "title": "Twix",
+   "tier": "common",
+   "accept": [
+    "twix"
+   ]
+  },
+  {
+   "id": "w:Mars (chocolate bar)",
+   "name": "Mars",
+   "title": "Mars (chocolate bar)",
+   "tier": "common",
+   "accept": [
+    "mars",
+    "mars bar"
+   ]
+  },
+  {
+   "id": "w:Haribo",
+   "name": "Haribo",
+   "title": "Haribo",
+   "tier": "common",
+   "accept": [
+    "haribo"
+   ]
+  },
+  {
+   "id": "w:Cotton candy",
+   "name": "Cotton candy",
+   "title": "Cotton candy",
+   "tier": "common",
+   "accept": [
+    "cotton candy"
+   ]
+  },
+  {
+   "id": "w:Hershey's Kisses",
+   "name": "Hershey's Kisses",
+   "title": "Hershey's Kisses",
+   "tier": "known",
+   "accept": [
+    "hershey kisses",
+    "hersheys kisses",
+    "kisses"
+   ]
+  },
+  {
+   "id": "w:Reese's Peanut Butter Cups",
+   "name": "Reese's Peanut Butter Cups",
+   "title": "Reese's Peanut Butter Cups",
+   "tier": "known",
+   "accept": [
+    "reeses",
+    "reeses peanut butter cups"
+   ]
+  },
+  {
+   "id": "w:Milky Way (chocolate bar)",
+   "name": "Milky Way",
+   "title": "Milky Way (chocolate bar)",
+   "tier": "known",
+   "accept": [
+    "milky way"
+   ]
+  },
+  {
+   "id": "w:Starburst",
+   "name": "Starburst",
+   "title": "Starburst",
+   "tier": "known",
+   "accept": [
+    "opal fruits",
+    "starburst"
+   ]
+  },
+  {
+   "id": "w:Twizzlers",
+   "name": "Twizzlers",
+   "title": "Twizzlers",
+   "tier": "known",
+   "accept": [
+    "twizzlers"
+   ]
+  },
+  {
+   "id": "w:Sour Patch Kids",
+   "name": "Sour Patch Kids",
+   "title": "Sour Patch Kids",
+   "tier": "known",
+   "accept": [
+    "sour patch kids"
+   ]
+  },
+  {
+   "id": "w:Jolly Rancher",
+   "name": "Jolly Rancher",
+   "title": "Jolly Rancher",
+   "tier": "known",
+   "accept": [
+    "jolly rancher"
+   ]
+  },
+  {
+   "id": "w:Tootsie Roll",
+   "name": "Tootsie Roll",
+   "title": "Tootsie Roll",
+   "tier": "known",
+   "accept": [
+    "tootsie roll"
+   ]
+  },
+  {
+   "id": "w:Smarties",
+   "name": "Smarties",
+   "title": "Smarties",
+   "tier": "known",
+   "accept": [
+    "smarties"
+   ]
+  },
+  {
+   "id": "w:Cadbury Dairy Milk",
+   "name": "Cadbury Dairy Milk",
+   "title": "Cadbury Dairy Milk",
+   "tier": "known",
+   "accept": [
+    "cadbury",
+    "cadbury dairy milk",
+    "dairy milk"
+   ]
+  },
+  {
+   "id": "w:Toblerone",
+   "name": "Toblerone",
+   "title": "Toblerone",
+   "tier": "known",
+   "accept": [
+    "toblerone"
+   ]
+  },
+  {
+   "id": "w:Ferrero Rocher",
+   "name": "Ferrero Rocher",
+   "title": "Ferrero Rocher",
+   "tier": "known",
+   "accept": [
+    "ferrero rocher"
+   ]
+  },
+  {
+   "id": "w:Lindt",
+   "name": "Lindt",
+   "title": "Lindt",
+   "tier": "known",
+   "accept": [
+    "lindt"
+   ]
+  },
+  {
+   "id": "w:Maltesers",
+   "name": "Maltesers",
+   "title": "Maltesers",
+   "tier": "known",
+   "accept": [
+    "maltesers"
+   ]
+  },
+  {
+   "id": "w:Milkybar",
+   "name": "Milkybar",
+   "title": "Milkybar",
+   "tier": "known",
+   "accept": [
+    "milkybar"
+   ]
+  },
+  {
+   "id": "w:Bounty (chocolate bar)",
+   "name": "Bounty",
+   "title": "Bounty (chocolate bar)",
+   "tier": "known",
+   "accept": [
+    "bounty"
+   ]
+  },
+  {
+   "id": "w:Galaxy (chocolate)",
+   "name": "Galaxy",
+   "title": "Galaxy (chocolate)",
+   "tier": "known",
+   "accept": [
+    "galaxy"
+   ]
+  },
+  {
+   "id": "w:Crunchie",
+   "name": "Crunchie",
+   "title": "Crunchie",
+   "tier": "known",
+   "accept": [
+    "crunchie"
+   ]
+  },
+  {
+   "id": "w:Flake (chocolate)",
+   "name": "Flake",
+   "title": "Flake (chocolate)",
+   "tier": "known",
+   "accept": [
+    "flake"
+   ]
+  },
+  {
+   "id": "w:Wine gums",
+   "name": "Wine gums",
+   "title": "Wine gums",
+   "tier": "known",
+   "accept": [
+    "wine gum",
+    "wine gums"
+   ]
+  },
+  {
+   "id": "w:Fruit pastilles",
+   "name": "Fruit pastilles",
+   "title": "Fruit pastilles",
+   "tier": "known",
+   "accept": [
+    "fruit pastille",
+    "fruit pastilles",
+    "pastilles"
+   ]
+  },
+  {
+   "id": "w:Liquorice",
+   "name": "Liquorice",
+   "title": "Liquorice",
+   "tier": "known",
+   "accept": [
+    "licorice",
+    "liquorice"
+   ]
+  },
+  {
+   "id": "w:Mints",
+   "name": "Mints",
+   "title": "Mints",
+   "tier": "known",
+   "accept": [
+    "mint",
+    "mints"
+   ]
+  },
+  {
+   "id": "w:Polo (mint)",
+   "name": "Polo",
+   "title": "Polo (mint)",
+   "tier": "known",
+   "accept": [
+    "polo",
+    "polos"
+   ]
+  },
+  {
+   "id": "w:Fisherman's Friend",
+   "name": "Fisherman's Friend",
+   "title": "Fisherman's Friend",
+   "tier": "known",
+   "accept": [
+    "fishermans friend"
+   ]
+  },
+  {
+   "id": "w:Werther's Original",
+   "name": "Werther's Original",
+   "title": "Werther's Original",
+   "tier": "known",
+   "accept": [
+    "werthers",
+    "werthers original"
+   ]
+  },
+  {
+   "id": "w:Nerds",
+   "name": "Nerds",
+   "title": "Nerds",
+   "tier": "known",
+   "accept": [
+    "nerds"
+   ]
+  },
+  {
+   "id": "w:Pez",
+   "name": "Pez",
+   "title": "Pez",
+   "tier": "known",
+   "accept": [
+    "pez"
+   ]
+  },
+  {
+   "id": "w:Peeps",
+   "name": "Peeps",
+   "title": "Peeps",
+   "tier": "known",
+   "accept": [
+    "peeps"
+   ]
+  },
+  {
+   "id": "w:Laffy Taffy",
+   "name": "Laffy Taffy",
+   "title": "Laffy Taffy",
+   "tier": "known",
+   "accept": [
+    "laffy taffy"
+   ]
+  },
+  {
+   "id": "w:Swedish Fish",
+   "name": "Swedish Fish",
+   "title": "Swedish Fish",
+   "tier": "known",
+   "accept": [
+    "swedish fish"
+   ]
+  },
+  {
+   "id": "w:Tic Tac",
+   "name": "Tic Tac",
+   "title": "Tic Tac",
+   "tier": "known",
+   "accept": [
+    "tic tac"
+   ]
+  },
+  {
+   "id": "w:Mentos",
+   "name": "Mentos",
+   "title": "Mentos",
+   "tier": "known",
+   "accept": [
+    "mentos"
+   ]
+  },
+  {
+   "id": "w:Chupa Chups",
+   "name": "Chupa Chups",
+   "title": "Chupa Chups",
+   "tier": "known",
+   "accept": [
+    "chupa chups"
+   ]
+  },
+  {
+   "id": "w:Ritter Sport",
+   "name": "Ritter Sport",
+   "title": "Ritter Sport",
+   "tier": "known",
+   "accept": [
+    "ritter sport"
+   ]
+  },
+  {
+   "id": "w:Milka",
+   "name": "Milka",
+   "title": "Milka",
+   "tier": "known",
+   "accept": [
+    "milka"
+   ]
+  },
+  {
+   "id": "w:Butterfinger",
+   "name": "Butterfinger",
+   "title": "Butterfinger",
+   "tier": "uncommon",
+   "accept": [
+    "butterfinger"
+   ]
+  },
+  {
+   "id": "w:Baby Ruth",
+   "name": "Baby Ruth",
+   "title": "Baby Ruth",
+   "tier": "uncommon",
+   "accept": [
+    "baby ruth"
+   ]
+  },
+  {
+   "id": "w:3 Musketeers",
+   "name": "3 Musketeers",
+   "title": "3 Musketeers",
+   "tier": "uncommon",
+   "accept": [
+    "3 musketeers"
+   ]
+  },
+  {
+   "id": "w:Almond Joy",
+   "name": "Almond Joy",
+   "title": "Almond Joy",
+   "tier": "uncommon",
+   "accept": [
+    "almond joy"
+   ]
+  },
+  {
+   "id": "w:Mounds",
+   "name": "Mounds",
+   "title": "Mounds",
+   "tier": "uncommon",
+   "accept": [
+    "mounds"
+   ]
+  },
+  {
+   "id": "w:Hershey's",
+   "name": "Hershey's",
+   "title": "Hershey's",
+   "tier": "uncommon",
+   "accept": [
+    "hersheys"
+   ]
+  },
+  {
+   "id": "w:Whoppers",
+   "name": "Whoppers",
+   "title": "Whoppers",
+   "tier": "uncommon",
+   "accept": [
+    "whoppers"
+   ]
+  },
+  {
+   "id": "w:Junior Mints",
+   "name": "Junior Mints",
+   "title": "Junior Mints",
+   "tier": "uncommon",
+   "accept": [
+    "junior mints"
+   ]
+  },
+  {
+   "id": "w:Milk Duds",
+   "name": "Milk Duds",
+   "title": "Milk Duds",
+   "tier": "uncommon",
+   "accept": [
+    "milk duds"
+   ]
+  },
+  {
+   "id": "w:Dots",
+   "name": "Dots",
+   "title": "Dots",
+   "tier": "uncommon",
+   "accept": [
+    "dots"
+   ]
+  },
+  {
+   "id": "w:Good & Plenty",
+   "name": "Good & Plenty",
+   "title": "Good & Plenty",
+   "tier": "uncommon",
+   "accept": [
+    "good and plenty"
+   ]
+  },
+  {
+   "id": "w:Mike and Ike",
+   "name": "Mike and Ike",
+   "title": "Mike and Ike",
+   "tier": "uncommon",
+   "accept": [
+    "mike and ike"
+   ]
+  },
+  {
+   "id": "w:Runts",
+   "name": "Runts",
+   "title": "Runts",
+   "tier": "uncommon",
+   "accept": [
+    "runts"
+   ]
+  },
+  {
+   "id": "w:Airheads",
+   "name": "Airheads",
+   "title": "Airheads",
+   "tier": "uncommon",
+   "accept": [
+    "airheads"
+   ]
+  },
+  {
+   "id": "w:Warheads",
+   "name": "Warheads",
+   "title": "Warheads",
+   "tier": "uncommon",
+   "accept": [
+    "warheads"
+   ]
+  },
+  {
+   "id": "w:Pop Rocks",
+   "name": "Pop Rocks",
+   "title": "Pop Rocks",
+   "tier": "uncommon",
+   "accept": [
+    "pop rocks"
+   ]
+  },
+  {
+   "id": "w:Fun Dip",
+   "name": "Fun Dip",
+   "title": "Fun Dip",
+   "tier": "uncommon",
+   "accept": [
+    "fun dip"
+   ]
+  },
+  {
+   "id": "w:Ring Pop",
+   "name": "Ring Pop",
+   "title": "Ring Pop",
+   "tier": "uncommon",
+   "accept": [
+    "ring pop"
+   ]
+  },
+  {
+   "id": "w:Blow Pop",
+   "name": "Blow Pop",
+   "title": "Blow Pop",
+   "tier": "uncommon",
+   "accept": [
+    "blow pop"
+   ]
+  },
+  {
+   "id": "w:Dum Dums",
+   "name": "Dum Dums",
+   "title": "Dum Dums",
+   "tier": "uncommon",
+   "accept": [
+    "dum dums"
+   ]
+  },
+  {
+   "id": "w:Bit-O-Honey",
+   "name": "Bit-O-Honey",
+   "title": "Bit-O-Honey",
+   "tier": "uncommon",
+   "accept": [
+    "bit o honey"
+   ]
+  },
+  {
+   "id": "w:Pixy Stix",
+   "name": "Pixy Stix",
+   "title": "Pixy Stix",
+   "tier": "uncommon",
+   "accept": [
+    "pixy stix"
+   ]
+  },
+  {
+   "id": "w:Red Vines",
+   "name": "Red Vines",
+   "title": "Red Vines",
+   "tier": "uncommon",
+   "accept": [
+    "red vines"
+   ]
+  },
+  {
+   "id": "w:Cadbury Creme Egg",
+   "name": "Cadbury Creme Egg",
+   "title": "Cadbury Creme Egg",
+   "tier": "uncommon",
+   "accept": [
+    "cadbury creme egg"
+   ]
+  },
+  {
+   "id": "w:Quality Street",
+   "name": "Quality Street",
+   "title": "Quality Street",
+   "tier": "uncommon",
+   "accept": [
+    "quality street"
+   ]
+  },
+  {
+   "id": "w:Roses (chocolates)",
+   "name": "Roses",
+   "title": "Roses (chocolates)",
+   "tier": "uncommon",
+   "accept": [
+    "cadbury roses",
+    "roses"
+   ]
+  },
+  {
+   "id": "w:Celebrations (chocolate)",
+   "name": "Celebrations",
+   "title": "Celebrations (chocolate)",
+   "tier": "uncommon",
+   "accept": [
+    "celebrations"
+   ]
+  },
+  {
+   "id": "w:Revels",
+   "name": "Revels",
+   "title": "Revels",
+   "tier": "uncommon",
+   "accept": [
+    "revels"
+   ]
+  },
+  {
+   "id": "w:Minstrels",
+   "name": "Minstrels",
+   "title": "Minstrels",
+   "tier": "uncommon",
+   "accept": [
+    "minstrels"
+   ]
+  },
+  {
+   "id": "w:Aero (chocolate)",
+   "name": "Aero",
+   "title": "Aero (chocolate)",
+   "tier": "uncommon",
+   "accept": [
+    "aero"
+   ]
+  },
+  {
+   "id": "w:Wispa",
+   "name": "Wispa",
+   "title": "Wispa",
+   "tier": "uncommon",
+   "accept": [
+    "wispa"
+   ]
+  },
+  {
+   "id": "w:Yorkie",
+   "name": "Yorkie",
+   "title": "Yorkie",
+   "tier": "uncommon",
+   "accept": [
+    "yorkie"
+   ]
+  },
+  {
+   "id": "w:Picnic (chocolate bar)",
+   "name": "Picnic",
+   "title": "Picnic (chocolate bar)",
+   "tier": "uncommon",
+   "accept": [
+    "picnic"
+   ]
+  },
+  {
+   "id": "w:Curly Wurly",
+   "name": "Curly Wurly",
+   "title": "Curly Wurly",
+   "tier": "uncommon",
+   "accept": [
+    "curly wurly"
+   ]
+  },
+  {
+   "id": "w:Fudge",
+   "name": "Fudge",
+   "title": "Fudge",
+   "tier": "uncommon",
+   "accept": [
+    "fudge"
+   ]
+  },
+  {
+   "id": "w:Turkish delight",
+   "name": "Turkish delight",
+   "title": "Turkish delight",
+   "tier": "uncommon",
+   "accept": [
+    "lokum",
+    "turkish delight"
+   ]
+  },
+  {
+   "id": "w:Jelly Babies",
+   "name": "Jelly Babies",
+   "title": "Jelly Babies",
+   "tier": "uncommon",
+   "accept": [
+    "jelly babies"
+   ]
+  },
+  {
+   "id": "w:Fruit salad (sweet)",
+   "name": "Fruit salad",
+   "title": "Fruit salad (sweet)",
+   "tier": "uncommon",
+   "accept": [
+    "fruit salad"
+   ]
+  },
+  {
+   "id": "w:Black Jack (sweet)",
+   "name": "Black Jack",
+   "title": "Black Jack (sweet)",
+   "tier": "uncommon",
+   "accept": [
+    "black jack",
+    "blackjack"
+   ]
+  },
+  {
+   "id": "w:Refreshers",
+   "name": "Refreshers",
+   "title": "Refreshers",
+   "tier": "uncommon",
+   "accept": [
+    "refreshers"
+   ]
+  },
+  {
+   "id": "w:Love Hearts",
+   "name": "Love Hearts",
+   "title": "Love Hearts",
+   "tier": "uncommon",
+   "accept": [
+    "love hearts"
+   ]
+  },
+  {
+   "id": "w:Parma Violets",
+   "name": "Parma Violets",
+   "title": "Parma Violets",
+   "tier": "uncommon",
+   "accept": [
+    "parma violet",
+    "parma violets"
+   ]
+  },
+  {
+   "id": "w:Haribo Tangfastics",
+   "name": "Haribo Tangfastics",
+   "title": "Haribo Tangfastics",
+   "tier": "uncommon",
+   "accept": [
+    "haribo tangfastics",
+    "tangfastics"
+   ]
+  },
+  {
+   "id": "w:Sherbet Dip Dab",
+   "name": "Sherbet Dip Dab",
+   "title": "Sherbet Dip Dab",
+   "tier": "uncommon",
+   "accept": [
+    "dib dab",
+    "dip dab",
+    "sherbet dip dab"
+   ]
+  },
+  {
+   "id": "w:Fizzers",
+   "name": "Fizzers",
+   "title": "Fizzers",
+   "tier": "uncommon",
+   "accept": [
+    "fizzers"
+   ]
+  },
+  {
+   "id": "w:Drumstick (sweet)",
+   "name": "Drumstick",
+   "title": "Drumstick (sweet)",
+   "tier": "uncommon",
+   "accept": [
+    "drumstick",
+    "drumsticks"
+   ]
+  },
+  {
+   "id": "w:Cola bottles",
+   "name": "Cola bottles",
+   "title": "Cola bottles",
+   "tier": "uncommon",
+   "accept": [
+    "cola bottle",
+    "cola bottles",
+    "fizzy cola bottles"
+   ]
+  },
+  {
+   "id": "w:Foam bananas",
+   "name": "Foam bananas",
+   "title": "Foam bananas",
+   "tier": "uncommon",
+   "accept": [
+    "foam banana",
+    "foam bananas"
+   ]
+  },
+  {
+   "id": "w:Mithai",
+   "name": "Mithai",
+   "title": "Mithai",
+   "tier": "rare",
+   "accept": [
+    "mithai"
+   ]
+  },
+  {
+   "id": "w:Gulab jamun",
+   "name": "Gulab jamun",
+   "title": "Gulab jamun",
+   "tier": "rare",
+   "accept": [
+    "gulab jaman",
+    "gulab jamun",
+    "gulabjamun"
+   ]
+  },
+  {
+   "id": "w:Jalebi",
+   "name": "Jalebi",
+   "title": "Jalebi",
+   "tier": "rare",
+   "accept": [
+    "jalebi",
+    "jalebis",
+    "jilebi"
+   ]
+  },
+  {
+   "id": "w:Barfi",
+   "name": "Barfi",
+   "title": "Barfi",
+   "tier": "rare",
+   "accept": [
+    "barfee",
+    "barfi",
+    "burfi"
+   ]
+  },
+  {
+   "id": "w:Ladoo",
+   "name": "Ladoo",
+   "title": "Ladoo",
+   "tier": "rare",
+   "accept": [
+    "laddoo",
+    "laddu",
+    "ladoo",
+    "ladu"
+   ]
+  },
+  {
+   "id": "w:Rasgulla",
+   "name": "Rasgulla",
+   "title": "Rasgulla",
+   "tier": "rare",
+   "accept": [
+    "rasagola",
+    "rasgula",
+    "rasgulla",
+    "rosogolla"
+   ]
+  },
+  {
+   "id": "w:Halwa",
+   "name": "Halwa",
+   "title": "Halwa",
+   "tier": "rare",
+   "accept": [
+    "halva",
+    "halwa"
+   ]
+  },
+  {
+   "id": "w:Kulfi",
+   "name": "Kulfi",
+   "title": "Kulfi",
+   "tier": "rare",
+   "accept": [
+    "kulfi"
+   ]
+  },
+  {
+   "id": "w:Peda",
+   "name": "Peda",
+   "title": "Peda",
+   "tier": "rare",
+   "accept": [
+    "peda"
+   ]
+  },
+  {
+   "id": "w:Soan papdi",
+   "name": "Soan papdi",
+   "title": "Soan papdi",
+   "tier": "rare",
+   "accept": [
+    "soan papdi",
+    "son papdi",
+    "sonpapdi"
+   ]
+  },
+  {
+   "id": "w:Gajar ka halwa",
+   "name": "Gajar ka halwa",
+   "title": "Gajar ka halwa",
+   "tier": "rare",
+   "accept": [
+    "carrot halwa",
+    "gajar ka halwa",
+    "gajrela"
+   ]
+  },
+  {
+   "id": "w:Rabri",
+   "name": "Rabri",
+   "title": "Rabri",
+   "tier": "rare",
+   "accept": [
+    "rabri"
+   ]
+  },
+  {
+   "id": "w:Kaju katli",
+   "name": "Kaju katli",
+   "title": "Kaju katli",
+   "tier": "rare",
+   "accept": [
+    "kaju barfi",
+    "kaju katli"
+   ]
+  },
+  {
+   "id": "w:Imarti",
+   "name": "Imarti",
+   "title": "Imarti",
+   "tier": "rare",
+   "accept": [
+    "imarti"
+   ]
+  },
+  {
+   "id": "w:Sohan halwa",
+   "name": "Sohan halwa",
+   "title": "Sohan halwa",
+   "tier": "rare",
+   "accept": [
+    "sohan halwa"
+   ]
+  },
+  {
+   "id": "w:Patisa",
+   "name": "Patisa",
+   "title": "Patisa",
+   "tier": "rare",
+   "accept": [
+    "patisa"
+   ]
+  },
+  {
+   "id": "w:Chum chum",
+   "name": "Chum chum",
+   "title": "Chum chum",
+   "tier": "rare",
+   "accept": [
+    "chum chum"
+   ]
+  },
+  {
+   "id": "w:Sandesh",
+   "name": "Sandesh",
+   "title": "Sandesh",
+   "tier": "rare",
+   "accept": [
+    "sandesh"
+   ]
+  },
+  {
+   "id": "w:Kalakand",
+   "name": "Kalakand",
+   "title": "Kalakand",
+   "tier": "rare",
+   "accept": [
+    "kalakand"
+   ]
+  },
+  {
+   "id": "w:Cham cham",
+   "name": "Cham cham",
+   "title": "Cham cham",
+   "tier": "rare",
+   "accept": [
+    "cham cham"
+   ]
+  },
+  {
+   "id": "w:Mysore pak",
+   "name": "Mysore pak",
+   "title": "Mysore pak",
+   "tier": "rare",
+   "accept": [
+    "mysore pak"
+   ]
+  },
+  {
+   "id": "w:Petha",
+   "name": "Petha",
+   "title": "Petha",
+   "tier": "rare",
+   "accept": [
+    "petha"
+   ]
+  },
+  {
+   "id": "w:Gajak",
+   "name": "Gajak",
+   "title": "Gajak",
+   "tier": "rare",
+   "accept": [
+    "gajak"
+   ]
+  },
+  {
+   "id": "w:Revri",
+   "name": "Revri",
+   "title": "Revri",
+   "tier": "rare",
+   "accept": [
+    "revri"
+   ]
+  },
+  {
+   "id": "w:Chikki",
+   "name": "Chikki",
+   "title": "Chikki",
+   "tier": "rare",
+   "accept": [
+    "chikki"
+   ]
+  },
+  {
+   "id": "w:Tilkut",
+   "name": "Tilkut",
+   "title": "Tilkut",
+   "tier": "rare",
+   "accept": [
+    "tilkut"
+   ]
+  },
+  {
+   "id": "w:Sheer khurma",
+   "name": "Sheer khurma",
+   "title": "Sheer khurma",
+   "tier": "rare",
+   "accept": [
+    "sheer khurma"
+   ]
+  },
+  {
+   "id": "w:Baklava",
+   "name": "Baklava",
+   "title": "Baklava",
+   "tier": "rare",
+   "accept": [
+    "baklava"
+   ]
+  },
+  {
+   "id": "w:Loukoumi",
+   "name": "Loukoumi",
+   "title": "Loukoumi",
+   "tier": "rare",
+   "accept": [
+    "loukoumi"
+   ]
+  },
+  {
+   "id": "w:Nougat",
+   "name": "Nougat",
+   "title": "Nougat",
+   "tier": "rare",
+   "accept": [
+    "nougat"
+   ]
+  },
+  {
+   "id": "w:Marzipan",
+   "name": "Marzipan",
+   "title": "Marzipan",
+   "tier": "rare",
+   "accept": [
+    "marzipan"
+   ]
+  },
+  {
+   "id": "w:Panforte",
+   "name": "Panforte",
+   "title": "Panforte",
+   "tier": "rare",
+   "accept": [
+    "panforte"
+   ]
+  },
+  {
+   "id": "w:Torrone",
+   "name": "Torrone",
+   "title": "Torrone",
+   "tier": "rare",
+   "accept": [
+    "torrone"
+   ]
+  },
+  {
+   "id": "w:Dragée",
+   "name": "Dragée",
+   "title": "Dragée",
+   "tier": "rare",
+   "accept": [
+    "dragee",
+    "dragees"
+   ]
+  },
+  {
+   "id": "w:Amaretti",
+   "name": "Amaretti",
+   "title": "Amaretti",
+   "tier": "rare",
+   "accept": [
+    "amaretti",
+    "amaretti biscuits"
+   ]
+  },
+  {
+   "id": "w:Mochi",
+   "name": "Mochi",
+   "title": "Mochi",
+   "tier": "buried",
+   "accept": [
+    "mochi"
+   ]
+  },
+  {
+   "id": "w:Daifuku",
+   "name": "Daifuku",
+   "title": "Daifuku",
+   "tier": "buried",
+   "accept": [
+    "daifuku"
+   ]
+  },
+  {
+   "id": "w:Dango",
+   "name": "Dango",
+   "title": "Dango",
+   "tier": "buried",
+   "accept": [
+    "dango"
+   ]
+  },
+  {
+   "id": "w:Pocky",
+   "name": "Pocky",
+   "title": "Pocky",
+   "tier": "buried",
+   "accept": [
+    "pocky",
+    "pocky sticks"
+   ]
+  },
+  {
+   "id": "w:Hi-Chew",
+   "name": "Hi-Chew",
+   "title": "Hi-Chew",
+   "tier": "buried",
+   "accept": [
+    "hi chew",
+    "hichew"
+   ]
+  },
+  {
+   "id": "w:Botan Rice Candy",
+   "name": "Botan Rice Candy",
+   "title": "Botan Rice Candy",
+   "tier": "buried",
+   "accept": [
+    "botan rice candy"
+   ]
+  },
+  {
+   "id": "w:Yokan",
+   "name": "Yokan",
+   "title": "Yokan",
+   "tier": "buried",
+   "accept": [
+    "yokan"
+   ]
+  },
+  {
+   "id": "w:Wagashi",
+   "name": "Wagashi",
+   "title": "Wagashi",
+   "tier": "buried",
+   "accept": [
+    "wagashi"
+   ]
+  },
+  {
+   "id": "w:Taiyaki",
+   "name": "Taiyaki",
+   "title": "Taiyaki",
+   "tier": "buried",
+   "accept": [
+    "taiyaki"
+   ]
+  },
+  {
+   "id": "w:Melona",
+   "name": "Melona",
+   "title": "Melona",
+   "tier": "buried",
+   "accept": [
+    "melona"
+   ]
+  },
+  {
+   "id": "w:Choco Pie",
+   "name": "Choco Pie",
+   "title": "Choco Pie",
+   "tier": "buried",
+   "accept": [
+    "choco pie",
+    "chocopie"
+   ]
+  },
+  {
+   "id": "w:Yakgwa",
+   "name": "Yakgwa",
+   "title": "Yakgwa",
+   "tier": "buried",
+   "accept": [
+    "yakgwa"
+   ]
+  },
+  {
+   "id": "w:Yeot",
+   "name": "Yeot",
+   "title": "Yeot",
+   "tier": "buried",
+   "accept": [
+    "yeot"
+   ]
+  },
+  {
+   "id": "w:Dalgona",
+   "name": "Dalgona",
+   "title": "Dalgona",
+   "tier": "buried",
+   "accept": [
+    "dalgona",
+    "dalgona candy",
+    "ppopgi"
+   ]
+  },
+  {
+   "id": "w:Tanghulu",
+   "name": "Tanghulu",
+   "title": "Tanghulu",
+   "tier": "buried",
+   "accept": [
+    "tang hulu",
+    "tanghulu"
+   ]
+  },
+  {
+   "id": "w:White Rabbit candy",
+   "name": "White Rabbit candy",
+   "title": "White Rabbit candy",
+   "tier": "buried",
+   "accept": [
+    "white rabbit candy"
+   ]
+  },
+  {
+   "id": "w:Haw flakes",
+   "name": "Haw flakes",
+   "title": "Haw flakes",
+   "tier": "buried",
+   "accept": [
+    "haw flakes"
+   ]
+  },
+  {
+   "id": "w:Pulparindo",
+   "name": "Pulparindo",
+   "title": "Pulparindo",
+   "tier": "buried",
+   "accept": [
+    "pulparindo"
+   ]
+  },
+  {
+   "id": "w:Tamarindo",
+   "name": "Tamarindo",
+   "title": "Tamarindo",
+   "tier": "buried",
+   "accept": [
+    "tamarindo"
+   ]
+  },
+  {
+   "id": "w:Mazapán",
+   "name": "Mazapán",
+   "title": "Mazapán",
+   "tier": "buried",
+   "accept": [
+    "mazapan"
+   ]
+  },
+  {
+   "id": "w:Duvalin",
+   "name": "Duvalin",
+   "title": "Duvalin",
+   "tier": "buried",
+   "accept": [
+    "duvalin"
+   ]
+  },
+  {
+   "id": "w:Lucas Gusano",
+   "name": "Lucas Gusano",
+   "title": "Lucas Gusano",
+   "tier": "buried",
+   "accept": [
+    "lucas gusano"
+   ]
+  },
+  {
+   "id": "w:Paletas",
+   "name": "Paletas",
+   "title": "Paletas",
+   "tier": "buried",
+   "accept": [
+    "paletas"
+   ]
+  },
+  {
+   "id": "w:Alfajor",
+   "name": "Alfajor",
+   "title": "Alfajor",
+   "tier": "buried",
+   "accept": [
+    "alfajor"
+   ]
+  },
+  {
+   "id": "w:Dulce de leche",
+   "name": "Dulce de leche",
+   "title": "Dulce de leche",
+   "tier": "buried",
+   "accept": [
+    "dulce de leche"
+   ]
+  },
+  {
+   "id": "w:Brigadeiro",
+   "name": "Brigadeiro",
+   "title": "Brigadeiro",
+   "tier": "buried",
+   "accept": [
+    "brigadeiro",
+    "brigadeiros"
+   ]
+  },
+  {
+   "id": "w:Cocada",
+   "name": "Cocada",
+   "title": "Cocada",
+   "tier": "buried",
+   "accept": [
+    "cocada"
+   ]
+  },
+  {
+   "id": "w:Quindim",
+   "name": "Quindim",
+   "title": "Quindim",
+   "tier": "buried",
+   "accept": [
+    "quindim"
+   ]
+  },
+  {
+   "id": "w:Pé de moleque",
+   "name": "Pé de moleque",
+   "title": "Pé de moleque",
+   "tier": "buried",
+   "accept": [
+    "pe de moleque"
+   ]
+  },
+  {
+   "id": "w:Gobstopper",
+   "name": "Gobstopper",
+   "title": "Gobstopper",
+   "tier": "gem",
+   "accept": [
+    "gobstopper",
+    "gobstoppers",
+    "jawbreaker"
+   ]
+  },
+  {
+   "id": "w:Aniseed ball",
+   "name": "Aniseed ball",
+   "title": "Aniseed ball",
+   "tier": "gem",
+   "accept": [
+    "aniseed ball",
+    "aniseed balls"
+   ]
+  },
+  {
+   "id": "w:Humbug",
+   "name": "Humbug",
+   "title": "Humbug",
+   "tier": "gem",
+   "accept": [
+    "humbug"
+   ]
+  },
+  {
+   "id": "w:Pontefract cake",
+   "name": "Pontefract cake",
+   "title": "Pontefract cake",
+   "tier": "gem",
+   "accept": [
+    "pontefract cake"
+   ]
+  },
+  {
+   "id": "w:Sherbet lemon",
+   "name": "Sherbet lemon",
+   "title": "Sherbet lemon",
+   "tier": "gem",
+   "accept": [
+    "sherbet lemon"
+   ]
+  },
+  {
+   "id": "w:Barley sugar",
+   "name": "Barley sugar",
+   "title": "Barley sugar",
+   "tier": "gem",
+   "accept": [
+    "barley sugar"
+   ]
+  },
+  {
+   "id": "w:Rhubarb and custard",
+   "name": "Rhubarb and custard",
+   "title": "Rhubarb and custard",
+   "tier": "gem",
+   "accept": [
+    "rhubarb and custard"
+   ]
+  },
+  {
+   "id": "w:Bonbon",
+   "name": "Bonbon",
+   "title": "Bonbon",
+   "tier": "gem",
+   "accept": [
+    "bonbon"
+   ]
+  },
+  {
+   "id": "w:Cough drop",
+   "name": "Cough drop",
+   "title": "Cough drop",
+   "tier": "gem",
+   "accept": [
+    "cough drop"
+   ]
+  },
+  {
+   "id": "w:Acid drop",
+   "name": "Acid drop",
+   "title": "Acid drop",
+   "tier": "gem",
+   "accept": [
+    "acid drop"
+   ]
+  },
+  {
+   "id": "w:Bullseye (sweet)",
+   "name": "Bullseye",
+   "title": "Bullseye (sweet)",
+   "tier": "gem",
+   "accept": [
+    "bulls eye",
+    "bullseye"
+   ]
+  },
+  {
+   "id": "w:Everton mint",
+   "name": "Everton mint",
+   "title": "Everton mint",
+   "tier": "gem",
+   "accept": [
+    "everton mint"
+   ]
+  },
+  {
+   "id": "w:Kendal mint cake",
+   "name": "Kendal mint cake",
+   "title": "Kendal mint cake",
+   "tier": "gem",
+   "accept": [
+    "kendal mint cake",
+    "mint cake"
+   ]
+  },
+  {
+   "id": "w:Edinburgh rock",
+   "name": "Edinburgh rock",
+   "title": "Edinburgh rock",
+   "tier": "gem",
+   "accept": [
+    "edinburgh rock"
+   ]
+  },
+  {
+   "id": "w:Tablet (confection)",
+   "name": "Tablet",
+   "title": "Tablet (confection)",
+   "tier": "gem",
+   "accept": [
+    "tablet"
+   ]
+  },
+  {
+   "id": "w:Jelly Tots",
+   "name": "Jelly Tots",
+   "title": "Jelly Tots",
+   "tier": "gem",
+   "accept": [
+    "jelly tots"
+   ]
+  },
+  {
+   "id": "w:Space Dust",
+   "name": "Space Dust",
+   "title": "Space Dust",
+   "tier": "gem",
+   "accept": [
+    "space dust"
+   ]
+  }
+ ]
+}

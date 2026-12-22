@@ -1,0 +1,1289 @@
+{
+ "id": "profession",
+ "prompt": "Name a job or profession",
+ "answers": [
+  {
+   "id": "w:Doctor",
+   "name": "Doctor",
+   "title": "Doctor",
+   "tier": "common",
+   "accept": [
+    "doctor",
+    "gp",
+    "physician"
+   ]
+  },
+  {
+   "id": "w:Teacher",
+   "name": "Teacher",
+   "title": "Teacher",
+   "tier": "common",
+   "accept": [
+    "teacher"
+   ]
+  },
+  {
+   "id": "w:Nurse",
+   "name": "Nurse",
+   "title": "Nurse",
+   "tier": "common",
+   "accept": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "w:Engineer",
+   "name": "Engineer",
+   "title": "Engineer",
+   "tier": "common",
+   "accept": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "w:Lawyer",
+   "name": "Lawyer",
+   "title": "Lawyer",
+   "tier": "common",
+   "accept": [
+    "lawyer"
+   ]
+  },
+  {
+   "id": "w:Police officer",
+   "name": "Police officer",
+   "title": "Police officer",
+   "tier": "common",
+   "accept": [
+    "cop",
+    "police",
+    "police officer",
+    "policeman",
+    "policewoman"
+   ]
+  },
+  {
+   "id": "w:Firefighter",
+   "name": "Firefighter",
+   "title": "Firefighter",
+   "tier": "common",
+   "accept": [
+    "fire fighter",
+    "firefighter",
+    "fireman"
+   ]
+  },
+  {
+   "id": "w:Chef",
+   "name": "Chef",
+   "title": "Chef",
+   "tier": "common",
+   "accept": [
+    "chef"
+   ]
+  },
+  {
+   "id": "w:Pilot",
+   "name": "Pilot",
+   "title": "Pilot",
+   "tier": "common",
+   "accept": [
+    "pilot"
+   ]
+  },
+  {
+   "id": "w:Farmer",
+   "name": "Farmer",
+   "title": "Farmer",
+   "tier": "common",
+   "accept": [
+    "farmer"
+   ]
+  },
+  {
+   "id": "w:Driver",
+   "name": "Driver",
+   "title": "Driver",
+   "tier": "common",
+   "accept": [
+    "chauffeur",
+    "driver",
+    "taxi driver"
+   ]
+  },
+  {
+   "id": "w:Dentist",
+   "name": "Dentist",
+   "title": "Dentist",
+   "tier": "common",
+   "accept": [
+    "dentist"
+   ]
+  },
+  {
+   "id": "w:Actor",
+   "name": "Actor",
+   "title": "Actor",
+   "tier": "common",
+   "accept": [
+    "actor"
+   ]
+  },
+  {
+   "id": "w:Singer",
+   "name": "Singer",
+   "title": "Singer",
+   "tier": "common",
+   "accept": [
+    "singer"
+   ]
+  },
+  {
+   "id": "w:Artist",
+   "name": "Artist",
+   "title": "Artist",
+   "tier": "common",
+   "accept": [
+    "artist"
+   ]
+  },
+  {
+   "id": "w:Accountant",
+   "name": "Accountant",
+   "title": "Accountant",
+   "tier": "known",
+   "accept": [
+    "accountant"
+   ]
+  },
+  {
+   "id": "w:Architect",
+   "name": "Architect",
+   "title": "Architect",
+   "tier": "known",
+   "accept": [
+    "architect"
+   ]
+  },
+  {
+   "id": "w:Scientist",
+   "name": "Scientist",
+   "title": "Scientist",
+   "tier": "known",
+   "accept": [
+    "scientist"
+   ]
+  },
+  {
+   "id": "w:Soldier",
+   "name": "Soldier",
+   "title": "Soldier",
+   "tier": "known",
+   "accept": [
+    "soldier"
+   ]
+  },
+  {
+   "id": "w:Plumber",
+   "name": "Plumber",
+   "title": "Plumber",
+   "tier": "known",
+   "accept": [
+    "plumber"
+   ]
+  },
+  {
+   "id": "w:Electrician",
+   "name": "Electrician",
+   "title": "Electrician",
+   "tier": "known",
+   "accept": [
+    "electrician"
+   ]
+  },
+  {
+   "id": "w:Carpenter",
+   "name": "Carpenter",
+   "title": "Carpenter",
+   "tier": "known",
+   "accept": [
+    "carpenter"
+   ]
+  },
+  {
+   "id": "w:Mechanic",
+   "name": "Mechanic",
+   "title": "Mechanic",
+   "tier": "known",
+   "accept": [
+    "mechanic"
+   ]
+  },
+  {
+   "id": "w:Builder",
+   "name": "Builder",
+   "title": "Builder",
+   "tier": "known",
+   "accept": [
+    "builder",
+    "construction worker"
+   ]
+  },
+  {
+   "id": "w:Cashier",
+   "name": "Cashier",
+   "title": "Cashier",
+   "tier": "known",
+   "accept": [
+    "cashier"
+   ]
+  },
+  {
+   "id": "w:Waiter",
+   "name": "Waiter",
+   "title": "Waiter",
+   "tier": "known",
+   "accept": [
+    "server",
+    "waiter",
+    "waitress"
+   ]
+  },
+  {
+   "id": "w:Barber",
+   "name": "Barber",
+   "title": "Barber",
+   "tier": "known",
+   "accept": [
+    "barber"
+   ]
+  },
+  {
+   "id": "w:Journalist",
+   "name": "Journalist",
+   "title": "Journalist",
+   "tier": "known",
+   "accept": [
+    "journalist"
+   ]
+  },
+  {
+   "id": "w:Programmer",
+   "name": "Programmer",
+   "title": "Programmer",
+   "tier": "known",
+   "accept": [
+    "coder",
+    "developer",
+    "programmer",
+    "software developer",
+    "software engineer"
+   ]
+  },
+  {
+   "id": "w:Writer",
+   "name": "Writer",
+   "title": "Writer",
+   "tier": "known",
+   "accept": [
+    "writer"
+   ]
+  },
+  {
+   "id": "w:Photographer",
+   "name": "Photographer",
+   "title": "Photographer",
+   "tier": "known",
+   "accept": [
+    "photographer"
+   ]
+  },
+  {
+   "id": "w:Judge",
+   "name": "Judge",
+   "title": "Judge",
+   "tier": "known",
+   "accept": [
+    "judge"
+   ]
+  },
+  {
+   "id": "w:Baker",
+   "name": "Baker",
+   "title": "Baker",
+   "tier": "known",
+   "accept": [
+    "baker"
+   ]
+  },
+  {
+   "id": "w:Butcher",
+   "name": "Butcher",
+   "title": "Butcher",
+   "tier": "known",
+   "accept": [
+    "butcher"
+   ]
+  },
+  {
+   "id": "w:Pharmacist",
+   "name": "Pharmacist",
+   "title": "Pharmacist",
+   "tier": "known",
+   "accept": [
+    "pharmacist"
+   ]
+  },
+  {
+   "id": "w:Surgeon",
+   "name": "Surgeon",
+   "title": "Surgeon",
+   "tier": "known",
+   "accept": [
+    "surgeon"
+   ]
+  },
+  {
+   "id": "w:Vet",
+   "name": "Vet",
+   "title": "Vet",
+   "tier": "known",
+   "accept": [
+    "vet",
+    "veterinarian",
+    "veterinary"
+   ]
+  },
+  {
+   "id": "w:Secretary",
+   "name": "Secretary",
+   "title": "Secretary",
+   "tier": "known",
+   "accept": [
+    "secretary"
+   ]
+  },
+  {
+   "id": "w:Receptionist",
+   "name": "Receptionist",
+   "title": "Receptionist",
+   "tier": "known",
+   "accept": [
+    "receptionist"
+   ]
+  },
+  {
+   "id": "w:Librarian",
+   "name": "Librarian",
+   "title": "Librarian",
+   "tier": "known",
+   "accept": [
+    "librarian"
+   ]
+  },
+  {
+   "id": "w:Paramedic",
+   "name": "Paramedic",
+   "title": "Paramedic",
+   "tier": "known",
+   "accept": [
+    "paramedic"
+   ]
+  },
+  {
+   "id": "w:Cleaner",
+   "name": "Cleaner",
+   "title": "Cleaner",
+   "tier": "known",
+   "accept": [
+    "cleaner",
+    "janitor",
+    "maid"
+   ]
+  },
+  {
+   "id": "w:Fisherman",
+   "name": "Fisherman",
+   "title": "Fisherman",
+   "tier": "known",
+   "accept": [
+    "fisherman"
+   ]
+  },
+  {
+   "id": "w:Postman",
+   "name": "Postman",
+   "title": "Postman",
+   "tier": "known",
+   "accept": [
+    "mail carrier",
+    "mailman",
+    "postal worker",
+    "postie",
+    "postman"
+   ]
+  },
+  {
+   "id": "w:Designer",
+   "name": "Designer",
+   "title": "Designer",
+   "tier": "known",
+   "accept": [
+    "designer"
+   ]
+  },
+  {
+   "id": "w:Manager",
+   "name": "Manager",
+   "title": "Manager",
+   "tier": "known",
+   "accept": [
+    "manager"
+   ]
+  },
+  {
+   "id": "w:Banker",
+   "name": "Banker",
+   "title": "Banker",
+   "tier": "known",
+   "accept": [
+    "banker"
+   ]
+  },
+  {
+   "id": "w:Astronaut",
+   "name": "Astronaut",
+   "title": "Astronaut",
+   "tier": "uncommon",
+   "accept": [
+    "astronaut"
+   ]
+  },
+  {
+   "id": "w:Detective",
+   "name": "Detective",
+   "title": "Detective",
+   "tier": "uncommon",
+   "accept": [
+    "detective"
+   ]
+  },
+  {
+   "id": "w:Politician",
+   "name": "Politician",
+   "title": "Politician",
+   "tier": "uncommon",
+   "accept": [
+    "politician"
+   ]
+  },
+  {
+   "id": "w:Musician",
+   "name": "Musician",
+   "title": "Musician",
+   "tier": "uncommon",
+   "accept": [
+    "musician"
+   ]
+  },
+  {
+   "id": "w:Dancer",
+   "name": "Dancer",
+   "title": "Dancer",
+   "tier": "uncommon",
+   "accept": [
+    "dancer"
+   ]
+  },
+  {
+   "id": "w:Coach",
+   "name": "Coach",
+   "title": "Coach",
+   "tier": "uncommon",
+   "accept": [
+    "coach"
+   ]
+  },
+  {
+   "id": "w:Referee",
+   "name": "Referee",
+   "title": "Referee",
+   "tier": "uncommon",
+   "accept": [
+    "referee"
+   ]
+  },
+  {
+   "id": "w:Translator",
+   "name": "Translator",
+   "title": "Translator",
+   "tier": "uncommon",
+   "accept": [
+    "translator"
+   ]
+  },
+  {
+   "id": "w:Interpreter",
+   "name": "Interpreter",
+   "title": "Interpreter",
+   "tier": "uncommon",
+   "accept": [
+    "interpreter"
+   ]
+  },
+  {
+   "id": "w:Economist",
+   "name": "Economist",
+   "title": "Economist",
+   "tier": "uncommon",
+   "accept": [
+    "economist"
+   ]
+  },
+  {
+   "id": "w:Psychologist",
+   "name": "Psychologist",
+   "title": "Psychologist",
+   "tier": "uncommon",
+   "accept": [
+    "psychologist"
+   ]
+  },
+  {
+   "id": "w:Therapist",
+   "name": "Therapist",
+   "title": "Therapist",
+   "tier": "uncommon",
+   "accept": [
+    "therapist"
+   ]
+  },
+  {
+   "id": "w:Midwife",
+   "name": "Midwife",
+   "title": "Midwife",
+   "tier": "uncommon",
+   "accept": [
+    "midwife"
+   ]
+  },
+  {
+   "id": "w:Optician",
+   "name": "Optician",
+   "title": "Optician",
+   "tier": "uncommon",
+   "accept": [
+    "optician"
+   ]
+  },
+  {
+   "id": "w:Tailor",
+   "name": "Tailor",
+   "title": "Tailor",
+   "tier": "uncommon",
+   "accept": [
+    "tailor"
+   ]
+  },
+  {
+   "id": "w:Jeweller",
+   "name": "Jeweller",
+   "title": "Jeweller",
+   "tier": "uncommon",
+   "accept": [
+    "jeweller"
+   ]
+  },
+  {
+   "id": "w:Florist",
+   "name": "Florist",
+   "title": "Florist",
+   "tier": "uncommon",
+   "accept": [
+    "florist"
+   ]
+  },
+  {
+   "id": "w:Gardener",
+   "name": "Gardener",
+   "title": "Gardener",
+   "tier": "uncommon",
+   "accept": [
+    "gardener"
+   ]
+  },
+  {
+   "id": "w:Welder",
+   "name": "Welder",
+   "title": "Welder",
+   "tier": "uncommon",
+   "accept": [
+    "welder"
+   ]
+  },
+  {
+   "id": "w:Miner",
+   "name": "Miner",
+   "title": "Miner",
+   "tier": "uncommon",
+   "accept": [
+    "miner"
+   ]
+  },
+  {
+   "id": "w:Sailor",
+   "name": "Sailor",
+   "title": "Sailor",
+   "tier": "uncommon",
+   "accept": [
+    "sailor"
+   ]
+  },
+  {
+   "id": "w:Flight attendant",
+   "name": "Flight attendant",
+   "title": "Flight attendant",
+   "tier": "uncommon",
+   "accept": [
+    "air hostess",
+    "cabin crew",
+    "flight attendant",
+    "stewardess"
+   ]
+  },
+  {
+   "id": "w:Air traffic controller",
+   "name": "Air traffic controller",
+   "title": "Air traffic controller",
+   "tier": "uncommon",
+   "accept": [
+    "air traffic controller"
+   ]
+  },
+  {
+   "id": "w:Lifeguard",
+   "name": "Lifeguard",
+   "title": "Lifeguard",
+   "tier": "uncommon",
+   "accept": [
+    "lifeguard"
+   ]
+  },
+  {
+   "id": "w:Security guard",
+   "name": "Security guard",
+   "title": "Security guard",
+   "tier": "uncommon",
+   "accept": [
+    "security guard"
+   ]
+  },
+  {
+   "id": "w:Bartender",
+   "name": "Bartender",
+   "title": "Bartender",
+   "tier": "uncommon",
+   "accept": [
+    "bartender"
+   ]
+  },
+  {
+   "id": "w:Barista",
+   "name": "Barista",
+   "title": "Barista",
+   "tier": "uncommon",
+   "accept": [
+    "barista"
+   ]
+  },
+  {
+   "id": "w:Hairdresser",
+   "name": "Hairdresser",
+   "title": "Hairdresser",
+   "tier": "uncommon",
+   "accept": [
+    "hair stylist",
+    "hairdresser",
+    "stylist"
+   ]
+  },
+  {
+   "id": "w:Model",
+   "name": "Model",
+   "title": "Model",
+   "tier": "uncommon",
+   "accept": [
+    "model"
+   ]
+  },
+  {
+   "id": "w:Comedian",
+   "name": "Comedian",
+   "title": "Comedian",
+   "tier": "uncommon",
+   "accept": [
+    "comedian"
+   ]
+  },
+  {
+   "id": "w:Magician",
+   "name": "Magician",
+   "title": "Magician",
+   "tier": "uncommon",
+   "accept": [
+    "magician"
+   ]
+  },
+  {
+   "id": "w:Diplomat",
+   "name": "Diplomat",
+   "title": "Diplomat",
+   "tier": "uncommon",
+   "accept": [
+    "diplomat"
+   ]
+  },
+  {
+   "id": "w:Mayor",
+   "name": "Mayor",
+   "title": "Mayor",
+   "tier": "uncommon",
+   "accept": [
+    "mayor"
+   ]
+  },
+  {
+   "id": "w:Professor",
+   "name": "Professor",
+   "title": "Professor",
+   "tier": "uncommon",
+   "accept": [
+    "professor"
+   ]
+  },
+  {
+   "id": "w:Auditor",
+   "name": "Auditor",
+   "title": "Auditor",
+   "tier": "uncommon",
+   "accept": [
+    "auditor"
+   ]
+  },
+  {
+   "id": "w:Estate agent",
+   "name": "Estate agent",
+   "title": "Estate agent",
+   "tier": "uncommon",
+   "accept": [
+    "estate agent",
+    "real estate agent",
+    "realtor"
+   ]
+  },
+  {
+   "id": "w:Surveyor",
+   "name": "Surveyor",
+   "title": "Surveyor",
+   "tier": "uncommon",
+   "accept": [
+    "surveyor"
+   ]
+  },
+  {
+   "id": "w:Locksmith",
+   "name": "Locksmith",
+   "title": "Locksmith",
+   "tier": "uncommon",
+   "accept": [
+    "locksmith"
+   ]
+  },
+  {
+   "id": "w:Archaeologist",
+   "name": "Archaeologist",
+   "title": "Archaeologist",
+   "tier": "rare",
+   "accept": [
+    "archaeologist"
+   ]
+  },
+  {
+   "id": "w:Astronomer",
+   "name": "Astronomer",
+   "title": "Astronomer",
+   "tier": "rare",
+   "accept": [
+    "astronomer"
+   ]
+  },
+  {
+   "id": "w:Botanist",
+   "name": "Botanist",
+   "title": "Botanist",
+   "tier": "rare",
+   "accept": [
+    "botanist"
+   ]
+  },
+  {
+   "id": "w:Geologist",
+   "name": "Geologist",
+   "title": "Geologist",
+   "tier": "rare",
+   "accept": [
+    "geologist"
+   ]
+  },
+  {
+   "id": "w:Zoologist",
+   "name": "Zoologist",
+   "title": "Zoologist",
+   "tier": "rare",
+   "accept": [
+    "zoologist"
+   ]
+  },
+  {
+   "id": "w:Biologist",
+   "name": "Biologist",
+   "title": "Biologist",
+   "tier": "rare",
+   "accept": [
+    "biologist"
+   ]
+  },
+  {
+   "id": "w:Chemist",
+   "name": "Chemist",
+   "title": "Chemist",
+   "tier": "rare",
+   "accept": [
+    "chemist"
+   ]
+  },
+  {
+   "id": "w:Physicist",
+   "name": "Physicist",
+   "title": "Physicist",
+   "tier": "rare",
+   "accept": [
+    "physicist"
+   ]
+  },
+  {
+   "id": "w:Mathematician",
+   "name": "Mathematician",
+   "title": "Mathematician",
+   "tier": "rare",
+   "accept": [
+    "mathematician"
+   ]
+  },
+  {
+   "id": "w:Statistician",
+   "name": "Statistician",
+   "title": "Statistician",
+   "tier": "rare",
+   "accept": [
+    "statistician"
+   ]
+  },
+  {
+   "id": "w:Meteorologist",
+   "name": "Meteorologist",
+   "title": "Meteorologist",
+   "tier": "rare",
+   "accept": [
+    "meteorologist"
+   ]
+  },
+  {
+   "id": "w:Linguist",
+   "name": "Linguist",
+   "title": "Linguist",
+   "tier": "rare",
+   "accept": [
+    "linguist"
+   ]
+  },
+  {
+   "id": "w:Anthropologist",
+   "name": "Anthropologist",
+   "title": "Anthropologist",
+   "tier": "rare",
+   "accept": [
+    "anthropologist"
+   ]
+  },
+  {
+   "id": "w:Historian",
+   "name": "Historian",
+   "title": "Historian",
+   "tier": "rare",
+   "accept": [
+    "historian"
+   ]
+  },
+  {
+   "id": "w:Curator",
+   "name": "Curator",
+   "title": "Curator",
+   "tier": "rare",
+   "accept": [
+    "curator"
+   ]
+  },
+  {
+   "id": "w:Archivist",
+   "name": "Archivist",
+   "title": "Archivist",
+   "tier": "rare",
+   "accept": [
+    "archivist"
+   ]
+  },
+  {
+   "id": "w:Cartographer",
+   "name": "Cartographer",
+   "title": "Cartographer",
+   "tier": "rare",
+   "accept": [
+    "cartographer"
+   ]
+  },
+  {
+   "id": "w:Taxidermist",
+   "name": "Taxidermist",
+   "title": "Taxidermist",
+   "tier": "rare",
+   "accept": [
+    "taxidermist"
+   ]
+  },
+  {
+   "id": "w:Undertaker",
+   "name": "Undertaker",
+   "title": "Undertaker",
+   "tier": "rare",
+   "accept": [
+    "undertaker"
+   ]
+  },
+  {
+   "id": "w:Blacksmith",
+   "name": "Blacksmith",
+   "title": "Blacksmith",
+   "tier": "rare",
+   "accept": [
+    "blacksmith"
+   ]
+  },
+  {
+   "id": "w:Cobbler",
+   "name": "Cobbler",
+   "title": "Cobbler",
+   "tier": "rare",
+   "accept": [
+    "cobbler"
+   ]
+  },
+  {
+   "id": "w:Potter",
+   "name": "Potter",
+   "title": "Potter",
+   "tier": "rare",
+   "accept": [
+    "potter"
+   ]
+  },
+  {
+   "id": "w:Weaver",
+   "name": "Weaver",
+   "title": "Weaver",
+   "tier": "rare",
+   "accept": [
+    "weaver"
+   ]
+  },
+  {
+   "id": "w:Glassblower",
+   "name": "Glassblower",
+   "title": "Glassblower",
+   "tier": "rare",
+   "accept": [
+    "glassblower"
+   ]
+  },
+  {
+   "id": "w:Stonemason",
+   "name": "Stonemason",
+   "title": "Stonemason",
+   "tier": "rare",
+   "accept": [
+    "stonemason"
+   ]
+  },
+  {
+   "id": "w:Bricklayer",
+   "name": "Bricklayer",
+   "title": "Bricklayer",
+   "tier": "rare",
+   "accept": [
+    "bricklayer"
+   ]
+  },
+  {
+   "id": "w:Roofer",
+   "name": "Roofer",
+   "title": "Roofer",
+   "tier": "rare",
+   "accept": [
+    "roofer"
+   ]
+  },
+  {
+   "id": "w:Joiner",
+   "name": "Joiner",
+   "title": "Joiner",
+   "tier": "rare",
+   "accept": [
+    "joiner"
+   ]
+  },
+  {
+   "id": "w:Upholsterer",
+   "name": "Upholsterer",
+   "title": "Upholsterer",
+   "tier": "rare",
+   "accept": [
+    "upholsterer"
+   ]
+  },
+  {
+   "id": "w:Shepherd",
+   "name": "Shepherd",
+   "title": "Shepherd",
+   "tier": "rare",
+   "accept": [
+    "shepherd"
+   ]
+  },
+  {
+   "id": "w:Falconer",
+   "name": "Falconer",
+   "title": "Falconer",
+   "tier": "rare",
+   "accept": [
+    "falconer"
+   ]
+  },
+  {
+   "id": "w:Beekeeper",
+   "name": "Beekeeper",
+   "title": "Beekeeper",
+   "tier": "rare",
+   "accept": [
+    "beekeeper"
+   ]
+  },
+  {
+   "id": "w:Sommelier",
+   "name": "Sommelier",
+   "title": "Sommelier",
+   "tier": "buried",
+   "accept": [
+    "sommelier"
+   ]
+  },
+  {
+   "id": "w:Fishmonger",
+   "name": "Fishmonger",
+   "title": "Fishmonger",
+   "tier": "buried",
+   "accept": [
+    "fishmonger"
+   ]
+  },
+  {
+   "id": "w:Haberdasher",
+   "name": "Haberdasher",
+   "title": "Haberdasher",
+   "tier": "buried",
+   "accept": [
+    "haberdasher"
+   ]
+  },
+  {
+   "id": "w:Milliner",
+   "name": "Milliner",
+   "title": "Milliner",
+   "tier": "buried",
+   "accept": [
+    "milliner"
+   ]
+  },
+  {
+   "id": "w:Chandler",
+   "name": "Chandler",
+   "title": "Chandler",
+   "tier": "buried",
+   "accept": [
+    "chandler"
+   ]
+  },
+  {
+   "id": "w:Fletcher",
+   "name": "Fletcher",
+   "title": "Fletcher",
+   "tier": "buried",
+   "accept": [
+    "fletcher"
+   ]
+  },
+  {
+   "id": "w:Tanner",
+   "name": "Tanner",
+   "title": "Tanner",
+   "tier": "buried",
+   "accept": [
+    "tanner"
+   ]
+  },
+  {
+   "id": "w:Cooper (profession)",
+   "name": "Cooper",
+   "title": "Cooper (profession)",
+   "tier": "buried",
+   "accept": [
+    "cooper"
+   ]
+  },
+  {
+   "id": "w:Chimney sweep",
+   "name": "Chimney sweep",
+   "title": "Chimney sweep",
+   "tier": "buried",
+   "accept": [
+    "chimney sweep"
+   ]
+  },
+  {
+   "id": "w:Lamplighter",
+   "name": "Lamplighter",
+   "title": "Lamplighter",
+   "tier": "buried",
+   "accept": [
+    "lamplighter"
+   ]
+  },
+  {
+   "id": "w:Town crier",
+   "name": "Town crier",
+   "title": "Town crier",
+   "tier": "buried",
+   "accept": [
+    "town crier"
+   ]
+  },
+  {
+   "id": "w:Ferryman",
+   "name": "Ferryman",
+   "title": "Ferryman",
+   "tier": "buried",
+   "accept": [
+    "ferryman"
+   ]
+  },
+  {
+   "id": "w:Lighthouse keeper",
+   "name": "Lighthouse keeper",
+   "title": "Lighthouse keeper",
+   "tier": "buried",
+   "accept": [
+    "lighthouse keeper"
+   ]
+  },
+  {
+   "id": "w:Stevedore",
+   "name": "Stevedore",
+   "title": "Stevedore",
+   "tier": "buried",
+   "accept": [
+    "stevedore"
+   ]
+  },
+  {
+   "id": "w:Apothecary",
+   "name": "Apothecary",
+   "title": "Apothecary",
+   "tier": "gem",
+   "accept": [
+    "apothecary"
+   ]
+  },
+  {
+   "id": "w:Alchemist",
+   "name": "Alchemist",
+   "title": "Alchemist",
+   "tier": "gem",
+   "accept": [
+    "alchemist"
+   ]
+  },
+  {
+   "id": "w:Scrivener",
+   "name": "Scrivener",
+   "title": "Scrivener",
+   "tier": "gem",
+   "accept": [
+    "scrivener"
+   ]
+  },
+  {
+   "id": "w:Amanuensis",
+   "name": "Amanuensis",
+   "title": "Amanuensis",
+   "tier": "gem",
+   "accept": [
+    "amanuensis"
+   ]
+  },
+  {
+   "id": "w:Cordwainer",
+   "name": "Cordwainer",
+   "title": "Cordwainer",
+   "tier": "gem",
+   "accept": [
+    "cordwainer"
+   ]
+  },
+  {
+   "id": "w:Wheelwright",
+   "name": "Wheelwright",
+   "title": "Wheelwright",
+   "tier": "gem",
+   "accept": [
+    "wheelwright"
+   ]
+  },
+  {
+   "id": "w:Farrier",
+   "name": "Farrier",
+   "title": "Farrier",
+   "tier": "gem",
+   "accept": [
+    "farrier"
+   ]
+  },
+  {
+   "id": "w:Rat-catcher",
+   "name": "Rat-catcher",
+   "title": "Rat-catcher",
+   "tier": "gem",
+   "accept": [
+    "rat catcher"
+   ]
+  }
+ ]
+}

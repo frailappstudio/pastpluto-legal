@@ -1,0 +1,1655 @@
+{
+ "id": "fish",
+ "prompt": "Name a fish",
+ "answers": [
+  {
+   "id": "Q2796766",
+   "name": "Salmon",
+   "title": "Salmon",
+   "tier": "common",
+   "accept": [
+    "lax",
+    "salmon",
+    "salmon fish",
+    "salmonine",
+    "salmons",
+    "samon"
+   ]
+  },
+  {
+   "id": "Q6146274",
+   "name": "Tuna",
+   "title": "Tuna",
+   "tier": "common",
+   "accept": [
+    "thunninae",
+    "thunnini",
+    "tuna",
+    "tuna fish",
+    "tunafish",
+    "tunas",
+    "tunny fish",
+    "tunnyfish"
+   ]
+  },
+  {
+   "id": "Q123141",
+   "name": "Goldfish",
+   "title": "Goldfish",
+   "tier": "common",
+   "accept": [
+    "c auratus",
+    "carassius auratus",
+    "carassius auratus argenteaphthalmus",
+    "carassius auratus auratus",
+    "carassius burgeri",
+    "carassius coeruleus",
+    "carassius discolor",
+    "carassius encobia",
+    "carassius grandoculis",
+    "carassius pekinensis",
+    "cyprinus auratus",
+    "cyprinus chinensis",
+    "cyprinus gibelioides",
+    "cyprinus maillardi",
+    "cyprinus mauritianus",
+    "cyprinus nigrescens",
+    "cyprinus thoracatus",
+    "european gold fish",
+    "european goldfish",
+    "fancy goldfish",
+    "gold fish",
+    "gold fishes",
+    "goldfish",
+    "goldfish behavior",
+    "goldfish bowls",
+    "mirror scale goldfish",
+    "neocarassius ventricosus",
+    "round crucian carp"
+   ]
+  },
+  {
+   "id": "Q7372",
+   "name": "Shark",
+   "title": "Shark",
+   "tier": "common",
+   "accept": [
+    "pleurotremata",
+    "selachian",
+    "selachians",
+    "selachii",
+    "selachimorph",
+    "selachimorpha",
+    "selachoidei",
+    "shark",
+    "shark behaviour",
+    "shark senses and behaviors",
+    "sharkes",
+    "sharks"
+   ]
+  },
+  {
+   "id": "Q472616",
+   "name": "Clownfish",
+   "title": "Clownfish",
+   "tier": "common",
+   "accept": [
+    "amphiprion",
+    "amphiprioninae",
+    "anemone fish",
+    "anemonefish",
+    "anemonefishes",
+    "anemonesfish",
+    "anenomefish",
+    "clown anemonefish",
+    "clown fish",
+    "clownfish",
+    "clownfishes",
+    "premnas"
+   ]
+  },
+  {
+   "id": "Q13194939",
+   "name": "Cod",
+   "title": "Cod",
+   "tier": "common",
+   "accept": [
+    "cod",
+    "cod fish",
+    "cod trade",
+    "codfish",
+    "cods"
+   ]
+  },
+  {
+   "id": "Q2258881",
+   "name": "Trout",
+   "title": "Trout",
+   "tier": "common",
+   "accept": [
+    "ocean trout",
+    "trout",
+    "trouting",
+    "trouts"
+   ]
+  },
+  {
+   "id": "Q164327",
+   "name": "Swordfish",
+   "title": "Swordfish",
+   "tier": "known",
+   "accept": [
+    "broadbill",
+    "broadbills",
+    "sword fish",
+    "swordfish",
+    "swordfishes",
+    "swordie",
+    "xiphias",
+    "xiphias gladius",
+    "xiphiid",
+    "xiphiidae",
+    "xiphins gladius"
+   ]
+  },
+  {
+   "id": "Q59576",
+   "name": "Catfish",
+   "title": "Catfish",
+   "tier": "known",
+   "accept": [
+    "cat fish",
+    "catfish",
+    "catfish curry",
+    "catfishes",
+    "freshwater catfish",
+    "freshwater catfishes",
+    "kaari",
+    "mochokidea",
+    "nematognathi",
+    "siluriform",
+    "siluriformes"
+   ]
+  },
+  {
+   "id": "Q128685",
+   "name": "Eel",
+   "title": "Eel",
+   "tier": "known",
+   "accept": [
+    "anguilliformes",
+    "eel",
+    "eeling",
+    "eels",
+    "elver",
+    "elvers",
+    "nemichthyoidei",
+    "true eel"
+   ]
+  },
+  {
+   "id": "Q201701",
+   "name": "Pufferfish",
+   "title": "Tetraodontidae",
+   "tier": "known",
+   "accept": [
+    "balloonfish",
+    "balloonfishes",
+    "blow fish",
+    "blow fishes",
+    "blower",
+    "blowfish",
+    "blowfish description",
+    "blowfishes",
+    "blowie",
+    "blowies",
+    "bubblefish",
+    "fugu",
+    "globe fish",
+    "globefish",
+    "honey toad",
+    "puffer",
+    "puffer fish",
+    "puffer fishes",
+    "pufferfish",
+    "pufferfish family",
+    "pufferfishes",
+    "sea squab",
+    "swellfish",
+    "tetradontidae",
+    "tetraodontid",
+    "tetraodontidae"
+   ]
+  },
+  {
+   "id": "Q185215",
+   "name": "Piranha",
+   "title": "Piranha",
+   "tier": "known",
+   "accept": [
+    "pirahna",
+    "pirana",
+    "piranah",
+    "piranha",
+    "piranhas",
+    "piranya",
+    "pirhana",
+    "serrasalminae"
+   ]
+  },
+  {
+   "id": "Q74363",
+   "name": "Seahorse",
+   "title": "Seahorse",
+   "tier": "known",
+   "accept": [
+    "hippocampus",
+    "sea horse",
+    "sea horses",
+    "seahorse",
+    "seahorse genus",
+    "seahorses"
+   ]
+  },
+  {
+   "id": "Q5328202",
+   "name": "Stingray",
+   "title": "Stingray",
+   "tier": "known",
+   "accept": [
+    "dasyatid",
+    "myliobatoid",
+    "myliobatoidea",
+    "myliobatoidei",
+    "myliobatoids",
+    "sting ray",
+    "sting rays",
+    "stingray",
+    "stingrays",
+    "whip tailed ray"
+   ]
+  },
+  {
+   "id": "Q1163331",
+   "name": "Angelfish",
+   "title": "Angelfish",
+   "tier": "known",
+   "accept": [
+    "angel fish",
+    "angelfish",
+    "sclare fresh water"
+   ]
+  },
+  {
+   "id": "Q3127419",
+   "name": "Herring",
+   "title": "Herring",
+   "tier": "known",
+   "accept": [
+    "herring",
+    "herring fish",
+    "herrings",
+    "stroemming",
+    "stromming",
+    "two eyed steak",
+    "white herring"
+   ]
+  },
+  {
+   "id": "Q5141254",
+   "name": "Sardine",
+   "title": "Sardine",
+   "tier": "known",
+   "accept": [
+    "cornish sardine",
+    "pilchard",
+    "pilchards",
+    "sardine",
+    "sardines"
+   ]
+  },
+  {
+   "id": "Q8064278",
+   "name": "Mackerel",
+   "title": "Mackerel",
+   "tier": "known",
+   "accept": [
+    "mackerel",
+    "macqueral",
+    "macquerel",
+    "makerel",
+    "saba no teriyaki",
+    "shimei saba"
+   ]
+  },
+  {
+   "id": "Q47793",
+   "name": "Tilapia",
+   "title": "Tilapia",
+   "tier": "known",
+   "accept": [
+    "braised tilapia",
+    "cherry snapper",
+    "izumi dai",
+    "saint peters fish",
+    "talapia",
+    "telapia",
+    "tilapia",
+    "tillappia",
+    "tilopia"
+   ]
+  },
+  {
+   "id": "Q2751223",
+   "name": "Carp",
+   "title": "Carp",
+   "tier": "known",
+   "accept": [
+    "carp",
+    "carps",
+    "common carp",
+    "fishing for carp",
+    "river carp"
+   ]
+  },
+  {
+   "id": "Q191674",
+   "name": "Pike",
+   "title": "Esox",
+   "tier": "known",
+   "accept": [
+    "esocid",
+    "esox",
+    "pike",
+    "pike fish",
+    "pike genus"
+   ]
+  },
+  {
+   "id": "Q3074737",
+   "name": "Halibut",
+   "title": "Halibut",
+   "tier": "known",
+   "accept": [
+    "alaskan halibut",
+    "chicken halibut",
+    "halibut",
+    "halibuts"
+   ]
+  },
+  {
+   "id": "Q192662",
+   "name": "Anchovy",
+   "title": "Anchovy",
+   "tier": "known",
+   "accept": [
+    "anchovie",
+    "anchovies",
+    "anchovy",
+    "chovies",
+    "chovy",
+    "coiliinae",
+    "engraulid",
+    "engraulidae",
+    "engraulididae",
+    "engraulinae"
+   ]
+  },
+  {
+   "id": "Q193921",
+   "name": "Barracuda",
+   "title": "Barracuda",
+   "tier": "known",
+   "accept": [
+    "baracuda",
+    "barracuda",
+    "percesocine",
+    "sea pike",
+    "sphryaena",
+    "sphyraena",
+    "sphyraenid",
+    "sphyraenidae",
+    "sphyraenus"
+   ]
+  },
+  {
+   "id": "Q1536199",
+   "name": "Manta ray",
+   "title": "Manta ray",
+   "tier": "known",
+   "accept": [
+    "atlantic manta",
+    "cephaloptera",
+    "manta",
+    "manta ray",
+    "manta rays",
+    "mobula",
+    "pacific manta",
+    "pacific manta ray"
+   ]
+  },
+  {
+   "id": "Q4164940",
+   "name": "Betta",
+   "title": "Betta",
+   "tier": "known",
+   "accept": [
+    "betta",
+    "betta chanoides",
+    "betta fish",
+    "bettas",
+    "fighting fish"
+   ]
+  },
+  {
+   "id": "Q178202",
+   "name": "Guppy",
+   "title": "Guppy",
+   "tier": "known",
+   "accept": [
+    "acanthocephalus guppii",
+    "acanthophacelus guppii",
+    "acanthophacelus reticulatus",
+    "barbados millions",
+    "dom faulkner",
+    "fancy guppy",
+    "girardinus guppii",
+    "girardinus reticulatus",
+    "guppie",
+    "guppies",
+    "guppy",
+    "guppy breeding",
+    "haridichthys reticulatus",
+    "lebistes poecilioides",
+    "lebistes reticulatus",
+    "millionfish",
+    "millionsfish",
+    "new guppy variants",
+    "peacock fish",
+    "pla hang nok yung",
+    "poecilia poeciloides",
+    "poecilia reticulata",
+    "poecilioides reticulatus",
+    "rainbow fish"
+   ]
+  },
+  {
+   "id": "Q378846",
+   "name": "Koi",
+   "title": "Koi",
+   "tier": "known",
+   "accept": [
+    "bekko",
+    "butterfly koi",
+    "coi carp",
+    "coi fish",
+    "ghost carp",
+    "ghost koi",
+    "goshiki",
+    "hikari moyomono",
+    "japanese carp",
+    "kawarimono",
+    "kin gin rin",
+    "koi",
+    "koi carp",
+    "koi fish",
+    "koifish",
+    "nishikigoi",
+    "ogon",
+    "ornamental koi",
+    "showa sanshoku",
+    "shusui",
+    "swimming jewel",
+    "taisho sanshoku",
+    "tancho goshiki",
+    "tancho sanke",
+    "tancho showa",
+    "utsurimono"
+   ]
+  },
+  {
+   "id": "Q4246303",
+   "name": "Flounder",
+   "title": "Flounder",
+   "tier": "uncommon",
+   "accept": [
+    "baked flounder",
+    "flounder",
+    "flounders"
+   ]
+  },
+  {
+   "id": "Q600262",
+   "name": "Perch",
+   "title": "Perch",
+   "tier": "uncommon",
+   "accept": [
+    "perca",
+    "perch",
+    "perchaude",
+    "perches"
+   ]
+  },
+  {
+   "id": "Q181871",
+   "name": "Sturgeon",
+   "title": "Sturgeon",
+   "tier": "uncommon",
+   "accept": [
+    "accipenser",
+    "acipenserid",
+    "acipenseridae",
+    "acipenserids",
+    "acipenserinae",
+    "albany beef",
+    "scaphirhynchinae",
+    "sturgeon",
+    "sturgeons",
+    "true sturgeon",
+    "true sturgeons"
+   ]
+  },
+  {
+   "id": "Q14443",
+   "name": "Mahi-mahi",
+   "title": "Mahi-mahi",
+   "tier": "uncommon",
+   "accept": [
+    "aliyo",
+    "arayo",
+    "common dolphinfish",
+    "coryphaena hippurus",
+    "coryphaena lippurus",
+    "dolphin",
+    "dolphin fish",
+    "dolphinfish",
+    "dorado",
+    "fish dolphin",
+    "lampuki",
+    "mahi mahi",
+    "mahimahi",
+    "maverikos",
+    "scomber pelagicus"
+   ]
+  },
+  {
+   "id": "Q1208961",
+   "name": "Snapper",
+   "title": "Snapper",
+   "tier": "uncommon",
+   "accept": [
+    "snapper",
+    "snappers"
+   ]
+  },
+  {
+   "id": "Q5559352",
+   "name": "Grouper",
+   "title": "Grouper",
+   "tier": "uncommon",
+   "accept": [
+    "epinephelidae",
+    "epinephelinae",
+    "epinephelini",
+    "epinephilini",
+    "garoupa",
+    "garupa",
+    "gropers",
+    "grouper",
+    "groupers",
+    "hammour"
+   ]
+  },
+  {
+   "id": "Q202406",
+   "name": "Haddock",
+   "title": "Haddock",
+   "tier": "uncommon",
+   "accept": [
+    "haddock",
+    "m aeglefinus",
+    "melanogrammus",
+    "melanogrammus aeglefinus",
+    "merlangius euxmus",
+    "mezgit"
+   ]
+  },
+  {
+   "id": "Q11688697",
+   "name": "Sole",
+   "title": "Sole (fish)",
+   "tier": "uncommon",
+   "accept": [
+    "slip",
+    "sole",
+    "sole fish",
+    "soleid",
+    "soles"
+   ]
+  },
+  {
+   "id": "Q1462862",
+   "name": "Walleye",
+   "title": "Walleye",
+   "tier": "uncommon",
+   "accept": [
+    "jack salmon",
+    "minnesota state fish",
+    "minnesotas state fish",
+    "sander vitreum",
+    "sander vitreus",
+    "state fish of minnesota",
+    "state fish of mn",
+    "stizostedion vitreum",
+    "wall eyes",
+    "walleye",
+    "walleye chop",
+    "walleye pike",
+    "walleyed pike",
+    "walleyes",
+    "yellow pike",
+    "yellow pikeperch",
+    "yellow walleye"
+   ]
+  },
+  {
+   "id": "Q123478185",
+   "name": "Marlin",
+   "title": "Marlin",
+   "tier": "uncommon",
+   "accept": [
+    "istiophorid",
+    "istiophoridae",
+    "marlin",
+    "marlins"
+   ]
+  },
+  {
+   "id": "Q475711",
+   "name": "Lionfish",
+   "title": "Lionfish",
+   "tier": "uncommon",
+   "accept": [
+    "lion fish",
+    "lionfish",
+    "lionfishes",
+    "pterois",
+    "tastyfish",
+    "turkey fish"
+   ]
+  },
+  {
+   "id": "Q35076",
+   "name": "Moray eel",
+   "title": "Moray eel",
+   "tier": "uncommon",
+   "accept": [
+    "morale eel",
+    "moray",
+    "moray eel",
+    "moray eel family",
+    "moray eels",
+    "morey eel",
+    "muraenid",
+    "muraenidae",
+    "muraeninae",
+    "murene"
+   ]
+  },
+  {
+   "id": "Q206948",
+   "name": "Anglerfish",
+   "title": "Anglerfish",
+   "tier": "uncommon",
+   "accept": [
+    "anglar fish",
+    "angler",
+    "angler fish",
+    "anglerfish",
+    "anglerfish order",
+    "anglerfishes",
+    "ceratoid angler fish",
+    "light fish",
+    "lophiiform",
+    "lophiiformes"
+   ]
+  },
+  {
+   "id": "Q192285",
+   "name": "Ocean sunfish",
+   "title": "Ocean sunfish",
+   "tier": "uncommon",
+   "accept": [
+    "common mola",
+    "marine sunfish",
+    "mola mola",
+    "molamola",
+    "ocean sunfish",
+    "oceanic sunfish",
+    "ocen sunfish",
+    "orthragoriscus elegans",
+    "ratahuihui",
+    "sunfish",
+    "sunfish ocean"
+   ]
+  },
+  {
+   "id": "Q13533436",
+   "name": "Tetra",
+   "title": "Tetra",
+   "tier": "uncommon",
+   "accept": [
+    "tetra",
+    "tetras"
+   ]
+  },
+  {
+   "id": "Q169444",
+   "name": "Zebrafish",
+   "title": "Zebrafish",
+   "tier": "uncommon",
+   "accept": [
+    "anju",
+    "barilius rerio",
+    "bony projection",
+    "brachydanio frankei",
+    "brachydanio rerio",
+    "brachydanio rerio frankei",
+    "cyprinus chapalio",
+    "cyprinus rerio",
+    "d rerio",
+    "danio frankei",
+    "danio lineatus",
+    "danio rerio",
+    "danio rerio var frankei",
+    "leopard danio",
+    "nuria rerio",
+    "perilampus striatus",
+    "zebra danio",
+    "zebra fish",
+    "zebrafish",
+    "zebrafish proteins",
+    "zebrafishes"
+   ]
+  },
+  {
+   "id": "Q828079",
+   "name": "Mudskipper",
+   "title": "Mudskipper",
+   "tier": "uncommon",
+   "accept": [
+    "mud skipper",
+    "mudhopper",
+    "mudhoppers",
+    "mudskipper",
+    "mudskippers",
+    "oxudercinae"
+   ]
+  },
+  {
+   "id": "Q1078201",
+   "name": "Oarfish",
+   "title": "Oarfish",
+   "tier": "uncommon",
+   "accept": [
+    "doomsday fish",
+    "oar fish",
+    "oarfish",
+    "oarfishes",
+    "regalecid",
+    "regalecidae"
+   ]
+  },
+  {
+   "id": "Q239771",
+   "name": "Remora",
+   "title": "Remora",
+   "tier": "uncommon",
+   "accept": [
+    "echeneid",
+    "echeneidae",
+    "echeneididae",
+    "live sharsucker",
+    "ramora",
+    "remora",
+    "remora fish",
+    "remorid",
+    "remorids",
+    "shark sucker",
+    "sharksucker"
+   ]
+  },
+  {
+   "id": "Q168422",
+   "name": "Lungfish",
+   "title": "Lungfish",
+   "tier": "uncommon",
+   "accept": [
+    "ceratodontimorpha",
+    "dipneusti",
+    "dipnoan",
+    "dipnoans",
+    "dipnoi",
+    "dipnomorph",
+    "dipnomorphs",
+    "dipteriformes",
+    "lung fish",
+    "lungfish",
+    "lungfishes",
+    "salamanderfish"
+   ]
+  },
+  {
+   "id": "Q19968954",
+   "name": "Arowana",
+   "title": "Arowana",
+   "tier": "uncommon",
+   "accept": [
+    "arahuana",
+    "arowana",
+    "arrowana",
+    "osteoglossinae"
+   ]
+  },
+  {
+   "id": "Q502220",
+   "name": "Parrotfish",
+   "title": "Parrotfish",
+   "tier": "uncommon",
+   "accept": [
+    "parotfish",
+    "parrot fish",
+    "parrotfish",
+    "parrotfishes",
+    "pollyfish",
+    "scarid",
+    "scaridae",
+    "scarinae",
+    "scarini",
+    "scarus perspicillatus",
+    "sparisomatini"
+   ]
+  },
+  {
+   "id": "Q208722",
+   "name": "Wrasse",
+   "title": "Wrasse",
+   "tier": "uncommon",
+   "accept": [
+    "blue wrasse",
+    "labrid",
+    "labridae",
+    "wrass",
+    "wrasse",
+    "wrasses"
+   ]
+  },
+  {
+   "id": "Q59166",
+   "name": "Coelacanth",
+   "title": "Coelacanth",
+   "tier": "rare",
+   "accept": [
+    "actinista",
+    "actinistia",
+    "actinistian",
+    "actinistians",
+    "caelocanth",
+    "celecanth",
+    "celocanth",
+    "cilocanth",
+    "coecelanth",
+    "coelacant",
+    "coelacanth",
+    "coelacanth in popular culture",
+    "coelacanthi",
+    "coelacanthiform",
+    "coelacanthiformes",
+    "coelacanthiforms",
+    "coelacanthimorpha",
+    "coelacanthini",
+    "coelacanths",
+    "coelecant",
+    "coelecanth",
+    "coelicanth",
+    "coelocanth",
+    "coelocanthe",
+    "colacanth",
+    "coleocanth",
+    "diplocercidae",
+    "diplocercididae",
+    "hadronectorid",
+    "hadronectoridae",
+    "hadronectorids",
+    "latimerioid",
+    "latimerioidei",
+    "latimerioids",
+    "miguashaiid",
+    "miguashaiidae",
+    "miguashaiids",
+    "post cretaceous coelacanth fossils",
+    "post kpg coelacanth fossils",
+    "rhabdodermatid",
+    "rhabdodermatids",
+    "sealacanth",
+    "sealicanth",
+    "silakanth",
+    "whiteiid",
+    "whiteiids",
+    "xelacanth",
+    "xelecanth",
+    "xilocanth"
+   ]
+  },
+  {
+   "id": "Q506144",
+   "name": "Gar",
+   "title": "Gar",
+   "tier": "rare",
+   "accept": [
+    "gar",
+    "garpike",
+    "lepisosteid",
+    "lepisosteidae",
+    "lepisosteids",
+    "lepisosteini"
+   ]
+  },
+  {
+   "id": "Q491934",
+   "name": "Bowfin",
+   "title": "Bowfin",
+   "tier": "rare",
+   "accept": [
+    "amia calva",
+    "bow fin",
+    "bowfin",
+    "choupique",
+    "grinnel",
+    "grinnell fish",
+    "mud pike",
+    "swamp trout"
+   ]
+  },
+  {
+   "id": "Q261485",
+   "name": "Lamprey",
+   "title": "Lamprey",
+   "tier": "rare",
+   "accept": [
+    "ammocoete",
+    "ammocoetes",
+    "hyperoartia",
+    "jawless eel",
+    "lamp ray",
+    "lampray",
+    "lamprey",
+    "lamprey eel",
+    "lamprey eels",
+    "lampreys",
+    "petromyzoniformes",
+    "petromyzonti",
+    "petromyzontida",
+    "petromyzontiformes",
+    "petromyzontiforms",
+    "petromyzontoidea"
+   ]
+  },
+  {
+   "id": "Q75713",
+   "name": "Hagfish",
+   "title": "Hagfish",
+   "tier": "rare",
+   "accept": [
+    "eel leather",
+    "hag",
+    "hag fish",
+    "hag fishes",
+    "hagfish",
+    "hagfishes",
+    "hyperotret",
+    "hyperotreti",
+    "hyperotrets",
+    "myxini",
+    "myxinid",
+    "myxinidae",
+    "myxiniformes",
+    "myxininae",
+    "myxinoidea",
+    "slime eel",
+    "slime eels"
+   ]
+  },
+  {
+   "id": "Q5123445",
+   "name": "Pollock",
+   "title": "Pollock",
+   "tier": "rare",
+   "accept": [
+    "coal fish",
+    "pollachius",
+    "pollack",
+    "pollock",
+    "pollock genus"
+   ]
+  },
+  {
+   "id": "Q1248017",
+   "name": "Sea bass",
+   "title": "Sea bass",
+   "tier": "rare",
+   "accept": [
+    "sea bass",
+    "seabass"
+   ]
+  },
+  {
+   "id": "Q804481",
+   "name": "Blenny",
+   "title": "Blennioidei",
+   "tier": "rare",
+   "accept": [
+    "blennie",
+    "blennies",
+    "blennioid",
+    "blennioidei",
+    "blenny"
+   ]
+  },
+  {
+   "id": "Q901409",
+   "name": "Goby",
+   "title": "Gobioidei",
+   "tier": "rare",
+   "accept": [
+    "gobioidei",
+    "goby"
+   ]
+  },
+  {
+   "id": "Q3022204",
+   "name": "Damselfish",
+   "title": "Damselfish",
+   "tier": "rare",
+   "accept": [
+    "black and white humbug",
+    "damsel fish",
+    "damselfish",
+    "damselfishes"
+   ]
+  },
+  {
+   "id": "Q504796",
+   "name": "Triggerfish",
+   "title": "Triggerfish",
+   "tier": "rare",
+   "accept": [
+    "balistid",
+    "balistidae",
+    "fudpucker",
+    "trigger fish",
+    "triggerfish"
+   ]
+  },
+  {
+   "id": "Q465563",
+   "name": "Surgeonfish",
+   "title": "Acanthuridae",
+   "tier": "rare",
+   "accept": [
+    "acanthurid",
+    "acanthuridae",
+    "surgeon fish",
+    "surgeonfish",
+    "tang",
+    "tang fish"
+   ]
+  },
+  {
+   "id": "Q271004",
+   "name": "Butterflyfish",
+   "title": "Butterflyfish",
+   "tier": "rare",
+   "accept": [
+    "bannerfish",
+    "butterfly fish",
+    "butterflyfish",
+    "butterflyfish family",
+    "butterflyfishes",
+    "chaetodontid",
+    "chaetodontidae",
+    "coralfish"
+   ]
+  },
+  {
+   "id": "Q92767444",
+   "name": "Gurnard",
+   "title": "Gurnard",
+   "tier": "rare",
+   "accept": [
+    "gurnard"
+   ]
+  },
+  {
+   "id": "Q7045",
+   "name": "John Dory",
+   "title": "John Dory",
+   "tier": "rare",
+   "accept": [
+    "dory john",
+    "john dories",
+    "john dory",
+    "le poisson de st pierre",
+    "peters fish",
+    "st pierre",
+    "zeus",
+    "zeus faber"
+   ]
+  },
+  {
+   "id": "Q643135",
+   "name": "Monkfish",
+   "title": "Lophius",
+   "tier": "rare",
+   "accept": [
+    "fishing frog",
+    "fishing frogs",
+    "frog fish",
+    "lophius",
+    "monkfish",
+    "poor mans lobster",
+    "sea frog"
+   ]
+  },
+  {
+   "id": "Q26261896",
+   "name": "Rockfish",
+   "title": "Rockfish",
+   "tier": "rare",
+   "accept": [
+    "rock fish",
+    "rockfish"
+   ]
+  },
+  {
+   "id": "Q17767599",
+   "name": "Bream",
+   "title": "Bream",
+   "tier": "rare",
+   "accept": [
+    "bream",
+    "breem",
+    "dorade poission"
+   ]
+  },
+  {
+   "id": "Q76280",
+   "name": "Tench",
+   "title": "Tench",
+   "tier": "rare",
+   "accept": [
+    "tench",
+    "tinca",
+    "tinca tinca",
+    "tincidae"
+   ]
+  },
+  {
+   "id": "Q1089046",
+   "name": "Chub",
+   "title": "Chub",
+   "tier": "rare",
+   "accept": [
+    "chub",
+    "chubs"
+   ]
+  },
+  {
+   "id": "Q26261805",
+   "name": "Dace",
+   "title": "Dace",
+   "tier": "rare",
+   "accept": [
+    "dace"
+   ]
+  },
+  {
+   "id": "Q402993",
+   "name": "Grayling",
+   "title": "Grayling",
+   "tier": "rare",
+   "accept": [
+    "grayling",
+    "graylings",
+    "greyling"
+   ]
+  },
+  {
+   "id": "Q720515",
+   "name": "Barreleye",
+   "title": "Barreleye",
+   "tier": "buried",
+   "accept": [
+    "barrel eye",
+    "barreleye",
+    "barreleye family",
+    "barreleye fish",
+    "barreleyes",
+    "opisthoproctid",
+    "opisthoproctidae"
+   ]
+  },
+  {
+   "id": "Q2140610",
+   "name": "Fangtooth",
+   "title": "Fangtooth",
+   "tier": "buried",
+   "accept": [
+    "anoplogaster",
+    "anoplogasteridae",
+    "anoplogastrid",
+    "anoplogastridae",
+    "common fangtooth",
+    "fangtooth",
+    "fangtooths",
+    "ogrefish",
+    "shortthorn fangtooth"
+   ]
+  },
+  {
+   "id": "Q860394",
+   "name": "Viperfish",
+   "title": "Viperfish",
+   "tier": "buried",
+   "accept": [
+    "chauliodus",
+    "viper fish",
+    "viperfish"
+   ]
+  },
+  {
+   "id": "Q118627428",
+   "name": "Blobfish",
+   "title": "Blobfish",
+   "tier": "buried",
+   "accept": [
+    "blob fish",
+    "blobfish",
+    "gabrielplays13 gabyplays13 gaby plays 13 plays13 gaby gab",
+    "hannah haave"
+   ]
+  },
+  {
+   "id": "Q13396094",
+   "name": "Stonefish",
+   "title": "Synanceia",
+   "tier": "buried",
+   "accept": [
+    "dornorn",
+    "stone fish",
+    "stonefish",
+    "stonefish attacks in australia",
+    "stonefishes",
+    "synanceia"
+   ]
+  },
+  {
+   "id": "Q540454",
+   "name": "Frogfish",
+   "title": "Frogfish",
+   "tier": "buried",
+   "accept": [
+    "antennariid",
+    "antennariidae",
+    "antennariinae",
+    "antennarioidei",
+    "frogfish",
+    "frogfish family",
+    "frogfishes"
+   ]
+  },
+  {
+   "id": "Q604663",
+   "name": "Wolffish",
+   "title": "Anarhichadidae",
+   "tier": "buried",
+   "accept": [
+    "anarhichadid",
+    "anarhichadidae",
+    "seawolf",
+    "wolffish",
+    "wolffishes"
+   ]
+  },
+  {
+   "id": "Q4057200",
+   "name": "Lumpfish",
+   "title": "Cyclopteridae",
+   "tier": "buried",
+   "accept": [
+    "cyclopterid",
+    "cyclopteridae",
+    "lump fish",
+    "lump sucker",
+    "lumpfish",
+    "lumpfishes",
+    "lumpsucker",
+    "lumpsuckers",
+    "paddlecock",
+    "smooth lumpsucker"
+   ]
+  },
+  {
+   "id": "Q1136740",
+   "name": "Sculpin",
+   "title": "Sculpin",
+   "tier": "buried",
+   "accept": [
+    "cottoid",
+    "cottoidea",
+    "sculpin",
+    "sculpins"
+   ]
+  },
+  {
+   "id": "Q649808",
+   "name": "Weever",
+   "title": "Weever",
+   "tier": "buried",
+   "accept": [
+    "adder pike",
+    "jonathan wickings",
+    "trachinid",
+    "trachinidae",
+    "weaver fish",
+    "weaverfish",
+    "weever",
+    "weever fish",
+    "weeverfish",
+    "weevers"
+   ]
+  },
+  {
+   "id": "Q643373",
+   "name": "Garfish",
+   "title": "Garfish",
+   "tier": "buried",
+   "accept": [
+    "belone belone",
+    "gar fish",
+    "gar pikes",
+    "garfish",
+    "sea needle"
+   ]
+  },
+  {
+   "id": "Q180447",
+   "name": "Roach",
+   "title": "Rutilus",
+   "tier": "buried",
+   "accept": [
+    "roach",
+    "rutilus"
+   ]
+  },
+  {
+   "id": "Q302677",
+   "name": "Rudd",
+   "title": "Scardinius",
+   "tier": "buried",
+   "accept": [
+    "rudd",
+    "rudds",
+    "scardinius"
+   ]
+  },
+  {
+   "id": "Q4859558",
+   "name": "Barbel",
+   "title": "Barbel",
+   "tier": "buried",
+   "accept": [
+    "barbel",
+    "barbels"
+   ]
+  },
+  {
+   "id": "Q166316",
+   "name": "Smelt",
+   "title": "Smelt (fish)",
+   "tier": "buried",
+   "accept": [
+    "great lakes smelt",
+    "great lakes smelts",
+    "osmerid",
+    "osmeridae",
+    "smelt",
+    "smelt family",
+    "smelts",
+    "typical smelt"
+   ]
+  },
+  {
+   "id": "Q143359",
+   "name": "Capelin",
+   "title": "Capelin",
+   "tier": "buried",
+   "accept": [
+    "ammassat",
+    "capelan",
+    "capelin",
+    "caplin",
+    "mallottus villosus",
+    "mallotus",
+    "mallotus villosus"
+   ]
+  },
+  {
+   "id": "Q356701",
+   "name": "Whiting",
+   "title": "Whiting",
+   "tier": "buried",
+   "accept": [
+    "whiting"
+   ]
+  },
+  {
+   "id": "Q4242107",
+   "name": "Plaice",
+   "title": "Plaice",
+   "tier": "buried",
+   "accept": [
+    "plaice"
+   ]
+  },
+  {
+   "id": "Q298268",
+   "name": "Dab",
+   "title": "Dab",
+   "tier": "buried",
+   "accept": [
+    "dab",
+    "dabbed",
+    "dabs"
+   ]
+  },
+  {
+   "id": "Q217329",
+   "name": "Turbot",
+   "title": "Turbot",
+   "tier": "buried",
+   "accept": [
+    "psetta maxima",
+    "scophthalmid",
+    "scophthalmus maximus",
+    "turbot"
+   ]
+  },
+  {
+   "id": "Q220801",
+   "name": "Opah",
+   "title": "Opah",
+   "tier": "gem",
+   "accept": [
+    "lamprid",
+    "lampridae",
+    "lamprididae",
+    "lampris",
+    "opah"
+   ]
+  },
+  {
+   "id": "Q1975704",
+   "name": "Lanternfish",
+   "title": "Lanternfish",
+   "tier": "gem",
+   "accept": [
+    "lantern fish",
+    "lanternfish",
+    "lanternfish family",
+    "myctophid",
+    "myctophidae",
+    "myctophids"
+   ]
+  },
+  {
+   "id": "Q116890146",
+   "name": "Gulper eel",
+   "title": "Gulper eel",
+   "tier": "gem",
+   "accept": [
+    "gulper eel"
+   ]
+  },
+  {
+   "id": "Q5681129",
+   "name": "Hatchetfish",
+   "title": "Hatchetfish",
+   "tier": "gem",
+   "accept": [
+    "hatchetfish"
+   ]
+  },
+  {
+   "id": "Q14517578",
+   "name": "Pacu",
+   "title": "Pacu",
+   "tier": "gem",
+   "accept": [
+    "pacu",
+    "pacu fish",
+    "pacus"
+   ]
+  },
+  {
+   "id": "Q522735",
+   "name": "Alligator gar",
+   "title": "Alligator gar",
+   "tier": "gem",
+   "accept": [
+    "aligator gar",
+    "alligator gar",
+    "atractosteus adamantinus",
+    "atractosteus spatula",
+    "gator gar",
+    "lepisosteus spatula"
+   ]
+  },
+  {
+   "id": "Q858011",
+   "name": "Paddlefish",
+   "title": "Paddlefish",
+   "tier": "gem",
+   "accept": [
+    "paddle fish",
+    "paddlefish",
+    "paddlefishes",
+    "polyodontid",
+    "polyodontidae",
+    "shovelfish",
+    "shovelfishes",
+    "veslonosoviti"
+   ]
+  },
+  {
+   "id": "Q9948893",
+   "name": "Arapaima",
+   "title": "Arapaima",
+   "tier": "gem",
+   "accept": [
+    "arapaima",
+    "paiche",
+    "piracucu",
+    "pirarucu",
+    "pirucucu",
+    "pirurucu"
+   ]
+  },
+  {
+   "id": "Q503788",
+   "name": "Snakehead",
+   "title": "Snakehead (fish)",
+   "tier": "gem",
+   "accept": [
+    "channid",
+    "channidae",
+    "fish from hell",
+    "fishzilla",
+    "snakehead",
+    "snakehead fish"
+   ]
+  },
+  {
+   "id": "Q271792",
+   "name": "Bichir",
+   "title": "Bichir",
+   "tier": "gem",
+   "accept": [
+    "bichir",
+    "bichirs",
+    "polypterid",
+    "polypteridae",
+    "polypteriformes"
+   ]
+  },
+  {
+   "id": "Q6422151",
+   "name": "Knifefish",
+   "title": "Knifefish",
+   "tier": "gem",
+   "accept": [
+    "knife fish",
+    "knifefish",
+    "knifefishes"
+   ]
+  },
+  {
+   "id": "Q18926800",
+   "name": "Electric eel",
+   "title": "Electric eel",
+   "tier": "gem",
+   "accept": [
+    "electric eel",
+    "electric eels",
+    "electrophorid",
+    "electrophoridae",
+    "electrophorinae",
+    "electrophorus",
+    "poraque"
+   ]
+  },
+  {
+   "id": "Q15207743",
+   "name": "Archerfish",
+   "title": "Archerfish",
+   "tier": "gem",
+   "accept": [
+    "archer fish",
+    "archerfish",
+    "archerfish family",
+    "toxotid",
+    "toxotidae"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1217 @@
+{
+ "id": "herb-spice",
+ "prompt": "Name a herb or spice",
+ "answers": [
+  {
+   "id": "w:Cinnamon",
+   "name": "Cinnamon",
+   "title": "Cinnamon",
+   "tier": "common",
+   "accept": [
+    "cinnamon"
+   ]
+  },
+  {
+   "id": "w:Black pepper",
+   "name": "Black pepper",
+   "title": "Black pepper",
+   "tier": "common",
+   "accept": [
+    "black pepper",
+    "pepper",
+    "peppercorn"
+   ]
+  },
+  {
+   "id": "w:Basil",
+   "name": "Basil",
+   "title": "Basil",
+   "tier": "common",
+   "accept": [
+    "basil"
+   ]
+  },
+  {
+   "id": "w:Ginger",
+   "name": "Ginger",
+   "title": "Ginger",
+   "tier": "common",
+   "accept": [
+    "ginger"
+   ]
+  },
+  {
+   "id": "w:Mentha",
+   "name": "Mentha",
+   "title": "Mentha",
+   "tier": "common",
+   "accept": [
+    "mentha",
+    "mint"
+   ]
+  },
+  {
+   "id": "w:Oregano",
+   "name": "Oregano",
+   "title": "Oregano",
+   "tier": "common",
+   "accept": [
+    "oregano"
+   ]
+  },
+  {
+   "id": "w:Parsley",
+   "name": "Parsley",
+   "title": "Parsley",
+   "tier": "common",
+   "accept": [
+    "parsley"
+   ]
+  },
+  {
+   "id": "w:Garlic",
+   "name": "Garlic",
+   "title": "Garlic",
+   "tier": "common",
+   "accept": [
+    "garlic"
+   ]
+  },
+  {
+   "id": "w:Rosemary",
+   "name": "Rosemary",
+   "title": "Rosemary",
+   "tier": "known",
+   "accept": [
+    "rosemary"
+   ]
+  },
+  {
+   "id": "w:Thyme",
+   "name": "Thyme",
+   "title": "Thyme",
+   "tier": "known",
+   "accept": [
+    "thyme"
+   ]
+  },
+  {
+   "id": "w:Coriander",
+   "name": "Coriander",
+   "title": "Coriander",
+   "tier": "known",
+   "accept": [
+    "cilantro",
+    "coriander"
+   ]
+  },
+  {
+   "id": "w:Paprika",
+   "name": "Paprika",
+   "title": "Paprika",
+   "tier": "known",
+   "accept": [
+    "paprika"
+   ]
+  },
+  {
+   "id": "w:Turmeric",
+   "name": "Turmeric",
+   "title": "Turmeric",
+   "tier": "known",
+   "accept": [
+    "turmeric"
+   ]
+  },
+  {
+   "id": "w:Cumin",
+   "name": "Cumin",
+   "title": "Cumin",
+   "tier": "known",
+   "accept": [
+    "cumin"
+   ]
+  },
+  {
+   "id": "w:Nutmeg",
+   "name": "Nutmeg",
+   "title": "Nutmeg",
+   "tier": "known",
+   "accept": [
+    "nutmeg"
+   ]
+  },
+  {
+   "id": "w:Vanilla",
+   "name": "Vanilla",
+   "title": "Vanilla",
+   "tier": "known",
+   "accept": [
+    "vanilla"
+   ]
+  },
+  {
+   "id": "w:Chives",
+   "name": "Chives",
+   "title": "Chives",
+   "tier": "known",
+   "accept": [
+    "chives"
+   ]
+  },
+  {
+   "id": "w:Saffron",
+   "name": "Saffron",
+   "title": "Saffron",
+   "tier": "known",
+   "accept": [
+    "saffron"
+   ]
+  },
+  {
+   "id": "w:Chili pepper",
+   "name": "Chili pepper",
+   "title": "Chili pepper",
+   "tier": "known",
+   "accept": [
+    "chili",
+    "chili pepper",
+    "chilli"
+   ]
+  },
+  {
+   "id": "w:Clove",
+   "name": "Clove",
+   "title": "Clove",
+   "tier": "known",
+   "accept": [
+    "clove"
+   ]
+  },
+  {
+   "id": "w:Bay leaf",
+   "name": "Bay leaf",
+   "title": "Bay leaf",
+   "tier": "known",
+   "accept": [
+    "bay leaf"
+   ]
+  },
+  {
+   "id": "w:Dill",
+   "name": "Dill",
+   "title": "Dill",
+   "tier": "known",
+   "accept": [
+    "dill"
+   ]
+  },
+  {
+   "id": "w:Salvia officinalis",
+   "name": "Salvia officinalis",
+   "title": "Salvia officinalis",
+   "tier": "known",
+   "accept": [
+    "sage",
+    "salvia officinalis"
+   ]
+  },
+  {
+   "id": "w:Cardamom",
+   "name": "Cardamom",
+   "title": "Cardamom",
+   "tier": "uncommon",
+   "accept": [
+    "cardamom"
+   ]
+  },
+  {
+   "id": "w:Cayenne pepper",
+   "name": "Cayenne pepper",
+   "title": "Cayenne pepper",
+   "tier": "uncommon",
+   "accept": [
+    "cayenne pepper"
+   ]
+  },
+  {
+   "id": "w:Star anise",
+   "name": "Star anise",
+   "title": "Star anise",
+   "tier": "uncommon",
+   "accept": [
+    "star anise"
+   ]
+  },
+  {
+   "id": "w:Tarragon",
+   "name": "Tarragon",
+   "title": "Tarragon",
+   "tier": "uncommon",
+   "accept": [
+    "tarragon"
+   ]
+  },
+  {
+   "id": "w:Mustard seed",
+   "name": "Mustard seed",
+   "title": "Mustard seed",
+   "tier": "uncommon",
+   "accept": [
+    "mustard",
+    "mustard seed"
+   ]
+  },
+  {
+   "id": "w:Curry powder",
+   "name": "Curry powder",
+   "title": "Curry powder",
+   "tier": "uncommon",
+   "accept": [
+    "curry powder"
+   ]
+  },
+  {
+   "id": "w:Fennel",
+   "name": "Fennel",
+   "title": "Fennel",
+   "tier": "uncommon",
+   "accept": [
+    "fennel"
+   ]
+  },
+  {
+   "id": "w:Lemongrass",
+   "name": "Lemongrass",
+   "title": "Lemongrass",
+   "tier": "uncommon",
+   "accept": [
+    "lemongrass"
+   ]
+  },
+  {
+   "id": "w:Allspice",
+   "name": "Allspice",
+   "title": "Allspice",
+   "tier": "uncommon",
+   "accept": [
+    "allspice"
+   ]
+  },
+  {
+   "id": "w:Mace (spice)",
+   "name": "Mace",
+   "title": "Mace (spice)",
+   "tier": "uncommon",
+   "accept": [
+    "mace"
+   ]
+  },
+  {
+   "id": "w:Garam masala",
+   "name": "Garam masala",
+   "title": "Garam masala",
+   "tier": "uncommon",
+   "accept": [
+    "garam masala"
+   ]
+  },
+  {
+   "id": "w:Curry leaf",
+   "name": "Curry leaf",
+   "title": "Curry leaf",
+   "tier": "uncommon",
+   "accept": [
+    "curry leaf",
+    "curry leaves"
+   ]
+  },
+  {
+   "id": "w:White pepper",
+   "name": "White pepper",
+   "title": "White pepper",
+   "tier": "uncommon",
+   "accept": [
+    "white pepper"
+   ]
+  },
+  {
+   "id": "w:Sesame",
+   "name": "Sesame",
+   "title": "Sesame",
+   "tier": "uncommon",
+   "accept": [
+    "sesame"
+   ]
+  },
+  {
+   "id": "w:Caraway",
+   "name": "Caraway",
+   "title": "Caraway",
+   "tier": "uncommon",
+   "accept": [
+    "caraway"
+   ]
+  },
+  {
+   "id": "w:Anise",
+   "name": "Anise",
+   "title": "Anise",
+   "tier": "uncommon",
+   "accept": [
+    "anise"
+   ]
+  },
+  {
+   "id": "w:Fenugreek",
+   "name": "Fenugreek",
+   "title": "Fenugreek",
+   "tier": "uncommon",
+   "accept": [
+    "fenugreek"
+   ]
+  },
+  {
+   "id": "w:Marjoram",
+   "name": "Marjoram",
+   "title": "Marjoram",
+   "tier": "uncommon",
+   "accept": [
+    "marjoram"
+   ]
+  },
+  {
+   "id": "w:Chili powder",
+   "name": "Chili powder",
+   "title": "Chili powder",
+   "tier": "uncommon",
+   "accept": [
+    "chili powder"
+   ]
+  },
+  {
+   "id": "w:Horseradish",
+   "name": "Horseradish",
+   "title": "Horseradish",
+   "tier": "uncommon",
+   "accept": [
+    "horseradish"
+   ]
+  },
+  {
+   "id": "w:Lavandula",
+   "name": "Lavandula",
+   "title": "Lavandula",
+   "tier": "uncommon",
+   "accept": [
+    "lavandula",
+    "lavender"
+   ]
+  },
+  {
+   "id": "w:Crushed red pepper",
+   "name": "Crushed red pepper",
+   "title": "Crushed red pepper",
+   "tier": "uncommon",
+   "accept": [
+    "chili flakes",
+    "chilli flakes",
+    "crushed red pepper",
+    "red pepper flakes"
+   ]
+  },
+  {
+   "id": "w:Liquorice",
+   "name": "Liquorice",
+   "title": "Liquorice",
+   "tier": "uncommon",
+   "accept": [
+    "licorice",
+    "liquorice"
+   ]
+  },
+  {
+   "id": "w:Sumac",
+   "name": "Sumac",
+   "title": "Sumac",
+   "tier": "rare",
+   "accept": [
+    "sumac"
+   ]
+  },
+  {
+   "id": "w:Juniper berry",
+   "name": "Juniper berry",
+   "title": "Juniper berry",
+   "tier": "rare",
+   "accept": [
+    "juniper berry"
+   ]
+  },
+  {
+   "id": "w:Chervil",
+   "name": "Chervil",
+   "title": "Chervil",
+   "tier": "rare",
+   "accept": [
+    "chervil"
+   ]
+  },
+  {
+   "id": "w:Five-spice powder",
+   "name": "Five-spice powder",
+   "title": "Five-spice powder",
+   "tier": "rare",
+   "accept": [
+    "five spice powder"
+   ]
+  },
+  {
+   "id": "w:Sichuan pepper",
+   "name": "Sichuan pepper",
+   "title": "Sichuan pepper",
+   "tier": "rare",
+   "accept": [
+    "sichuan pepper"
+   ]
+  },
+  {
+   "id": "w:Lemon balm",
+   "name": "Lemon balm",
+   "title": "Lemon balm",
+   "tier": "rare",
+   "accept": [
+    "lemon balm"
+   ]
+  },
+  {
+   "id": "w:Za'atar",
+   "name": "Za'atar",
+   "title": "Za'atar",
+   "tier": "rare",
+   "accept": [
+    "zaatar"
+   ]
+  },
+  {
+   "id": "w:Wasabi",
+   "name": "Wasabi",
+   "title": "Wasabi",
+   "tier": "rare",
+   "accept": [
+    "wasabi"
+   ]
+  },
+  {
+   "id": "w:Galangal",
+   "name": "Galangal",
+   "title": "Galangal",
+   "tier": "rare",
+   "accept": [
+    "galangal"
+   ]
+  },
+  {
+   "id": "w:Poppy seed",
+   "name": "Poppy seed",
+   "title": "Poppy seed",
+   "tier": "rare",
+   "accept": [
+    "poppy seed"
+   ]
+  },
+  {
+   "id": "w:Celery seed",
+   "name": "Celery seed",
+   "title": "Celery seed",
+   "tier": "rare",
+   "accept": [
+    "celery seed"
+   ]
+  },
+  {
+   "id": "w:Asafoetida",
+   "name": "Asafoetida",
+   "title": "Asafoetida",
+   "tier": "rare",
+   "accept": [
+    "asafoetida"
+   ]
+  },
+  {
+   "id": "w:Borage",
+   "name": "Borage",
+   "title": "Borage",
+   "tier": "rare",
+   "accept": [
+    "borage"
+   ]
+  },
+  {
+   "id": "w:Catnip",
+   "name": "Catnip",
+   "title": "Catnip",
+   "tier": "rare",
+   "accept": [
+    "catnip"
+   ]
+  },
+  {
+   "id": "w:Annatto",
+   "name": "Annatto",
+   "title": "Annatto",
+   "tier": "rare",
+   "accept": [
+    "annatto"
+   ]
+  },
+  {
+   "id": "w:Tamarind",
+   "name": "Tamarind",
+   "title": "Tamarind",
+   "tier": "rare",
+   "accept": [
+    "tamarind"
+   ]
+  },
+  {
+   "id": "w:Nigella sativa",
+   "name": "Nigella sativa",
+   "title": "Nigella sativa",
+   "tier": "rare",
+   "accept": [
+    "black cumin",
+    "black seed",
+    "nigella",
+    "nigella sativa",
+    "nigella seed"
+   ]
+  },
+  {
+   "id": "w:Chamomile",
+   "name": "Chamomile",
+   "title": "Chamomile",
+   "tier": "rare",
+   "accept": [
+    "chamomile"
+   ]
+  },
+  {
+   "id": "w:Black cardamom",
+   "name": "Black cardamom",
+   "title": "Black cardamom",
+   "tier": "rare",
+   "accept": [
+    "black cardamom"
+   ]
+  },
+  {
+   "id": "w:Makrut lime",
+   "name": "Makrut lime",
+   "title": "Makrut lime",
+   "tier": "rare",
+   "accept": [
+    "kaffir lime",
+    "lime leaf",
+    "makrut lime"
+   ]
+  },
+  {
+   "id": "w:Stevia",
+   "name": "Stevia",
+   "title": "Stevia",
+   "tier": "rare",
+   "accept": [
+    "stevia"
+   ]
+  },
+  {
+   "id": "w:Lovage",
+   "name": "Lovage",
+   "title": "Lovage",
+   "tier": "rare",
+   "accept": [
+    "lovage"
+   ]
+  },
+  {
+   "id": "w:Hyssop",
+   "name": "Hyssop",
+   "title": "Hyssop",
+   "tier": "rare",
+   "accept": [
+    "hyssop"
+   ]
+  },
+  {
+   "id": "w:Peppermint",
+   "name": "Peppermint",
+   "title": "Peppermint",
+   "tier": "rare",
+   "accept": [
+    "peppermint"
+   ]
+  },
+  {
+   "id": "w:Spearmint",
+   "name": "Spearmint",
+   "title": "Spearmint",
+   "tier": "rare",
+   "accept": [
+    "spearmint"
+   ]
+  },
+  {
+   "id": "w:Thai basil",
+   "name": "Thai basil",
+   "title": "Thai basil",
+   "tier": "rare",
+   "accept": [
+    "thai basil"
+   ]
+  },
+  {
+   "id": "w:Garlic powder",
+   "name": "Garlic powder",
+   "title": "Garlic powder",
+   "tier": "rare",
+   "accept": [
+    "garlic powder"
+   ]
+  },
+  {
+   "id": "w:Ras el hanout",
+   "name": "Ras el hanout",
+   "title": "Ras el hanout",
+   "tier": "rare",
+   "accept": [
+    "ras el hanout"
+   ]
+  },
+  {
+   "id": "w:Holy basil",
+   "name": "Holy basil",
+   "title": "Holy basil",
+   "tier": "rare",
+   "accept": [
+    "holy basil",
+    "tulsi"
+   ]
+  },
+  {
+   "id": "w:Dukkah",
+   "name": "Dukkah",
+   "title": "Dukkah",
+   "tier": "rare",
+   "accept": [
+    "dukkah"
+   ]
+  },
+  {
+   "id": "w:Old Bay Seasoning",
+   "name": "Old Bay Seasoning",
+   "title": "Old Bay Seasoning",
+   "tier": "rare",
+   "accept": [
+    "old bay seasoning"
+   ]
+  },
+  {
+   "id": "w:Sorrel",
+   "name": "Sorrel",
+   "title": "Sorrel",
+   "tier": "rare",
+   "accept": [
+    "sorrel"
+   ]
+  },
+  {
+   "id": "w:Ginseng",
+   "name": "Ginseng",
+   "title": "Ginseng",
+   "tier": "rare",
+   "accept": [
+    "ginseng"
+   ]
+  },
+  {
+   "id": "w:Winter savory",
+   "name": "Winter savory",
+   "title": "Winter savory",
+   "tier": "buried",
+   "accept": [
+    "winter savory"
+   ]
+  },
+  {
+   "id": "w:Summer savory",
+   "name": "Summer savory",
+   "title": "Summer savory",
+   "tier": "buried",
+   "accept": [
+    "summer savory"
+   ]
+  },
+  {
+   "id": "w:Lemon verbena",
+   "name": "Lemon verbena",
+   "title": "Lemon verbena",
+   "tier": "buried",
+   "accept": [
+    "lemon verbena"
+   ]
+  },
+  {
+   "id": "w:Angelica archangelica",
+   "name": "Angelica archangelica",
+   "title": "Angelica archangelica",
+   "tier": "buried",
+   "accept": [
+    "angelica archangelica"
+   ]
+  },
+  {
+   "id": "w:Epazote",
+   "name": "Epazote",
+   "title": "Epazote",
+   "tier": "buried",
+   "accept": [
+    "epazote"
+   ]
+  },
+  {
+   "id": "w:Grains of paradise",
+   "name": "Grains of paradise",
+   "title": "Grains of paradise",
+   "tier": "buried",
+   "accept": [
+    "grains of paradise"
+   ]
+  },
+  {
+   "id": "w:Long pepper",
+   "name": "Long pepper",
+   "title": "Long pepper",
+   "tier": "buried",
+   "accept": [
+    "long pepper"
+   ]
+  },
+  {
+   "id": "w:Ajwain",
+   "name": "Ajwain",
+   "title": "Ajwain",
+   "tier": "buried",
+   "accept": [
+    "ajwain"
+   ]
+  },
+  {
+   "id": "w:Amchoor",
+   "name": "Amchoor",
+   "title": "Amchoor",
+   "tier": "buried",
+   "accept": [
+    "amchoor",
+    "amchur",
+    "mango powder"
+   ]
+  },
+  {
+   "id": "w:Feverfew",
+   "name": "Feverfew",
+   "title": "Feverfew",
+   "tier": "buried",
+   "accept": [
+    "feverfew"
+   ]
+  },
+  {
+   "id": "w:Mugwort",
+   "name": "Mugwort",
+   "title": "Mugwort",
+   "tier": "buried",
+   "accept": [
+    "mugwort"
+   ]
+  },
+  {
+   "id": "w:Pandanus amaryllifolius",
+   "name": "Pandanus amaryllifolius",
+   "title": "Pandanus amaryllifolius",
+   "tier": "buried",
+   "accept": [
+    "pandan",
+    "pandanus amaryllifolius"
+   ]
+  },
+  {
+   "id": "w:Culantro",
+   "name": "Culantro",
+   "title": "Culantro",
+   "tier": "buried",
+   "accept": [
+    "culantro"
+   ]
+  },
+  {
+   "id": "w:Perilla frutescens",
+   "name": "Perilla frutescens",
+   "title": "Perilla frutescens",
+   "tier": "buried",
+   "accept": [
+    "perilla",
+    "perilla frutescens",
+    "shiso"
+   ]
+  },
+  {
+   "id": "w:Pink peppercorn",
+   "name": "Pink peppercorn",
+   "title": "Pink peppercorn",
+   "tier": "buried",
+   "accept": [
+    "pink peppercorn"
+   ]
+  },
+  {
+   "id": "w:Berbere",
+   "name": "Berbere",
+   "title": "Berbere",
+   "tier": "buried",
+   "accept": [
+    "berbere"
+   ]
+  },
+  {
+   "id": "w:Shichimi",
+   "name": "Shichimi",
+   "title": "Shichimi",
+   "tier": "buried",
+   "accept": [
+    "shichimi"
+   ]
+  },
+  {
+   "id": "w:Baharat",
+   "name": "Baharat",
+   "title": "Baharat",
+   "tier": "buried",
+   "accept": [
+    "baharat"
+   ]
+  },
+  {
+   "id": "w:Panch phoron",
+   "name": "Panch phoron",
+   "title": "Panch phoron",
+   "tier": "buried",
+   "accept": [
+    "panch phoron"
+   ]
+  },
+  {
+   "id": "w:Herbes de Provence",
+   "name": "Herbes de Provence",
+   "title": "Herbes de Provence",
+   "tier": "buried",
+   "accept": [
+    "herbes de provence"
+   ]
+  },
+  {
+   "id": "w:Mitmita",
+   "name": "Mitmita",
+   "title": "Mitmita",
+   "tier": "buried",
+   "accept": [
+    "mitmita"
+   ]
+  },
+  {
+   "id": "w:Furikake",
+   "name": "Furikake",
+   "title": "Furikake",
+   "tier": "buried",
+   "accept": [
+    "furikake"
+   ]
+  },
+  {
+   "id": "w:Bouquet garni",
+   "name": "Bouquet garni",
+   "title": "Bouquet garni",
+   "tier": "buried",
+   "accept": [
+    "bouquet garni"
+   ]
+  },
+  {
+   "id": "w:Mahleb",
+   "name": "Mahleb",
+   "title": "Mahleb",
+   "tier": "buried",
+   "accept": [
+    "mahleb"
+   ]
+  },
+  {
+   "id": "w:Tonka bean",
+   "name": "Tonka bean",
+   "title": "Tonka bean",
+   "tier": "buried",
+   "accept": [
+    "tonka bean"
+   ]
+  },
+  {
+   "id": "w:Sassafras",
+   "name": "Sassafras",
+   "title": "Sassafras",
+   "tier": "buried",
+   "accept": [
+    "sassafras"
+   ]
+  },
+  {
+   "id": "w:Artemisia absinthium",
+   "name": "Artemisia absinthium",
+   "title": "Artemisia absinthium",
+   "tier": "buried",
+   "accept": [
+    "artemisia absinthium",
+    "wormwood"
+   ]
+  },
+  {
+   "id": "w:Ruta graveolens",
+   "name": "Ruta graveolens",
+   "title": "Ruta graveolens",
+   "tier": "buried",
+   "accept": [
+    "rue",
+    "ruta graveolens"
+   ]
+  },
+  {
+   "id": "w:Sanguisorba minor",
+   "name": "Sanguisorba minor",
+   "title": "Sanguisorba minor",
+   "tier": "buried",
+   "accept": [
+    "burnet",
+    "salad burnet",
+    "sanguisorba minor"
+   ]
+  },
+  {
+   "id": "w:Monarda didyma",
+   "name": "Monarda didyma",
+   "title": "Monarda didyma",
+   "tier": "buried",
+   "accept": [
+    "bee balm",
+    "bergamot",
+    "monarda didyma"
+   ]
+  },
+  {
+   "id": "w:Marrubium vulgare",
+   "name": "Marrubium vulgare",
+   "title": "Marrubium vulgare",
+   "tier": "buried",
+   "accept": [
+    "horehound",
+    "marrubium vulgare"
+   ]
+  },
+  {
+   "id": "w:Pennyroyal",
+   "name": "Pennyroyal",
+   "title": "Pennyroyal",
+   "tier": "buried",
+   "accept": [
+    "pennyroyal"
+   ]
+  },
+  {
+   "id": "w:Tansy",
+   "name": "Tansy",
+   "title": "Tansy",
+   "tier": "buried",
+   "accept": [
+    "tansy"
+   ]
+  },
+  {
+   "id": "w:Comfrey",
+   "name": "Comfrey",
+   "title": "Comfrey",
+   "tier": "buried",
+   "accept": [
+    "comfrey"
+   ]
+  },
+  {
+   "id": "w:Valerian (herb)",
+   "name": "Valerian",
+   "title": "Valerian (herb)",
+   "tier": "buried",
+   "accept": [
+    "valerian"
+   ]
+  },
+  {
+   "id": "w:Cubeb",
+   "name": "Cubeb",
+   "title": "Cubeb",
+   "tier": "gem",
+   "accept": [
+    "cubeb"
+   ]
+  },
+  {
+   "id": "w:Zedoary",
+   "name": "Zedoary",
+   "title": "Zedoary",
+   "tier": "gem",
+   "accept": [
+    "zedoary"
+   ]
+  },
+  {
+   "id": "w:Galium odoratum",
+   "name": "Galium odoratum",
+   "title": "Galium odoratum",
+   "tier": "gem",
+   "accept": [
+    "galium odoratum",
+    "sweet woodruff",
+    "woodruff"
+   ]
+  },
+  {
+   "id": "w:Alexanders",
+   "name": "Alexanders",
+   "title": "Alexanders",
+   "tier": "gem",
+   "accept": [
+    "alexanders"
+   ]
+  },
+  {
+   "id": "w:Blue fenugreek",
+   "name": "Blue fenugreek",
+   "title": "Blue fenugreek",
+   "tier": "gem",
+   "accept": [
+    "blue fenugreek"
+   ]
+  },
+  {
+   "id": "w:Persicaria odorata",
+   "name": "Persicaria odorata",
+   "title": "Persicaria odorata",
+   "tier": "gem",
+   "accept": [
+    "persicaria odorata",
+    "vietnamese coriander",
+    "vietnamese mint"
+   ]
+  },
+  {
+   "id": "w:Kokum",
+   "name": "Kokum",
+   "title": "Kokum",
+   "tier": "gem",
+   "accept": [
+    "kokum"
+   ]
+  },
+  {
+   "id": "w:Tasmannia lanceolata",
+   "name": "Tasmannia lanceolata",
+   "title": "Tasmannia lanceolata",
+   "tier": "gem",
+   "accept": [
+    "mountain pepper",
+    "tasmannia lanceolata"
+   ]
+  },
+  {
+   "id": "w:Lemon myrtle",
+   "name": "Lemon myrtle",
+   "title": "Lemon myrtle",
+   "tier": "gem",
+   "accept": [
+    "lemon myrtle"
+   ]
+  },
+  {
+   "id": "w:Voatsiperifery",
+   "name": "Voatsiperifery",
+   "title": "Voatsiperifery",
+   "tier": "gem",
+   "accept": [
+    "voatsiperifery"
+   ]
+  },
+  {
+   "id": "w:Xylopia aethiopica",
+   "name": "Xylopia aethiopica",
+   "title": "Xylopia aethiopica",
+   "tier": "gem",
+   "accept": [
+    "grains of selim",
+    "selim pepper",
+    "xylopia aethiopica"
+   ]
+  },
+  {
+   "id": "w:Hoja santa",
+   "name": "Hoja santa",
+   "title": "Hoja santa",
+   "tier": "gem",
+   "accept": [
+    "hoja santa"
+   ]
+  },
+  {
+   "id": "w:Fingerroot",
+   "name": "Fingerroot",
+   "title": "Fingerroot",
+   "tier": "gem",
+   "accept": [
+    "fingerroot"
+   ]
+  },
+  {
+   "id": "w:Houttuynia cordata",
+   "name": "Houttuynia cordata",
+   "title": "Houttuynia cordata",
+   "tier": "gem",
+   "accept": [
+    "houttuynia cordata"
+   ]
+  },
+  {
+   "id": "w:Elecampane",
+   "name": "Elecampane",
+   "title": "Elecampane",
+   "tier": "gem",
+   "accept": [
+    "elecampane"
+   ]
+  },
+  {
+   "id": "w:Myrrhis",
+   "name": "Myrrhis",
+   "title": "Myrrhis",
+   "tier": "gem",
+   "accept": [
+    "myrrhis",
+    "sweet cicely"
+   ]
+  }
+ ]
+}

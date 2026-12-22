@@ -1,0 +1,2258 @@
+{
+ "id": "element",
+ "prompt": "Name a chemical element",
+ "answers": [
+  {
+   "id": "Q897",
+   "name": "Gold",
+   "title": "Gold",
+   "tier": "common",
+   "views": 855223,
+   "accept": [
+    "79au",
+    "atomic number 79",
+    "auric",
+    "auric compound",
+    "aurous",
+    "aurric",
+    "e175",
+    "element 79",
+    "flour gold",
+    "gold",
+    "gold i",
+    "gold iii",
+    "gold lot",
+    "gold making",
+    "gold metal",
+    "iso 4217 xau",
+    "lode gold",
+    "pocket gold",
+    "use of gold"
+   ]
+  },
+  {
+   "id": "Q925",
+   "name": "Mercury",
+   "title": "Mercury (element)",
+   "tier": "known",
+   "views": 600604,
+   "accept": [
+    "80hg",
+    "density of mercury",
+    "element 80",
+    "element mercury",
+    "elemental mercury",
+    "hydragyrum",
+    "hydrargyrum",
+    "hygrargyrum",
+    "liquid mercury",
+    "mercurial chemistry",
+    "mercuric",
+    "mercurous",
+    "mercury",
+    "mercury chemical element",
+    "mercury compound",
+    "mercury element",
+    "mercury ii",
+    "mercury metal",
+    "mercury processing",
+    "metallic mercury",
+    "native mercury",
+    "quicksilver"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q663",
+   "name": "Aluminium",
+   "title": "Aluminium",
+   "tier": "known",
+   "views": 590721,
+   "accept": [
+    "13al",
+    "7429 90 5",
+    "aliuminium",
+    "alluminum",
+    "alumen projection",
+    "aluminium",
+    "aluminium ii",
+    "aluminium salt",
+    "aluminium substratum",
+    "alumino",
+    "aluminum",
+    "aluminum salt",
+    "aluminun",
+    "aluminuum",
+    "alumnium",
+    "cast aluminium",
+    "cast aluminum",
+    "e173",
+    "element 13",
+    "super purity aluminium",
+    "super purity aluminum"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q743",
+   "name": "Tungsten",
+   "title": "Tungsten",
+   "tier": "uncommon",
+   "views": 589891,
+   "accept": [
+    "element 74",
+    "native tungsten",
+    "tungstem",
+    "tungsten",
+    "tungstenic",
+    "tungston",
+    "volfram",
+    "wolfram",
+    "wolframium"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q556",
+   "name": "Hydrogen",
+   "title": "Hydrogen",
+   "tier": "common",
+   "views": 568809,
+   "accept": [
+    "1st element of the periodic table",
+    "atomic number 1",
+    "compressed gaseous hydrogen",
+    "dihydro",
+    "diprotium",
+    "e949",
+    "element 1",
+    "first element of the periodic table",
+    "gaseous hydrogen",
+    "hidrogen",
+    "hydrogen",
+    "hydrogen 1h",
+    "hydrogen molecule",
+    "hydrogen position in periodic table",
+    "hydrogens"
+   ]
+  },
+  {
+   "id": "Q753",
+   "name": "Copper",
+   "title": "Copper",
+   "tier": "common",
+   "views": 556617,
+   "accept": [
+    "29cu",
+    "copper",
+    "copper band",
+    "copper history",
+    "copper i",
+    "copper ii",
+    "copper sheet",
+    "copper sheet metal",
+    "cu 7",
+    "cu i",
+    "cupreous",
+    "cuprum",
+    "element 29",
+    "paragard t 380a",
+    "red metal",
+    "tatum t",
+    "utah state mineral"
+   ]
+  },
+  {
+   "id": "Q1090",
+   "name": "Silver",
+   "title": "Silver",
+   "tier": "common",
+   "views": 530604,
+   "accept": [
+    "47ag",
+    "7440 22 4",
+    "argentum",
+    "argyrum",
+    "atc code d08al30",
+    "atcvet code qd08al30",
+    "e174",
+    "element 47",
+    "iso 4217 xag",
+    "silver",
+    "silver metallurgy"
+   ]
+  },
+  {
+   "id": "Q629",
+   "name": "Oxygen",
+   "title": "Oxygen",
+   "tier": "common",
+   "views": 522564,
+   "accept": [
+    "active oxygen",
+    "atc code v03an01",
+    "atcvet code qv03an01",
+    "atomic number 8",
+    "diatomic oxygen",
+    "e948",
+    "element 8",
+    "nitroaereus",
+    "oxigen",
+    "oxygen",
+    "oxygen 8o",
+    "oxygen atom",
+    "oxygen gas",
+    "oxygen ion",
+    "oxygyn",
+    "pure oxygen",
+    "vital air"
+   ]
+  },
+  {
+   "id": "Q1098",
+   "name": "Uranium",
+   "title": "Uranium",
+   "tier": "known",
+   "views": 494786,
+   "accept": [
+    "element 92",
+    "uranic",
+    "uranium",
+    "uranium metal",
+    "uranusium"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q677",
+   "name": "Iron",
+   "title": "Iron",
+   "tier": "common",
+   "views": 491089,
+   "accept": [
+    "26fe",
+    "7439 89 6",
+    "element 26",
+    "ferric compounds",
+    "ferrum",
+    "iron",
+    "iron metal",
+    "symbol of iron"
+   ]
+  },
+  {
+   "id": "Q682",
+   "name": "Sulfur",
+   "title": "Sulfur",
+   "tier": "known",
+   "views": 456244,
+   "accept": [
+    "atc code d10ab02",
+    "atcvet code qd10ab02",
+    "beta sulfur",
+    "beta sulphur",
+    "brimstone",
+    "colloidal sulfur",
+    "element 16",
+    "liquid sulphur",
+    "native sulfur",
+    "precipitated sulfur",
+    "purified sulfur",
+    "sublimed sulfur",
+    "sulfer",
+    "sulfur",
+    "sulfur atom",
+    "sulfur bearing",
+    "sulfur sulphur",
+    "sulfuric",
+    "sulfurous",
+    "sulfurs",
+    "sulpher",
+    "sulphur",
+    "sulphuric",
+    "sulphurous",
+    "sulphurs",
+    "sulpur"
+   ]
+  },
+  {
+   "id": "Q708",
+   "name": "Lead",
+   "title": "Lead",
+   "tier": "known",
+   "views": 449214,
+   "accept": [
+    "82pb",
+    "atomic number 82",
+    "element 82",
+    "lead",
+    "lead mines",
+    "lead ore",
+    "leads main use",
+    "pb element",
+    "plumbic",
+    "plumbous",
+    "plumbum",
+    "properties of lead"
+   ]
+  },
+  {
+   "id": "Q560",
+   "name": "Helium",
+   "title": "Helium",
+   "tier": "common",
+   "views": 429446,
+   "accept": [
+    "2nd element of the periodic table",
+    "atc code v03an03",
+    "atcvet code qv03an03",
+    "atomic number 2",
+    "cleveite gas",
+    "e939",
+    "element 2",
+    "helium",
+    "helium gas",
+    "heliums",
+    "second element of the periodic table",
+    "two fluid model for helium"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q1099",
+   "name": "Antimony",
+   "title": "Antimony",
+   "tier": "uncommon",
+   "views": 419262,
+   "accept": [
+    "51sb",
+    "7440 36 0",
+    "antimon",
+    "antimonic",
+    "antimonious",
+    "antimonium",
+    "antimony",
+    "antimony iii",
+    "antimony v",
+    "chalybeated regulus",
+    "element 51",
+    "sb element",
+    "stibium",
+    "stibnium",
+    "stibnum"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q880",
+   "name": "Platinum",
+   "title": "Platinum",
+   "tier": "known",
+   "views": 417822,
+   "accept": [
+    "78pt",
+    "element 78",
+    "iso 4217 xpt",
+    "native platinum",
+    "plantinum",
+    "platinic",
+    "platinium",
+    "platinous",
+    "platinum",
+    "platinum compound",
+    "platinum ii",
+    "platinum ingot",
+    "platinum iv",
+    "platium",
+    "platnium"
+   ]
+  },
+  {
+   "id": "Q623",
+   "name": "Carbon",
+   "title": "Carbon",
+   "tier": "common",
+   "views": 415434,
+   "accept": [
+    "6th element of the periodic table",
+    "atomic number 6",
+    "carbon",
+    "carbon atom",
+    "carbon atoms",
+    "carbon gas",
+    "carbonic",
+    "carbonous",
+    "carbons",
+    "element 6",
+    "sixth element of the periodic table"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q627",
+   "name": "Nitrogen",
+   "title": "Nitrogen",
+   "tier": "common",
+   "views": 389943,
+   "accept": [
+    "7th element of the periodic table",
+    "atc code v03an04",
+    "atcvet code qv03an04",
+    "atomic number 7",
+    "azote",
+    "azotic air",
+    "burnt air",
+    "diatomic nitrogen",
+    "dinitrogen",
+    "e941",
+    "element 7",
+    "industrial nitrogen",
+    "mephitic air",
+    "nitragen",
+    "nitrogen",
+    "nitrogen atom",
+    "nitrogen gas",
+    "nitrogen gases",
+    "nitrogenous",
+    "nitrogens",
+    "nitrum",
+    "noxious air",
+    "organic nitrogen",
+    "phlogisticated air",
+    "s2 2s2 2p3",
+    "seventh element of the periodic table"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q568",
+   "name": "Lithium",
+   "title": "Lithium",
+   "tier": "known",
+   "views": 383362,
+   "accept": [
+    "3rd element of the periodic table",
+    "atomic number 3",
+    "element 3",
+    "lithium",
+    "lithium atom",
+    "lithium element",
+    "lithium metal",
+    "litium",
+    "third element of the periodic table",
+    "uthium"
+   ]
+  },
+  {
+   "id": "Q1096",
+   "name": "Tin",
+   "title": "Tin",
+   "tier": "known",
+   "views": 382746,
+   "accept": [
+    "50sn",
+    "cassiteros",
+    "element 50",
+    "kassiteros",
+    "stannous ion",
+    "stannum",
+    "tin",
+    "tin compound",
+    "tin ii",
+    "tin iv",
+    "tin metallurgy",
+    "tin processing"
+   ]
+  },
+  {
+   "id": "Q703",
+   "name": "Potassium",
+   "title": "Potassium",
+   "tier": "known",
+   "views": 372411,
+   "accept": [
+    "dipotassium",
+    "element 19",
+    "kalium",
+    "potas",
+    "potasium",
+    "potass",
+    "potassium",
+    "potassium applications",
+    "potassium ion",
+    "potassium metabolism",
+    "potassium metal",
+    "potassium uses"
+   ]
+  },
+  {
+   "id": "Q670",
+   "name": "Silicon",
+   "title": "Silicon",
+   "tier": "known",
+   "views": 371819,
+   "accept": [
+    "14si",
+    "element 14",
+    "metallurgical grade silicon",
+    "semiconducting silicon",
+    "silcon",
+    "silicis",
+    "silicium",
+    "silicon",
+    "silicons ranking",
+    "silisium",
+    "sillicon",
+    "silocon",
+    "zillifone"
+   ]
+  },
+  {
+   "id": "Q658",
+   "name": "Sodium",
+   "title": "Sodium",
+   "tier": "known",
+   "views": 370051,
+   "accept": [
+    "11na",
+    "7440 23 5",
+    "element 11",
+    "liquid sodium",
+    "metallic sodium",
+    "monosodium",
+    "natrium",
+    "nitrium",
+    "sodanum",
+    "sodeum",
+    "sodic",
+    "sodium",
+    "sodium 23",
+    "sodium ion",
+    "sodium ions",
+    "sodium metal",
+    "sodium mirror",
+    "tetrasodium"
+   ]
+  },
+  {
+   "id": "Q1307",
+   "name": "Oganesson",
+   "title": "Oganesson",
+   "tier": "rare",
+   "views": 362198,
+   "accept": [
+    "118og",
+    "118th element",
+    "118uuo",
+    "e118",
+    "eka emanation",
+    "eka radon",
+    "ekaradon",
+    "element 118",
+    "oganeson",
+    "oganessium",
+    "oganesson",
+    "oganesson gas",
+    "organesson",
+    "ununoctium",
+    "ununocton"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q1106",
+   "name": "Xenon",
+   "title": "Xenon",
+   "tier": "uncommon",
+   "views": 355466,
+   "accept": [
+    "54xe",
+    "atc code n01ax15",
+    "atcvet code qn01ax15",
+    "element 54",
+    "nbtx 001",
+    "nbtx001",
+    "xe element",
+    "xenon",
+    "xenon anesthesia",
+    "xenon gas"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q740",
+   "name": "Cobalt",
+   "title": "Cobalt",
+   "tier": "uncommon",
+   "views": 350636,
+   "accept": [
+    "27co",
+    "cobalt",
+    "cobalt ii",
+    "cobalt iii",
+    "cobaltic",
+    "cobaltous",
+    "cobolt",
+    "element 27"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q716",
+   "name": "Titanium",
+   "title": "Titanium",
+   "tier": "known",
+   "views": 341544,
+   "accept": [
+    "22ti",
+    "element 22",
+    "menachite",
+    "titan",
+    "titaniferous",
+    "titanium",
+    "titanium bolts",
+    "titanium iii",
+    "titanium iv",
+    "titanium metallurgy",
+    "titanium ore",
+    "titanium processing",
+    "titaniums"
+   ]
+  },
+  {
+   "id": "Q1102",
+   "name": "Plutonium",
+   "title": "Plutonium",
+   "tier": "uncommon",
+   "views": 336776,
+   "accept": [
+    "94pu",
+    "element 94",
+    "plutium",
+    "plutoneum",
+    "plutonium",
+    "plutonium metallurgy",
+    "pu element",
+    "transporting plutonium"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q942",
+   "name": "Bismuth",
+   "title": "Bismuth",
+   "tier": "uncommon",
+   "views": 336392,
+   "accept": [
+    "83bi",
+    "bismith",
+    "bismouth",
+    "bismuth",
+    "bismuthic",
+    "bismuthous",
+    "bizmuth",
+    "element 83",
+    "radium e"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q871",
+   "name": "Arsenic",
+   "title": "Arsenic",
+   "tier": "uncommon",
+   "views": 325526,
+   "accept": [
+    "33as",
+    "7440 38 2",
+    "arsenic",
+    "arsenic gas",
+    "arsenic mining",
+    "arsenick",
+    "arsnic",
+    "arsonic",
+    "element 33"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q688",
+   "name": "Chlorine",
+   "title": "Chlorine",
+   "tier": "known",
+   "views": 320645,
+   "accept": [
+    "17cl",
+    "bertholite",
+    "chlor",
+    "chloreen",
+    "chlorene",
+    "chlorine",
+    "chlorine atom",
+    "chlorine gas",
+    "chlorine manufacturing process",
+    "chloro group",
+    "chloro groups",
+    "chlroine",
+    "cl cl",
+    "clorine",
+    "dephlogisticated marine acid",
+    "dichlorine",
+    "e925",
+    "element 17",
+    "hydrocarbons chlorinated",
+    "klorine",
+    "oxymuriatic acid",
+    "oxymuriatic gas"
+   ]
+  },
+  {
+   "id": "Q674",
+   "name": "Phosphorus",
+   "title": "Phosphorus",
+   "tier": "uncommon",
+   "views": 313071,
+   "accept": [
+    "element 15",
+    "fifteenth element",
+    "fosforus",
+    "phosferous",
+    "phospho",
+    "phosphori",
+    "phosphorus",
+    "phosporous",
+    "phosporus"
+   ]
+  },
+  {
+   "id": "Q758",
+   "name": "Zinc",
+   "title": "Zinc",
+   "tier": "known",
+   "views": 308451,
+   "accept": [
+    "30zn",
+    "7440 66 6",
+    "element 30",
+    "mossy zinc",
+    "powdered zinc",
+    "shg zinc",
+    "special high grade zinc",
+    "super high grade zinc",
+    "wilzin",
+    "zinc",
+    "zinc alloys",
+    "zinc citrate",
+    "zinc ions",
+    "zinc metallurgy",
+    "zinc processing",
+    "zinc tiles"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q660",
+   "name": "Magnesium",
+   "title": "Magnesium",
+   "tier": "known",
+   "views": 302513,
+   "accept": [
+    "12mg",
+    "element 12",
+    "magnesium",
+    "magnesium ribbon",
+    "magnesium salts",
+    "magnessium",
+    "magnium"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q1103",
+   "name": "Iodine",
+   "title": "Iodine",
+   "tier": "uncommon",
+   "views": 301730,
+   "accept": [
+    "atc code d08ag03",
+    "atcvet code qd08ag03",
+    "diiodine",
+    "element 53",
+    "hydrocarbons iodinated",
+    "iodene",
+    "iodinated",
+    "iodine",
+    "iodine antenatal infection",
+    "iodine gas",
+    "iodyne",
+    "jodium",
+    "prolamine iodine"
+   ]
+  },
+  {
+   "id": "Q1089",
+   "name": "Palladium",
+   "title": "Palladium",
+   "tier": "uncommon",
+   "views": 286119,
+   "accept": [
+    "46pd",
+    "element 46",
+    "iso 4217 xpd",
+    "paladium",
+    "palladic",
+    "palladium",
+    "palladium ii",
+    "palladium processing",
+    "palladous",
+    "pd element"
+   ]
+  },
+  {
+   "id": "Q618",
+   "name": "Boron",
+   "title": "Boron",
+   "tier": "uncommon",
+   "views": 285339,
+   "accept": [
+    "5th element of the periodic table",
+    "atomic number 5",
+    "boracium",
+    "boration",
+    "boron",
+    "boron chemistry",
+    "element 5",
+    "fifth element of the periodic table",
+    "fools carbon"
+   ]
+  },
+  {
+   "id": "Q877",
+   "name": "Iridium",
+   "title": "Iridium",
+   "tier": "uncommon",
+   "views": 283029,
+   "accept": [
+    "77ir",
+    "element 77",
+    "iridic",
+    "iridious",
+    "iridium",
+    "irridium"
+   ]
+  },
+  {
+   "id": "Q725",
+   "name": "Chromium",
+   "title": "Chromium",
+   "tier": "uncommon",
+   "views": 280010,
+   "accept": [
+    "24cr",
+    "chromeium",
+    "chromium",
+    "chromium compound",
+    "chronium",
+    "cromium",
+    "dichromium",
+    "element 24",
+    "kromium",
+    "properties of chromium"
+   ]
+  },
+  {
+   "id": "Q1128",
+   "name": "Radium",
+   "title": "Radium",
+   "tier": "uncommon",
+   "views": 267452,
+   "accept": [
+    "88ra",
+    "eka barium",
+    "element 88",
+    "radium",
+    "raydium"
+   ]
+  },
+  {
+   "id": "Q876",
+   "name": "Selenium",
+   "title": "Selenium",
+   "tier": "uncommon",
+   "views": 266181,
+   "accept": [
+    "34se",
+    "element 34",
+    "optical properties of selenium",
+    "seleniferous",
+    "selenious",
+    "selenium",
+    "selenium physical properties",
+    "seleniun",
+    "selenous"
+   ]
+  },
+  {
+   "id": "Q744",
+   "name": "Nickel",
+   "title": "Nickel",
+   "tier": "known",
+   "views": 262712,
+   "accept": [
+    "28ni",
+    "element 28",
+    "kupfernickel",
+    "nickel",
+    "nickel ii",
+    "nickel iii",
+    "nickel metal",
+    "nickel metallurgy",
+    "nickel mining in bc",
+    "nickelic",
+    "nickelous"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q751",
+   "name": "Osmium",
+   "title": "Osmium",
+   "tier": "uncommon",
+   "views": 262589,
+   "accept": [
+    "76os",
+    "compounds of osmium",
+    "element 76",
+    "osmic",
+    "osmium",
+    "osmous"
+   ]
+  },
+  {
+   "id": "Q1133",
+   "name": "Radon",
+   "title": "Radon",
+   "tier": "uncommon",
+   "views": 261732,
+   "accept": [
+    "86rn",
+    "element 86",
+    "emanation",
+    "niton",
+    "radon",
+    "radon gas",
+    "radon poisoning"
+   ]
+  },
+  {
+   "id": "Q731",
+   "name": "Manganese",
+   "title": "Manganese",
+   "tier": "uncommon",
+   "views": 251587,
+   "accept": [
+    "25mn",
+    "compounds of manganese",
+    "element 25",
+    "maganese",
+    "manganese",
+    "manganese compound",
+    "manganese ii",
+    "manganese iv",
+    "manganese ore",
+    "manganium",
+    "manganum",
+    "mangonese"
+   ]
+  },
+  {
+   "id": "Q999",
+   "name": "Astatine",
+   "title": "Astatine",
+   "tier": "rare",
+   "views": 240003,
+   "accept": [
+    "7440 68 8",
+    "85at",
+    "astat",
+    "astateen",
+    "astatene",
+    "astatine",
+    "astatine gas",
+    "astitene",
+    "atomic number 85",
+    "eka iodine",
+    "element 85"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q979",
+   "name": "Polonium",
+   "title": "Polonium",
+   "tier": "uncommon",
+   "views": 236747,
+   "accept": [
+    "84po",
+    "element 84",
+    "poloneum",
+    "polonium",
+    "radio tellurium"
+   ]
+  },
+  {
+   "id": "Q1053",
+   "name": "Molybdenum",
+   "title": "Molybdenum",
+   "tier": "rare",
+   "views": 236434,
+   "accept": [
+    "42mo",
+    "element 42",
+    "elemental molybdenum",
+    "metallic molybdenum",
+    "mo element",
+    "molibdenum",
+    "molybdenim",
+    "molybdenium",
+    "molybdenom",
+    "molybdenum",
+    "molybdenum atom",
+    "molybdic",
+    "molybdinum",
+    "molybdous",
+    "molybendium",
+    "molybendum"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q879",
+   "name": "Bromine",
+   "title": "Bromine",
+   "tier": "uncommon",
+   "views": 233631,
+   "accept": [
+    "35br",
+    "br br",
+    "bromean",
+    "bromeen",
+    "bromene",
+    "bromin",
+    "bromine",
+    "bromine gas",
+    "bromine uses",
+    "bromine vapor",
+    "dibromine",
+    "element 35",
+    "hydrocarbons brominated",
+    "reactive bromine"
+   ]
+  },
+  {
+   "id": "Q569",
+   "name": "Beryllium",
+   "title": "Beryllium",
+   "tier": "uncommon",
+   "views": 226882,
+   "accept": [
+    "4th element of the periodic table",
+    "atomic number 4",
+    "berilium",
+    "berillium",
+    "berrylium",
+    "berylium",
+    "beryllium",
+    "beryllium bonds",
+    "beryllium minerals",
+    "berythium",
+    "element 4",
+    "fourth element of the periodic table",
+    "glucineum"
+   ]
+  },
+  {
+   "id": "Q706",
+   "name": "Calcium",
+   "title": "Calcium",
+   "tier": "known",
+   "views": 224419,
+   "accept": [
+    "20ca",
+    "ca 2",
+    "calcium",
+    "calcium compound",
+    "calcium ion",
+    "calcium ions",
+    "calsium",
+    "compounds of calcium",
+    "element 20"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q654",
+   "name": "Neon",
+   "title": "Neon",
+   "tier": "known",
+   "views": 223067,
+   "accept": [
+    "10ne",
+    "atomic number 10",
+    "element 10",
+    "liquid neon",
+    "metargon",
+    "neon",
+    "neon gas",
+    "solar neon"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q696",
+   "name": "Argon",
+   "title": "Argon",
+   "tier": "uncommon",
+   "views": 222166,
+   "accept": [
+    "18ar",
+    "7440 37 1",
+    "argon",
+    "argon gas",
+    "e938",
+    "element 18"
+   ]
+  },
+  {
+   "id": "Q1108",
+   "name": "Caesium",
+   "title": "Caesium",
+   "tier": "uncommon",
+   "views": 207773,
+   "accept": [
+    "55cs",
+    "caeisum",
+    "caesium",
+    "ceisum",
+    "cesium",
+    "cs element",
+    "element 55"
+   ]
+  },
+  {
+   "id": "Q861",
+   "name": "Gallium",
+   "title": "Gallium",
+   "tier": "uncommon",
+   "views": 203411,
+   "accept": [
+    "31ga",
+    "element 31",
+    "gallium",
+    "gallium salt",
+    "properties of gallium"
+   ]
+  },
+  {
+   "id": "Q650",
+   "name": "Fluorine",
+   "title": "Fluorine",
+   "tier": "uncommon",
+   "views": 198920,
+   "accept": [
+    "atomic number 9",
+    "difluorine",
+    "element 9",
+    "floreen",
+    "flourine",
+    "fluoreen",
+    "fluorine",
+    "fluorine chemistry",
+    "fluorine gas",
+    "fluoro",
+    "flurine",
+    "fluroine",
+    "ftor",
+    "hydrocarbons fluorinated",
+    "properties of fluorine",
+    "quartz fluorine tube"
+   ]
+  },
+  {
+   "id": "Q1115",
+   "name": "Thorium",
+   "title": "Thorium",
+   "tier": "uncommon",
+   "views": 196547,
+   "accept": [
+    "90th",
+    "element 90",
+    "thoric",
+    "thorium",
+    "torium"
+   ]
+  },
+  {
+   "id": "Q1123",
+   "name": "Tantalum",
+   "title": "Tantalum",
+   "tier": "rare",
+   "views": 186834,
+   "accept": [
+    "73ta",
+    "element 73",
+    "tantalic",
+    "tantalium",
+    "tantalum"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q722",
+   "name": "Vanadium",
+   "title": "Vanadium",
+   "tier": "uncommon",
+   "views": 182506,
+   "accept": [
+    "element 23",
+    "erythronium",
+    "vanadium",
+    "vanadium iv",
+    "vanadium v"
+   ]
+  },
+  {
+   "id": "Q1109",
+   "name": "Protactinium",
+   "title": "Protactinium",
+   "tier": "rare",
+   "views": 176184,
+   "accept": [
+    "91pa",
+    "brevium",
+    "element 91",
+    "meitnium",
+    "pa element",
+    "proactinium",
+    "protactinium",
+    "protoactinium",
+    "uranium x"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q932",
+   "name": "Thallium",
+   "title": "Thallium",
+   "tier": "rare",
+   "views": 176008,
+   "accept": [
+    "81tl",
+    "element 81",
+    "tallium",
+    "thalium",
+    "thallium"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q888",
+   "name": "Krypton",
+   "title": "Krypton",
+   "tier": "uncommon",
+   "views": 175362,
+   "accept": [
+    "36kr",
+    "element 36",
+    "kr element",
+    "kripton",
+    "krypton",
+    "krypton gas"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "rare"
+  },
+  {
+   "id": "Q1091",
+   "name": "Cadmium",
+   "title": "Cadmium",
+   "tier": "rare",
+   "views": 172633,
+   "accept": [
+    "48cd",
+    "cadmium",
+    "cadmium compound",
+    "cadmium cutoff",
+    "cadnium",
+    "cd element",
+    "compounds of cadmium",
+    "element 48"
+   ]
+  },
+  {
+   "id": "Q1303",
+   "name": "Moscovium",
+   "title": "Moscovium",
+   "tier": "rare",
+   "views": 165286,
+   "accept": [
+    "115mc",
+    "115th element",
+    "115uup",
+    "eka bismuth",
+    "ekabismuth",
+    "element 115",
+    "langevinium",
+    "moscovium",
+    "moscowium",
+    "moskovium",
+    "muscovium",
+    "ununpentium"
+   ]
+  },
+  {
+   "id": "Q1087",
+   "name": "Rhodium",
+   "title": "Rhodium",
+   "tier": "rare",
+   "views": 162155,
+   "accept": [
+    "45rh",
+    "element 45",
+    "rh element",
+    "rhodic",
+    "rhodium",
+    "rodium"
+   ]
+  },
+  {
+   "id": "Q1306",
+   "name": "Tennessine",
+   "title": "Tennessine",
+   "tier": "rare",
+   "views": 160831,
+   "accept": [
+    "117th element",
+    "117ts",
+    "117uus",
+    "118ts",
+    "118uus",
+    "e117",
+    "eka astatine",
+    "ekastatine",
+    "element 117",
+    "hydrogen tennesside",
+    "tenesine",
+    "tenessine",
+    "tennesine",
+    "tennesside",
+    "tennessine",
+    "tennessium",
+    "tennissine",
+    "ununseptine",
+    "ununseptium"
+   ]
+  },
+  {
+   "id": "Q1054",
+   "name": "Technetium",
+   "title": "Technetium",
+   "tier": "rare",
+   "views": 155515,
+   "accept": [
+    "43tc",
+    "danubium",
+    "eka manganese",
+    "element 43",
+    "masurium",
+    "panormium",
+    "tc element",
+    "technecium",
+    "technetium",
+    "technetium tc 99m sulfur colloid",
+    "technicium",
+    "technitium",
+    "tecnetium"
+   ]
+  },
+  {
+   "id": "Q671",
+   "name": "Francium",
+   "title": "Francium",
+   "tier": "rare",
+   "views": 149598,
+   "accept": [
+    "87fr",
+    "actinium k",
+    "alcalinium",
+    "catium",
+    "eka caesium",
+    "eka cesium",
+    "element 87",
+    "francium",
+    "francium 223",
+    "frankium"
+   ]
+  },
+  {
+   "id": "Q1038",
+   "name": "Zirconium",
+   "title": "Zirconium",
+   "tier": "rare",
+   "views": 147647,
+   "accept": [
+    "40zr",
+    "element 40",
+    "zirconium",
+    "zirconium salt",
+    "zirconium salts",
+    "zircronium",
+    "zr element"
+   ]
+  },
+  {
+   "id": "Q867",
+   "name": "Germanium",
+   "title": "Germanium",
+   "tier": "rare",
+   "views": 147538,
+   "accept": [
+    "32ge",
+    "basic parameters of germanium",
+    "eka silicon",
+    "ekasilicon",
+    "element 32",
+    "ge diodes",
+    "germanium",
+    "germanium whisker",
+    "germanyium",
+    "germanyum"
+   ]
+  },
+  {
+   "id": "Q1046",
+   "name": "Niobium",
+   "title": "Niobium",
+   "tier": "rare",
+   "views": 140836,
+   "accept": [
+    "41nb",
+    "columbite",
+    "columbium",
+    "element 41",
+    "nicobium",
+    "niobic",
+    "niobium",
+    "niobium iii",
+    "niobium v",
+    "niobous"
+   ]
+  },
+  {
+   "id": "Q1100",
+   "name": "Tellurium",
+   "title": "Tellurium",
+   "tier": "rare",
+   "views": 136449,
+   "accept": [
+    "52te",
+    "element 52",
+    "te element",
+    "tellurium",
+    "tellurous",
+    "telurium"
+   ]
+  },
+  {
+   "id": "Q941",
+   "name": "Yttrium",
+   "title": "Yttrium",
+   "tier": "rare",
+   "views": 135461,
+   "accept": [
+    "element 39",
+    "itrium",
+    "ittrium",
+    "y element",
+    "yittrium",
+    "ytrium",
+    "yttrium",
+    "yttrium metal"
+   ]
+  },
+  {
+   "id": "Q1888",
+   "name": "Californium",
+   "title": "Californium",
+   "tier": "rare",
+   "views": 131723,
+   "accept": [
+    "98cf",
+    "cailfornium",
+    "californium",
+    "element 98"
+   ]
+  },
+  {
+   "id": "Q1388",
+   "name": "Neodymium",
+   "title": "Neodymium",
+   "tier": "rare",
+   "views": 131095,
+   "accept": [
+    "60nd",
+    "element 60",
+    "neodidymium",
+    "neodimium",
+    "neodumium",
+    "neodym",
+    "neodymium",
+    "neodyn",
+    "neodyne",
+    "neodynium",
+    "niodymium",
+    "noedymium",
+    "tyrium"
+   ]
+  },
+  {
+   "id": "Q938",
+   "name": "Strontium",
+   "title": "Strontium",
+   "tier": "rare",
+   "views": 124261,
+   "accept": [
+    "38sr",
+    "element 38",
+    "sr element",
+    "strontium"
+   ]
+  },
+  {
+   "id": "Q1112",
+   "name": "Barium",
+   "title": "Barium",
+   "tier": "rare",
+   "views": 122575,
+   "accept": [
+    "56ba",
+    "ba element",
+    "barium",
+    "barium compound",
+    "barrium",
+    "element 56"
+   ]
+  },
+  {
+   "id": "Q713",
+   "name": "Scandium",
+   "title": "Scandium",
+   "tier": "rare",
+   "views": 118282,
+   "accept": [
+    "21sc",
+    "element 21",
+    "sc element",
+    "scandium",
+    "skandium"
+   ]
+  },
+  {
+   "id": "Q1872",
+   "name": "Americium",
+   "title": "Americium",
+   "tier": "rare",
+   "views": 114203,
+   "accept": [
+    "7440 35 9",
+    "95am",
+    "americanium",
+    "americium",
+    "americium nuclear fuel",
+    "americum",
+    "element 95"
+   ]
+  },
+  {
+   "id": "Q1094",
+   "name": "Indium",
+   "title": "Indium",
+   "tier": "rare",
+   "views": 113415,
+   "accept": [
+    "49in",
+    "element 49",
+    "element no 49",
+    "indium",
+    "indium metal"
+   ]
+  },
+  {
+   "id": "Q737",
+   "name": "Rhenium",
+   "title": "Rhenium",
+   "tier": "rare",
+   "views": 111132,
+   "accept": [
+    "75re",
+    "dvi manganese",
+    "element 75",
+    "nipponium",
+    "reenium",
+    "renium",
+    "rhenium"
+   ]
+  },
+  {
+   "id": "Q1832",
+   "name": "Gadolinium",
+   "title": "Gadolinium",
+   "tier": "rare",
+   "views": 105591,
+   "accept": [
+    "64gd",
+    "element 64",
+    "gadolinic",
+    "gadolininum",
+    "gadolinium",
+    "gadolinum",
+    "gadolonium"
+   ]
+  },
+  {
+   "id": "Q1086",
+   "name": "Ruthenium",
+   "title": "Ruthenium",
+   "tier": "rare",
+   "views": 105287,
+   "accept": [
+    "44ru",
+    "element 44",
+    "rhutenium",
+    "ru element",
+    "rutenium",
+    "ruthenate",
+    "ruthenic",
+    "ruthenious",
+    "ruthenium",
+    "ruthinium",
+    "vestium"
+   ]
+  },
+  {
+   "id": "Q1892",
+   "name": "Einsteinium",
+   "title": "Einsteinium",
+   "tier": "rare",
+   "views": 104589,
+   "accept": [
+    "99es",
+    "athenium",
+    "atomic number 99",
+    "einsteinium",
+    "einstenium",
+    "element 99",
+    "nilennennium"
+   ]
+  },
+  {
+   "id": "Q895",
+   "name": "Rubidium",
+   "title": "Rubidium",
+   "tier": "rare",
+   "views": 103005,
+   "accept": [
+    "37rb",
+    "element 37",
+    "nipigin",
+    "rb element",
+    "rubidium"
+   ]
+  },
+  {
+   "id": "Q1119",
+   "name": "Hafnium",
+   "title": "Hafnium",
+   "tier": "rare",
+   "views": 95575,
+   "accept": [
+    "72hf",
+    "celtium",
+    "element 72",
+    "hafnium",
+    "halfnium",
+    "jargonium",
+    "norium",
+    "norwegium"
+   ]
+  },
+  {
+   "id": "Q1809",
+   "name": "Promethium",
+   "title": "Promethium",
+   "tier": "rare",
+   "views": 94033,
+   "accept": [
+    "61pm",
+    "element 61",
+    "promethium"
+   ]
+  },
+  {
+   "id": "Q1105",
+   "name": "Neptunium",
+   "title": "Neptunium",
+   "tier": "rare",
+   "views": 93812,
+   "accept": [
+    "93np",
+    "element 93",
+    "neptunium"
+   ]
+  },
+  {
+   "id": "Q1121",
+   "name": "Actinium",
+   "title": "Actinium",
+   "tier": "rare",
+   "views": 85745,
+   "accept": [
+    "7440 34 8",
+    "89ac",
+    "actinium",
+    "actinouranium",
+    "actinouranium series",
+    "element 89",
+    "emanium",
+    "radioactinium"
+   ]
+  },
+  {
+   "id": "Q1876",
+   "name": "Curium",
+   "title": "Curium",
+   "tier": "rare",
+   "views": 84648,
+   "accept": [
+    "96cm",
+    "curium",
+    "element 96"
+   ]
+  },
+  {
+   "id": "Q1801",
+   "name": "Lanthanum",
+   "title": "Lanthanum",
+   "tier": "rare",
+   "views": 83786,
+   "accept": [
+    "57la",
+    "element 57",
+    "lanthanium",
+    "lanthanum",
+    "metallic lanthanum"
+   ]
+  },
+  {
+   "id": "Q1385",
+   "name": "Cerium",
+   "title": "Cerium",
+   "tier": "buried",
+   "views": 80377,
+   "accept": [
+    "58ce",
+    "cerium",
+    "cerous",
+    "element 58"
+   ]
+  },
+  {
+   "id": "Q1819",
+   "name": "Samarium",
+   "title": "Samarium",
+   "tier": "buried",
+   "views": 80027,
+   "accept": [
+    "62sm",
+    "element 62",
+    "odinium",
+    "properties of samarium",
+    "samarium",
+    "sarmarium"
+   ]
+  },
+  {
+   "id": "Q1846",
+   "name": "Holmium",
+   "title": "Holmium",
+   "tier": "buried",
+   "views": 79954,
+   "accept": [
+    "67ho",
+    "element 67",
+    "holmic",
+    "holmium",
+    "philippium"
+   ]
+  },
+  {
+   "id": "Q1304",
+   "name": "Livermorium",
+   "title": "Livermorium",
+   "tier": "buried",
+   "views": 73681,
+   "accept": [
+    "116lv",
+    "116th element",
+    "116uuh",
+    "e116",
+    "eka polonium",
+    "element 116",
+    "livermorium",
+    "ununhexium"
+   ]
+  },
+  {
+   "id": "Q1301",
+   "name": "Nihonium",
+   "title": "Nihonium",
+   "tier": "buried",
+   "views": 73159,
+   "accept": [
+    "113nh",
+    "113th element",
+    "113uut",
+    "dvi indium",
+    "e113",
+    "eka thalium",
+    "eka thallium",
+    "ekathallium",
+    "element 113",
+    "japonium",
+    "nihonium",
+    "nishinanium",
+    "rikenium",
+    "ununnubium",
+    "ununtrium",
+    "yukawanium"
+   ]
+  },
+  {
+   "id": "Q1302",
+   "name": "Flerovium",
+   "title": "Flerovium",
+   "tier": "buried",
+   "views": 71931,
+   "accept": [
+    "114fl",
+    "114th element",
+    "114uuq",
+    "e114",
+    "eka lead",
+    "element 114",
+    "flerovium",
+    "flerovium gas",
+    "flevorium",
+    "ununquadium",
+    "ununquadrium"
+   ]
+  },
+  {
+   "id": "Q1857",
+   "name": "Lutetium",
+   "title": "Lutetium",
+   "tier": "buried",
+   "views": 71118,
+   "accept": [
+    "71lu",
+    "cassiopeium",
+    "cassiopeum",
+    "cassiopium",
+    "element 71",
+    "lutecium",
+    "lutetium"
+   ]
+  },
+  {
+   "id": "Q1855",
+   "name": "Ytterbium",
+   "title": "Ytterbium",
+   "tier": "buried",
+   "views": 70152,
+   "accept": [
+    "70yb",
+    "element 70",
+    "iterbium",
+    "itterbium",
+    "neoytterbium",
+    "spectrium",
+    "yitterbium",
+    "yterbium",
+    "ytterbic",
+    "ytterbium",
+    "ytterbium metal"
+   ]
+  },
+  {
+   "id": "Q1278",
+   "name": "Copernicium",
+   "title": "Copernicium",
+   "tier": "buried",
+   "views": 67421,
+   "accept": [
+    "112cn",
+    "112uub",
+    "copernicium",
+    "copernicium gas",
+    "copernicum",
+    "copernisium",
+    "coppernicium",
+    "eka mercury",
+    "element 112",
+    "ununbium",
+    "ununnunium"
+   ]
+  },
+  {
+   "id": "Q1843",
+   "name": "Dysprosium",
+   "title": "Dysprosium",
+   "tier": "buried",
+   "views": 66381,
+   "accept": [
+    "66dy",
+    "disprosium",
+    "dysprosium",
+    "element 66"
+   ]
+  },
+  {
+   "id": "Q1386",
+   "name": "Praseodymium",
+   "title": "Praseodymium",
+   "tier": "buried",
+   "views": 63485,
+   "accept": [
+    "59pr",
+    "element 59",
+    "praeseodymium",
+    "praseodidymium",
+    "praseodimium",
+    "praseodymium",
+    "praseodynium",
+    "prasiodymium",
+    "properties of praseodymium"
+   ]
+  },
+  {
+   "id": "Q1905",
+   "name": "Lawrencium",
+   "title": "Lawrencium",
+   "tier": "buried",
+   "views": 62370,
+   "accept": [
+    "103lr",
+    "103lw",
+    "103unt",
+    "eka lutetium",
+    "element 103",
+    "laurencium",
+    "lawrencium",
+    "unniltrium"
+   ]
+  },
+  {
+   "id": "Q1272",
+   "name": "Roentgenium",
+   "title": "Roentgenium",
+   "tier": "buried",
+   "views": 61813,
+   "accept": [
+    "111rg",
+    "111uuu",
+    "eka gold",
+    "element 111",
+    "element 111 rg",
+    "roentgenium",
+    "roentogenium",
+    "rogentium",
+    "rontgenium",
+    "unununium"
+   ]
+  },
+  {
+   "id": "Q1396",
+   "name": "Europium",
+   "title": "Europium",
+   "tier": "buried",
+   "views": 59370,
+   "accept": [
+    "63eu",
+    "element 63",
+    "europium",
+    "europum"
+   ]
+  },
+  {
+   "id": "Q1882",
+   "name": "Berkelium",
+   "title": "Berkelium",
+   "tier": "buried",
+   "views": 53984,
+   "accept": [
+    "97bk",
+    "berkelium",
+    "berkellium",
+    "berkleium",
+    "element 97"
+   ]
+  },
+  {
+   "id": "Q1234",
+   "name": "Seaborgium",
+   "title": "Seaborgium",
+   "tier": "buried",
+   "views": 53434,
+   "accept": [
+    "106sg",
+    "106unh",
+    "eka tungsten",
+    "eka wolfram",
+    "element 106",
+    "seaborgeum",
+    "seaborgium",
+    "seborgium",
+    "unnilhexium"
+   ]
+  },
+  {
+   "id": "Q1896",
+   "name": "Fermium",
+   "title": "Fermium",
+   "tier": "buried",
+   "views": 51624,
+   "accept": [
+    "100fm",
+    "100unn",
+    "centurium",
+    "chemistry fm",
+    "element 100",
+    "ferminum",
+    "fermium",
+    "properties of fermium",
+    "unnilnilium",
+    "unnilnilum"
+   ]
+  },
+  {
+   "id": "Q1226",
+   "name": "Rutherfordium",
+   "title": "Rutherfordium",
+   "tier": "buried",
+   "views": 51260,
+   "accept": [
+    "104ku",
+    "104rf",
+    "104unq",
+    "eka hafnium",
+    "element 104",
+    "kurchatorium",
+    "kurchatovium",
+    "ruterfordium",
+    "rutherfordium",
+    "unnilquadium"
+   ]
+  },
+  {
+   "id": "Q1849",
+   "name": "Erbium",
+   "title": "Erbium",
+   "tier": "buried",
+   "views": 48873,
+   "accept": [
+    "68er",
+    "element 68",
+    "erbium",
+    "urbium"
+   ]
+  },
+  {
+   "id": "Q1266",
+   "name": "Darmstadtium",
+   "title": "Darmstadtium",
+   "tier": "buried",
+   "views": 47996,
+   "accept": [
+    "110ds",
+    "110uun",
+    "becquerelium",
+    "damstadium",
+    "darmstadium",
+    "darmstadtium",
+    "darmstatdium",
+    "darmstatium",
+    "darnstadtium",
+    "eka platinum",
+    "element 110",
+    "policium",
+    "ununnilium"
+   ]
+  },
+  {
+   "id": "Q1838",
+   "name": "Terbium",
+   "title": "Terbium",
+   "tier": "buried",
+   "views": 47670,
+   "accept": [
+    "65tb",
+    "element 65",
+    "terbic",
+    "terbium",
+    "turbium"
+   ]
+  },
+  {
+   "id": "Q1901",
+   "name": "Nobelium",
+   "title": "Nobelium",
+   "tier": "buried",
+   "views": 47505,
+   "accept": [
+    "102no",
+    "102unb",
+    "eka ytterbium",
+    "element 102",
+    "nobelium",
+    "nobleium",
+    "unnilbium"
+   ]
+  },
+  {
+   "id": "Q1853",
+   "name": "Thulium",
+   "title": "Thulium",
+   "tier": "gem",
+   "views": 47436,
+   "accept": [
+    "69tm",
+    "element 69",
+    "thulium",
+    "thullium"
+   ]
+  },
+  {
+   "id": "Q1258",
+   "name": "Meitnerium",
+   "title": "Meitnerium",
+   "tier": "gem",
+   "views": 47386,
+   "accept": [
+    "109mt",
+    "109uue",
+    "e109",
+    "eka iridium",
+    "element 109",
+    "meitnerium",
+    "metnerium",
+    "mietnerium",
+    "unnilenium",
+    "unnilennium"
+   ]
+  },
+  {
+   "id": "Q1252",
+   "name": "Hassium",
+   "title": "Hassium",
+   "tier": "gem",
+   "views": 45578,
+   "accept": [
+    "108hs",
+    "108uno",
+    "e108",
+    "eka osmium",
+    "element 108",
+    "hasium",
+    "hassium",
+    "hessium",
+    "unniloctium"
+   ]
+  },
+  {
+   "id": "Q1898",
+   "name": "Mendelevium",
+   "title": "Mendelevium",
+   "tier": "gem",
+   "views": 45210,
+   "accept": [
+    "101md",
+    "101mv",
+    "101unu",
+    "eka thulium",
+    "element 101",
+    "mendeleevium",
+    "mendelevium",
+    "mendellevium",
+    "mendlevium",
+    "unnilunium"
+   ]
+  },
+  {
+   "id": "Q1232",
+   "name": "Dubnium",
+   "title": "Dubnium",
+   "tier": "gem",
+   "views": 43446,
+   "accept": [
+    "105db",
+    "105unp",
+    "dubnadium",
+    "dubnium",
+    "eka tantalum",
+    "element 105",
+    "hahnium",
+    "unnilpentium"
+   ]
+  },
+  {
+   "id": "Q1249",
+   "name": "Bohrium",
+   "title": "Bohrium",
+   "tier": "gem",
+   "views": 41943,
+   "accept": [
+    "107bh",
+    "107uns",
+    "bohrium",
+    "borhium",
+    "eka rhenium",
+    "element 107",
+    "unnilseptium"
+   ]
+  }
+ ]
+}

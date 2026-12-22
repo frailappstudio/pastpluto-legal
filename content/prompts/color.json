@@ -1,0 +1,1213 @@
+{
+ "id": "color",
+ "prompt": "Name a colour",
+ "answers": [
+  {
+   "id": "Q3142",
+   "name": "Red",
+   "title": "Red",
+   "tier": "common",
+   "accept": [
+    "255 0 0",
+    "aztec red",
+    "color red",
+    "ff0000",
+    "red",
+    "red color",
+    "red colour",
+    "reddening",
+    "reddens",
+    "reddest",
+    "redness",
+    "rgb 255 0 0"
+   ]
+  },
+  {
+   "id": "Q1088",
+   "name": "Blue",
+   "title": "Blue",
+   "tier": "common",
+   "accept": [
+    "0 0 255",
+    "0000ff",
+    "blue",
+    "blue color",
+    "blue colour",
+    "blue rgb",
+    "blue rgb x11 blue",
+    "blue x11 blue",
+    "blueness",
+    "caspian blue",
+    "color blue",
+    "pale blue",
+    "rgb 0 0 255",
+    "x11 blue"
+   ]
+  },
+  {
+   "id": "Q3133",
+   "name": "Green",
+   "title": "Green",
+   "tier": "common",
+   "accept": [
+    "0 255 0",
+    "00ff00",
+    "color green",
+    "colour green",
+    "electric green",
+    "greeen",
+    "green",
+    "green color",
+    "green colour",
+    "greenness",
+    "pastel green",
+    "rgb 0 255 0"
+   ]
+  },
+  {
+   "id": "Q943",
+   "name": "Yellow",
+   "title": "Yellow",
+   "tier": "common",
+   "accept": [
+    "255 255 0",
+    "color yellow",
+    "dark yellow",
+    "ffff00",
+    "rgb 255 255 0",
+    "yellow",
+    "yellow color",
+    "yellow paint",
+    "yellowed",
+    "yelloww",
+    "yelow"
+   ]
+  },
+  {
+   "id": "Q2028096",
+   "name": "Orange",
+   "title": "Orange",
+   "tier": "common",
+   "accept": [
+    "orange",
+    "ornage"
+   ]
+  },
+  {
+   "id": "Q3257809",
+   "name": "Purple",
+   "title": "Purple",
+   "tier": "common",
+   "accept": [
+    "800080",
+    "bluish red",
+    "color purple",
+    "colour purple",
+    "dark purple",
+    "northwestern purple",
+    "purple",
+    "purple color",
+    "purple colour",
+    "purples",
+    "purpule"
+   ]
+  },
+  {
+   "id": "Q429220",
+   "name": "Pink",
+   "title": "Pink",
+   "tier": "common",
+   "accept": [
+    "color pink",
+    "colour pink",
+    "fadadd",
+    "ffc0cb",
+    "minus green",
+    "momoiro",
+    "neon pink",
+    "pink",
+    "pink color",
+    "pink colour",
+    "pink the colour",
+    "pinkest",
+    "pinkness",
+    "tamarisk"
+   ]
+  },
+  {
+   "id": "Q23445",
+   "name": "Black",
+   "title": "Black",
+   "tier": "common",
+   "accept": [
+    "000000",
+    "black",
+    "black color",
+    "black colour",
+    "blackeness",
+    "blackest",
+    "blackly",
+    "blackness",
+    "color black",
+    "negro",
+    "rgb 0 0 0"
+   ]
+  },
+  {
+   "id": "Q23444",
+   "name": "White",
+   "title": "White",
+   "tier": "common",
+   "accept": [
+    "255 255 255",
+    "color white",
+    "ffffff",
+    "rgb 255 255 255",
+    "white",
+    "white color",
+    "white colour",
+    "whiter",
+    "whitest"
+   ]
+  },
+  {
+   "id": "Q47071",
+   "name": "Brown",
+   "title": "Brown",
+   "tier": "common",
+   "accept": [
+    "964b00",
+    "brown",
+    "brown color",
+    "brown colour",
+    "color brown",
+    "colour brown",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "Q42519",
+   "name": "Grey",
+   "title": "Grey",
+   "tier": "known",
+   "accept": [
+    "7f7f7f",
+    "808080",
+    "achromatic color",
+    "achromatic colors",
+    "achromatic colour",
+    "clay colored",
+    "color gray",
+    "dark white",
+    "gr g",
+    "gra ey",
+    "graey",
+    "gray",
+    "gray color",
+    "gray colour",
+    "grey",
+    "grey color",
+    "grey colour",
+    "light black",
+    "neutral color",
+    "neutral colour"
+   ]
+  },
+  {
+   "id": "Q208045",
+   "name": "Gold",
+   "title": "Gold (color)",
+   "tier": "known",
+   "accept": [
+    "antique gold",
+    "california gold",
+    "color gold",
+    "colour gold",
+    "ffd700",
+    "gold",
+    "gold color",
+    "gold colour",
+    "gold tone",
+    "golden",
+    "goldtone",
+    "goldtones",
+    "metallic yellow"
+   ]
+  },
+  {
+   "id": "Q317802",
+   "name": "Silver",
+   "title": "Silver (color)",
+   "tier": "known",
+   "accept": [
+    "c0c0c0",
+    "color silver",
+    "colour silver",
+    "metallic gray",
+    "metallic grey",
+    "metallic white",
+    "silver",
+    "silver color",
+    "silver colour",
+    "silver tone",
+    "silvertone",
+    "silvery",
+    "steel gray",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "Q165254",
+   "name": "Turquoise",
+   "title": "Turquoise",
+   "tier": "known",
+   "accept": [
+    "chalchit",
+    "cual6 po4 4 oh 8 4h2o",
+    "new mexico state gem",
+    "torquoise",
+    "tourquoise",
+    "turqoise",
+    "turquise",
+    "turquois",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "Q428124",
+   "name": "Violet",
+   "title": "Violet (color)",
+   "tier": "known",
+   "accept": [
+    "8000ff",
+    "antique violet",
+    "blue purple",
+    "bright violet",
+    "color violet",
+    "dark violet",
+    "viola",
+    "violet",
+    "violet color"
+   ]
+  },
+  {
+   "id": "Q963004",
+   "name": "Indigo",
+   "title": "Indigo",
+   "tier": "known",
+   "accept": [
+    "indigo",
+    "indigos"
+   ]
+  },
+  {
+   "id": "Q843607",
+   "name": "Beige",
+   "title": "Beige",
+   "tier": "known",
+   "accept": [
+    "beige",
+    "beige color",
+    "beige colour",
+    "beighe",
+    "biege",
+    "color beige",
+    "colour beige",
+    "f5f5dc"
+   ]
+  },
+  {
+   "id": "Q180778",
+   "name": "Cyan",
+   "title": "Cyan",
+   "tier": "known",
+   "accept": [
+    "0 255 255",
+    "00ffff",
+    "bleen",
+    "blue cyan",
+    "blue green",
+    "color cyan",
+    "colour cyan",
+    "cyan",
+    "cyan blue",
+    "cyan color",
+    "cyan colour",
+    "cyans",
+    "green blue",
+    "green cyan",
+    "kyanos",
+    "lovat green",
+    "rgb 0 255 255"
+   ]
+  },
+  {
+   "id": "Q3276756",
+   "name": "Magenta",
+   "title": "Magenta",
+   "tier": "known",
+   "accept": [
+    "255 0 255",
+    "ff00ff",
+    "magenta",
+    "magenta color",
+    "magenta colour",
+    "pale magenta",
+    "red purple",
+    "rgb 255 0 255"
+   ]
+  },
+  {
+   "id": "Q25393814",
+   "name": "Maroon",
+   "title": "Maroon",
+   "tier": "known",
+   "accept": [
+    "800000",
+    "maroon",
+    "maroon color",
+    "maroon colour",
+    "maroon red"
+   ]
+  },
+  {
+   "id": "Q5975887",
+   "name": "Navy blue",
+   "title": "Navy blue",
+   "tier": "known",
+   "accept": [
+    "000080",
+    "marine blue",
+    "naval blue",
+    "navy",
+    "navy blue",
+    "navy color",
+    "navy colour",
+    "navyblue"
+   ]
+  },
+  {
+   "id": "Q1078214",
+   "name": "Teal",
+   "title": "Teal",
+   "tier": "known",
+   "accept": [
+    "008080",
+    "bluish green",
+    "color teal",
+    "colour teal",
+    "deep sea green",
+    "teal",
+    "teal color",
+    "teal colour"
+   ]
+  },
+  {
+   "id": "Q2468392",
+   "name": "Lavender",
+   "title": "Lavender (color)",
+   "tier": "known",
+   "accept": [
+    "lavendar",
+    "lavender"
+   ]
+  },
+  {
+   "id": "Q2730433",
+   "name": "Cream",
+   "title": "Cream (colour)",
+   "tier": "known",
+   "accept": [
+    "cream",
+    "cream colored",
+    "cream coloured",
+    "cream yellow"
+   ]
+  },
+  {
+   "id": "Q906936",
+   "name": "Lime",
+   "title": "Lime (color)",
+   "tier": "known",
+   "accept": [
+    "bitter lime",
+    "lime",
+    "lime color",
+    "lime colour",
+    "lime green",
+    "yellowish green"
+   ]
+  },
+  {
+   "id": "Q5148721",
+   "name": "Peach",
+   "title": "Peach (color)",
+   "tier": "known",
+   "accept": [
+    "dark peach",
+    "ffe5b4",
+    "pale orange",
+    "papaya whip",
+    "peach",
+    "peach color",
+    "peach orange"
+   ]
+  },
+  {
+   "id": "Q1670336",
+   "name": "Tan",
+   "title": "Tan (color)",
+   "tier": "known",
+   "accept": [
+    "dark tan",
+    "desert tan",
+    "light tan",
+    "pale brown",
+    "tan",
+    "tan brown",
+    "tan color",
+    "tan colored",
+    "tanned"
+   ]
+  },
+  {
+   "id": "Q303826",
+   "name": "Crimson",
+   "title": "Crimson",
+   "tier": "uncommon",
+   "accept": [
+    "crimson",
+    "crimson color",
+    "crimson colour",
+    "crimson red",
+    "dc143c"
+   ]
+  },
+  {
+   "id": "Q1660719",
+   "name": "Scarlet",
+   "title": "Scarlet",
+   "tier": "uncommon",
+   "accept": [
+    "scarlet"
+   ]
+  },
+  {
+   "id": "Q797446",
+   "name": "Burgundy",
+   "title": "Burgundy (color)",
+   "tier": "uncommon",
+   "accept": [
+    "800020",
+    "bordo",
+    "burgundy",
+    "burgundy color",
+    "burgundy colour",
+    "burgundy red",
+    "color burgundy",
+    "colour burgundy",
+    "wine red"
+   ]
+  },
+  {
+   "id": "Q679355",
+   "name": "Amber",
+   "title": "Amber (color)",
+   "tier": "uncommon",
+   "accept": [
+    "amber",
+    "amber color",
+    "ffbf00",
+    "orange yellow"
+   ]
+  },
+  {
+   "id": "Q1358981",
+   "name": "Ivory",
+   "title": "Ivory (color)",
+   "tier": "uncommon",
+   "accept": [
+    "color ivory",
+    "colour ivory",
+    "ivory",
+    "ivory color",
+    "ivory colour"
+   ]
+  },
+  {
+   "id": "Q864152",
+   "name": "Olive",
+   "title": "Olive (color)",
+   "tier": "uncommon",
+   "accept": [
+    "808000",
+    "color olive",
+    "colour olive",
+    "olivaceous",
+    "olive",
+    "olive color",
+    "olive colour",
+    "olive drab green"
+   ]
+  },
+  {
+   "id": "Q2411228",
+   "name": "Coral",
+   "title": "Coral (color)",
+   "tier": "uncommon",
+   "accept": [
+    "coral",
+    "coral color",
+    "dark coral",
+    "ff7f50",
+    "gray coral",
+    "wiki coral color"
+   ]
+  },
+  {
+   "id": "Q650770",
+   "name": "Khaki",
+   "title": "Khaki",
+   "tier": "uncommon",
+   "accept": [
+    "cackeys",
+    "dark khaki",
+    "kackey pants",
+    "kackeys",
+    "kahki",
+    "khakey",
+    "khaki",
+    "khakis",
+    "soil coloured"
+   ]
+  },
+  {
+   "id": "Q372733",
+   "name": "Aqua",
+   "title": "Aqua (color)",
+   "tier": "uncommon",
+   "accept": [
+    "aqua",
+    "aqua color",
+    "aqua colour",
+    "color aqua",
+    "colour aqua"
+   ]
+  },
+  {
+   "id": "w:Mint green",
+   "name": "Mint green",
+   "title": "Spring green",
+   "tier": "uncommon",
+   "accept": [
+    "mint green"
+   ]
+  },
+  {
+   "id": "Q2015138",
+   "name": "Salmon",
+   "title": "Salmon (color)",
+   "tier": "uncommon",
+   "accept": [
+    "pink orange",
+    "salmon",
+    "salmon pink",
+    "terracotta"
+   ]
+  },
+  {
+   "id": "Q12894641",
+   "name": "Lilac",
+   "title": "Lilac (color)",
+   "tier": "uncommon",
+   "accept": [
+    "lilac"
+   ]
+  },
+  {
+   "id": "Q533047",
+   "name": "Rose",
+   "title": "Rose (color)",
+   "tier": "uncommon",
+   "accept": [
+    "color rose",
+    "colour rose",
+    "ff0080",
+    "rose",
+    "rose color",
+    "rose colour",
+    "rosy"
+   ]
+  },
+  {
+   "id": "Q604079",
+   "name": "Mauve",
+   "title": "Mauve",
+   "tier": "uncommon",
+   "accept": [
+    "mallow",
+    "mauve",
+    "pale mauve"
+   ]
+  },
+  {
+   "id": "Q161066",
+   "name": "Fuchsia",
+   "title": "Fuchsia",
+   "tier": "uncommon",
+   "accept": [
+    "brebissonia",
+    "fuchia",
+    "fuchsia",
+    "fuchsias",
+    "fucshia",
+    "fuschia",
+    "fuscia",
+    "fushia",
+    "ladys ear drops",
+    "ladys eardrops",
+    "ladys eardrops genus",
+    "skinnera"
+   ]
+  },
+  {
+   "id": "w:Charcoal (color)",
+   "name": "Charcoal",
+   "title": "Shades of gray",
+   "tier": "uncommon",
+   "accept": [
+    "charcoal"
+   ]
+  },
+  {
+   "id": "Q2778382",
+   "name": "Bronze",
+   "title": "Bronze (color)",
+   "tier": "uncommon",
+   "accept": [
+    "bronze",
+    "bronze color",
+    "bronze colour",
+    "cd7f32",
+    "color bronze",
+    "colour bronze",
+    "metallic bronze",
+    "metallic brown"
+   ]
+  },
+  {
+   "id": "Q543923",
+   "name": "Rust",
+   "title": "Rust (color)",
+   "tier": "uncommon",
+   "accept": [
+    "ferruginous",
+    "iron color",
+    "iron colour",
+    "rust",
+    "rust color",
+    "rust colour"
+   ]
+  },
+  {
+   "id": "Q2722041",
+   "name": "Copper",
+   "title": "Copper (color)",
+   "tier": "uncommon",
+   "accept": [
+    "copper",
+    "copper color",
+    "copper colored",
+    "copper colour",
+    "copper coloured",
+    "metallic red brown"
+   ]
+  },
+  {
+   "id": "w:Emerald (color)",
+   "name": "Emerald",
+   "title": "Shades of green",
+   "tier": "uncommon",
+   "accept": [
+    "emerald"
+   ]
+  },
+  {
+   "id": "Q313120",
+   "name": "Cerulean",
+   "title": "Cerulean",
+   "tier": "rare",
+   "accept": [
+    "caerulean",
+    "cerulean",
+    "cerulean blue",
+    "cerulean blue hue",
+    "cerulium"
+   ]
+  },
+  {
+   "id": "Q373058",
+   "name": "Azure",
+   "title": "Azure (color)",
+   "tier": "rare",
+   "accept": [
+    "0080ff",
+    "azure",
+    "azure blue",
+    "azure mist",
+    "azurine",
+    "sky blue"
+   ]
+  },
+  {
+   "id": "Q737438",
+   "name": "Vermilion",
+   "title": "Vermilion",
+   "tier": "rare",
+   "accept": [
+    "cinnabar red",
+    "orange red",
+    "red orange",
+    "vermilion",
+    "vermilion color",
+    "vermilion colour",
+    "vermilion substitute",
+    "vermillion",
+    "vermillion color",
+    "vermillion colour",
+    "zinnober"
+   ]
+  },
+  {
+   "id": "Q12353401",
+   "name": "Ochre",
+   "title": "Ochre",
+   "tier": "rare",
+   "accept": [
+    "brown ocher",
+    "brown ochre",
+    "iron hydroxide oxide yellow",
+    "ocher",
+    "ocherous",
+    "ochers",
+    "ochraceous",
+    "ochre",
+    "ochreous",
+    "ochres",
+    "ochreus",
+    "purple ocher",
+    "purple ochre",
+    "red ocher",
+    "red ochre",
+    "reddle",
+    "reddleman",
+    "yellow ocher",
+    "yellow ochre"
+   ]
+  },
+  {
+   "id": "Q2307593",
+   "name": "Taupe",
+   "title": "Taupe",
+   "tier": "rare",
+   "accept": [
+    "brown grey",
+    "brownish grey",
+    "granite",
+    "taupe",
+    "warm gray",
+    "warm grey"
+   ]
+  },
+  {
+   "id": "Q2617229",
+   "name": "Periwinkle",
+   "title": "Periwinkle (color)",
+   "tier": "rare",
+   "accept": [
+    "lavender blue",
+    "light blue violet",
+    "pale blue purple",
+    "periwinkle",
+    "periwinkle blue"
+   ]
+  },
+  {
+   "id": "Q1153119",
+   "name": "Chartreuse",
+   "title": "Chartreuse (color)",
+   "tier": "rare",
+   "accept": [
+    "80ff00",
+    "chartreuse",
+    "chartreuse color",
+    "chartreuse colour",
+    "chartreuse green",
+    "chartreuse yellow",
+    "green chartreuse",
+    "greenish yellow",
+    "vivid yellowish green",
+    "yellow chartreuse"
+   ]
+  },
+  {
+   "id": "Q767608",
+   "name": "Sepia",
+   "title": "Sepia (color)",
+   "tier": "rare",
+   "accept": [
+    "color sepia",
+    "colour sepia",
+    "sepia",
+    "sepia color",
+    "sepia colour",
+    "sepia drawing",
+    "sepia ink"
+   ]
+  },
+  {
+   "id": "Q1169566",
+   "name": "Mustard",
+   "title": "Mustard (color)",
+   "tier": "rare",
+   "accept": [
+    "light reddish yellow",
+    "mustard",
+    "mustard yellow"
+   ]
+  },
+  {
+   "id": "Q3108722",
+   "name": "Plum",
+   "title": "Plum (color)",
+   "tier": "rare",
+   "accept": [
+    "plum"
+   ]
+  },
+  {
+   "id": "Q3446513",
+   "name": "Ruby",
+   "title": "Ruby (color)",
+   "tier": "rare",
+   "accept": [
+    "ruby",
+    "ruby red"
+   ]
+  },
+  {
+   "id": "w:Sapphire (color)",
+   "name": "Sapphire",
+   "title": "Shades of blue",
+   "tier": "rare",
+   "accept": [
+    "sapphire"
+   ]
+  },
+  {
+   "id": "w:Jade (color)",
+   "name": "Jade",
+   "title": "Shades of green",
+   "tier": "rare",
+   "accept": [
+    "jade"
+   ]
+  },
+  {
+   "id": "Q425278",
+   "name": "Cobalt blue",
+   "title": "Cobalt blue",
+   "tier": "rare",
+   "accept": [
+    "azure cobalt",
+    "bleu de cobalt",
+    "cobalt",
+    "cobalt blue",
+    "cobalt ii aluminate",
+    "cobalt ultramarine",
+    "hungary blue",
+    "kings blue",
+    "olympia blue",
+    "parrish blue",
+    "thenards blue",
+    "vienna blue",
+    "vienna ultramarine"
+   ]
+  },
+  {
+   "id": "Q899318",
+   "name": "Sienna",
+   "title": "Sienna",
+   "tier": "rare",
+   "accept": [
+    "882d17",
+    "sienna",
+    "terra di sienna"
+   ]
+  },
+  {
+   "id": "Q901731",
+   "name": "Umber",
+   "title": "Umber",
+   "tier": "rare",
+   "accept": [
+    "burnt umber",
+    "raw umber",
+    "umber"
+   ]
+  },
+  {
+   "id": "Q2725283",
+   "name": "Saffron",
+   "title": "Saffron (color)",
+   "tier": "rare",
+   "accept": [
+    "bhagwa",
+    "f4c430",
+    "saffron",
+    "saffron color",
+    "saffron colour",
+    "saffron orange",
+    "saffron yellow"
+   ]
+  },
+  {
+   "id": "Q219660",
+   "name": "Ultramarine",
+   "title": "Ultramarine",
+   "tier": "rare",
+   "accept": [
+    "120a8f",
+    "ci 77007",
+    "dark ultramarine blue",
+    "french ultramarine",
+    "ultramarine",
+    "ultramarine blue"
+   ]
+  },
+  {
+   "id": "Q6163776",
+   "name": "Viridian",
+   "title": "Viridian",
+   "tier": "buried",
+   "accept": [
+    "guignet green",
+    "guignets green",
+    "viridian"
+   ]
+  },
+  {
+   "id": "Q320617",
+   "name": "Carmine",
+   "title": "Carmine",
+   "tier": "buried",
+   "accept": [
+    "carmine",
+    "carmine high tint",
+    "carmine lake",
+    "cochineal",
+    "cochineal dye",
+    "crimson lake",
+    "e120",
+    "natural red 4",
+    "red food coloring"
+   ]
+  },
+  {
+   "id": "Q1054559",
+   "name": "Celadon",
+   "title": "Celadon",
+   "tier": "buried",
+   "accept": [
+    "celadon",
+    "celadon ware",
+    "celadons",
+    "celadonware",
+    "celadony",
+    "greenware"
+   ]
+  },
+  {
+   "id": "Q1970335",
+   "name": "Ecru",
+   "title": "Ecru",
+   "tier": "buried",
+   "accept": [
+    "ecru",
+    "ecru beige",
+    "ecru silk"
+   ]
+  },
+  {
+   "id": "Q1925148",
+   "name": "Orchid",
+   "title": "Orchid (color)",
+   "tier": "buried",
+   "accept": [
+    "orchid"
+   ]
+  },
+  {
+   "id": "Q3080423",
+   "name": "Raspberry",
+   "title": "Raspberry (color)",
+   "tier": "buried",
+   "accept": [
+    "color raspberry",
+    "colour raspberry",
+    "raspberry",
+    "raspberry color",
+    "raspberry colour",
+    "raspberry red"
+   ]
+  },
+  {
+   "id": "Q846504",
+   "name": "Tangerine",
+   "title": "Tangerine (color)",
+   "tier": "buried",
+   "accept": [
+    "dark tangerine",
+    "f28500",
+    "mandarin orange",
+    "tangerine"
+   ]
+  },
+  {
+   "id": "w:Alabaster (color)",
+   "name": "Alabaster",
+   "title": "Alabaster (color)",
+   "tier": "buried",
+   "accept": [
+    "alabaster"
+   ]
+  },
+  {
+   "id": "Q2419551",
+   "name": "Auburn",
+   "title": "Auburn hair",
+   "tier": "buried",
+   "accept": [
+    "abram",
+    "abram color",
+    "auburn",
+    "auburn color",
+    "auburn colour",
+    "auburn hair",
+    "red brown"
+   ]
+  },
+  {
+   "id": "Q421894",
+   "name": "Prussian blue",
+   "title": "Prussian blue",
+   "tier": "gem",
+   "accept": [
+    "003153",
+    "antwerp blue",
+    "atc code v03ab31",
+    "atcvet code qv03ab31",
+    "berlin blue",
+    "berliner blau",
+    "blue prussian",
+    "c18fe7n18",
+    "ci 77510",
+    "dunkelblau",
+    "fe4 fe cn 6 3",
+    "fe7 cn 18",
+    "ferric ferrocyanide",
+    "ferric hexacyanoferrate",
+    "ferric hexacyanoferrate ii",
+    "ferrocin",
+    "iron ferrocyanide",
+    "iron gerocyanide",
+    "iron ii iii hexacyanoferrate ii iii",
+    "iron iii ferrocyanide",
+    "iron iii hexacyanoferrate ii",
+    "paris blue",
+    "parisian blue",
+    "pigment blue 27",
+    "preussisch blau",
+    "prussian blue",
+    "prussian blue insoluble",
+    "prussian blue reaction",
+    "radiogardase",
+    "turnbulls blue"
+   ]
+  },
+  {
+   "id": "Q5180360",
+   "name": "Tyrian purple",
+   "title": "Tyrian purple",
+   "tier": "gem",
+   "accept": [
+    "6 6 dibromoindigo",
+    "66023c",
+    "imperial dye",
+    "imperial purple",
+    "imperial purple dye",
+    "phoinikies",
+    "purple dye",
+    "purple of tyre",
+    "royal purple",
+    "tirian purple",
+    "tyre purple",
+    "tyrian dye",
+    "tyrian purple",
+    "tyrian purples",
+    "tyrian red",
+    "tyrrhenian purple"
+   ]
+  },
+  {
+   "id": "Q774061",
+   "name": "Bistre",
+   "title": "Bistre",
+   "tier": "gem",
+   "accept": [
+    "bister",
+    "bistre",
+    "brown black",
+    "brown lampblack",
+    "soot brown"
+   ]
+  },
+  {
+   "id": "Q2138972",
+   "name": "Fawn",
+   "title": "Fawn (colour)",
+   "tier": "gem",
+   "accept": [
+    "fawn",
+    "fawn color"
+   ]
+  },
+  {
+   "id": "w:Lapis lazuli (color)",
+   "name": "Lapis lazuli",
+   "title": "Lapis lazuli (color)",
+   "tier": "gem",
+   "accept": [
+    "lapis lazuli"
+   ]
+  },
+  {
+   "id": "w:Pistachio (color)",
+   "name": "Pistachio",
+   "title": "Shades of chartreuse",
+   "tier": "gem",
+   "accept": [
+    "pistachio"
+   ]
+  },
+  {
+   "id": "Q5347944",
+   "name": "Eggshell",
+   "title": "Eggshell (color)",
+   "tier": "gem",
+   "accept": [
+    "eggshell"
+   ]
+  }
+ ]
+}

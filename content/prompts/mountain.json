@@ -1,0 +1,949 @@
+{
+ "id": "mountain",
+ "prompt": "Name a mountain",
+ "answers": [
+  {
+   "id": "w:Mount Everest",
+   "name": "Mount Everest",
+   "title": "Mount Everest",
+   "tier": "common",
+   "accept": [
+    "everest",
+    "mount everest",
+    "mt everest",
+    "qomolangma"
+   ]
+  },
+  {
+   "id": "w:K2",
+   "name": "K2",
+   "title": "K2",
+   "tier": "common",
+   "accept": [
+    "godwin austen",
+    "k 2",
+    "k2"
+   ]
+  },
+  {
+   "id": "w:Mont Blanc",
+   "name": "Mont Blanc",
+   "title": "Mont Blanc",
+   "tier": "common",
+   "accept": [
+    "mont blanc",
+    "montblanc"
+   ]
+  },
+  {
+   "id": "w:Mount Kilimanjaro",
+   "name": "Mount Kilimanjaro",
+   "title": "Mount Kilimanjaro",
+   "tier": "common",
+   "accept": [
+    "kilimanjaro",
+    "mount kilimanjaro",
+    "mt kilimanjaro"
+   ]
+  },
+  {
+   "id": "w:Matterhorn",
+   "name": "Matterhorn",
+   "title": "Matterhorn",
+   "tier": "common",
+   "accept": [
+    "matterhorn"
+   ]
+  },
+  {
+   "id": "w:Mount Fuji",
+   "name": "Mount Fuji",
+   "title": "Mount Fuji",
+   "tier": "common",
+   "accept": [
+    "fuji",
+    "mount fuji",
+    "mt fuji"
+   ]
+  },
+  {
+   "id": "w:Mount Olympus",
+   "name": "Mount Olympus",
+   "title": "Mount Olympus",
+   "tier": "common",
+   "accept": [
+    "mount olympus",
+    "olympus"
+   ]
+  },
+  {
+   "id": "w:Mount Vesuvius",
+   "name": "Mount Vesuvius",
+   "title": "Mount Vesuvius",
+   "tier": "common",
+   "accept": [
+    "mount vesuvius",
+    "vesuvius"
+   ]
+  },
+  {
+   "id": "w:Mount Etna",
+   "name": "Mount Etna",
+   "title": "Mount Etna",
+   "tier": "common",
+   "accept": [
+    "etna",
+    "mount etna"
+   ]
+  },
+  {
+   "id": "w:Ben Nevis",
+   "name": "Ben Nevis",
+   "title": "Ben Nevis",
+   "tier": "common",
+   "accept": [
+    "ben nevis"
+   ]
+  },
+  {
+   "id": "w:Kangchenjunga",
+   "name": "Kangchenjunga",
+   "title": "Kangchenjunga",
+   "tier": "known",
+   "accept": [
+    "kangchenjunga"
+   ]
+  },
+  {
+   "id": "w:Denali",
+   "name": "Denali",
+   "title": "Denali",
+   "tier": "known",
+   "accept": [
+    "denali",
+    "mckinley",
+    "mount mckinley"
+   ]
+  },
+  {
+   "id": "w:Mount St. Helens",
+   "name": "Mount St. Helens",
+   "title": "Mount St. Helens",
+   "tier": "known",
+   "accept": [
+    "mount saint helens",
+    "mount st helens",
+    "mt st helens",
+    "st helens"
+   ]
+  },
+  {
+   "id": "w:Mount Kenya",
+   "name": "Mount Kenya",
+   "title": "Mount Kenya",
+   "tier": "known",
+   "accept": [
+    "mount kenya",
+    "mt kenya"
+   ]
+  },
+  {
+   "id": "w:Aconcagua",
+   "name": "Aconcagua",
+   "title": "Aconcagua",
+   "tier": "known",
+   "accept": [
+    "aconcagua"
+   ]
+  },
+  {
+   "id": "w:Mount Rushmore",
+   "name": "Mount Rushmore",
+   "title": "Mount Rushmore",
+   "tier": "known",
+   "accept": [
+    "mount rushmore",
+    "rushmore"
+   ]
+  },
+  {
+   "id": "w:Table Mountain",
+   "name": "Table Mountain",
+   "title": "Table Mountain",
+   "tier": "known",
+   "accept": [
+    "table mountain"
+   ]
+  },
+  {
+   "id": "w:Mount Elbrus",
+   "name": "Mount Elbrus",
+   "title": "Mount Elbrus",
+   "tier": "known",
+   "accept": [
+    "elbrus",
+    "mount elbrus"
+   ]
+  },
+  {
+   "id": "w:Mount Ararat",
+   "name": "Mount Ararat",
+   "title": "Mount Ararat",
+   "tier": "known",
+   "accept": [
+    "ararat",
+    "mount ararat"
+   ]
+  },
+  {
+   "id": "w:Mount Sinai",
+   "name": "Mount Sinai",
+   "title": "Mount Sinai",
+   "tier": "known",
+   "accept": [
+    "mount sinai",
+    "sinai"
+   ]
+  },
+  {
+   "id": "w:Mount Kosciuszko",
+   "name": "Mount Kosciuszko",
+   "title": "Mount Kosciuszko",
+   "tier": "known",
+   "accept": [
+    "kosciusko",
+    "kosciuszko",
+    "mount kosciusko",
+    "mount kosciuszko"
+   ]
+  },
+  {
+   "id": "w:Mount Cook",
+   "name": "Mount Cook",
+   "title": "Mount Cook",
+   "tier": "known",
+   "accept": [
+    "aoraki",
+    "aoraki mount cook",
+    "mount cook"
+   ]
+  },
+  {
+   "id": "w:Mount Rainier",
+   "name": "Mount Rainier",
+   "title": "Mount Rainier",
+   "tier": "known",
+   "accept": [
+    "mount rainier",
+    "rainier"
+   ]
+  },
+  {
+   "id": "w:Mount Whitney",
+   "name": "Mount Whitney",
+   "title": "Mount Whitney",
+   "tier": "known",
+   "accept": [
+    "mount whitney",
+    "whitney"
+   ]
+  },
+  {
+   "id": "w:Mount Hood",
+   "name": "Mount Hood",
+   "title": "Mount Hood",
+   "tier": "known",
+   "accept": [
+    "hood",
+    "mount hood"
+   ]
+  },
+  {
+   "id": "w:Eiger",
+   "name": "Eiger",
+   "title": "Eiger",
+   "tier": "known",
+   "accept": [
+    "eiger"
+   ]
+  },
+  {
+   "id": "w:Jungfrau",
+   "name": "Jungfrau",
+   "title": "Jungfrau",
+   "tier": "known",
+   "accept": [
+    "jungfrau"
+   ]
+  },
+  {
+   "id": "w:Mount Snowdon",
+   "name": "Mount Snowdon",
+   "title": "Mount Snowdon",
+   "tier": "known",
+   "accept": [
+    "mount snowdon",
+    "snowdon",
+    "yr wyddfa"
+   ]
+  },
+  {
+   "id": "w:Scafell Pike",
+   "name": "Scafell Pike",
+   "title": "Scafell Pike",
+   "tier": "known",
+   "accept": [
+    "scafell pike"
+   ]
+  },
+  {
+   "id": "w:Annapurna",
+   "name": "Annapurna",
+   "title": "Annapurna",
+   "tier": "known",
+   "accept": [
+    "annapurna"
+   ]
+  },
+  {
+   "id": "w:Nanga Parbat",
+   "name": "Nanga Parbat",
+   "title": "Nanga Parbat",
+   "tier": "known",
+   "accept": [
+    "nanga parbat"
+   ]
+  },
+  {
+   "id": "w:Mount Kailash",
+   "name": "Mount Kailash",
+   "title": "Mount Kailash",
+   "tier": "known",
+   "accept": [
+    "kailash",
+    "mount kailash"
+   ]
+  },
+  {
+   "id": "w:Lhotse",
+   "name": "Lhotse",
+   "title": "Lhotse",
+   "tier": "known",
+   "accept": [
+    "lhotse"
+   ]
+  },
+  {
+   "id": "w:Makalu",
+   "name": "Makalu",
+   "title": "Makalu",
+   "tier": "known",
+   "accept": [
+    "makalu"
+   ]
+  },
+  {
+   "id": "w:Cho Oyu",
+   "name": "Cho Oyu",
+   "title": "Cho Oyu",
+   "tier": "uncommon",
+   "accept": [
+    "cho oyu"
+   ]
+  },
+  {
+   "id": "w:Dhaulagiri",
+   "name": "Dhaulagiri",
+   "title": "Dhaulagiri",
+   "tier": "uncommon",
+   "accept": [
+    "dhaulagiri"
+   ]
+  },
+  {
+   "id": "w:Manaslu",
+   "name": "Manaslu",
+   "title": "Manaslu",
+   "tier": "uncommon",
+   "accept": [
+    "manaslu"
+   ]
+  },
+  {
+   "id": "w:Broad Peak",
+   "name": "Broad Peak",
+   "title": "Broad Peak",
+   "tier": "uncommon",
+   "accept": [
+    "broad peak"
+   ]
+  },
+  {
+   "id": "w:Rakaposhi",
+   "name": "Rakaposhi",
+   "title": "Rakaposhi",
+   "tier": "uncommon",
+   "accept": [
+    "rakaposhi"
+   ]
+  },
+  {
+   "id": "w:Tirich Mir",
+   "name": "Tirich Mir",
+   "title": "Tirich Mir",
+   "tier": "uncommon",
+   "accept": [
+    "tirich mir"
+   ]
+  },
+  {
+   "id": "w:Mount Vinson",
+   "name": "Mount Vinson",
+   "title": "Mount Vinson",
+   "tier": "uncommon",
+   "accept": [
+    "mount vinson",
+    "vinson"
+   ]
+  },
+  {
+   "id": "w:Mount Logan",
+   "name": "Mount Logan",
+   "title": "Mount Logan",
+   "tier": "uncommon",
+   "accept": [
+    "logan",
+    "mount logan"
+   ]
+  },
+  {
+   "id": "w:Pikes Peak",
+   "name": "Pikes Peak",
+   "title": "Pikes Peak",
+   "tier": "uncommon",
+   "accept": [
+    "pikes peak"
+   ]
+  },
+  {
+   "id": "w:Half Dome",
+   "name": "Half Dome",
+   "title": "Half Dome",
+   "tier": "uncommon",
+   "accept": [
+    "half dome"
+   ]
+  },
+  {
+   "id": "w:Grand Teton",
+   "name": "Grand Teton",
+   "title": "Grand Teton",
+   "tier": "uncommon",
+   "accept": [
+    "grand teton"
+   ]
+  },
+  {
+   "id": "w:Monte Rosa",
+   "name": "Monte Rosa",
+   "title": "Monte Rosa",
+   "tier": "uncommon",
+   "accept": [
+    "monte rosa"
+   ]
+  },
+  {
+   "id": "w:Zugspitze",
+   "name": "Zugspitze",
+   "title": "Zugspitze",
+   "tier": "uncommon",
+   "accept": [
+    "zugspitze"
+   ]
+  },
+  {
+   "id": "w:Grossglockner",
+   "name": "Grossglockner",
+   "title": "Grossglockner",
+   "tier": "uncommon",
+   "accept": [
+    "grossglockner"
+   ]
+  },
+  {
+   "id": "w:Mount Kinabalu",
+   "name": "Mount Kinabalu",
+   "title": "Mount Kinabalu",
+   "tier": "uncommon",
+   "accept": [
+    "kinabalu",
+    "mount kinabalu"
+   ]
+  },
+  {
+   "id": "w:Puncak Jaya",
+   "name": "Puncak Jaya",
+   "title": "Puncak Jaya",
+   "tier": "uncommon",
+   "accept": [
+    "puncak jaya"
+   ]
+  },
+  {
+   "id": "w:Mount Merapi",
+   "name": "Mount Merapi",
+   "title": "Mount Merapi",
+   "tier": "uncommon",
+   "accept": [
+    "merapi",
+    "mount merapi"
+   ]
+  },
+  {
+   "id": "w:Mount Pinatubo",
+   "name": "Mount Pinatubo",
+   "title": "Mount Pinatubo",
+   "tier": "uncommon",
+   "accept": [
+    "mount pinatubo",
+    "pinatubo"
+   ]
+  },
+  {
+   "id": "w:Mount Mayon",
+   "name": "Mount Mayon",
+   "title": "Mount Mayon",
+   "tier": "uncommon",
+   "accept": [
+    "mayon",
+    "mount mayon"
+   ]
+  },
+  {
+   "id": "w:Mount Tambora",
+   "name": "Mount Tambora",
+   "title": "Mount Tambora",
+   "tier": "uncommon",
+   "accept": [
+    "mount tambora",
+    "tambora"
+   ]
+  },
+  {
+   "id": "w:Krakatoa",
+   "name": "Krakatoa",
+   "title": "Krakatoa",
+   "tier": "uncommon",
+   "accept": [
+    "krakatau",
+    "krakatoa",
+    "mount krakatoa"
+   ]
+  },
+  {
+   "id": "w:Mount Damavand",
+   "name": "Mount Damavand",
+   "title": "Mount Damavand",
+   "tier": "uncommon",
+   "accept": [
+    "damavand",
+    "mount damavand"
+   ]
+  },
+  {
+   "id": "w:Mount Cotopaxi",
+   "name": "Mount Cotopaxi",
+   "title": "Mount Cotopaxi",
+   "tier": "uncommon",
+   "accept": [
+    "cotopaxi",
+    "mount cotopaxi"
+   ]
+  },
+  {
+   "id": "w:Chimborazo",
+   "name": "Chimborazo",
+   "title": "Chimborazo",
+   "tier": "uncommon",
+   "accept": [
+    "chimborazo",
+    "mount chimborazo"
+   ]
+  },
+  {
+   "id": "w:Mount Ruapehu",
+   "name": "Mount Ruapehu",
+   "title": "Mount Ruapehu",
+   "tier": "uncommon",
+   "accept": [
+    "mount ruapehu",
+    "ruapehu"
+   ]
+  },
+  {
+   "id": "w:Mount Taranaki",
+   "name": "Mount Taranaki",
+   "title": "Mount Taranaki",
+   "tier": "uncommon",
+   "accept": [
+    "mount egmont",
+    "mount taranaki",
+    "taranaki"
+   ]
+  },
+  {
+   "id": "w:Mount Erebus",
+   "name": "Mount Erebus",
+   "title": "Mount Erebus",
+   "tier": "uncommon",
+   "accept": [
+    "erebus",
+    "mount erebus"
+   ]
+  },
+  {
+   "id": "w:Nanda Devi",
+   "name": "Nanda Devi",
+   "title": "Nanda Devi",
+   "tier": "rare",
+   "accept": [
+    "nanda devi"
+   ]
+  },
+  {
+   "id": "w:Mount Meru",
+   "name": "Mount Meru",
+   "title": "Mount Meru",
+   "tier": "rare",
+   "accept": [
+    "meru",
+    "mount meru"
+   ]
+  },
+  {
+   "id": "w:Mount Stanley",
+   "name": "Mount Stanley",
+   "title": "Mount Stanley",
+   "tier": "rare",
+   "accept": [
+    "mount stanley",
+    "stanley"
+   ]
+  },
+  {
+   "id": "w:Mount Toubkal",
+   "name": "Mount Toubkal",
+   "title": "Mount Toubkal",
+   "tier": "rare",
+   "accept": [
+    "mount toubkal",
+    "toubkal"
+   ]
+  },
+  {
+   "id": "w:Mount Cameroon",
+   "name": "Mount Cameroon",
+   "title": "Mount Cameroon",
+   "tier": "rare",
+   "accept": [
+    "cameroon mountain",
+    "mount cameroon"
+   ]
+  },
+  {
+   "id": "w:Mount Nyiragongo",
+   "name": "Mount Nyiragongo",
+   "title": "Mount Nyiragongo",
+   "tier": "rare",
+   "accept": [
+    "mount nyiragongo",
+    "nyiragongo"
+   ]
+  },
+  {
+   "id": "w:Mount Athos",
+   "name": "Mount Athos",
+   "title": "Mount Athos",
+   "tier": "rare",
+   "accept": [
+    "athos",
+    "mount athos"
+   ]
+  },
+  {
+   "id": "w:Mount Hermon",
+   "name": "Mount Hermon",
+   "title": "Mount Hermon",
+   "tier": "rare",
+   "accept": [
+    "hermon",
+    "mount hermon"
+   ]
+  },
+  {
+   "id": "w:Mount Carmel",
+   "name": "Mount Carmel",
+   "title": "Mount Carmel",
+   "tier": "rare",
+   "accept": [
+    "carmel",
+    "mount carmel"
+   ]
+  },
+  {
+   "id": "w:Mount Tabor",
+   "name": "Mount Tabor",
+   "title": "Mount Tabor",
+   "tier": "rare",
+   "accept": [
+    "mount tabor",
+    "tabor"
+   ]
+  },
+  {
+   "id": "w:Mount Nebo",
+   "name": "Mount Nebo",
+   "title": "Mount Nebo",
+   "tier": "rare",
+   "accept": [
+    "mount nebo",
+    "nebo"
+   ]
+  },
+  {
+   "id": "w:Mount Kazbek",
+   "name": "Mount Kazbek",
+   "title": "Mount Kazbek",
+   "tier": "rare",
+   "accept": [
+    "kazbek",
+    "mount kazbek"
+   ]
+  },
+  {
+   "id": "w:Mount Triglav",
+   "name": "Mount Triglav",
+   "title": "Mount Triglav",
+   "tier": "rare",
+   "accept": [
+    "mount triglav",
+    "triglav"
+   ]
+  },
+  {
+   "id": "w:Mount Musala",
+   "name": "Mount Musala",
+   "title": "Mount Musala",
+   "tier": "rare",
+   "accept": [
+    "mount musala",
+    "musala"
+   ]
+  },
+  {
+   "id": "w:Piz Bernina",
+   "name": "Piz Bernina",
+   "title": "Piz Bernina",
+   "tier": "rare",
+   "accept": [
+    "piz bernina"
+   ]
+  },
+  {
+   "id": "w:Weisshorn",
+   "name": "Weisshorn",
+   "title": "Weisshorn",
+   "tier": "rare",
+   "accept": [
+    "weisshorn"
+   ]
+  },
+  {
+   "id": "w:Dufourspitze",
+   "name": "Dufourspitze",
+   "title": "Dufourspitze",
+   "tier": "rare",
+   "accept": [
+    "dufourspitze"
+   ]
+  },
+  {
+   "id": "w:Gasherbrum I",
+   "name": "Gasherbrum I",
+   "title": "Gasherbrum I",
+   "tier": "rare",
+   "accept": [
+    "gasherbrum i"
+   ]
+  },
+  {
+   "id": "w:Masherbrum",
+   "name": "Masherbrum",
+   "title": "Masherbrum",
+   "tier": "rare",
+   "accept": [
+    "masherbrum"
+   ]
+  },
+  {
+   "id": "w:Mount Tongariro",
+   "name": "Mount Tongariro",
+   "title": "Mount Tongariro",
+   "tier": "buried",
+   "accept": [
+    "mount tongariro",
+    "tongariro"
+   ]
+  },
+  {
+   "id": "w:Mount Ngauruhoe",
+   "name": "Mount Ngauruhoe",
+   "title": "Mount Ngauruhoe",
+   "tier": "buried",
+   "accept": [
+    "mount ngauruhoe",
+    "ngauruhoe"
+   ]
+  },
+  {
+   "id": "w:Mount Aspiring",
+   "name": "Mount Aspiring",
+   "title": "Mount Aspiring",
+   "tier": "buried",
+   "accept": [
+    "aspiring",
+    "mount aspiring"
+   ]
+  },
+  {
+   "id": "w:Mount Wilhelm",
+   "name": "Mount Wilhelm",
+   "title": "Mount Wilhelm",
+   "tier": "buried",
+   "accept": [
+    "mount wilhelm",
+    "wilhelm"
+   ]
+  },
+  {
+   "id": "w:Huascarán",
+   "name": "Huascarán",
+   "title": "Huascarán",
+   "tier": "buried",
+   "accept": [
+    "huascaran",
+    "mount huascaran"
+   ]
+  },
+  {
+   "id": "w:Illimani",
+   "name": "Illimani",
+   "title": "Illimani",
+   "tier": "buried",
+   "accept": [
+    "illimani",
+    "mount illimani"
+   ]
+  },
+  {
+   "id": "w:Ojos del Salado",
+   "name": "Ojos del Salado",
+   "title": "Ojos del Salado",
+   "tier": "buried",
+   "accept": [
+    "mount ojos del salado",
+    "ojos del salado"
+   ]
+  },
+  {
+   "id": "w:Cerro Torre",
+   "name": "Cerro Torre",
+   "title": "Cerro Torre",
+   "tier": "buried",
+   "accept": [
+    "cerro torre",
+    "mount cerro torre"
+   ]
+  },
+  {
+   "id": "w:Fitz Roy",
+   "name": "Fitz Roy",
+   "title": "Fitz Roy",
+   "tier": "buried",
+   "accept": [
+    "cerro fitz roy",
+    "fitz roy",
+    "mount fitz roy"
+   ]
+  },
+  {
+   "id": "w:Mount Tai",
+   "name": "Mount Tai",
+   "title": "Mount Tai",
+   "tier": "buried",
+   "accept": [
+    "mount tai",
+    "tai shan",
+    "taishan"
+   ]
+  },
+  {
+   "id": "w:Mount Huang",
+   "name": "Mount Huang",
+   "title": "Mount Huang",
+   "tier": "buried",
+   "accept": [
+    "huangshan",
+    "mount huang",
+    "yellow mountain"
+   ]
+  },
+  {
+   "id": "w:Mount Emei",
+   "name": "Mount Emei",
+   "title": "Mount Emei",
+   "tier": "buried",
+   "accept": [
+    "emeishan",
+    "mount emei"
+   ]
+  },
+  {
+   "id": "w:Haramosh",
+   "name": "Haramosh",
+   "title": "Haramosh",
+   "tier": "gem",
+   "accept": [
+    "haramosh"
+   ]
+  },
+  {
+   "id": "w:Kunyang Chhish",
+   "name": "Kunyang Chhish",
+   "title": "Kunyang Chhish",
+   "tier": "gem",
+   "accept": [
+    "kunyang chhish"
+   ]
+  },
+  {
+   "id": "w:Saser Kangri",
+   "name": "Saser Kangri",
+   "title": "Saser Kangri",
+   "tier": "gem",
+   "accept": [
+    "saser kangri"
+   ]
+  },
+  {
+   "id": "w:Mount Belukha",
+   "name": "Mount Belukha",
+   "title": "Mount Belukha",
+   "tier": "gem",
+   "accept": [
+    "belukha",
+    "mount belukha"
+   ]
+  }
+ ]
+}

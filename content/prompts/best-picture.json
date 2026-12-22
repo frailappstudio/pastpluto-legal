@@ -1,0 +1,1091 @@
+{
+ "id": "best-picture",
+ "prompt": "Name a film that won the Oscar for Best Picture",
+ "answers": [
+  {
+   "id": "Q117085614",
+   "name": "One Battle After Another",
+   "title": "One Battle After Another",
+   "tier": "known",
+   "views": 10880921,
+   "accept": [
+    "1 battle after another",
+    "baktan cross",
+    "battle of baktan cross",
+    "bc project",
+    "desert highway",
+    "one battle after another"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q108839994",
+   "name": "Oppenheimer",
+   "title": "Oppenheimer (film)",
+   "tier": "common",
+   "views": 3487482,
+   "accept": [
+    "oppenheimer",
+    "oppenheimer 2023",
+    "oppenheimer film"
+   ]
+  },
+  {
+   "id": "Q47703",
+   "name": "The Godfather",
+   "title": "The Godfather",
+   "tier": "common",
+   "views": 2523412,
+   "accept": [
+    "godfather",
+    "godfather 1",
+    "godfather i",
+    "godfather part 1",
+    "godfather part i"
+   ]
+  },
+  {
+   "id": "Q44578",
+   "name": "Titanic",
+   "title": "Titanic (1997 film)",
+   "tier": "common",
+   "views": 2266605,
+   "accept": [
+    "titanic"
+   ]
+  },
+  {
+   "id": "Q183081",
+   "name": "No Country for Old Men",
+   "title": "No Country for Old Men",
+   "tier": "known",
+   "views": 2120979,
+   "accept": [
+    "no country for old men",
+    "no country for old men film",
+    "no coutry for old men"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q123185887",
+   "name": "Anora",
+   "title": "Anora",
+   "tier": "known",
+   "views": 1732038,
+   "accept": [
+    "anora"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q133654",
+   "name": "The Silence of the Lambs",
+   "title": "The Silence of the Lambs (film)",
+   "tier": "known",
+   "views": 1645740,
+   "accept": [
+    "silence of the lamb",
+    "silence of the lambs"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q172975",
+   "name": "The Departed",
+   "title": "The Departed",
+   "tier": "known",
+   "views": 1630734,
+   "accept": [
+    "departed"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "common"
+  },
+  {
+   "id": "Q128518",
+   "name": "Gladiator",
+   "title": "Gladiator (2000 film)",
+   "tier": "common",
+   "views": 1627291,
+   "accept": [
+    "gladiator",
+    "gladiator 1",
+    "gladiator i",
+    "gladiators"
+   ]
+  },
+  {
+   "id": "Q83808444",
+   "name": "Everything Everywhere All at Once",
+   "title": "Everything Everywhere All at Once",
+   "tier": "common",
+   "views": 1552293,
+   "accept": [
+    "anything anywhere all at once",
+    "anything everywhere all at once",
+    "eeaao",
+    "everything anywhere all at once",
+    "everything everywhere all at once"
+   ]
+  },
+  {
+   "id": "Q188652",
+   "name": "Rocky",
+   "title": "Rocky",
+   "tier": "known",
+   "views": 1509314,
+   "accept": [
+    "rocky",
+    "rocky 1",
+    "rocky i"
+   ]
+  },
+  {
+   "id": "Q134773",
+   "name": "Forrest Gump",
+   "title": "Forrest Gump",
+   "tier": "common",
+   "views": 1506317,
+   "accept": [
+    "forest gump",
+    "forrest gump"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q483941",
+   "name": "Schindler's List",
+   "title": "Schindler's List",
+   "tier": "known",
+   "views": 1484441,
+   "accept": [
+    "schindlers list",
+    "shindlers list"
+   ]
+  },
+  {
+   "id": "Q60072",
+   "name": "The Sound of Music",
+   "title": "The Sound of Music (film)",
+   "tier": "known",
+   "views": 1468238,
+   "accept": [
+    "sound of music"
+   ]
+  },
+  {
+   "id": "Q2875",
+   "name": "Gone with the Wind",
+   "title": "Gone with the Wind (film)",
+   "tier": "known",
+   "views": 1466061,
+   "accept": [
+    "gone with the wind",
+    "gone with the wind 1939",
+    "gwtw"
+   ]
+  },
+  {
+   "id": "Q48673898",
+   "name": "Green Book",
+   "title": "Green Book (film)",
+   "tier": "known",
+   "views": 1363296,
+   "accept": [
+    "green book"
+   ]
+  },
+  {
+   "id": "Q61448040",
+   "name": "Parasite",
+   "title": "Parasite (2019 film)",
+   "tier": "common",
+   "views": 1327488,
+   "accept": [
+    "gisaengchung",
+    "parasite"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q184768",
+   "name": "The Godfather Part II",
+   "title": "The Godfather Part II",
+   "tier": "known",
+   "views": 1318465,
+   "accept": [
+    "godfather 2",
+    "godfather ii",
+    "godfather part 2",
+    "godfather part ii",
+    "godfather part two",
+    "godfather pt 2",
+    "godfather pt ii"
+   ]
+  },
+  {
+   "id": "Q228186",
+   "name": "Lawrence of Arabia",
+   "title": "Lawrence of Arabia (film)",
+   "tier": "known",
+   "views": 1216048,
+   "accept": [
+    "lawrence of arabia"
+   ]
+  },
+  {
+   "id": "Q132689",
+   "name": "Casablanca",
+   "title": "Casablanca (film)",
+   "tier": "known",
+   "views": 1177421,
+   "accept": [
+    "casablanca",
+    "casablanca film"
+   ]
+  },
+  {
+   "id": "Q171669",
+   "name": "One Flew Over the Cuckoo's Nest",
+   "title": "One Flew Over the Cuckoo's Nest (film)",
+   "tier": "known",
+   "views": 1052428,
+   "accept": [
+    "1 flew over the cuckoos nest",
+    "one flew over the cuckoos nest"
+   ]
+  },
+  {
+   "id": "Q25139",
+   "name": "American Beauty",
+   "title": "American Beauty (1999 film)",
+   "tier": "known",
+   "views": 1038721,
+   "accept": [
+    "american beauty"
+   ]
+  },
+  {
+   "id": "Q59653",
+   "name": "Argo",
+   "title": "Argo (2012 film)",
+   "tier": "uncommon",
+   "views": 986595,
+   "accept": [
+    "argo"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q131074",
+   "name": "The Lord of the Rings: The Return of the King",
+   "title": "The Lord of the Rings: The Return of the King",
+   "tier": "common",
+   "views": 954512,
+   "accept": [
+    "lord of the rings 3",
+    "lord of the rings 3rd movie",
+    "lord of the rings return of the king",
+    "lord of the rings the return of the king",
+    "lotr the return of the king",
+    "return of the king"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q21527875",
+   "name": "Moonlight",
+   "title": "Moonlight (2016 film)",
+   "tier": "known",
+   "views": 941144,
+   "accept": [
+    "moonlight"
+   ]
+  },
+  {
+   "id": "Q3023357",
+   "name": "12 Years a Slave",
+   "title": "12 Years a Slave (film)",
+   "tier": "known",
+   "views": 931363,
+   "accept": [
+    "12 years a slave",
+    "12 years a slave film",
+    "twelve years a slave"
+   ]
+  },
+  {
+   "id": "Q162729",
+   "name": "Braveheart",
+   "title": "Braveheart",
+   "tier": "known",
+   "views": 918472,
+   "accept": [
+    "braveheart"
+   ]
+  },
+  {
+   "id": "Q201674",
+   "name": "The Deer Hunter",
+   "title": "The Deer Hunter",
+   "tier": "uncommon",
+   "views": 916872,
+   "accept": [
+    "deer hunter",
+    "deerhunter"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q180098",
+   "name": "Ben-Hur",
+   "title": "Ben-Hur (1959 film)",
+   "tier": "uncommon",
+   "views": 876089,
+   "accept": [
+    "ben hur"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q190956",
+   "name": "Amadeus",
+   "title": "Amadeus (film)",
+   "tier": "uncommon",
+   "views": 869001,
+   "accept": [
+    "amadeus"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q188000",
+   "name": "Crash",
+   "title": "Crash (2004 film)",
+   "tier": "uncommon",
+   "views": 824658,
+   "accept": [
+    "crash"
+   ]
+  },
+  {
+   "id": "Q125076",
+   "name": "Slumdog Millionaire",
+   "title": "Slumdog Millionaire",
+   "tier": "known",
+   "views": 797552,
+   "accept": [
+    "slum dog millionaire",
+    "slumdog milionaire",
+    "slumdog millionaire",
+    "slumdog millionare",
+    "slumdog millionnaire"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q188845",
+   "name": "Rain Man",
+   "title": "Rain Man",
+   "tier": "uncommon",
+   "views": 768210,
+   "accept": [
+    "rain man",
+    "rainman"
+   ]
+  },
+  {
+   "id": "Q26698156",
+   "name": "The Shape of Water",
+   "title": "The Shape of Water",
+   "tier": "uncommon",
+   "views": 762539,
+   "accept": [
+    "shape of water"
+   ]
+  },
+  {
+   "id": "Q13255497",
+   "name": "Birdman",
+   "title": "Birdman (film)",
+   "tier": "uncommon",
+   "views": 729039,
+   "accept": [
+    "birdman",
+    "birdman or",
+    "birdman or the unexpected virtue of ignorance"
+   ]
+  },
+  {
+   "id": "Q184255",
+   "name": "Million Dollar Baby",
+   "title": "Million Dollar Baby",
+   "tier": "uncommon",
+   "views": 719577,
+   "accept": [
+    "million dollar baby",
+    "million dollar baby awards"
+   ]
+  },
+  {
+   "id": "Q190643",
+   "name": "Platoon",
+   "title": "Platoon (film)",
+   "tier": "uncommon",
+   "views": 714934,
+   "accept": [
+    "platoon"
+   ]
+  },
+  {
+   "id": "Q104137",
+   "name": "Unforgiven",
+   "title": "Unforgiven",
+   "tier": "uncommon",
+   "views": 713679,
+   "accept": [
+    "unforgiven"
+   ]
+  },
+  {
+   "id": "Q61696",
+   "name": "Midnight Cowboy",
+   "title": "Midnight Cowboy",
+   "tier": "uncommon",
+   "views": 696176,
+   "accept": [
+    "midnight cowboy"
+   ]
+  },
+  {
+   "id": "Q18154496",
+   "name": "Spotlight",
+   "title": "Spotlight (film)",
+   "tier": "uncommon",
+   "views": 662577,
+   "accept": [
+    "spotlight"
+   ]
+  },
+  {
+   "id": "Q193577",
+   "name": "Kramer vs. Kramer",
+   "title": "Kramer vs. Kramer",
+   "tier": "uncommon",
+   "views": 619987,
+   "accept": [
+    "cramer vs cramer",
+    "kramer v kramer",
+    "kramer versus kramer",
+    "kramer vs kramer"
+   ]
+  },
+  {
+   "id": "Q104686893",
+   "name": "CODA",
+   "title": "CODA (2021 film)",
+   "tier": "uncommon",
+   "views": 619040,
+   "accept": [
+    "coda"
+   ]
+  },
+  {
+   "id": "Q188718",
+   "name": "The Bridge on the River Kwai",
+   "title": "The Bridge on the River Kwai",
+   "tier": "uncommon",
+   "views": 584268,
+   "accept": [
+    "bridge on the river kwai"
+   ]
+  },
+  {
+   "id": "Q61740820",
+   "name": "Nomadland",
+   "title": "Nomadland",
+   "tier": "uncommon",
+   "views": 581214,
+   "accept": [
+    "nomad land",
+    "nomadland"
+   ]
+  },
+  {
+   "id": "Q185071",
+   "name": "Terms of Endearment",
+   "title": "Terms of Endearment",
+   "tier": "uncommon",
+   "views": 574626,
+   "accept": [
+    "terms of endearment"
+   ]
+  },
+  {
+   "id": "Q20456",
+   "name": "Dances With Wolves",
+   "title": "Dances With Wolves",
+   "tier": "uncommon",
+   "views": 563842,
+   "accept": [
+    "dances with the wolves",
+    "dances with wolfs",
+    "dances with wolves",
+    "dancing with wolves"
+   ]
+  },
+  {
+   "id": "Q160060",
+   "name": "The King's Speech",
+   "title": "The King's Speech",
+   "tier": "known",
+   "views": 563253,
+   "accept": [
+    "kings speech"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q212775",
+   "name": "The Last Emperor",
+   "title": "The Last Emperor",
+   "tier": "uncommon",
+   "views": 510094,
+   "accept": [
+    "last emperor",
+    "last emporer",
+    "le dernier empereur",
+    "lultimo imperatore"
+   ]
+  },
+  {
+   "id": "Q207921",
+   "name": "Chariots of Fire",
+   "title": "Chariots of Fire",
+   "tier": "uncommon",
+   "views": 501238,
+   "accept": [
+    "chariots of fire"
+   ]
+  },
+  {
+   "id": "Q63026",
+   "name": "The English Patient",
+   "title": "The English Patient (film)",
+   "tier": "uncommon",
+   "views": 495270,
+   "accept": [
+    "english patient",
+    "english patient film"
+   ]
+  },
+  {
+   "id": "Q182944",
+   "name": "Shakespeare in Love",
+   "title": "Shakespeare in Love",
+   "tier": "known",
+   "views": 493230,
+   "accept": [
+    "shakespeare in love"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q183066",
+   "name": "The Hurt Locker",
+   "title": "The Hurt Locker",
+   "tier": "uncommon",
+   "views": 491569,
+   "accept": [
+    "hurt locker"
+   ]
+  },
+  {
+   "id": "Q189889",
+   "name": "Chicago",
+   "title": "Chicago (2002 film)",
+   "tier": "known",
+   "views": 486082,
+   "accept": [
+    "chicago"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q62665",
+   "name": "The Sting",
+   "title": "The Sting",
+   "tier": "uncommon",
+   "views": 474743,
+   "accept": [
+    "sting"
+   ]
+  },
+  {
+   "id": "Q220735",
+   "name": "The French Connection",
+   "title": "The French Connection (film)",
+   "tier": "rare",
+   "views": 444429,
+   "accept": [
+    "french connection"
+   ]
+  },
+  {
+   "id": "Q202211",
+   "name": "Gandhi",
+   "title": "Gandhi (film)",
+   "tier": "rare",
+   "views": 434689,
+   "accept": [
+    "gandhi"
+   ]
+  },
+  {
+   "id": "Q211372",
+   "name": "On the Waterfront",
+   "title": "On the Waterfront",
+   "tier": "rare",
+   "views": 429071,
+   "accept": [
+    "on the waterfront"
+   ]
+  },
+  {
+   "id": "Q208266",
+   "name": "Out of Africa",
+   "title": "Out of Africa (film)",
+   "tier": "rare",
+   "views": 421459,
+   "accept": [
+    "out of africa"
+   ]
+  },
+  {
+   "id": "Q273704",
+   "name": "West Side Story",
+   "title": "West Side Story (1961 film)",
+   "tier": "rare",
+   "views": 406970,
+   "accept": [
+    "west side story"
+   ]
+  },
+  {
+   "id": "Q164103",
+   "name": "A Beautiful Mind",
+   "title": "A Beautiful Mind",
+   "tier": "rare",
+   "views": 388633,
+   "accept": [
+    "a beautiful mind",
+    "beautiful mind"
+   ]
+  },
+  {
+   "id": "Q201215",
+   "name": "My Fair Lady",
+   "title": "My Fair Lady (film)",
+   "tier": "rare",
+   "views": 380123,
+   "accept": [
+    "my fair lady"
+   ]
+  },
+  {
+   "id": "Q200299",
+   "name": "All About Eve",
+   "title": "All About Eve",
+   "tier": "rare",
+   "views": 370854,
+   "accept": [
+    "all about eve"
+   ]
+  },
+  {
+   "id": "Q622240",
+   "name": "In the Heat of the Night",
+   "title": "In the Heat of the Night (film)",
+   "tier": "rare",
+   "views": 346891,
+   "accept": [
+    "in the heat of the night"
+   ]
+  },
+  {
+   "id": "Q211373",
+   "name": "Driving Miss Daisy",
+   "title": "Driving Miss Daisy",
+   "tier": "rare",
+   "views": 346139,
+   "accept": [
+    "driving miss daisy",
+    "driving ms daisy"
+   ]
+  },
+  {
+   "id": "Q233464",
+   "name": "Annie Hall",
+   "title": "Annie Hall",
+   "tier": "rare",
+   "views": 336085,
+   "accept": [
+    "annie hall"
+   ]
+  },
+  {
+   "id": "Q503313",
+   "name": "Ordinary People",
+   "title": "Ordinary People",
+   "tier": "rare",
+   "views": 333427,
+   "accept": [
+    "ordinary people"
+   ]
+  },
+  {
+   "id": "Q270510",
+   "name": "The Apartment",
+   "title": "The Apartment",
+   "tier": "rare",
+   "views": 331646,
+   "accept": [
+    "apartment"
+   ]
+  },
+  {
+   "id": "Q204212",
+   "name": "Rebecca",
+   "title": "Rebecca (1940 film)",
+   "tier": "rare",
+   "views": 329667,
+   "accept": [
+    "rebecca"
+   ]
+  },
+  {
+   "id": "Q141359",
+   "name": "Oliver!",
+   "title": "Oliver! (film)",
+   "tier": "rare",
+   "views": 301808,
+   "accept": [
+    "oliver"
+   ]
+  },
+  {
+   "id": "Q272599",
+   "name": "All Quiet on the Western Front",
+   "title": "All Quiet on the Western Front (1930 film)",
+   "tier": "rare",
+   "views": 283874,
+   "accept": [
+    "a louest rien de nouveau",
+    "all quiet on the western front"
+   ]
+  },
+  {
+   "id": "Q207588",
+   "name": "From Here to Eternity",
+   "title": "From Here to Eternity",
+   "tier": "rare",
+   "views": 283295,
+   "accept": [
+    "from here to eternity"
+   ]
+  },
+  {
+   "id": "Q218999",
+   "name": "A Man for All Seasons",
+   "title": "A Man for All Seasons (1966 film)",
+   "tier": "rare",
+   "views": 276085,
+   "accept": [
+    "a man for all seasons",
+    "man for all seasons"
+   ]
+  },
+  {
+   "id": "Q645094",
+   "name": "The Best Years of Our Lives",
+   "title": "The Best Years of Our Lives",
+   "tier": "rare",
+   "views": 269557,
+   "accept": [
+    "best years of our lives"
+   ]
+  },
+  {
+   "id": "Q208632",
+   "name": "It Happened One Night",
+   "title": "It Happened One Night",
+   "tier": "rare",
+   "views": 264060,
+   "accept": [
+    "it happened one night"
+   ]
+  },
+  {
+   "id": "Q217220",
+   "name": "Patton",
+   "title": "Patton (film)",
+   "tier": "rare",
+   "views": 256015,
+   "accept": [
+    "patton"
+   ]
+  },
+  {
+   "id": "Q171861",
+   "name": "The Artist",
+   "title": "The Artist (film)",
+   "tier": "rare",
+   "views": 244174,
+   "accept": [
+    "artist"
+   ]
+  },
+  {
+   "id": "Q244448",
+   "name": "How Green Was My Valley",
+   "title": "How Green Was My Valley (film)",
+   "tier": "rare",
+   "views": 198404,
+   "accept": [
+    "how green was my valley"
+   ]
+  },
+  {
+   "id": "Q237116",
+   "name": "Marty",
+   "title": "Marty (film)",
+   "tier": "rare",
+   "views": 192891,
+   "accept": [
+    "marty"
+   ]
+  },
+  {
+   "id": "Q577757",
+   "name": "Gigi",
+   "title": "Gigi (1958 film)",
+   "tier": "buried",
+   "views": 176041,
+   "accept": [
+    "gigi"
+   ]
+  },
+  {
+   "id": "Q747570",
+   "name": "An American in Paris",
+   "title": "An American in Paris (film)",
+   "tier": "buried",
+   "views": 167131,
+   "accept": [
+    "american in paris",
+    "an american in paris",
+    "an american in paris 1951 film"
+   ]
+  },
+  {
+   "id": "Q696057",
+   "name": "Around the World in 80 Days",
+   "title": "Around the World in 80 Days (1956 film)",
+   "tier": "buried",
+   "views": 163661,
+   "accept": [
+    "around the world in 80 days",
+    "around the world in eighty days"
+   ]
+  },
+  {
+   "id": "Q272036",
+   "name": "Wings",
+   "title": "Wings (1927 film)",
+   "tier": "buried",
+   "views": 140853,
+   "accept": [
+    "wings"
+   ]
+  },
+  {
+   "id": "Q641061",
+   "name": "The Greatest Show on Earth",
+   "title": "The Greatest Show on Earth (film)",
+   "tier": "buried",
+   "views": 132183,
+   "accept": [
+    "greatest show on earth"
+   ]
+  },
+  {
+   "id": "Q246656",
+   "name": "Grand Hotel",
+   "title": "Grand Hotel (1932 film)",
+   "tier": "buried",
+   "views": 117524,
+   "accept": [
+    "grand hotel"
+   ]
+  },
+  {
+   "id": "Q478371",
+   "name": "Mrs. Miniver",
+   "title": "Mrs. Miniver",
+   "tier": "buried",
+   "views": 114698,
+   "accept": [
+    "mrs miniver",
+    "mrs minniver"
+   ]
+  },
+  {
+   "id": "Q637835",
+   "name": "You Can't Take It with You",
+   "title": "You Can't Take It with You (film)",
+   "tier": "buried",
+   "views": 108583,
+   "accept": [
+    "you cant take it with you"
+   ]
+  },
+  {
+   "id": "Q898840",
+   "name": "Gentleman's Agreement",
+   "title": "Gentleman's Agreement",
+   "tier": "buried",
+   "views": 102716,
+   "accept": [
+    "gentlemans agreement"
+   ]
+  },
+  {
+   "id": "Q468877",
+   "name": "Going My Way",
+   "title": "Going My Way",
+   "tier": "buried",
+   "views": 98822,
+   "accept": [
+    "going my way"
+   ]
+  },
+  {
+   "id": "Q237134",
+   "name": "The Lost Weekend",
+   "title": "The Lost Weekend",
+   "tier": "buried",
+   "views": 95017,
+   "accept": [
+    "lost weekend"
+   ]
+  },
+  {
+   "id": "Q313315",
+   "name": "Tom Jones",
+   "title": "Tom Jones (1963 film)",
+   "tier": "buried",
+   "views": 94208,
+   "accept": [
+    "tom jones"
+   ]
+  },
+  {
+   "id": "Q251997",
+   "name": "Cimarron",
+   "title": "Cimarron (1931 film)",
+   "tier": "buried",
+   "views": 91456,
+   "accept": [
+    "cimarron"
+   ]
+  },
+  {
+   "id": "Q329709",
+   "name": "Mutiny on the Bounty",
+   "title": "Mutiny on the Bounty (1935 film)",
+   "tier": "buried",
+   "views": 86688,
+   "accept": [
+    "mutiny on the bounty"
+   ]
+  },
+  {
+   "id": "Q817159",
+   "name": "All the King's Men",
+   "title": "All the King's Men (1949 film)",
+   "tier": "buried",
+   "views": 78950,
+   "accept": [
+    "all the kings men"
+   ]
+  },
+  {
+   "id": "Q27178",
+   "name": "Hamlet",
+   "title": "Hamlet (1948 film)",
+   "tier": "buried",
+   "views": 62067,
+   "accept": [
+    "hamlet"
+   ],
+   "note": "recent winners and famous titles skew pageviews",
+   "autoTier": "gem"
+  },
+  {
+   "id": "Q463620",
+   "name": "The Broadway Melody",
+   "title": "The Broadway Melody",
+   "tier": "gem",
+   "views": 53605,
+   "accept": [
+    "broadway melody"
+   ]
+  },
+  {
+   "id": "Q470218",
+   "name": "The Great Ziegfeld",
+   "title": "The Great Ziegfeld",
+   "tier": "gem",
+   "views": 52123,
+   "accept": [
+    "great ziegfeld"
+   ]
+  },
+  {
+   "id": "Q753107",
+   "name": "Cavalcade",
+   "title": "Cavalcade (1933 film)",
+   "tier": "gem",
+   "views": 39286,
+   "accept": [
+    "cavalcade"
+   ]
+  },
+  {
+   "id": "Q738552",
+   "name": "The Life of Emile Zola",
+   "title": "The Life of Emile Zola",
+   "tier": "gem",
+   "views": 33405,
+   "accept": [
+    "life of emile zola"
+   ]
+  }
+ ]
+}

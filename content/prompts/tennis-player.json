@@ -1,0 +1,1775 @@
+{
+ "id": "tennis-player",
+ "prompt": "Name a tennis player",
+ "answers": [
+  {
+   "id": "w:Roger Federer",
+   "name": "Roger Federer",
+   "title": "Roger Federer",
+   "tier": "common",
+   "accept": [
+    "fed",
+    "federer",
+    "roger federer"
+   ]
+  },
+  {
+   "id": "w:Rafael Nadal",
+   "name": "Rafael Nadal",
+   "title": "Rafael Nadal",
+   "tier": "common",
+   "accept": [
+    "nadal",
+    "rafa",
+    "rafael nadal"
+   ]
+  },
+  {
+   "id": "w:Novak Djokovic",
+   "name": "Novak Djokovic",
+   "title": "Novak Djokovic",
+   "tier": "common",
+   "accept": [
+    "djoker",
+    "djokovic",
+    "nole",
+    "novak djokovic"
+   ]
+  },
+  {
+   "id": "w:Serena Williams",
+   "name": "Serena Williams",
+   "title": "Serena Williams",
+   "tier": "common",
+   "accept": [
+    "serena",
+    "serena williams"
+   ]
+  },
+  {
+   "id": "w:Venus Williams",
+   "name": "Venus Williams",
+   "title": "Venus Williams",
+   "tier": "common",
+   "accept": [
+    "venus",
+    "venus williams"
+   ]
+  },
+  {
+   "id": "w:Andy Murray",
+   "name": "Andy Murray",
+   "title": "Andy Murray",
+   "tier": "common",
+   "accept": [
+    "andy murray",
+    "murray"
+   ]
+  },
+  {
+   "id": "w:Pete Sampras",
+   "name": "Pete Sampras",
+   "title": "Pete Sampras",
+   "tier": "common",
+   "accept": [
+    "pete sampras",
+    "sampras"
+   ]
+  },
+  {
+   "id": "w:Andre Agassi",
+   "name": "Andre Agassi",
+   "title": "Andre Agassi",
+   "tier": "common",
+   "accept": [
+    "agassi",
+    "andre agassi"
+   ]
+  },
+  {
+   "id": "w:Steffi Graf",
+   "name": "Steffi Graf",
+   "title": "Steffi Graf",
+   "tier": "common",
+   "accept": [
+    "graf",
+    "steffi graf"
+   ]
+  },
+  {
+   "id": "w:Maria Sharapova",
+   "name": "Maria Sharapova",
+   "title": "Maria Sharapova",
+   "tier": "common",
+   "accept": [
+    "maria sharapova",
+    "sharapova"
+   ]
+  },
+  {
+   "id": "w:Carlos Alcaraz",
+   "name": "Carlos Alcaraz",
+   "title": "Carlos Alcaraz",
+   "tier": "known",
+   "accept": [
+    "alcaraz",
+    "carlos alcaraz"
+   ]
+  },
+  {
+   "id": "w:Jannik Sinner",
+   "name": "Jannik Sinner",
+   "title": "Jannik Sinner",
+   "tier": "known",
+   "accept": [
+    "jannik sinner",
+    "sinner"
+   ]
+  },
+  {
+   "id": "w:Naomi Osaka",
+   "name": "Naomi Osaka",
+   "title": "Naomi Osaka",
+   "tier": "known",
+   "accept": [
+    "naomi osaka",
+    "osaka"
+   ]
+  },
+  {
+   "id": "w:Ashleigh Barty",
+   "name": "Ashleigh Barty",
+   "title": "Ashleigh Barty",
+   "tier": "known",
+   "accept": [
+    "ash barty",
+    "ashleigh barty",
+    "barty"
+   ]
+  },
+  {
+   "id": "w:Iga Świątek",
+   "name": "Iga Świątek",
+   "title": "Iga Świątek",
+   "tier": "known",
+   "accept": [
+    "iga",
+    "iga swiatek",
+    "swiatek"
+   ]
+  },
+  {
+   "id": "w:Coco Gauff",
+   "name": "Coco Gauff",
+   "title": "Coco Gauff",
+   "tier": "known",
+   "accept": [
+    "coco gauff",
+    "gauff"
+   ]
+  },
+  {
+   "id": "w:Aryna Sabalenka",
+   "name": "Aryna Sabalenka",
+   "title": "Aryna Sabalenka",
+   "tier": "known",
+   "accept": [
+    "aryna sabalenka",
+    "sabalenka"
+   ]
+  },
+  {
+   "id": "w:Emma Raducanu",
+   "name": "Emma Raducanu",
+   "title": "Emma Raducanu",
+   "tier": "known",
+   "accept": [
+    "emma raducanu",
+    "raducanu"
+   ]
+  },
+  {
+   "id": "w:Martina Navratilova",
+   "name": "Martina Navratilova",
+   "title": "Martina Navratilova",
+   "tier": "known",
+   "accept": [
+    "martina navratilova",
+    "navratilova"
+   ]
+  },
+  {
+   "id": "w:Chris Evert",
+   "name": "Chris Evert",
+   "title": "Chris Evert",
+   "tier": "known",
+   "accept": [
+    "chris evert",
+    "evert"
+   ]
+  },
+  {
+   "id": "w:Billie Jean King",
+   "name": "Billie Jean King",
+   "title": "Billie Jean King",
+   "tier": "known",
+   "accept": [
+    "billie jean king",
+    "bjk",
+    "king"
+   ]
+  },
+  {
+   "id": "w:Monica Seles",
+   "name": "Monica Seles",
+   "title": "Monica Seles",
+   "tier": "known",
+   "accept": [
+    "monica seles",
+    "seles"
+   ]
+  },
+  {
+   "id": "w:Martina Hingis",
+   "name": "Martina Hingis",
+   "title": "Martina Hingis",
+   "tier": "known",
+   "accept": [
+    "hingis",
+    "martina hingis"
+   ]
+  },
+  {
+   "id": "w:Justine Henin",
+   "name": "Justine Henin",
+   "title": "Justine Henin",
+   "tier": "known",
+   "accept": [
+    "henin",
+    "justine henin"
+   ]
+  },
+  {
+   "id": "w:Kim Clijsters",
+   "name": "Kim Clijsters",
+   "title": "Kim Clijsters",
+   "tier": "known",
+   "accept": [
+    "clijsters",
+    "kim clijsters"
+   ]
+  },
+  {
+   "id": "w:Boris Becker",
+   "name": "Boris Becker",
+   "title": "Boris Becker",
+   "tier": "known",
+   "accept": [
+    "becker",
+    "boris becker"
+   ]
+  },
+  {
+   "id": "w:Stefan Edberg",
+   "name": "Stefan Edberg",
+   "title": "Stefan Edberg",
+   "tier": "known",
+   "accept": [
+    "edberg",
+    "stefan edberg"
+   ]
+  },
+  {
+   "id": "w:Björn Borg",
+   "name": "Björn Borg",
+   "title": "Björn Borg",
+   "tier": "known",
+   "accept": [
+    "bjorn borg",
+    "borg"
+   ]
+  },
+  {
+   "id": "w:John McEnroe",
+   "name": "John McEnroe",
+   "title": "John McEnroe",
+   "tier": "known",
+   "accept": [
+    "john mcenroe",
+    "mac",
+    "mcenroe"
+   ]
+  },
+  {
+   "id": "w:Jimmy Connors",
+   "name": "Jimmy Connors",
+   "title": "Jimmy Connors",
+   "tier": "known",
+   "accept": [
+    "connors",
+    "jimmy connors"
+   ]
+  },
+  {
+   "id": "w:Ivan Lendl",
+   "name": "Ivan Lendl",
+   "title": "Ivan Lendl",
+   "tier": "known",
+   "accept": [
+    "ivan lendl",
+    "lendl"
+   ]
+  },
+  {
+   "id": "w:Rod Laver",
+   "name": "Rod Laver",
+   "title": "Rod Laver",
+   "tier": "known",
+   "accept": [
+    "laver",
+    "rod laver"
+   ]
+  },
+  {
+   "id": "w:Arthur Ashe",
+   "name": "Arthur Ashe",
+   "title": "Arthur Ashe",
+   "tier": "known",
+   "accept": [
+    "arthur ashe",
+    "ashe"
+   ]
+  },
+  {
+   "id": "w:Stan Wawrinka",
+   "name": "Stan Wawrinka",
+   "title": "Stan Wawrinka",
+   "tier": "known",
+   "accept": [
+    "stan the man",
+    "stan wawrinka",
+    "wawrinka"
+   ]
+  },
+  {
+   "id": "w:Daniil Medvedev",
+   "name": "Daniil Medvedev",
+   "title": "Daniil Medvedev",
+   "tier": "known",
+   "accept": [
+    "daniil medvedev",
+    "medvedev"
+   ]
+  },
+  {
+   "id": "w:Alexander Zverev",
+   "name": "Alexander Zverev",
+   "title": "Alexander Zverev",
+   "tier": "known",
+   "accept": [
+    "alexander zverev",
+    "sascha zverev",
+    "zverev"
+   ]
+  },
+  {
+   "id": "w:Stefanos Tsitsipas",
+   "name": "Stefanos Tsitsipas",
+   "title": "Stefanos Tsitsipas",
+   "tier": "known",
+   "accept": [
+    "stefanos tsitsipas",
+    "tsitsipas"
+   ]
+  },
+  {
+   "id": "w:Nick Kyrgios",
+   "name": "Nick Kyrgios",
+   "title": "Nick Kyrgios",
+   "tier": "known",
+   "accept": [
+    "kyrgios",
+    "nick kyrgios"
+   ]
+  },
+  {
+   "id": "w:Dominic Thiem",
+   "name": "Dominic Thiem",
+   "title": "Dominic Thiem",
+   "tier": "known",
+   "accept": [
+    "dominic thiem",
+    "thiem"
+   ]
+  },
+  {
+   "id": "w:Marin Čilić",
+   "name": "Marin Čilić",
+   "title": "Marin Čilić",
+   "tier": "known",
+   "accept": [
+    "cilic",
+    "marin cilic"
+   ]
+  },
+  {
+   "id": "w:Juan Martín del Potro",
+   "name": "Juan Martín del Potro",
+   "title": "Juan Martín del Potro",
+   "tier": "known",
+   "accept": [
+    "del potro",
+    "delpotro",
+    "juan martin del potro",
+    "potro"
+   ]
+  },
+  {
+   "id": "w:Lleyton Hewitt",
+   "name": "Lleyton Hewitt",
+   "title": "Lleyton Hewitt",
+   "tier": "known",
+   "accept": [
+    "hewitt",
+    "lleyton hewitt"
+   ]
+  },
+  {
+   "id": "w:Goran Ivanišević",
+   "name": "Goran Ivanišević",
+   "title": "Goran Ivanišević",
+   "tier": "known",
+   "accept": [
+    "goran ivanisevic",
+    "ivanisevic"
+   ]
+  },
+  {
+   "id": "w:Gustavo Kuerten",
+   "name": "Gustavo Kuerten",
+   "title": "Gustavo Kuerten",
+   "tier": "known",
+   "accept": [
+    "gustavo kuerten",
+    "kuerten"
+   ]
+  },
+  {
+   "id": "w:Marat Safin",
+   "name": "Marat Safin",
+   "title": "Marat Safin",
+   "tier": "known",
+   "accept": [
+    "marat safin",
+    "safin"
+   ]
+  },
+  {
+   "id": "w:Yevgeny Kafelnikov",
+   "name": "Yevgeny Kafelnikov",
+   "title": "Yevgeny Kafelnikov",
+   "tier": "known",
+   "accept": [
+    "kafelnikov",
+    "yevgeny kafelnikov"
+   ]
+  },
+  {
+   "id": "w:Patrick Rafter",
+   "name": "Patrick Rafter",
+   "title": "Patrick Rafter",
+   "tier": "known",
+   "accept": [
+    "patrick rafter",
+    "rafter"
+   ]
+  },
+  {
+   "id": "w:Michael Chang",
+   "name": "Michael Chang",
+   "title": "Michael Chang",
+   "tier": "known",
+   "accept": [
+    "chang",
+    "michael chang"
+   ]
+  },
+  {
+   "id": "w:Jim Courier",
+   "name": "Jim Courier",
+   "title": "Jim Courier",
+   "tier": "known",
+   "accept": [
+    "courier",
+    "jim courier"
+   ]
+  },
+  {
+   "id": "w:Mats Wilander",
+   "name": "Mats Wilander",
+   "title": "Mats Wilander",
+   "tier": "known",
+   "accept": [
+    "mats wilander",
+    "wilander"
+   ]
+  },
+  {
+   "id": "w:Tim Henman",
+   "name": "Tim Henman",
+   "title": "Tim Henman",
+   "tier": "known",
+   "accept": [
+    "henman",
+    "tim henman"
+   ]
+  },
+  {
+   "id": "w:Greg Rusedski",
+   "name": "Greg Rusedski",
+   "title": "Greg Rusedski",
+   "tier": "known",
+   "accept": [
+    "greg rusedski",
+    "rusedski"
+   ]
+  },
+  {
+   "id": "w:Sania Mirza",
+   "name": "Sania Mirza",
+   "title": "Sania Mirza",
+   "tier": "known",
+   "accept": [
+    "mirza",
+    "sania",
+    "sania mirza"
+   ]
+  },
+  {
+   "id": "w:Aisam-ul-Haq Qureshi",
+   "name": "Aisam-ul-Haq Qureshi",
+   "title": "Aisam-ul-Haq Qureshi",
+   "tier": "known",
+   "accept": [
+    "aisam",
+    "aisam qureshi",
+    "aisam ul haq qureshi",
+    "qureshi"
+   ]
+  },
+  {
+   "id": "w:Aqeel Khan",
+   "name": "Aqeel Khan",
+   "title": "Aqeel Khan",
+   "tier": "known",
+   "accept": [
+    "aqeel khan",
+    "khan"
+   ]
+  },
+  {
+   "id": "w:Rohan Bopanna",
+   "name": "Rohan Bopanna",
+   "title": "Rohan Bopanna",
+   "tier": "known",
+   "accept": [
+    "bopanna",
+    "rohan bopanna"
+   ]
+  },
+  {
+   "id": "w:Leander Paes",
+   "name": "Leander Paes",
+   "title": "Leander Paes",
+   "tier": "known",
+   "accept": [
+    "leander paes",
+    "paes"
+   ]
+  },
+  {
+   "id": "w:Mahesh Bhupathi",
+   "name": "Mahesh Bhupathi",
+   "title": "Mahesh Bhupathi",
+   "tier": "known",
+   "accept": [
+    "bhupathi",
+    "mahesh bhupathi"
+   ]
+  },
+  {
+   "id": "w:Vijay Amritraj",
+   "name": "Vijay Amritraj",
+   "title": "Vijay Amritraj",
+   "tier": "known",
+   "accept": [
+    "amritraj",
+    "vijay amritraj"
+   ]
+  },
+  {
+   "id": "w:Garbiñe Muguruza",
+   "name": "Garbiñe Muguruza",
+   "title": "Garbiñe Muguruza",
+   "tier": "uncommon",
+   "accept": [
+    "garbine muguruza",
+    "muguruza"
+   ]
+  },
+  {
+   "id": "w:Simona Halep",
+   "name": "Simona Halep",
+   "title": "Simona Halep",
+   "tier": "uncommon",
+   "accept": [
+    "halep",
+    "simona halep"
+   ]
+  },
+  {
+   "id": "w:Angelique Kerber",
+   "name": "Angelique Kerber",
+   "title": "Angelique Kerber",
+   "tier": "uncommon",
+   "accept": [
+    "angelique kerber",
+    "kerber"
+   ]
+  },
+  {
+   "id": "w:Caroline Wozniacki",
+   "name": "Caroline Wozniacki",
+   "title": "Caroline Wozniacki",
+   "tier": "uncommon",
+   "accept": [
+    "caroline wozniacki",
+    "wozniacki"
+   ]
+  },
+  {
+   "id": "w:Victoria Azarenka",
+   "name": "Victoria Azarenka",
+   "title": "Victoria Azarenka",
+   "tier": "uncommon",
+   "accept": [
+    "azarenka",
+    "victoria azarenka"
+   ]
+  },
+  {
+   "id": "w:Petra Kvitová",
+   "name": "Petra Kvitová",
+   "title": "Petra Kvitová",
+   "tier": "uncommon",
+   "accept": [
+    "kvitova",
+    "petra kvitova"
+   ]
+  },
+  {
+   "id": "w:Elena Rybakina",
+   "name": "Elena Rybakina",
+   "title": "Elena Rybakina",
+   "tier": "uncommon",
+   "accept": [
+    "elena rybakina",
+    "rybakina"
+   ]
+  },
+  {
+   "id": "w:Ons Jabeur",
+   "name": "Ons Jabeur",
+   "title": "Ons Jabeur",
+   "tier": "uncommon",
+   "accept": [
+    "jabeur",
+    "ons jabeur"
+   ]
+  },
+  {
+   "id": "w:Karolína Plíšková",
+   "name": "Karolína Plíšková",
+   "title": "Karolína Plíšková",
+   "tier": "uncommon",
+   "accept": [
+    "karolina pliskova",
+    "pliskova"
+   ]
+  },
+  {
+   "id": "w:Jelena Janković",
+   "name": "Jelena Janković",
+   "title": "Jelena Janković",
+   "tier": "uncommon",
+   "accept": [
+    "jankovic",
+    "jelena jankovic"
+   ]
+  },
+  {
+   "id": "w:Ana Ivanovic",
+   "name": "Ana Ivanovic",
+   "title": "Ana Ivanovic",
+   "tier": "uncommon",
+   "accept": [
+    "ana ivanovic",
+    "ivanovic"
+   ]
+  },
+  {
+   "id": "w:Dinara Safina",
+   "name": "Dinara Safina",
+   "title": "Dinara Safina",
+   "tier": "uncommon",
+   "accept": [
+    "dinara safina",
+    "safina"
+   ]
+  },
+  {
+   "id": "w:Amélie Mauresmo",
+   "name": "Amélie Mauresmo",
+   "title": "Amélie Mauresmo",
+   "tier": "uncommon",
+   "accept": [
+    "amelie mauresmo",
+    "mauresmo"
+   ]
+  },
+  {
+   "id": "w:Lindsay Davenport",
+   "name": "Lindsay Davenport",
+   "title": "Lindsay Davenport",
+   "tier": "uncommon",
+   "accept": [
+    "davenport",
+    "lindsay davenport"
+   ]
+  },
+  {
+   "id": "w:Jennifer Capriati",
+   "name": "Jennifer Capriati",
+   "title": "Jennifer Capriati",
+   "tier": "uncommon",
+   "accept": [
+    "capriati",
+    "jennifer capriati"
+   ]
+  },
+  {
+   "id": "w:Arantxa Sánchez Vicario",
+   "name": "Arantxa Sánchez Vicario",
+   "title": "Arantxa Sánchez Vicario",
+   "tier": "uncommon",
+   "accept": [
+    "arantxa sanchez vicario",
+    "vicario"
+   ]
+  },
+  {
+   "id": "w:Conchita Martínez",
+   "name": "Conchita Martínez",
+   "title": "Conchita Martínez",
+   "tier": "uncommon",
+   "accept": [
+    "conchita martinez",
+    "martinez"
+   ]
+  },
+  {
+   "id": "w:Gabriela Sabatini",
+   "name": "Gabriela Sabatini",
+   "title": "Gabriela Sabatini",
+   "tier": "uncommon",
+   "accept": [
+    "gabriela sabatini",
+    "sabatini"
+   ]
+  },
+  {
+   "id": "w:Mary Pierce",
+   "name": "Mary Pierce",
+   "title": "Mary Pierce",
+   "tier": "uncommon",
+   "accept": [
+    "mary pierce",
+    "pierce"
+   ]
+  },
+  {
+   "id": "w:Jana Novotná",
+   "name": "Jana Novotná",
+   "title": "Jana Novotná",
+   "tier": "uncommon",
+   "accept": [
+    "jana novotna",
+    "novotna"
+   ]
+  },
+  {
+   "id": "w:Anna Kournikova",
+   "name": "Anna Kournikova",
+   "title": "Anna Kournikova",
+   "tier": "uncommon",
+   "accept": [
+    "anna kournikova",
+    "kournikova"
+   ]
+  },
+  {
+   "id": "w:Li Na (tennis)",
+   "name": "Li Na",
+   "title": "Li Na (tennis)",
+   "tier": "uncommon",
+   "accept": [
+    "li na"
+   ]
+  },
+  {
+   "id": "w:Francesca Schiavone",
+   "name": "Francesca Schiavone",
+   "title": "Francesca Schiavone",
+   "tier": "uncommon",
+   "accept": [
+    "francesca schiavone",
+    "schiavone"
+   ]
+  },
+  {
+   "id": "w:Flavia Pennetta",
+   "name": "Flavia Pennetta",
+   "title": "Flavia Pennetta",
+   "tier": "uncommon",
+   "accept": [
+    "flavia pennetta",
+    "pennetta"
+   ]
+  },
+  {
+   "id": "w:Samantha Stosur",
+   "name": "Samantha Stosur",
+   "title": "Samantha Stosur",
+   "tier": "uncommon",
+   "accept": [
+    "samantha stosur",
+    "stosur"
+   ]
+  },
+  {
+   "id": "w:Sloane Stephens",
+   "name": "Sloane Stephens",
+   "title": "Sloane Stephens",
+   "tier": "uncommon",
+   "accept": [
+    "sloane stephens",
+    "stephens"
+   ]
+  },
+  {
+   "id": "w:Madison Keys",
+   "name": "Madison Keys",
+   "title": "Madison Keys",
+   "tier": "uncommon",
+   "accept": [
+    "keys",
+    "madison keys"
+   ]
+  },
+  {
+   "id": "w:Jessica Pegula",
+   "name": "Jessica Pegula",
+   "title": "Jessica Pegula",
+   "tier": "uncommon",
+   "accept": [
+    "jessica pegula",
+    "pegula"
+   ]
+  },
+  {
+   "id": "w:Danielle Collins",
+   "name": "Danielle Collins",
+   "title": "Danielle Collins",
+   "tier": "uncommon",
+   "accept": [
+    "collins",
+    "danielle collins"
+   ]
+  },
+  {
+   "id": "w:Barbora Krejčíková",
+   "name": "Barbora Krejčíková",
+   "title": "Barbora Krejčíková",
+   "tier": "uncommon",
+   "accept": [
+    "barbora krejcikova",
+    "krejcikova"
+   ]
+  },
+  {
+   "id": "w:Marketa Vondroušová",
+   "name": "Marketa Vondroušová",
+   "title": "Marketa Vondroušová",
+   "tier": "uncommon",
+   "accept": [
+    "marketa vondrousova",
+    "vondrousova"
+   ]
+  },
+  {
+   "id": "w:Jelena Ostapenko",
+   "name": "Jelena Ostapenko",
+   "title": "Jelena Ostapenko",
+   "tier": "uncommon",
+   "accept": [
+    "jelena ostapenko",
+    "ostapenko"
+   ]
+  },
+  {
+   "id": "w:Bianca Andreescu",
+   "name": "Bianca Andreescu",
+   "title": "Bianca Andreescu",
+   "tier": "uncommon",
+   "accept": [
+    "andreescu",
+    "bianca andreescu"
+   ]
+  },
+  {
+   "id": "w:Leylah Fernandez",
+   "name": "Leylah Fernandez",
+   "title": "Leylah Fernandez",
+   "tier": "uncommon",
+   "accept": [
+    "leylah fernandez"
+   ]
+  },
+  {
+   "id": "w:Eugenie Bouchard",
+   "name": "Eugenie Bouchard",
+   "title": "Eugenie Bouchard",
+   "tier": "uncommon",
+   "accept": [
+    "bouchard",
+    "eugenie bouchard"
+   ]
+  },
+  {
+   "id": "w:Gaël Monfils",
+   "name": "Gaël Monfils",
+   "title": "Gaël Monfils",
+   "tier": "rare",
+   "accept": [
+    "gael monfils",
+    "monfils"
+   ]
+  },
+  {
+   "id": "w:Jo-Wilfried Tsonga",
+   "name": "Jo-Wilfried Tsonga",
+   "title": "Jo-Wilfried Tsonga",
+   "tier": "rare",
+   "accept": [
+    "jo wilfried tsonga",
+    "tsonga"
+   ]
+  },
+  {
+   "id": "w:Richard Gasquet",
+   "name": "Richard Gasquet",
+   "title": "Richard Gasquet",
+   "tier": "rare",
+   "accept": [
+    "gasquet",
+    "richard gasquet"
+   ]
+  },
+  {
+   "id": "w:Gilles Simon",
+   "name": "Gilles Simon",
+   "title": "Gilles Simon",
+   "tier": "rare",
+   "accept": [
+    "gilles simon",
+    "simon"
+   ]
+  },
+  {
+   "id": "w:Andy Roddick",
+   "name": "Andy Roddick",
+   "title": "Andy Roddick",
+   "tier": "rare",
+   "accept": [
+    "andy roddick",
+    "roddick"
+   ]
+  },
+  {
+   "id": "w:James Blake",
+   "name": "James Blake",
+   "title": "James Blake",
+   "tier": "rare",
+   "accept": [
+    "blake",
+    "james blake"
+   ]
+  },
+  {
+   "id": "w:Mardy Fish",
+   "name": "Mardy Fish",
+   "title": "Mardy Fish",
+   "tier": "rare",
+   "accept": [
+    "fish",
+    "mardy fish"
+   ]
+  },
+  {
+   "id": "w:John Isner",
+   "name": "John Isner",
+   "title": "John Isner",
+   "tier": "rare",
+   "accept": [
+    "isner",
+    "john isner"
+   ]
+  },
+  {
+   "id": "w:Sam Querrey",
+   "name": "Sam Querrey",
+   "title": "Sam Querrey",
+   "tier": "rare",
+   "accept": [
+    "querrey",
+    "sam querrey"
+   ]
+  },
+  {
+   "id": "w:Taylor Fritz",
+   "name": "Taylor Fritz",
+   "title": "Taylor Fritz",
+   "tier": "rare",
+   "accept": [
+    "fritz",
+    "taylor fritz"
+   ]
+  },
+  {
+   "id": "w:Frances Tiafoe",
+   "name": "Frances Tiafoe",
+   "title": "Frances Tiafoe",
+   "tier": "rare",
+   "accept": [
+    "frances tiafoe",
+    "tiafoe"
+   ]
+  },
+  {
+   "id": "w:Tommy Paul",
+   "name": "Tommy Paul",
+   "title": "Tommy Paul",
+   "tier": "rare",
+   "accept": [
+    "paul",
+    "tommy paul"
+   ]
+  },
+  {
+   "id": "w:Ben Shelton",
+   "name": "Ben Shelton",
+   "title": "Ben Shelton",
+   "tier": "rare",
+   "accept": [
+    "ben shelton",
+    "shelton"
+   ]
+  },
+  {
+   "id": "w:Casper Ruud",
+   "name": "Casper Ruud",
+   "title": "Casper Ruud",
+   "tier": "rare",
+   "accept": [
+    "casper ruud",
+    "ruud"
+   ]
+  },
+  {
+   "id": "w:Holger Rune",
+   "name": "Holger Rune",
+   "title": "Holger Rune",
+   "tier": "rare",
+   "accept": [
+    "holger rune",
+    "rune"
+   ]
+  },
+  {
+   "id": "w:Andrey Rublev",
+   "name": "Andrey Rublev",
+   "title": "Andrey Rublev",
+   "tier": "rare",
+   "accept": [
+    "andrey rublev",
+    "rublev"
+   ]
+  },
+  {
+   "id": "w:Karen Khachanov",
+   "name": "Karen Khachanov",
+   "title": "Karen Khachanov",
+   "tier": "rare",
+   "accept": [
+    "karen khachanov",
+    "khachanov"
+   ]
+  },
+  {
+   "id": "w:Grigor Dimitrov",
+   "name": "Grigor Dimitrov",
+   "title": "Grigor Dimitrov",
+   "tier": "rare",
+   "accept": [
+    "dimitrov",
+    "grigor dimitrov"
+   ]
+  },
+  {
+   "id": "w:Kei Nishikori",
+   "name": "Kei Nishikori",
+   "title": "Kei Nishikori",
+   "tier": "rare",
+   "accept": [
+    "kei nishikori",
+    "nishikori"
+   ]
+  },
+  {
+   "id": "w:David Ferrer",
+   "name": "David Ferrer",
+   "title": "David Ferrer",
+   "tier": "rare",
+   "accept": [
+    "david ferrer",
+    "ferrer"
+   ]
+  },
+  {
+   "id": "w:Fernando Verdasco",
+   "name": "Fernando Verdasco",
+   "title": "Fernando Verdasco",
+   "tier": "rare",
+   "accept": [
+    "fernando verdasco",
+    "verdasco"
+   ]
+  },
+  {
+   "id": "w:Feliciano López",
+   "name": "Feliciano López",
+   "title": "Feliciano López",
+   "tier": "rare",
+   "accept": [
+    "feliciano lopez",
+    "lopez"
+   ]
+  },
+  {
+   "id": "w:Tommy Robredo",
+   "name": "Tommy Robredo",
+   "title": "Tommy Robredo",
+   "tier": "rare",
+   "accept": [
+    "robredo",
+    "tommy robredo"
+   ]
+  },
+  {
+   "id": "w:Nicolás Almagro",
+   "name": "Nicolás Almagro",
+   "title": "Nicolás Almagro",
+   "tier": "rare",
+   "accept": [
+    "almagro",
+    "nicolas almagro"
+   ]
+  },
+  {
+   "id": "w:Roberto Bautista Agut",
+   "name": "Roberto Bautista Agut",
+   "title": "Roberto Bautista Agut",
+   "tier": "rare",
+   "accept": [
+    "agut",
+    "roberto bautista agut"
+   ]
+  },
+  {
+   "id": "w:Pablo Carreño Busta",
+   "name": "Pablo Carreño Busta",
+   "title": "Pablo Carreño Busta",
+   "tier": "rare",
+   "accept": [
+    "busta",
+    "pablo carreno busta"
+   ]
+  },
+  {
+   "id": "w:Carlos Moyá",
+   "name": "Carlos Moyá",
+   "title": "Carlos Moyá",
+   "tier": "rare",
+   "accept": [
+    "carlos moya",
+    "moya"
+   ]
+  },
+  {
+   "id": "w:Albert Costa",
+   "name": "Albert Costa",
+   "title": "Albert Costa",
+   "tier": "rare",
+   "accept": [
+    "albert costa",
+    "costa"
+   ]
+  },
+  {
+   "id": "w:Àlex Corretja",
+   "name": "Àlex Corretja",
+   "title": "Àlex Corretja",
+   "tier": "rare",
+   "accept": [
+    "alex corretja",
+    "corretja"
+   ]
+  },
+  {
+   "id": "w:Sergi Bruguera",
+   "name": "Sergi Bruguera",
+   "title": "Sergi Bruguera",
+   "tier": "rare",
+   "accept": [
+    "bruguera",
+    "sergi bruguera"
+   ]
+  },
+  {
+   "id": "w:Thomas Muster",
+   "name": "Thomas Muster",
+   "title": "Thomas Muster",
+   "tier": "rare",
+   "accept": [
+    "muster",
+    "thomas muster"
+   ]
+  },
+  {
+   "id": "w:Yannick Noah",
+   "name": "Yannick Noah",
+   "title": "Yannick Noah",
+   "tier": "rare",
+   "accept": [
+    "noah",
+    "yannick noah"
+   ]
+  },
+  {
+   "id": "w:Mikael Pernfors",
+   "name": "Mikael Pernfors",
+   "title": "Mikael Pernfors",
+   "tier": "rare",
+   "accept": [
+    "mikael pernfors",
+    "pernfors"
+   ]
+  },
+  {
+   "id": "w:Fred Perry",
+   "name": "Fred Perry",
+   "title": "Fred Perry",
+   "tier": "buried",
+   "accept": [
+    "fred perry",
+    "perry"
+   ]
+  },
+  {
+   "id": "w:Don Budge",
+   "name": "Don Budge",
+   "title": "Don Budge",
+   "tier": "buried",
+   "accept": [
+    "budge",
+    "don budge"
+   ]
+  },
+  {
+   "id": "w:Bill Tilden",
+   "name": "Bill Tilden",
+   "title": "Bill Tilden",
+   "tier": "buried",
+   "accept": [
+    "bill tilden",
+    "tilden"
+   ]
+  },
+  {
+   "id": "w:Jack Kramer",
+   "name": "Jack Kramer",
+   "title": "Jack Kramer",
+   "tier": "buried",
+   "accept": [
+    "jack kramer",
+    "kramer"
+   ]
+  },
+  {
+   "id": "w:Pancho Gonzales",
+   "name": "Pancho Gonzales",
+   "title": "Pancho Gonzales",
+   "tier": "buried",
+   "accept": [
+    "gonzales",
+    "pancho gonzales"
+   ]
+  },
+  {
+   "id": "w:Ken Rosewall",
+   "name": "Ken Rosewall",
+   "title": "Ken Rosewall",
+   "tier": "buried",
+   "accept": [
+    "ken rosewall",
+    "rosewall"
+   ]
+  },
+  {
+   "id": "w:Lew Hoad",
+   "name": "Lew Hoad",
+   "title": "Lew Hoad",
+   "tier": "buried",
+   "accept": [
+    "hoad",
+    "lew hoad"
+   ]
+  },
+  {
+   "id": "w:Roy Emerson",
+   "name": "Roy Emerson",
+   "title": "Roy Emerson",
+   "tier": "buried",
+   "accept": [
+    "emerson",
+    "roy emerson"
+   ]
+  },
+  {
+   "id": "w:Tony Roche",
+   "name": "Tony Roche",
+   "title": "Tony Roche",
+   "tier": "buried",
+   "accept": [
+    "roche",
+    "tony roche"
+   ]
+  },
+  {
+   "id": "w:John Newcombe",
+   "name": "John Newcombe",
+   "title": "John Newcombe",
+   "tier": "buried",
+   "accept": [
+    "john newcombe",
+    "newcombe"
+   ]
+  },
+  {
+   "id": "w:Ilie Năstase",
+   "name": "Ilie Năstase",
+   "title": "Ilie Năstase",
+   "tier": "buried",
+   "accept": [
+    "ilie nastase",
+    "nastase"
+   ]
+  },
+  {
+   "id": "w:Guillermo Vilas",
+   "name": "Guillermo Vilas",
+   "title": "Guillermo Vilas",
+   "tier": "buried",
+   "accept": [
+    "guillermo vilas",
+    "vilas"
+   ]
+  },
+  {
+   "id": "w:Vitas Gerulaitis",
+   "name": "Vitas Gerulaitis",
+   "title": "Vitas Gerulaitis",
+   "tier": "buried",
+   "accept": [
+    "gerulaitis",
+    "vitas gerulaitis"
+   ]
+  },
+  {
+   "id": "w:Roscoe Tanner",
+   "name": "Roscoe Tanner",
+   "title": "Roscoe Tanner",
+   "tier": "buried",
+   "accept": [
+    "roscoe tanner",
+    "tanner"
+   ]
+  },
+  {
+   "id": "w:Brian Gottfried",
+   "name": "Brian Gottfried",
+   "title": "Brian Gottfried",
+   "tier": "buried",
+   "accept": [
+    "brian gottfried",
+    "gottfried"
+   ]
+  },
+  {
+   "id": "w:Eddie Dibbs",
+   "name": "Eddie Dibbs",
+   "title": "Eddie Dibbs",
+   "tier": "buried",
+   "accept": [
+    "dibbs",
+    "eddie dibbs"
+   ]
+  },
+  {
+   "id": "w:Harold Solomon",
+   "name": "Harold Solomon",
+   "title": "Harold Solomon",
+   "tier": "buried",
+   "accept": [
+    "harold solomon",
+    "solomon"
+   ]
+  },
+  {
+   "id": "w:Suzanne Lenglen",
+   "name": "Suzanne Lenglen",
+   "title": "Suzanne Lenglen",
+   "tier": "buried",
+   "accept": [
+    "lenglen",
+    "suzanne lenglen"
+   ]
+  },
+  {
+   "id": "w:Helen Wills Moody",
+   "name": "Helen Wills Moody",
+   "title": "Helen Wills Moody",
+   "tier": "buried",
+   "accept": [
+    "helen wills moody",
+    "moody"
+   ]
+  },
+  {
+   "id": "w:Maureen Connolly",
+   "name": "Maureen Connolly",
+   "title": "Maureen Connolly",
+   "tier": "buried",
+   "accept": [
+    "connolly",
+    "maureen connolly"
+   ]
+  },
+  {
+   "id": "w:Margaret Court",
+   "name": "Margaret Court",
+   "title": "Margaret Court",
+   "tier": "buried",
+   "accept": [
+    "court",
+    "margaret court"
+   ]
+  },
+  {
+   "id": "w:Evonne Goolagong",
+   "name": "Evonne Goolagong",
+   "title": "Evonne Goolagong",
+   "tier": "buried",
+   "accept": [
+    "evonne goolagong",
+    "goolagong"
+   ]
+  },
+  {
+   "id": "w:Tracy Austin",
+   "name": "Tracy Austin",
+   "title": "Tracy Austin",
+   "tier": "buried",
+   "accept": [
+    "tracy austin"
+   ]
+  },
+  {
+   "id": "w:Hana Mandlíková",
+   "name": "Hana Mandlíková",
+   "title": "Hana Mandlíková",
+   "tier": "buried",
+   "accept": [
+    "hana mandlikova",
+    "mandlikova"
+   ]
+  },
+  {
+   "id": "w:Pam Shriver",
+   "name": "Pam Shriver",
+   "title": "Pam Shriver",
+   "tier": "buried",
+   "accept": [
+    "pam shriver",
+    "shriver"
+   ]
+  },
+  {
+   "id": "w:Zina Garrison",
+   "name": "Zina Garrison",
+   "title": "Zina Garrison",
+   "tier": "buried",
+   "accept": [
+    "garrison",
+    "zina garrison"
+   ]
+  },
+  {
+   "id": "w:Helena Suková",
+   "name": "Helena Suková",
+   "title": "Helena Suková",
+   "tier": "buried",
+   "accept": [
+    "helena sukova",
+    "sukova"
+   ]
+  },
+  {
+   "id": "w:Gigi Fernández",
+   "name": "Gigi Fernández",
+   "title": "Gigi Fernández",
+   "tier": "buried",
+   "accept": [
+    "gigi fernandez"
+   ]
+  },
+  {
+   "id": "w:Natasha Zvereva",
+   "name": "Natasha Zvereva",
+   "title": "Natasha Zvereva",
+   "tier": "buried",
+   "accept": [
+    "natasha zvereva",
+    "zvereva"
+   ]
+  },
+  {
+   "id": "w:Mary Joe Fernandez",
+   "name": "Mary Joe Fernandez",
+   "title": "Mary Joe Fernandez",
+   "tier": "buried",
+   "accept": [
+    "mary joe fernandez"
+   ]
+  },
+  {
+   "id": "w:Nicole Bradtke",
+   "name": "Nicole Bradtke",
+   "title": "Nicole Bradtke",
+   "tier": "buried",
+   "accept": [
+    "bradtke",
+    "nicole bradtke"
+   ]
+  },
+  {
+   "id": "w:Bunny Austin",
+   "name": "Bunny Austin",
+   "title": "Bunny Austin",
+   "tier": "gem",
+   "accept": [
+    "bunny austin"
+   ]
+  },
+  {
+   "id": "w:Gottfried von Cramm",
+   "name": "Gottfried von Cramm",
+   "title": "Gottfried von Cramm",
+   "tier": "gem",
+   "accept": [
+    "cramm",
+    "gottfried von cramm"
+   ]
+  },
+  {
+   "id": "w:Jean Borotra",
+   "name": "Jean Borotra",
+   "title": "Jean Borotra",
+   "tier": "gem",
+   "accept": [
+    "borotra",
+    "jean borotra"
+   ]
+  },
+  {
+   "id": "w:René Lacoste",
+   "name": "René Lacoste",
+   "title": "René Lacoste",
+   "tier": "gem",
+   "accept": [
+    "lacoste",
+    "rene lacoste"
+   ]
+  },
+  {
+   "id": "w:Henri Cochet",
+   "name": "Henri Cochet",
+   "title": "Henri Cochet",
+   "tier": "gem",
+   "accept": [
+    "cochet",
+    "henri cochet"
+   ]
+  },
+  {
+   "id": "w:Jacques Brugnon",
+   "name": "Jacques Brugnon",
+   "title": "Jacques Brugnon",
+   "tier": "gem",
+   "accept": [
+    "brugnon",
+    "jacques brugnon"
+   ]
+  },
+  {
+   "id": "w:Bill Johnston",
+   "name": "Bill Johnston",
+   "title": "Bill Johnston",
+   "tier": "gem",
+   "accept": [
+    "bill johnston",
+    "johnston"
+   ]
+  },
+  {
+   "id": "w:Vincent Richards",
+   "name": "Vincent Richards",
+   "title": "Vincent Richards",
+   "tier": "gem",
+   "accept": [
+    "richards",
+    "vincent richards"
+   ]
+  },
+  {
+   "id": "w:Frank Hunter",
+   "name": "Frank Hunter",
+   "title": "Frank Hunter",
+   "tier": "gem",
+   "accept": [
+    "frank hunter",
+    "hunter"
+   ]
+  },
+  {
+   "id": "w:Jack Crawford",
+   "name": "Jack Crawford",
+   "title": "Jack Crawford",
+   "tier": "gem",
+   "accept": [
+    "crawford",
+    "jack crawford"
+   ]
+  },
+  {
+   "id": "w:Adrian Quist",
+   "name": "Adrian Quist",
+   "title": "Adrian Quist",
+   "tier": "gem",
+   "accept": [
+    "adrian quist",
+    "quist"
+   ]
+  },
+  {
+   "id": "w:Frank Sedgman",
+   "name": "Frank Sedgman",
+   "title": "Frank Sedgman",
+   "tier": "gem",
+   "accept": [
+    "frank sedgman",
+    "sedgman"
+   ]
+  },
+  {
+   "id": "w:Vic Seixas",
+   "name": "Vic Seixas",
+   "title": "Vic Seixas",
+   "tier": "gem",
+   "accept": [
+    "seixas",
+    "vic seixas"
+   ]
+  },
+  {
+   "id": "w:Tony Trabert",
+   "name": "Tony Trabert",
+   "title": "Tony Trabert",
+   "tier": "gem",
+   "accept": [
+    "tony trabert",
+    "trabert"
+   ]
+  },
+  {
+   "id": "w:Neale Fraser",
+   "name": "Neale Fraser",
+   "title": "Neale Fraser",
+   "tier": "gem",
+   "accept": [
+    "fraser",
+    "neale fraser"
+   ]
+  },
+  {
+   "id": "w:Ashley Cooper",
+   "name": "Ashley Cooper",
+   "title": "Ashley Cooper",
+   "tier": "gem",
+   "accept": [
+    "ashley cooper",
+    "cooper"
+   ]
+  },
+  {
+   "id": "w:Mal Anderson",
+   "name": "Mal Anderson",
+   "title": "Mal Anderson",
+   "tier": "gem",
+   "accept": [
+    "anderson",
+    "mal anderson"
+   ]
+  },
+  {
+   "id": "w:Alex Olmedo",
+   "name": "Alex Olmedo",
+   "title": "Alex Olmedo",
+   "tier": "gem",
+   "accept": [
+    "alex olmedo",
+    "olmedo"
+   ]
+  }
+ ]
+}

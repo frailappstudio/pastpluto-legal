@@ -1,0 +1,1823 @@
+{
+ "id": "author",
+ "prompt": "Name an author",
+ "answers": [
+  {
+   "id": "w:William Shakespeare",
+   "name": "William Shakespeare",
+   "title": "William Shakespeare",
+   "tier": "common",
+   "accept": [
+    "bard",
+    "shakespeare",
+    "william shakespeare"
+   ]
+  },
+  {
+   "id": "w:J. K. Rowling",
+   "name": "J. K. Rowling",
+   "title": "J. K. Rowling",
+   "tier": "common",
+   "accept": [
+    "j k rowling",
+    "jk rowling",
+    "rowling"
+   ]
+  },
+  {
+   "id": "w:Charles Dickens",
+   "name": "Charles Dickens",
+   "title": "Charles Dickens",
+   "tier": "common",
+   "accept": [
+    "charles dickens",
+    "dickens"
+   ]
+  },
+  {
+   "id": "w:Jane Austen",
+   "name": "Jane Austen",
+   "title": "Jane Austen",
+   "tier": "common",
+   "accept": [
+    "austen",
+    "jane austen"
+   ]
+  },
+  {
+   "id": "w:Agatha Christie",
+   "name": "Agatha Christie",
+   "title": "Agatha Christie",
+   "tier": "common",
+   "accept": [
+    "agatha christie",
+    "christie"
+   ]
+  },
+  {
+   "id": "w:Stephen King",
+   "name": "Stephen King",
+   "title": "Stephen King",
+   "tier": "common",
+   "accept": [
+    "king",
+    "stephen king"
+   ]
+  },
+  {
+   "id": "w:Mark Twain",
+   "name": "Mark Twain",
+   "title": "Mark Twain",
+   "tier": "common",
+   "accept": [
+    "mark twain",
+    "samuel clemens",
+    "twain"
+   ]
+  },
+  {
+   "id": "w:Ernest Hemingway",
+   "name": "Ernest Hemingway",
+   "title": "Ernest Hemingway",
+   "tier": "common",
+   "accept": [
+    "ernest hemingway",
+    "hemingway"
+   ]
+  },
+  {
+   "id": "w:George Orwell",
+   "name": "George Orwell",
+   "title": "George Orwell",
+   "tier": "common",
+   "accept": [
+    "george orwell",
+    "orwell"
+   ]
+  },
+  {
+   "id": "w:Roald Dahl",
+   "name": "Roald Dahl",
+   "title": "Roald Dahl",
+   "tier": "common",
+   "accept": [
+    "dahl",
+    "roald dahl"
+   ]
+  },
+  {
+   "id": "w:Dr. Seuss",
+   "name": "Dr. Seuss",
+   "title": "Dr. Seuss",
+   "tier": "known",
+   "accept": [
+    "dr seuss",
+    "seuss",
+    "theodor geisel"
+   ]
+  },
+  {
+   "id": "w:Enid Blyton",
+   "name": "Enid Blyton",
+   "title": "Enid Blyton",
+   "tier": "known",
+   "accept": [
+    "blyton",
+    "enid blyton"
+   ]
+  },
+  {
+   "id": "w:J. R. R. Tolkien",
+   "name": "J. R. R. Tolkien",
+   "title": "J. R. R. Tolkien",
+   "tier": "known",
+   "accept": [
+    "j r r tolkien",
+    "jrr tolkien",
+    "tolkien"
+   ]
+  },
+  {
+   "id": "w:C. S. Lewis",
+   "name": "C. S. Lewis",
+   "title": "C. S. Lewis",
+   "tier": "known",
+   "accept": [
+    "c s lewis",
+    "cs lewis",
+    "lewis"
+   ]
+  },
+  {
+   "id": "w:Leo Tolstoy",
+   "name": "Leo Tolstoy",
+   "title": "Leo Tolstoy",
+   "tier": "known",
+   "accept": [
+    "leo tolstoy",
+    "tolstoy"
+   ]
+  },
+  {
+   "id": "w:Fyodor Dostoevsky",
+   "name": "Fyodor Dostoevsky",
+   "title": "Fyodor Dostoevsky",
+   "tier": "known",
+   "accept": [
+    "dostoevski",
+    "dostoevsky",
+    "dostoyevsky",
+    "fyodor dostoevsky"
+   ]
+  },
+  {
+   "id": "w:Victor Hugo",
+   "name": "Victor Hugo",
+   "title": "Victor Hugo",
+   "tier": "known",
+   "accept": [
+    "hugo",
+    "victor hugo"
+   ]
+  },
+  {
+   "id": "w:Oscar Wilde",
+   "name": "Oscar Wilde",
+   "title": "Oscar Wilde",
+   "tier": "known",
+   "accept": [
+    "oscar wilde",
+    "wilde"
+   ]
+  },
+  {
+   "id": "w:Edgar Allan Poe",
+   "name": "Edgar Allan Poe",
+   "title": "Edgar Allan Poe",
+   "tier": "known",
+   "accept": [
+    "edgar allan poe",
+    "poe"
+   ]
+  },
+  {
+   "id": "w:Arthur Conan Doyle",
+   "name": "Arthur Conan Doyle",
+   "title": "Arthur Conan Doyle",
+   "tier": "known",
+   "accept": [
+    "arthur conan doyle",
+    "conan doyle",
+    "doyle"
+   ]
+  },
+  {
+   "id": "w:H. G. Wells",
+   "name": "H. G. Wells",
+   "title": "H. G. Wells",
+   "tier": "known",
+   "accept": [
+    "h g wells",
+    "hg wells",
+    "wells"
+   ]
+  },
+  {
+   "id": "w:Jules Verne",
+   "name": "Jules Verne",
+   "title": "Jules Verne",
+   "tier": "known",
+   "accept": [
+    "jules verne",
+    "verne"
+   ]
+  },
+  {
+   "id": "w:Dan Brown",
+   "name": "Dan Brown",
+   "title": "Dan Brown",
+   "tier": "known",
+   "accept": [
+    "brown",
+    "dan brown"
+   ]
+  },
+  {
+   "id": "w:John Grisham",
+   "name": "John Grisham",
+   "title": "John Grisham",
+   "tier": "known",
+   "accept": [
+    "grisham",
+    "john grisham"
+   ]
+  },
+  {
+   "id": "w:James Patterson",
+   "name": "James Patterson",
+   "title": "James Patterson",
+   "tier": "known",
+   "accept": [
+    "james patterson",
+    "patterson"
+   ]
+  },
+  {
+   "id": "w:Danielle Steel",
+   "name": "Danielle Steel",
+   "title": "Danielle Steel",
+   "tier": "known",
+   "accept": [
+    "danielle steel",
+    "steel"
+   ]
+  },
+  {
+   "id": "w:Paulo Coelho",
+   "name": "Paulo Coelho",
+   "title": "Paulo Coelho",
+   "tier": "known",
+   "accept": [
+    "coelho",
+    "paulo coelho"
+   ]
+  },
+  {
+   "id": "w:Khaled Hosseini",
+   "name": "Khaled Hosseini",
+   "title": "Khaled Hosseini",
+   "tier": "known",
+   "accept": [
+    "hosseini",
+    "khaled hosseini"
+   ]
+  },
+  {
+   "id": "w:Suzanne Collins",
+   "name": "Suzanne Collins",
+   "title": "Suzanne Collins",
+   "tier": "known",
+   "accept": [
+    "suzanne collins"
+   ]
+  },
+  {
+   "id": "w:George R. R. Martin",
+   "name": "George R. R. Martin",
+   "title": "George R. R. Martin",
+   "tier": "known",
+   "accept": [
+    "george martin",
+    "george r r martin",
+    "george rr martin",
+    "grrm",
+    "martin"
+   ]
+  },
+  {
+   "id": "w:Rick Riordan",
+   "name": "Rick Riordan",
+   "title": "Rick Riordan",
+   "tier": "known",
+   "accept": [
+    "rick riordan",
+    "riordan"
+   ]
+  },
+  {
+   "id": "w:Stan Lee",
+   "name": "Stan Lee",
+   "title": "Stan Lee",
+   "tier": "known",
+   "accept": [
+    "stan lee"
+   ]
+  },
+  {
+   "id": "w:Virginia Woolf",
+   "name": "Virginia Woolf",
+   "title": "Virginia Woolf",
+   "tier": "known",
+   "accept": [
+    "virginia woolf",
+    "woolf"
+   ]
+  },
+  {
+   "id": "w:Maya Angelou",
+   "name": "Maya Angelou",
+   "title": "Maya Angelou",
+   "tier": "known",
+   "accept": [
+    "angelou",
+    "maya angelou"
+   ]
+  },
+  {
+   "id": "w:Toni Morrison",
+   "name": "Toni Morrison",
+   "title": "Toni Morrison",
+   "tier": "known",
+   "accept": [
+    "morrison",
+    "toni morrison"
+   ]
+  },
+  {
+   "id": "w:F. Scott Fitzgerald",
+   "name": "F. Scott Fitzgerald",
+   "title": "F. Scott Fitzgerald",
+   "tier": "known",
+   "accept": [
+    "f scott fitzgerald",
+    "fitzgerald"
+   ]
+  },
+  {
+   "id": "w:John Steinbeck",
+   "name": "John Steinbeck",
+   "title": "John Steinbeck",
+   "tier": "known",
+   "accept": [
+    "john steinbeck",
+    "steinbeck"
+   ]
+  },
+  {
+   "id": "w:Harper Lee",
+   "name": "Harper Lee",
+   "title": "Harper Lee",
+   "tier": "known",
+   "accept": [
+    "harper lee"
+   ]
+  },
+  {
+   "id": "w:J. D. Salinger",
+   "name": "J. D. Salinger",
+   "title": "J. D. Salinger",
+   "tier": "known",
+   "accept": [
+    "j d salinger",
+    "salinger"
+   ]
+  },
+  {
+   "id": "w:Aldous Huxley",
+   "name": "Aldous Huxley",
+   "title": "Aldous Huxley",
+   "tier": "known",
+   "accept": [
+    "aldous huxley",
+    "huxley"
+   ]
+  },
+  {
+   "id": "w:Franz Kafka",
+   "name": "Franz Kafka",
+   "title": "Franz Kafka",
+   "tier": "known",
+   "accept": [
+    "franz kafka",
+    "kafka"
+   ]
+  },
+  {
+   "id": "w:Gabriel García Márquez",
+   "name": "Gabriel García Márquez",
+   "title": "Gabriel García Márquez",
+   "tier": "known",
+   "accept": [
+    "gabriel garcia marquez",
+    "garcia marquez",
+    "marquez"
+   ]
+  },
+  {
+   "id": "w:Haruki Murakami",
+   "name": "Haruki Murakami",
+   "title": "Haruki Murakami",
+   "tier": "known",
+   "accept": [
+    "haruki murakami",
+    "murakami"
+   ]
+  },
+  {
+   "id": "w:Margaret Atwood",
+   "name": "Margaret Atwood",
+   "title": "Margaret Atwood",
+   "tier": "known",
+   "accept": [
+    "atwood",
+    "margaret atwood"
+   ]
+  },
+  {
+   "id": "w:Neil Gaiman",
+   "name": "Neil Gaiman",
+   "title": "Neil Gaiman",
+   "tier": "known",
+   "accept": [
+    "gaiman",
+    "neil gaiman"
+   ]
+  },
+  {
+   "id": "w:Terry Pratchett",
+   "name": "Terry Pratchett",
+   "title": "Terry Pratchett",
+   "tier": "known",
+   "accept": [
+    "pratchett",
+    "terry pratchett"
+   ]
+  },
+  {
+   "id": "w:Douglas Adams",
+   "name": "Douglas Adams",
+   "title": "Douglas Adams",
+   "tier": "known",
+   "accept": [
+    "adams",
+    "douglas adams"
+   ]
+  },
+  {
+   "id": "w:Isaac Asimov",
+   "name": "Isaac Asimov",
+   "title": "Isaac Asimov",
+   "tier": "known",
+   "accept": [
+    "asimov",
+    "isaac asimov"
+   ]
+  },
+  {
+   "id": "w:Emily Brontë",
+   "name": "Emily Brontë",
+   "title": "Emily Brontë",
+   "tier": "uncommon",
+   "accept": [
+    "emily bronte"
+   ]
+  },
+  {
+   "id": "w:Charlotte Brontë",
+   "name": "Charlotte Brontë",
+   "title": "Charlotte Brontë",
+   "tier": "uncommon",
+   "accept": [
+    "charlotte bronte"
+   ]
+  },
+  {
+   "id": "w:Anne Brontë",
+   "name": "Anne Brontë",
+   "title": "Anne Brontë",
+   "tier": "uncommon",
+   "accept": [
+    "anne bronte"
+   ]
+  },
+  {
+   "id": "w:Thomas Hardy",
+   "name": "Thomas Hardy",
+   "title": "Thomas Hardy",
+   "tier": "uncommon",
+   "accept": [
+    "hardy",
+    "thomas hardy"
+   ]
+  },
+  {
+   "id": "w:Joseph Conrad",
+   "name": "Joseph Conrad",
+   "title": "Joseph Conrad",
+   "tier": "uncommon",
+   "accept": [
+    "conrad",
+    "joseph conrad"
+   ]
+  },
+  {
+   "id": "w:Rudyard Kipling",
+   "name": "Rudyard Kipling",
+   "title": "Rudyard Kipling",
+   "tier": "uncommon",
+   "accept": [
+    "kipling",
+    "rudyard kipling"
+   ]
+  },
+  {
+   "id": "w:Lewis Carroll",
+   "name": "Lewis Carroll",
+   "title": "Lewis Carroll",
+   "tier": "uncommon",
+   "accept": [
+    "carroll",
+    "lewis carroll"
+   ]
+  },
+  {
+   "id": "w:Beatrix Potter",
+   "name": "Beatrix Potter",
+   "title": "Beatrix Potter",
+   "tier": "uncommon",
+   "accept": [
+    "beatrix potter",
+    "potter"
+   ]
+  },
+  {
+   "id": "w:A. A. Milne",
+   "name": "A. A. Milne",
+   "title": "A. A. Milne",
+   "tier": "uncommon",
+   "accept": [
+    "a a milne",
+    "aa milne",
+    "milne"
+   ]
+  },
+  {
+   "id": "w:Robert Louis Stevenson",
+   "name": "Robert Louis Stevenson",
+   "title": "Robert Louis Stevenson",
+   "tier": "uncommon",
+   "accept": [
+    "robert louis stevenson",
+    "stevenson"
+   ]
+  },
+  {
+   "id": "w:Daniel Defoe",
+   "name": "Daniel Defoe",
+   "title": "Daniel Defoe",
+   "tier": "uncommon",
+   "accept": [
+    "daniel defoe",
+    "defoe"
+   ]
+  },
+  {
+   "id": "w:Jonathan Swift",
+   "name": "Jonathan Swift",
+   "title": "Jonathan Swift",
+   "tier": "uncommon",
+   "accept": [
+    "jonathan swift",
+    "swift"
+   ]
+  },
+  {
+   "id": "w:Mary Shelley",
+   "name": "Mary Shelley",
+   "title": "Mary Shelley",
+   "tier": "uncommon",
+   "accept": [
+    "mary shelley",
+    "shelley"
+   ]
+  },
+  {
+   "id": "w:Bram Stoker",
+   "name": "Bram Stoker",
+   "title": "Bram Stoker",
+   "tier": "uncommon",
+   "accept": [
+    "bram stoker",
+    "stoker"
+   ]
+  },
+  {
+   "id": "w:Alexandre Dumas",
+   "name": "Alexandre Dumas",
+   "title": "Alexandre Dumas",
+   "tier": "uncommon",
+   "accept": [
+    "alexandre dumas",
+    "dumas"
+   ]
+  },
+  {
+   "id": "w:Honoré de Balzac",
+   "name": "Honoré de Balzac",
+   "title": "Honoré de Balzac",
+   "tier": "uncommon",
+   "accept": [
+    "balzac",
+    "honore de balzac"
+   ]
+  },
+  {
+   "id": "w:Gustave Flaubert",
+   "name": "Gustave Flaubert",
+   "title": "Gustave Flaubert",
+   "tier": "uncommon",
+   "accept": [
+    "flaubert",
+    "gustave flaubert"
+   ]
+  },
+  {
+   "id": "w:Albert Camus",
+   "name": "Albert Camus",
+   "title": "Albert Camus",
+   "tier": "uncommon",
+   "accept": [
+    "albert camus",
+    "camus"
+   ]
+  },
+  {
+   "id": "w:Jean-Paul Sartre",
+   "name": "Jean-Paul Sartre",
+   "title": "Jean-Paul Sartre",
+   "tier": "uncommon",
+   "accept": [
+    "jean paul sartre",
+    "sartre"
+   ]
+  },
+  {
+   "id": "w:Marcel Proust",
+   "name": "Marcel Proust",
+   "title": "Marcel Proust",
+   "tier": "uncommon",
+   "accept": [
+    "marcel proust",
+    "proust"
+   ]
+  },
+  {
+   "id": "w:Miguel de Cervantes",
+   "name": "Miguel de Cervantes",
+   "title": "Miguel de Cervantes",
+   "tier": "uncommon",
+   "accept": [
+    "cervantes",
+    "miguel de cervantes"
+   ]
+  },
+  {
+   "id": "w:Dante Alighieri",
+   "name": "Dante Alighieri",
+   "title": "Dante Alighieri",
+   "tier": "uncommon",
+   "accept": [
+    "alighieri",
+    "dante alighieri"
+   ]
+  },
+  {
+   "id": "w:Homer",
+   "name": "Homer",
+   "title": "Homer",
+   "tier": "uncommon",
+   "accept": [
+    "homer"
+   ]
+  },
+  {
+   "id": "w:Aesop",
+   "name": "Aesop",
+   "title": "Aesop",
+   "tier": "uncommon",
+   "accept": [
+    "aesop"
+   ]
+  },
+  {
+   "id": "w:Anton Chekhov",
+   "name": "Anton Chekhov",
+   "title": "Anton Chekhov",
+   "tier": "uncommon",
+   "accept": [
+    "anton chekhov",
+    "chekhov"
+   ]
+  },
+  {
+   "id": "w:Alexander Pushkin",
+   "name": "Alexander Pushkin",
+   "title": "Alexander Pushkin",
+   "tier": "uncommon",
+   "accept": [
+    "alexander pushkin",
+    "pushkin"
+   ]
+  },
+  {
+   "id": "w:Boris Pasternak",
+   "name": "Boris Pasternak",
+   "title": "Boris Pasternak",
+   "tier": "uncommon",
+   "accept": [
+    "boris pasternak",
+    "pasternak"
+   ]
+  },
+  {
+   "id": "w:Vladimir Nabokov",
+   "name": "Vladimir Nabokov",
+   "title": "Vladimir Nabokov",
+   "tier": "uncommon",
+   "accept": [
+    "nabokov",
+    "vladimir nabokov"
+   ]
+  },
+  {
+   "id": "w:Ayn Rand",
+   "name": "Ayn Rand",
+   "title": "Ayn Rand",
+   "tier": "uncommon",
+   "accept": [
+    "ayn rand",
+    "rand"
+   ]
+  },
+  {
+   "id": "w:Kurt Vonnegut",
+   "name": "Kurt Vonnegut",
+   "title": "Kurt Vonnegut",
+   "tier": "uncommon",
+   "accept": [
+    "kurt vonnegut",
+    "vonnegut"
+   ]
+  },
+  {
+   "id": "w:Joseph Heller",
+   "name": "Joseph Heller",
+   "title": "Joseph Heller",
+   "tier": "uncommon",
+   "accept": [
+    "heller",
+    "joseph heller"
+   ]
+  },
+  {
+   "id": "w:Ray Bradbury",
+   "name": "Ray Bradbury",
+   "title": "Ray Bradbury",
+   "tier": "uncommon",
+   "accept": [
+    "bradbury",
+    "ray bradbury"
+   ]
+  },
+  {
+   "id": "w:Philip K. Dick",
+   "name": "Philip K. Dick",
+   "title": "Philip K. Dick",
+   "tier": "uncommon",
+   "accept": [
+    "dick",
+    "philip k dick",
+    "pkd"
+   ]
+  },
+  {
+   "id": "w:Arthur C. Clarke",
+   "name": "Arthur C. Clarke",
+   "title": "Arthur C. Clarke",
+   "tier": "uncommon",
+   "accept": [
+    "arthur c clarke",
+    "clarke"
+   ]
+  },
+  {
+   "id": "w:Frank Herbert",
+   "name": "Frank Herbert",
+   "title": "Frank Herbert",
+   "tier": "uncommon",
+   "accept": [
+    "frank herbert",
+    "herbert"
+   ]
+  },
+  {
+   "id": "w:Ursula K. Le Guin",
+   "name": "Ursula K. Le Guin",
+   "title": "Ursula K. Le Guin",
+   "tier": "uncommon",
+   "accept": [
+    "guin",
+    "le guin",
+    "ursula k le guin",
+    "ursula le guin"
+   ]
+  },
+  {
+   "id": "w:Michael Crichton",
+   "name": "Michael Crichton",
+   "title": "Michael Crichton",
+   "tier": "uncommon",
+   "accept": [
+    "crichton",
+    "michael crichton"
+   ]
+  },
+  {
+   "id": "w:Lee Child",
+   "name": "Lee Child",
+   "title": "Lee Child",
+   "tier": "uncommon",
+   "accept": [
+    "child",
+    "lee child"
+   ]
+  },
+  {
+   "id": "w:Jeffrey Archer",
+   "name": "Jeffrey Archer",
+   "title": "Jeffrey Archer",
+   "tier": "uncommon",
+   "accept": [
+    "archer",
+    "jeffrey archer"
+   ]
+  },
+  {
+   "id": "w:Ken Follett",
+   "name": "Ken Follett",
+   "title": "Ken Follett",
+   "tier": "uncommon",
+   "accept": [
+    "follett",
+    "ken follett"
+   ]
+  },
+  {
+   "id": "w:Sidney Sheldon",
+   "name": "Sidney Sheldon",
+   "title": "Sidney Sheldon",
+   "tier": "uncommon",
+   "accept": [
+    "sheldon",
+    "sidney sheldon"
+   ]
+  },
+  {
+   "id": "w:Nora Roberts",
+   "name": "Nora Roberts",
+   "title": "Nora Roberts",
+   "tier": "uncommon",
+   "accept": [
+    "nora roberts",
+    "roberts"
+   ]
+  },
+  {
+   "id": "w:Colleen Hoover",
+   "name": "Colleen Hoover",
+   "title": "Colleen Hoover",
+   "tier": "uncommon",
+   "accept": [
+    "colleen hoover",
+    "hoover"
+   ]
+  },
+  {
+   "id": "w:Sally Rooney",
+   "name": "Sally Rooney",
+   "title": "Sally Rooney",
+   "tier": "uncommon",
+   "accept": [
+    "rooney",
+    "sally rooney"
+   ]
+  },
+  {
+   "id": "w:Allama Iqbal",
+   "name": "Allama Iqbal",
+   "title": "Allama Iqbal",
+   "tier": "rare",
+   "accept": [
+    "allama iqbal",
+    "iqbal",
+    "muhammad iqbal"
+   ]
+  },
+  {
+   "id": "w:Saadat Hasan Manto",
+   "name": "Saadat Hasan Manto",
+   "title": "Saadat Hasan Manto",
+   "tier": "rare",
+   "accept": [
+    "manto",
+    "saadat hasan manto",
+    "saadat manto"
+   ]
+  },
+  {
+   "id": "w:Faiz Ahmad Faiz",
+   "name": "Faiz Ahmad Faiz",
+   "title": "Faiz Ahmad Faiz",
+   "tier": "rare",
+   "accept": [
+    "faiz",
+    "faiz ahmad faiz",
+    "faiz ahmed faiz"
+   ]
+  },
+  {
+   "id": "w:Mirza Ghalib",
+   "name": "Mirza Ghalib",
+   "title": "Mirza Ghalib",
+   "tier": "rare",
+   "accept": [
+    "ghalib",
+    "mirza ghalib"
+   ]
+  },
+  {
+   "id": "w:Ismat Chughtai",
+   "name": "Ismat Chughtai",
+   "title": "Ismat Chughtai",
+   "tier": "rare",
+   "accept": [
+    "chughtai",
+    "ismat chughtai"
+   ]
+  },
+  {
+   "id": "w:Bano Qudsia",
+   "name": "Bano Qudsia",
+   "title": "Bano Qudsia",
+   "tier": "rare",
+   "accept": [
+    "bano qudsia",
+    "bano qudsiya",
+    "qudsia"
+   ]
+  },
+  {
+   "id": "w:Ashfaq Ahmed",
+   "name": "Ashfaq Ahmed",
+   "title": "Ashfaq Ahmed",
+   "tier": "rare",
+   "accept": [
+    "ahmed",
+    "ashfaq",
+    "ashfaq ahmed"
+   ]
+  },
+  {
+   "id": "w:Mushtaq Ahmed Yusufi",
+   "name": "Mushtaq Ahmed Yusufi",
+   "title": "Mushtaq Ahmed Yusufi",
+   "tier": "rare",
+   "accept": [
+    "mushtaq ahmed yusufi",
+    "mushtaq yusufi",
+    "yusufi"
+   ]
+  },
+  {
+   "id": "w:Ibn-e-Safi",
+   "name": "Ibn-e-Safi",
+   "title": "Ibn-e-Safi",
+   "tier": "rare",
+   "accept": [
+    "ibn e safi",
+    "ibne safi"
+   ]
+  },
+  {
+   "id": "w:Mustansar Hussain Tarar",
+   "name": "Mustansar Hussain Tarar",
+   "title": "Mustansar Hussain Tarar",
+   "tier": "rare",
+   "accept": [
+    "mustansar hussain tarar",
+    "mustansar tarar",
+    "tarar"
+   ]
+  },
+  {
+   "id": "w:Rabindranath Tagore",
+   "name": "Rabindranath Tagore",
+   "title": "Rabindranath Tagore",
+   "tier": "rare",
+   "accept": [
+    "rabindranath tagore",
+    "tagore"
+   ]
+  },
+  {
+   "id": "w:Premchand",
+   "name": "Premchand",
+   "title": "Premchand",
+   "tier": "rare",
+   "accept": [
+    "premchand"
+   ]
+  },
+  {
+   "id": "w:Salman Rushdie",
+   "name": "Salman Rushdie",
+   "title": "Salman Rushdie",
+   "tier": "rare",
+   "accept": [
+    "rushdie",
+    "salman rushdie"
+   ]
+  },
+  {
+   "id": "w:Arundhati Roy",
+   "name": "Arundhati Roy",
+   "title": "Arundhati Roy",
+   "tier": "rare",
+   "accept": [
+    "arundhati roy",
+    "roy"
+   ]
+  },
+  {
+   "id": "w:Vikram Seth",
+   "name": "Vikram Seth",
+   "title": "Vikram Seth",
+   "tier": "rare",
+   "accept": [
+    "seth",
+    "vikram seth"
+   ]
+  },
+  {
+   "id": "w:R. K. Narayan",
+   "name": "R. K. Narayan",
+   "title": "R. K. Narayan",
+   "tier": "rare",
+   "accept": [
+    "narayan",
+    "r k narayan"
+   ]
+  },
+  {
+   "id": "w:Jhumpa Lahiri",
+   "name": "Jhumpa Lahiri",
+   "title": "Jhumpa Lahiri",
+   "tier": "rare",
+   "accept": [
+    "jhumpa lahiri",
+    "lahiri"
+   ]
+  },
+  {
+   "id": "w:Amitav Ghosh",
+   "name": "Amitav Ghosh",
+   "title": "Amitav Ghosh",
+   "tier": "rare",
+   "accept": [
+    "amitav ghosh",
+    "ghosh"
+   ]
+  },
+  {
+   "id": "w:Chetan Bhagat",
+   "name": "Chetan Bhagat",
+   "title": "Chetan Bhagat",
+   "tier": "rare",
+   "accept": [
+    "bhagat",
+    "chetan bhagat"
+   ]
+  },
+  {
+   "id": "w:Mohsin Hamid",
+   "name": "Mohsin Hamid",
+   "title": "Mohsin Hamid",
+   "tier": "rare",
+   "accept": [
+    "hamid",
+    "mohsin hamid"
+   ]
+  },
+  {
+   "id": "w:Kamila Shamsie",
+   "name": "Kamila Shamsie",
+   "title": "Kamila Shamsie",
+   "tier": "rare",
+   "accept": [
+    "kamila shamsie",
+    "shamsie"
+   ]
+  },
+  {
+   "id": "w:Bapsi Sidhwa",
+   "name": "Bapsi Sidhwa",
+   "title": "Bapsi Sidhwa",
+   "tier": "rare",
+   "accept": [
+    "bapsi sidhwa",
+    "sidhwa"
+   ]
+  },
+  {
+   "id": "w:Chinua Achebe",
+   "name": "Chinua Achebe",
+   "title": "Chinua Achebe",
+   "tier": "rare",
+   "accept": [
+    "achebe",
+    "chinua achebe"
+   ]
+  },
+  {
+   "id": "w:Wole Soyinka",
+   "name": "Wole Soyinka",
+   "title": "Wole Soyinka",
+   "tier": "rare",
+   "accept": [
+    "soyinka",
+    "wole soyinka"
+   ]
+  },
+  {
+   "id": "w:Ngũgĩ wa Thiong'o",
+   "name": "Ngũgĩ wa Thiong'o",
+   "title": "Ngũgĩ wa Thiong'o",
+   "tier": "rare",
+   "accept": [
+    "ngugi",
+    "ngugi wa thiongo",
+    "thiongo"
+   ]
+  },
+  {
+   "id": "w:Chimamanda Ngozi Adichie",
+   "name": "Chimamanda Ngozi Adichie",
+   "title": "Chimamanda Ngozi Adichie",
+   "tier": "rare",
+   "accept": [
+    "adichie",
+    "chimamanda ngozi adichie"
+   ]
+  },
+  {
+   "id": "w:Nadine Gordimer",
+   "name": "Nadine Gordimer",
+   "title": "Nadine Gordimer",
+   "tier": "rare",
+   "accept": [
+    "gordimer",
+    "nadine gordimer"
+   ]
+  },
+  {
+   "id": "w:J. M. Coetzee",
+   "name": "J. M. Coetzee",
+   "title": "J. M. Coetzee",
+   "tier": "rare",
+   "accept": [
+    "coetzee",
+    "j m coetzee"
+   ]
+  },
+  {
+   "id": "w:Naguib Mahfouz",
+   "name": "Naguib Mahfouz",
+   "title": "Naguib Mahfouz",
+   "tier": "rare",
+   "accept": [
+    "mahfouz",
+    "naguib mahfouz"
+   ]
+  },
+  {
+   "id": "w:Orhan Pamuk",
+   "name": "Orhan Pamuk",
+   "title": "Orhan Pamuk",
+   "tier": "rare",
+   "accept": [
+    "orhan pamuk",
+    "pamuk"
+   ]
+  },
+  {
+   "id": "w:Elif Shafak",
+   "name": "Elif Shafak",
+   "title": "Elif Shafak",
+   "tier": "rare",
+   "accept": [
+    "elif shafak",
+    "shafak"
+   ]
+  },
+  {
+   "id": "w:Khalil Gibran",
+   "name": "Khalil Gibran",
+   "title": "Khalil Gibran",
+   "tier": "rare",
+   "accept": [
+    "gibran",
+    "kahlil gibran",
+    "khalil gibran"
+   ]
+  },
+  {
+   "id": "w:Rumi",
+   "name": "Rumi",
+   "title": "Rumi",
+   "tier": "rare",
+   "accept": [
+    "jalaluddin rumi",
+    "maulana rumi",
+    "molana rumi",
+    "rumi"
+   ]
+  },
+  {
+   "id": "w:Omar Khayyam",
+   "name": "Omar Khayyam",
+   "title": "Omar Khayyam",
+   "tier": "rare",
+   "accept": [
+    "khayyam",
+    "omar khayyam"
+   ]
+  },
+  {
+   "id": "w:Hafez",
+   "name": "Hafez",
+   "title": "Hafez",
+   "tier": "rare",
+   "accept": [
+    "hafez"
+   ]
+  },
+  {
+   "id": "w:Ferdowsi",
+   "name": "Ferdowsi",
+   "title": "Ferdowsi",
+   "tier": "rare",
+   "accept": [
+    "ferdowsi"
+   ]
+  },
+  {
+   "id": "w:Thomas Mann",
+   "name": "Thomas Mann",
+   "title": "Thomas Mann",
+   "tier": "buried",
+   "accept": [
+    "mann",
+    "thomas mann"
+   ]
+  },
+  {
+   "id": "w:Hermann Hesse",
+   "name": "Hermann Hesse",
+   "title": "Hermann Hesse",
+   "tier": "buried",
+   "accept": [
+    "hermann hesse",
+    "hesse"
+   ]
+  },
+  {
+   "id": "w:Günter Grass",
+   "name": "Günter Grass",
+   "title": "Günter Grass",
+   "tier": "buried",
+   "accept": [
+    "grass",
+    "gunter grass"
+   ]
+  },
+  {
+   "id": "w:Johann Wolfgang von Goethe",
+   "name": "Johann Wolfgang von Goethe",
+   "title": "Johann Wolfgang von Goethe",
+   "tier": "buried",
+   "accept": [
+    "goethe",
+    "johann wolfgang von goethe"
+   ]
+  },
+  {
+   "id": "w:Friedrich Nietzsche",
+   "name": "Friedrich Nietzsche",
+   "title": "Friedrich Nietzsche",
+   "tier": "buried",
+   "accept": [
+    "friedrich nietzsche",
+    "nietzsche"
+   ]
+  },
+  {
+   "id": "w:Italo Calvino",
+   "name": "Italo Calvino",
+   "title": "Italo Calvino",
+   "tier": "buried",
+   "accept": [
+    "calvino",
+    "italo calvino"
+   ]
+  },
+  {
+   "id": "w:Umberto Eco",
+   "name": "Umberto Eco",
+   "title": "Umberto Eco",
+   "tier": "buried",
+   "accept": [
+    "eco",
+    "umberto eco"
+   ]
+  },
+  {
+   "id": "w:Elena Ferrante",
+   "name": "Elena Ferrante",
+   "title": "Elena Ferrante",
+   "tier": "buried",
+   "accept": [
+    "elena ferrante",
+    "ferrante"
+   ]
+  },
+  {
+   "id": "w:Jorge Luis Borges",
+   "name": "Jorge Luis Borges",
+   "title": "Jorge Luis Borges",
+   "tier": "buried",
+   "accept": [
+    "borges",
+    "jorge luis borges"
+   ]
+  },
+  {
+   "id": "w:Julio Cortázar",
+   "name": "Julio Cortázar",
+   "title": "Julio Cortázar",
+   "tier": "buried",
+   "accept": [
+    "cortazar",
+    "julio cortazar"
+   ]
+  },
+  {
+   "id": "w:Isabel Allende",
+   "name": "Isabel Allende",
+   "title": "Isabel Allende",
+   "tier": "buried",
+   "accept": [
+    "allende",
+    "isabel allende"
+   ]
+  },
+  {
+   "id": "w:Mario Vargas Llosa",
+   "name": "Mario Vargas Llosa",
+   "title": "Mario Vargas Llosa",
+   "tier": "buried",
+   "accept": [
+    "llosa",
+    "mario vargas llosa"
+   ]
+  },
+  {
+   "id": "w:Pablo Neruda",
+   "name": "Pablo Neruda",
+   "title": "Pablo Neruda",
+   "tier": "buried",
+   "accept": [
+    "neruda",
+    "pablo neruda"
+   ]
+  },
+  {
+   "id": "w:Octavio Paz",
+   "name": "Octavio Paz",
+   "title": "Octavio Paz",
+   "tier": "buried",
+   "accept": [
+    "octavio paz",
+    "paz"
+   ]
+  },
+  {
+   "id": "w:Roberto Bolaño",
+   "name": "Roberto Bolaño",
+   "title": "Roberto Bolaño",
+   "tier": "buried",
+   "accept": [
+    "bolano",
+    "roberto bolano"
+   ]
+  },
+  {
+   "id": "w:Knut Hamsun",
+   "name": "Knut Hamsun",
+   "title": "Knut Hamsun",
+   "tier": "buried",
+   "accept": [
+    "hamsun",
+    "knut hamsun"
+   ]
+  },
+  {
+   "id": "w:Henrik Ibsen",
+   "name": "Henrik Ibsen",
+   "title": "Henrik Ibsen",
+   "tier": "buried",
+   "accept": [
+    "henrik ibsen",
+    "ibsen"
+   ]
+  },
+  {
+   "id": "w:August Strindberg",
+   "name": "August Strindberg",
+   "title": "August Strindberg",
+   "tier": "buried",
+   "accept": [
+    "august strindberg",
+    "strindberg"
+   ]
+  },
+  {
+   "id": "w:Astrid Lindgren",
+   "name": "Astrid Lindgren",
+   "title": "Astrid Lindgren",
+   "tier": "buried",
+   "accept": [
+    "astrid lindgren",
+    "lindgren"
+   ]
+  },
+  {
+   "id": "w:Tove Jansson",
+   "name": "Tove Jansson",
+   "title": "Tove Jansson",
+   "tier": "buried",
+   "accept": [
+    "jansson",
+    "tove jansson"
+   ]
+  },
+  {
+   "id": "w:Hans Christian Andersen",
+   "name": "Hans Christian Andersen",
+   "title": "Hans Christian Andersen",
+   "tier": "buried",
+   "accept": [
+    "andersen",
+    "hans christian andersen"
+   ]
+  },
+  {
+   "id": "w:Stieg Larsson",
+   "name": "Stieg Larsson",
+   "title": "Stieg Larsson",
+   "tier": "buried",
+   "accept": [
+    "larsson",
+    "stieg larsson"
+   ]
+  },
+  {
+   "id": "w:Jo Nesbø",
+   "name": "Jo Nesbø",
+   "title": "Jo Nesbø",
+   "tier": "buried",
+   "accept": [
+    "jo nesbo",
+    "nesbo"
+   ]
+  },
+  {
+   "id": "w:Henning Mankell",
+   "name": "Henning Mankell",
+   "title": "Henning Mankell",
+   "tier": "buried",
+   "accept": [
+    "henning mankell",
+    "mankell"
+   ]
+  },
+  {
+   "id": "w:Halldór Laxness",
+   "name": "Halldór Laxness",
+   "title": "Halldór Laxness",
+   "tier": "buried",
+   "accept": [
+    "halldor laxness",
+    "laxness"
+   ]
+  },
+  {
+   "id": "w:Yasunari Kawabata",
+   "name": "Yasunari Kawabata",
+   "title": "Yasunari Kawabata",
+   "tier": "buried",
+   "accept": [
+    "kawabata",
+    "yasunari kawabata"
+   ]
+  },
+  {
+   "id": "w:Kazuo Ishiguro",
+   "name": "Kazuo Ishiguro",
+   "title": "Kazuo Ishiguro",
+   "tier": "buried",
+   "accept": [
+    "ishiguro",
+    "kazuo ishiguro"
+   ]
+  },
+  {
+   "id": "w:Banana Yoshimoto",
+   "name": "Banana Yoshimoto",
+   "title": "Banana Yoshimoto",
+   "tier": "buried",
+   "accept": [
+    "banana yoshimoto",
+    "yoshimoto"
+   ]
+  },
+  {
+   "id": "w:Natsume Sōseki",
+   "name": "Natsume Sōseki",
+   "title": "Natsume Sōseki",
+   "tier": "buried",
+   "accept": [
+    "natsume soseki",
+    "soseki"
+   ]
+  },
+  {
+   "id": "w:Mo Yan",
+   "name": "Mo Yan",
+   "title": "Mo Yan",
+   "tier": "buried",
+   "accept": [
+    "mo yan",
+    "yan"
+   ]
+  },
+  {
+   "id": "w:Gao Xingjian",
+   "name": "Gao Xingjian",
+   "title": "Gao Xingjian",
+   "tier": "buried",
+   "accept": [
+    "gao xingjian",
+    "xingjian"
+   ]
+  },
+  {
+   "id": "w:Han Kang",
+   "name": "Han Kang",
+   "title": "Han Kang",
+   "tier": "buried",
+   "accept": [
+    "han kang",
+    "kang"
+   ]
+  },
+  {
+   "id": "w:Samuel Richardson",
+   "name": "Samuel Richardson",
+   "title": "Samuel Richardson",
+   "tier": "gem",
+   "accept": [
+    "richardson",
+    "samuel richardson"
+   ]
+  },
+  {
+   "id": "w:Henry Fielding",
+   "name": "Henry Fielding",
+   "title": "Henry Fielding",
+   "tier": "gem",
+   "accept": [
+    "fielding",
+    "henry fielding"
+   ]
+  },
+  {
+   "id": "w:Laurence Sterne",
+   "name": "Laurence Sterne",
+   "title": "Laurence Sterne",
+   "tier": "gem",
+   "accept": [
+    "laurence sterne",
+    "sterne"
+   ]
+  },
+  {
+   "id": "w:Tobias Smollett",
+   "name": "Tobias Smollett",
+   "title": "Tobias Smollett",
+   "tier": "gem",
+   "accept": [
+    "smollett",
+    "tobias smollett"
+   ]
+  },
+  {
+   "id": "w:Fanny Burney",
+   "name": "Fanny Burney",
+   "title": "Fanny Burney",
+   "tier": "gem",
+   "accept": [
+    "burney",
+    "fanny burney"
+   ]
+  },
+  {
+   "id": "w:Ann Radcliffe",
+   "name": "Ann Radcliffe",
+   "title": "Ann Radcliffe",
+   "tier": "gem",
+   "accept": [
+    "ann radcliffe",
+    "radcliffe"
+   ]
+  },
+  {
+   "id": "w:Maria Edgeworth",
+   "name": "Maria Edgeworth",
+   "title": "Maria Edgeworth",
+   "tier": "gem",
+   "accept": [
+    "edgeworth",
+    "maria edgeworth"
+   ]
+  },
+  {
+   "id": "w:Walter Scott",
+   "name": "Walter Scott",
+   "title": "Walter Scott",
+   "tier": "gem",
+   "accept": [
+    "scott",
+    "walter scott"
+   ]
+  },
+  {
+   "id": "w:Wilkie Collins",
+   "name": "Wilkie Collins",
+   "title": "Wilkie Collins",
+   "tier": "gem",
+   "accept": [
+    "wilkie collins"
+   ]
+  },
+  {
+   "id": "w:Anthony Trollope",
+   "name": "Anthony Trollope",
+   "title": "Anthony Trollope",
+   "tier": "gem",
+   "accept": [
+    "anthony trollope",
+    "trollope"
+   ]
+  },
+  {
+   "id": "w:George Eliot",
+   "name": "George Eliot",
+   "title": "George Eliot",
+   "tier": "gem",
+   "accept": [
+    "eliot",
+    "george eliot"
+   ]
+  },
+  {
+   "id": "w:Elizabeth Gaskell",
+   "name": "Elizabeth Gaskell",
+   "title": "Elizabeth Gaskell",
+   "tier": "gem",
+   "accept": [
+    "elizabeth gaskell",
+    "gaskell"
+   ]
+  },
+  {
+   "id": "w:William Makepeace Thackeray",
+   "name": "William Makepeace Thackeray",
+   "title": "William Makepeace Thackeray",
+   "tier": "gem",
+   "accept": [
+    "thackeray",
+    "william makepeace thackeray"
+   ]
+  },
+  {
+   "id": "w:Charles Kingsley",
+   "name": "Charles Kingsley",
+   "title": "Charles Kingsley",
+   "tier": "gem",
+   "accept": [
+    "charles kingsley",
+    "kingsley"
+   ]
+  },
+  {
+   "id": "w:George Meredith",
+   "name": "George Meredith",
+   "title": "George Meredith",
+   "tier": "gem",
+   "accept": [
+    "george meredith",
+    "meredith"
+   ]
+  },
+  {
+   "id": "w:George Gissing",
+   "name": "George Gissing",
+   "title": "George Gissing",
+   "tier": "gem",
+   "accept": [
+    "george gissing",
+    "gissing"
+   ]
+  },
+  {
+   "id": "w:Arnold Bennett",
+   "name": "Arnold Bennett",
+   "title": "Arnold Bennett",
+   "tier": "gem",
+   "accept": [
+    "arnold bennett",
+    "bennett"
+   ]
+  },
+  {
+   "id": "w:John Galsworthy",
+   "name": "John Galsworthy",
+   "title": "John Galsworthy",
+   "tier": "gem",
+   "accept": [
+    "galsworthy",
+    "john galsworthy"
+   ]
+  },
+  {
+   "id": "w:E. M. Forster",
+   "name": "E. M. Forster",
+   "title": "E. M. Forster",
+   "tier": "gem",
+   "accept": [
+    "e m forster",
+    "forster"
+   ]
+  },
+  {
+   "id": "w:Ford Madox Ford",
+   "name": "Ford Madox Ford",
+   "title": "Ford Madox Ford",
+   "tier": "gem",
+   "accept": [
+    "ford",
+    "ford madox ford"
+   ]
+  }
+ ]
+}

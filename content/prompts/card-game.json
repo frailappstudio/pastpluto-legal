@@ -1,0 +1,1146 @@
+{
+ "id": "card-game",
+ "prompt": "Name a card game",
+ "answers": [
+  {
+   "id": "w:Poker",
+   "name": "Poker",
+   "title": "Poker",
+   "tier": "common",
+   "accept": [
+    "poker"
+   ]
+  },
+  {
+   "id": "w:Blackjack",
+   "name": "Blackjack",
+   "title": "Blackjack",
+   "tier": "common",
+   "accept": [
+    "21",
+    "black jack",
+    "blackjack",
+    "twenty one",
+    "vingt et un"
+   ]
+  },
+  {
+   "id": "w:Uno",
+   "name": "Uno",
+   "title": "Uno",
+   "tier": "common",
+   "accept": [
+    "uno"
+   ]
+  },
+  {
+   "id": "w:Solitaire",
+   "name": "Solitaire",
+   "title": "Solitaire",
+   "tier": "common",
+   "accept": [
+    "klondike",
+    "patience",
+    "solitaire"
+   ]
+  },
+  {
+   "id": "w:Bridge",
+   "name": "Bridge",
+   "title": "Bridge",
+   "tier": "common",
+   "accept": [
+    "bridge",
+    "contract bridge"
+   ]
+  },
+  {
+   "id": "w:Go Fish",
+   "name": "Go Fish",
+   "title": "Go Fish",
+   "tier": "common",
+   "accept": [
+    "go fish"
+   ]
+  },
+  {
+   "id": "w:Rummy",
+   "name": "Rummy",
+   "title": "Rummy",
+   "tier": "common",
+   "accept": [
+    "rummy",
+    "rummy 500"
+   ]
+  },
+  {
+   "id": "w:Snap",
+   "name": "Snap",
+   "title": "Snap",
+   "tier": "common",
+   "accept": [
+    "snap"
+   ]
+  },
+  {
+   "id": "w:Old Maid",
+   "name": "Old Maid",
+   "title": "Old Maid",
+   "tier": "common",
+   "accept": [
+    "old maid"
+   ]
+  },
+  {
+   "id": "w:Hearts",
+   "name": "Hearts",
+   "title": "Hearts",
+   "tier": "common",
+   "accept": [
+    "hearts"
+   ]
+  },
+  {
+   "id": "w:Spades",
+   "name": "Spades",
+   "title": "Spades",
+   "tier": "common",
+   "accept": [
+    "spades"
+   ]
+  },
+  {
+   "id": "w:Texas hold 'em",
+   "name": "Texas hold 'em",
+   "title": "Texas hold 'em",
+   "tier": "common",
+   "accept": [
+    "hold em",
+    "holdem",
+    "texas hold em",
+    "texas holdem"
+   ]
+  },
+  {
+   "id": "w:War (card game)",
+   "name": "War",
+   "title": "War (card game)",
+   "tier": "common",
+   "accept": [
+    "war"
+   ]
+  },
+  {
+   "id": "w:Crazy Eights",
+   "name": "Crazy Eights",
+   "title": "Crazy Eights",
+   "tier": "common",
+   "accept": [
+    "crazy 8",
+    "crazy 8s",
+    "crazy eights"
+   ]
+  },
+  {
+   "id": "w:Gin rummy",
+   "name": "Gin rummy",
+   "title": "Gin rummy",
+   "tier": "known",
+   "accept": [
+    "gin",
+    "gin rummy"
+   ]
+  },
+  {
+   "id": "w:Canasta",
+   "name": "Canasta",
+   "title": "Canasta",
+   "tier": "known",
+   "accept": [
+    "canasta"
+   ]
+  },
+  {
+   "id": "w:Cribbage",
+   "name": "Cribbage",
+   "title": "Cribbage",
+   "tier": "known",
+   "accept": [
+    "crib",
+    "cribbage"
+   ]
+  },
+  {
+   "id": "w:Baccarat",
+   "name": "Baccarat",
+   "title": "Baccarat",
+   "tier": "known",
+   "accept": [
+    "baccara",
+    "baccarat"
+   ]
+  },
+  {
+   "id": "w:Whist",
+   "name": "Whist",
+   "title": "Whist",
+   "tier": "known",
+   "accept": [
+    "whist"
+   ]
+  },
+  {
+   "id": "w:Euchre",
+   "name": "Euchre",
+   "title": "Euchre",
+   "tier": "known",
+   "accept": [
+    "euchre"
+   ]
+  },
+  {
+   "id": "w:Pinochle",
+   "name": "Pinochle",
+   "title": "Pinochle",
+   "tier": "known",
+   "accept": [
+    "pinochle",
+    "pinocle"
+   ]
+  },
+  {
+   "id": "w:Skat",
+   "name": "Skat",
+   "title": "Skat",
+   "tier": "known",
+   "accept": [
+    "skat"
+   ]
+  },
+  {
+   "id": "w:Pontoon",
+   "name": "Pontoon",
+   "title": "Pontoon",
+   "tier": "known",
+   "accept": [
+    "pontoon"
+   ]
+  },
+  {
+   "id": "w:Speed",
+   "name": "Speed",
+   "title": "Speed",
+   "tier": "known",
+   "accept": [
+    "speed"
+   ]
+  },
+  {
+   "id": "w:Spit",
+   "name": "Spit",
+   "title": "Spit",
+   "tier": "known",
+   "accept": [
+    "spit"
+   ]
+  },
+  {
+   "id": "w:Cheat (card game)",
+   "name": "Cheat",
+   "title": "Cheat (card game)",
+   "tier": "known",
+   "accept": [
+    "bullshit",
+    "cheat",
+    "i doubt it"
+   ]
+  },
+  {
+   "id": "w:Beggar-my-neighbour",
+   "name": "Beggar-my-neighbour",
+   "title": "Beggar-my-neighbour",
+   "tier": "known",
+   "accept": [
+    "beggar my neighbor",
+    "beggar my neighbour"
+   ]
+  },
+  {
+   "id": "w:Spider (solitaire)",
+   "name": "Spider",
+   "title": "Spider (solitaire)",
+   "tier": "known",
+   "accept": [
+    "spider",
+    "spider solitaire"
+   ]
+  },
+  {
+   "id": "w:FreeCell",
+   "name": "FreeCell",
+   "title": "FreeCell",
+   "tier": "known",
+   "accept": [
+    "free cell",
+    "freecell"
+   ]
+  },
+  {
+   "id": "w:Omaha hold 'em",
+   "name": "Omaha hold 'em",
+   "title": "Omaha hold 'em",
+   "tier": "known",
+   "accept": [
+    "omaha",
+    "omaha hold em",
+    "omaha poker"
+   ]
+  },
+  {
+   "id": "w:Seven-card stud",
+   "name": "Seven-card stud",
+   "title": "Seven-card stud",
+   "tier": "known",
+   "accept": [
+    "7 card stud",
+    "seven card stud"
+   ]
+  },
+  {
+   "id": "w:Five-card draw",
+   "name": "Five-card draw",
+   "title": "Five-card draw",
+   "tier": "known",
+   "accept": [
+    "5 card draw",
+    "five card draw"
+   ]
+  },
+  {
+   "id": "w:Mau-mau",
+   "name": "Mau-mau",
+   "title": "Mau-mau",
+   "tier": "known",
+   "accept": [
+    "mau mau"
+   ]
+  },
+  {
+   "id": "w:President (card game)",
+   "name": "President",
+   "title": "President (card game)",
+   "tier": "known",
+   "accept": [
+    "arsehole",
+    "asshole",
+    "president",
+    "scum"
+   ]
+  },
+  {
+   "id": "w:Spoons",
+   "name": "Spoons",
+   "title": "Spoons",
+   "tier": "known",
+   "accept": [
+    "spoons"
+   ]
+  },
+  {
+   "id": "w:Slapjack",
+   "name": "Slapjack",
+   "title": "Slapjack",
+   "tier": "known",
+   "accept": [
+    "slap jack",
+    "slapjack"
+   ]
+  },
+  {
+   "id": "w:Concentration",
+   "name": "Concentration",
+   "title": "Concentration",
+   "tier": "known",
+   "accept": [
+    "concentration",
+    "memory",
+    "pairs",
+    "pelmanism"
+   ]
+  },
+  {
+   "id": "w:Teen Patti",
+   "name": "Teen Patti",
+   "title": "Teen Patti",
+   "tier": "known",
+   "accept": [
+    "3 patti",
+    "teen patti",
+    "teen patty",
+    "three patti"
+   ]
+  },
+  {
+   "id": "w:Rummikub",
+   "name": "Rummikub",
+   "title": "Rummikub",
+   "tier": "known",
+   "accept": [
+    "rummikub"
+   ]
+  },
+  {
+   "id": "w:Mille Bornes",
+   "name": "Mille Bornes",
+   "title": "Mille Bornes",
+   "tier": "known",
+   "accept": [
+    "mille bornes"
+   ]
+  },
+  {
+   "id": "w:Exploding Kittens",
+   "name": "Exploding Kittens",
+   "title": "Exploding Kittens",
+   "tier": "known",
+   "accept": [
+    "exploding kittens"
+   ]
+  },
+  {
+   "id": "w:Cards Against Humanity",
+   "name": "Cards Against Humanity",
+   "title": "Cards Against Humanity",
+   "tier": "known",
+   "accept": [
+    "cah",
+    "cards against humanity"
+   ]
+  },
+  {
+   "id": "w:Magic: The Gathering",
+   "name": "Magic: The Gathering",
+   "title": "Magic: The Gathering",
+   "tier": "known",
+   "accept": [
+    "magic",
+    "magic the gathering",
+    "mtg"
+   ]
+  },
+  {
+   "id": "w:Pokémon Trading Card Game",
+   "name": "Pokémon Trading Card Game",
+   "title": "Pokémon Trading Card Game",
+   "tier": "known",
+   "accept": [
+    "pokemon cards",
+    "pokemon tcg",
+    "pokemon trading card game"
+   ]
+  },
+  {
+   "id": "w:Yu-Gi-Oh!",
+   "name": "Yu-Gi-Oh!",
+   "title": "Yu-Gi-Oh!",
+   "tier": "known",
+   "accept": [
+    "yu gi oh",
+    "yugioh"
+   ]
+  },
+  {
+   "id": "w:Top Trumps",
+   "name": "Top Trumps",
+   "title": "Top Trumps",
+   "tier": "known",
+   "accept": [
+    "top trumps"
+   ]
+  },
+  {
+   "id": "w:Happy Families",
+   "name": "Happy Families",
+   "title": "Happy Families",
+   "tier": "known",
+   "accept": [
+    "happy families"
+   ]
+  },
+  {
+   "id": "w:Bezique",
+   "name": "Bezique",
+   "title": "Bezique",
+   "tier": "uncommon",
+   "accept": [
+    "bezique"
+   ]
+  },
+  {
+   "id": "w:Piquet",
+   "name": "Piquet",
+   "title": "Piquet",
+   "tier": "uncommon",
+   "accept": [
+    "piquet"
+   ]
+  },
+  {
+   "id": "w:Ecarté",
+   "name": "Ecarté",
+   "title": "Ecarté",
+   "tier": "uncommon",
+   "accept": [
+    "ecarte"
+   ]
+  },
+  {
+   "id": "w:Faro",
+   "name": "Faro",
+   "title": "Faro",
+   "tier": "uncommon",
+   "accept": [
+    "faro",
+    "pharaoh"
+   ]
+  },
+  {
+   "id": "w:Loo (card game)",
+   "name": "Loo",
+   "title": "Loo (card game)",
+   "tier": "uncommon",
+   "accept": [
+    "loo"
+   ]
+  },
+  {
+   "id": "w:Brag",
+   "name": "Brag",
+   "title": "Brag",
+   "tier": "uncommon",
+   "accept": [
+    "brag"
+   ]
+  },
+  {
+   "id": "w:Three-card brag",
+   "name": "Three-card brag",
+   "title": "Three-card brag",
+   "tier": "uncommon",
+   "accept": [
+    "3 card brag",
+    "three card brag"
+   ]
+  },
+  {
+   "id": "w:Nap (card game)",
+   "name": "Nap",
+   "title": "Nap (card game)",
+   "tier": "uncommon",
+   "accept": [
+    "nap",
+    "napoleon"
+   ]
+  },
+  {
+   "id": "w:Newmarket (card game)",
+   "name": "Newmarket",
+   "title": "Newmarket (card game)",
+   "tier": "uncommon",
+   "accept": [
+    "newmarket"
+   ]
+  },
+  {
+   "id": "w:Oh Hell",
+   "name": "Oh Hell",
+   "title": "Oh Hell",
+   "tier": "uncommon",
+   "accept": [
+    "oh hell",
+    "oh pshaw"
+   ]
+  },
+  {
+   "id": "w:Auction bridge",
+   "name": "Auction bridge",
+   "title": "Auction bridge",
+   "tier": "uncommon",
+   "accept": [
+    "auction bridge"
+   ]
+  },
+  {
+   "id": "w:Sheepshead",
+   "name": "Sheepshead",
+   "title": "Sheepshead",
+   "tier": "uncommon",
+   "accept": [
+    "sheepshead"
+   ]
+  },
+  {
+   "id": "w:Schafkopf",
+   "name": "Schafkopf",
+   "title": "Schafkopf",
+   "tier": "uncommon",
+   "accept": [
+    "schafkopf"
+   ]
+  },
+  {
+   "id": "w:Doppelkopf",
+   "name": "Doppelkopf",
+   "title": "Doppelkopf",
+   "tier": "uncommon",
+   "accept": [
+    "doppelkopf"
+   ]
+  },
+  {
+   "id": "w:Belote",
+   "name": "Belote",
+   "title": "Belote",
+   "tier": "uncommon",
+   "accept": [
+    "belote"
+   ]
+  },
+  {
+   "id": "w:Tarot (card game)",
+   "name": "Tarot",
+   "title": "Tarot (card game)",
+   "tier": "uncommon",
+   "accept": [
+    "french tarot",
+    "tarot"
+   ]
+  },
+  {
+   "id": "w:Briscola",
+   "name": "Briscola",
+   "title": "Briscola",
+   "tier": "uncommon",
+   "accept": [
+    "briscola"
+   ]
+  },
+  {
+   "id": "w:Scopa",
+   "name": "Scopa",
+   "title": "Scopa",
+   "tier": "uncommon",
+   "accept": [
+    "scopa"
+   ]
+  },
+  {
+   "id": "w:Tressette",
+   "name": "Tressette",
+   "title": "Tressette",
+   "tier": "uncommon",
+   "accept": [
+    "tressette"
+   ]
+  },
+  {
+   "id": "w:Truco",
+   "name": "Truco",
+   "title": "Truco",
+   "tier": "uncommon",
+   "accept": [
+    "truco"
+   ]
+  },
+  {
+   "id": "w:Cuarenta",
+   "name": "Cuarenta",
+   "title": "Cuarenta",
+   "tier": "uncommon",
+   "accept": [
+    "cuarenta"
+   ]
+  },
+  {
+   "id": "w:Mus",
+   "name": "Mus",
+   "title": "Mus",
+   "tier": "uncommon",
+   "accept": [
+    "mus"
+   ]
+  },
+  {
+   "id": "w:Burro",
+   "name": "Burro",
+   "title": "Burro",
+   "tier": "uncommon",
+   "accept": [
+    "burro"
+   ]
+  },
+  {
+   "id": "w:Durak",
+   "name": "Durak",
+   "title": "Durak",
+   "tier": "uncommon",
+   "accept": [
+    "durak"
+   ]
+  },
+  {
+   "id": "w:Preference",
+   "name": "Preference",
+   "title": "Preference",
+   "tier": "uncommon",
+   "accept": [
+    "preference"
+   ]
+  },
+  {
+   "id": "w:Hanafuda",
+   "name": "Hanafuda",
+   "title": "Hanafuda",
+   "tier": "uncommon",
+   "accept": [
+    "hanafuda"
+   ]
+  },
+  {
+   "id": "w:Koi-Koi",
+   "name": "Koi-Koi",
+   "title": "Koi-Koi",
+   "tier": "uncommon",
+   "accept": [
+    "koi koi"
+   ]
+  },
+  {
+   "id": "w:Big Two",
+   "name": "Big Two",
+   "title": "Big Two",
+   "tier": "uncommon",
+   "accept": [
+    "big 2",
+    "big two"
+   ]
+  },
+  {
+   "id": "w:Dou dizhu",
+   "name": "Dou dizhu",
+   "title": "Dou dizhu",
+   "tier": "uncommon",
+   "accept": [
+    "dou dizhu",
+    "fight the landlord"
+   ]
+  },
+  {
+   "id": "w:Tien Len",
+   "name": "Tien Len",
+   "title": "Tien Len",
+   "tier": "uncommon",
+   "accept": [
+    "thirteen",
+    "tien len"
+   ]
+  },
+  {
+   "id": "w:Tichu",
+   "name": "Tichu",
+   "title": "Tichu",
+   "tier": "uncommon",
+   "accept": [
+    "tichu"
+   ]
+  },
+  {
+   "id": "w:Marriage (card game)",
+   "name": "Marriage",
+   "title": "Marriage (card game)",
+   "tier": "uncommon",
+   "accept": [
+    "marriage"
+   ]
+  },
+  {
+   "id": "w:Callbreak",
+   "name": "Callbreak",
+   "title": "Callbreak",
+   "tier": "uncommon",
+   "accept": [
+    "call break",
+    "callbreak"
+   ]
+  },
+  {
+   "id": "w:Ganjifa",
+   "name": "Ganjifa",
+   "title": "Ganjifa",
+   "tier": "uncommon",
+   "accept": [
+    "ganjifa"
+   ]
+  },
+  {
+   "id": "w:Satte pe satta",
+   "name": "Satte pe satta",
+   "title": "Satte pe satta",
+   "tier": "uncommon",
+   "accept": [
+    "sat pe sat",
+    "satte pe satta",
+    "sevens"
+   ]
+  },
+  {
+   "id": "w:Court Piece",
+   "name": "Court Piece",
+   "title": "Court Piece",
+   "tier": "uncommon",
+   "accept": [
+    "court piece",
+    "rang"
+   ]
+  },
+  {
+   "id": "w:29 (card game)",
+   "name": "29",
+   "title": "29 (card game)",
+   "tier": "uncommon",
+   "accept": [
+    "29",
+    "twenty nine"
+   ]
+  },
+  {
+   "id": "w:Twenty-eight",
+   "name": "Twenty-eight",
+   "title": "Twenty-eight",
+   "tier": "uncommon",
+   "accept": [
+    "28",
+    "twenty eight"
+   ]
+  },
+  {
+   "id": "w:Bluff",
+   "name": "Bluff",
+   "title": "Bluff",
+   "tier": "uncommon",
+   "accept": [
+    "bluff"
+   ]
+  },
+  {
+   "id": "w:Indian rummy",
+   "name": "Indian rummy",
+   "title": "Indian rummy",
+   "tier": "uncommon",
+   "accept": [
+    "indian rummy"
+   ]
+  },
+  {
+   "id": "w:Mendikot",
+   "name": "Mendikot",
+   "title": "Mendikot",
+   "tier": "uncommon",
+   "accept": [
+    "mendikot",
+    "mindi"
+   ]
+  },
+  {
+   "id": "w:Pitch (card game)",
+   "name": "Pitch",
+   "title": "Pitch (card game)",
+   "tier": "rare",
+   "accept": [
+    "pitch",
+    "setback"
+   ]
+  },
+  {
+   "id": "w:Pedro (card game)",
+   "name": "Pedro",
+   "title": "Pedro (card game)",
+   "tier": "rare",
+   "accept": [
+    "pedro"
+   ]
+  },
+  {
+   "id": "w:Cinch",
+   "name": "Cinch",
+   "title": "Cinch",
+   "tier": "rare",
+   "accept": [
+    "cinch"
+   ]
+  },
+  {
+   "id": "w:Smear",
+   "name": "Smear",
+   "title": "Smear",
+   "tier": "rare",
+   "accept": [
+    "smear"
+   ]
+  },
+  {
+   "id": "w:Black Maria",
+   "name": "Black Maria",
+   "title": "Black Maria",
+   "tier": "rare",
+   "accept": [
+    "black maria"
+   ]
+  },
+  {
+   "id": "w:Ombre",
+   "name": "Ombre",
+   "title": "Ombre",
+   "tier": "rare",
+   "accept": [
+    "ombre"
+   ]
+  },
+  {
+   "id": "w:Quadrille (card game)",
+   "name": "Quadrille",
+   "title": "Quadrille (card game)",
+   "tier": "rare",
+   "accept": [
+    "quadrille"
+   ]
+  },
+  {
+   "id": "w:Tarocchi",
+   "name": "Tarocchi",
+   "title": "Tarocchi",
+   "tier": "rare",
+   "accept": [
+    "tarocchi"
+   ]
+  },
+  {
+   "id": "w:Tarok",
+   "name": "Tarok",
+   "title": "Tarok",
+   "tier": "rare",
+   "accept": [
+    "tarock",
+    "tarok"
+   ]
+  },
+  {
+   "id": "w:Jass",
+   "name": "Jass",
+   "title": "Jass",
+   "tier": "rare",
+   "accept": [
+    "jass"
+   ]
+  },
+  {
+   "id": "w:Klaverjas",
+   "name": "Klaverjas",
+   "title": "Klaverjas",
+   "tier": "rare",
+   "accept": [
+    "klaverjas"
+   ]
+  },
+  {
+   "id": "w:Rikken",
+   "name": "Rikken",
+   "title": "Rikken",
+   "tier": "rare",
+   "accept": [
+    "rikken"
+   ]
+  },
+  {
+   "id": "w:Tute",
+   "name": "Tute",
+   "title": "Tute",
+   "tier": "rare",
+   "accept": [
+    "tute"
+   ]
+  },
+  {
+   "id": "w:Brisca",
+   "name": "Brisca",
+   "title": "Brisca",
+   "tier": "rare",
+   "accept": [
+    "brisca"
+   ]
+  },
+  {
+   "id": "w:Escoba",
+   "name": "Escoba",
+   "title": "Escoba",
+   "tier": "rare",
+   "accept": [
+    "escoba"
+   ]
+  },
+  {
+   "id": "w:Chinchón",
+   "name": "Chinchón",
+   "title": "Chinchón",
+   "tier": "rare",
+   "accept": [
+    "chinchon"
+   ]
+  },
+  {
+   "id": "w:Skitgubbe",
+   "name": "Skitgubbe",
+   "title": "Skitgubbe",
+   "tier": "rare",
+   "accept": [
+    "skitgubbe"
+   ]
+  },
+  {
+   "id": "w:Kasino",
+   "name": "Kasino",
+   "title": "Kasino",
+   "tier": "rare",
+   "accept": [
+    "cassino",
+    "kasino"
+   ]
+  },
+  {
+   "id": "w:Gaigel",
+   "name": "Gaigel",
+   "title": "Gaigel",
+   "tier": "rare",
+   "accept": [
+    "gaigel"
+   ]
+  },
+  {
+   "id": "w:Sixty-six",
+   "name": "Sixty-six",
+   "title": "Sixty-six",
+   "tier": "rare",
+   "accept": [
+    "sixty six"
+   ]
+  },
+  {
+   "id": "w:Binokel",
+   "name": "Binokel",
+   "title": "Binokel",
+   "tier": "rare",
+   "accept": [
+    "binokel"
+   ]
+  },
+  {
+   "id": "w:Watten",
+   "name": "Watten",
+   "title": "Watten",
+   "tier": "rare",
+   "accept": [
+    "watten"
+   ]
+  },
+  {
+   "id": "w:Cego",
+   "name": "Cego",
+   "title": "Cego",
+   "tier": "buried",
+   "accept": [
+    "cego"
+   ]
+  },
+  {
+   "id": "w:Manille",
+   "name": "Manille",
+   "title": "Manille",
+   "tier": "buried",
+   "accept": [
+    "manille"
+   ]
+  },
+  {
+   "id": "w:Triomphe",
+   "name": "Triomphe",
+   "title": "Triomphe",
+   "tier": "buried",
+   "accept": [
+    "triomphe"
+   ]
+  },
+  {
+   "id": "w:Imperial (card game)",
+   "name": "Imperial",
+   "title": "Imperial (card game)",
+   "tier": "buried",
+   "accept": [
+    "imperial"
+   ]
+  },
+  {
+   "id": "w:Gleek",
+   "name": "Gleek",
+   "title": "Gleek",
+   "tier": "gem",
+   "accept": [
+    "gleek"
+   ]
+  },
+  {
+   "id": "w:Noddy",
+   "name": "Noddy",
+   "title": "Noddy",
+   "tier": "gem",
+   "accept": [
+    "noddy"
+   ]
+  },
+  {
+   "id": "w:Primero",
+   "name": "Primero",
+   "title": "Primero",
+   "tier": "gem",
+   "accept": [
+    "primero"
+   ]
+  },
+  {
+   "id": "w:Lansquenet",
+   "name": "Lansquenet",
+   "title": "Lansquenet",
+   "tier": "gem",
+   "accept": [
+    "lansquenet"
+   ]
+  },
+  {
+   "id": "w:Basset",
+   "name": "Basset",
+   "title": "Basset",
+   "tier": "gem",
+   "accept": [
+    "basset"
+   ]
+  },
+  {
+   "id": "w:Sic bo",
+   "name": "Sic bo",
+   "title": "Sic bo",
+   "tier": "gem",
+   "accept": [
+    "sic bo"
+   ]
+  }
+ ]
+}

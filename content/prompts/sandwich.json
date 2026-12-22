@@ -1,0 +1,672 @@
+{
+ "id": "sandwich",
+ "prompt": "Name a type of sandwich",
+ "answers": [
+  {
+   "id": "w:Hamburger",
+   "name": "Hamburger",
+   "title": "Hamburger",
+   "tier": "common",
+   "accept": [
+    "burger",
+    "cheeseburger",
+    "hamburger",
+    "hamburgers"
+   ]
+  },
+  {
+   "id": "w:Hot dog",
+   "name": "Hot dog",
+   "title": "Hot dog",
+   "tier": "common",
+   "accept": [
+    "frankfurter",
+    "hot dog",
+    "hotdog"
+   ]
+  },
+  {
+   "id": "w:Club sandwich",
+   "name": "Club sandwich",
+   "title": "Club sandwich",
+   "tier": "common",
+   "accept": [
+    "club",
+    "club sandwich"
+   ]
+  },
+  {
+   "id": "w:BLT",
+   "name": "BLT",
+   "title": "BLT",
+   "tier": "common",
+   "accept": [
+    "bacon lettuce tomato",
+    "blt"
+   ]
+  },
+  {
+   "id": "w:Grilled cheese",
+   "name": "Grilled cheese",
+   "title": "Grilled cheese",
+   "tier": "common",
+   "accept": [
+    "cheese toastie",
+    "grilled cheese",
+    "grilled cheese sandwich",
+    "toasted cheese"
+   ]
+  },
+  {
+   "id": "w:Sub sandwich",
+   "name": "Sub sandwich",
+   "title": "Sub sandwich",
+   "tier": "common",
+   "accept": [
+    "grinder",
+    "hero",
+    "hoagie",
+    "sub",
+    "sub sandwich",
+    "submarine sandwich"
+   ]
+  },
+  {
+   "id": "w:Panini",
+   "name": "Panini",
+   "title": "Panini",
+   "tier": "common",
+   "accept": [
+    "panini"
+   ]
+  },
+  {
+   "id": "w:Toastie",
+   "name": "Toastie",
+   "title": "Toastie",
+   "tier": "common",
+   "accept": [
+    "jaffle",
+    "toasted sandwich",
+    "toastie"
+   ]
+  },
+  {
+   "id": "w:Reuben sandwich",
+   "name": "Reuben sandwich",
+   "title": "Reuben sandwich",
+   "tier": "known",
+   "accept": [
+    "reuben",
+    "reuben sandwich"
+   ]
+  },
+  {
+   "id": "w:Peanut butter and jelly sandwich",
+   "name": "Peanut butter and jelly sandwich",
+   "title": "Peanut butter and jelly sandwich",
+   "tier": "known",
+   "accept": [
+    "pb and j",
+    "pbj",
+    "peanut butter and jelly",
+    "peanut butter and jelly sandwich"
+   ]
+  },
+  {
+   "id": "w:Egg sandwich",
+   "name": "Egg sandwich",
+   "title": "Egg sandwich",
+   "tier": "known",
+   "accept": [
+    "egg mayo sandwich",
+    "egg salad sandwich",
+    "egg sandwich"
+   ]
+  },
+  {
+   "id": "w:Tuna sandwich",
+   "name": "Tuna sandwich",
+   "title": "Tuna sandwich",
+   "tier": "known",
+   "accept": [
+    "tuna sandwich"
+   ]
+  },
+  {
+   "id": "w:Philly cheesesteak",
+   "name": "Philly cheesesteak",
+   "title": "Philly cheesesteak",
+   "tier": "known",
+   "accept": [
+    "cheesesteak",
+    "philly cheese steak",
+    "philly cheesesteak"
+   ]
+  },
+  {
+   "id": "w:Sloppy joe",
+   "name": "Sloppy joe",
+   "title": "Sloppy joe",
+   "tier": "known",
+   "accept": [
+    "sloppy joe"
+   ]
+  },
+  {
+   "id": "w:Gyro",
+   "name": "Gyro",
+   "title": "Gyro",
+   "tier": "known",
+   "accept": [
+    "gyro",
+    "gyros"
+   ]
+  },
+  {
+   "id": "w:Wrap (food)",
+   "name": "Wrap",
+   "title": "Wrap (food)",
+   "tier": "known",
+   "accept": [
+    "wrap"
+   ]
+  },
+  {
+   "id": "w:Croque monsieur",
+   "name": "Croque monsieur",
+   "title": "Croque monsieur",
+   "tier": "known",
+   "accept": [
+    "croque monsieur"
+   ]
+  },
+  {
+   "id": "w:Monte Cristo sandwich",
+   "name": "Monte Cristo sandwich",
+   "title": "Monte Cristo sandwich",
+   "tier": "known",
+   "accept": [
+    "monte cristo",
+    "monte cristo sandwich"
+   ]
+  },
+  {
+   "id": "w:Po' boy",
+   "name": "Po' boy",
+   "title": "Po' boy",
+   "tier": "known",
+   "accept": [
+    "po boy",
+    "poboy"
+   ]
+  },
+  {
+   "id": "w:Muffuletta",
+   "name": "Muffuletta",
+   "title": "Muffuletta",
+   "tier": "known",
+   "accept": [
+    "muffuletta"
+   ]
+  },
+  {
+   "id": "w:Cuban sandwich",
+   "name": "Cuban sandwich",
+   "title": "Cuban sandwich",
+   "tier": "known",
+   "accept": [
+    "cuban sandwich",
+    "cubano"
+   ]
+  },
+  {
+   "id": "w:Banh mi",
+   "name": "Banh mi",
+   "title": "Banh mi",
+   "tier": "known",
+   "accept": [
+    "banh mi",
+    "banh mi sandwich"
+   ]
+  },
+  {
+   "id": "w:Bacon sandwich",
+   "name": "Bacon sandwich",
+   "title": "Bacon sandwich",
+   "tier": "known",
+   "accept": [
+    "bacon butty",
+    "bacon roll",
+    "bacon sandwich",
+    "bacon sarnie"
+   ]
+  },
+  {
+   "id": "w:Fish finger sandwich",
+   "name": "Fish finger sandwich",
+   "title": "Fish finger sandwich",
+   "tier": "known",
+   "accept": [
+    "fish finger sandwich"
+   ]
+  },
+  {
+   "id": "w:Chip butty",
+   "name": "Chip butty",
+   "title": "Chip butty",
+   "tier": "known",
+   "accept": [
+    "chip butty",
+    "chip roll",
+    "chip sandwich"
+   ]
+  },
+  {
+   "id": "w:Pulled pork sandwich",
+   "name": "Pulled pork sandwich",
+   "title": "Pulled pork sandwich",
+   "tier": "uncommon",
+   "accept": [
+    "pulled pork sandwich"
+   ]
+  },
+  {
+   "id": "w:Meatball sub",
+   "name": "Meatball sub",
+   "title": "Meatball sub",
+   "tier": "uncommon",
+   "accept": [
+    "meatball sub"
+   ]
+  },
+  {
+   "id": "w:Lobster roll",
+   "name": "Lobster roll",
+   "title": "Lobster roll",
+   "tier": "uncommon",
+   "accept": [
+    "lobster roll"
+   ]
+  },
+  {
+   "id": "w:Pastrami on rye",
+   "name": "Pastrami on rye",
+   "title": "Pastrami on rye",
+   "tier": "uncommon",
+   "accept": [
+    "pastrami on rye"
+   ]
+  },
+  {
+   "id": "w:Open sandwich",
+   "name": "Open sandwich",
+   "title": "Open sandwich",
+   "tier": "uncommon",
+   "accept": [
+    "open sandwich"
+   ]
+  },
+  {
+   "id": "w:Cucumber sandwich",
+   "name": "Cucumber sandwich",
+   "title": "Cucumber sandwich",
+   "tier": "uncommon",
+   "accept": [
+    "cucumber sandwich"
+   ]
+  },
+  {
+   "id": "w:Finger sandwich",
+   "name": "Finger sandwich",
+   "title": "Finger sandwich",
+   "tier": "uncommon",
+   "accept": [
+    "finger sandwich"
+   ]
+  },
+  {
+   "id": "w:Tramezzino",
+   "name": "Tramezzino",
+   "title": "Tramezzino",
+   "tier": "uncommon",
+   "accept": [
+    "tramezzino"
+   ]
+  },
+  {
+   "id": "w:Bocadillo",
+   "name": "Bocadillo",
+   "title": "Bocadillo",
+   "tier": "uncommon",
+   "accept": [
+    "bocadillo"
+   ]
+  },
+  {
+   "id": "w:Torta",
+   "name": "Torta",
+   "title": "Torta",
+   "tier": "uncommon",
+   "accept": [
+    "torta"
+   ]
+  },
+  {
+   "id": "w:Chivito",
+   "name": "Chivito",
+   "title": "Chivito",
+   "tier": "uncommon",
+   "accept": [
+    "chivito"
+   ]
+  },
+  {
+   "id": "w:Choripán",
+   "name": "Choripán",
+   "title": "Choripán",
+   "tier": "uncommon",
+   "accept": [
+    "choripan"
+   ]
+  },
+  {
+   "id": "w:Francesinha",
+   "name": "Francesinha",
+   "title": "Francesinha",
+   "tier": "uncommon",
+   "accept": [
+    "francesinha"
+   ]
+  },
+  {
+   "id": "w:Vada pav",
+   "name": "Vada pav",
+   "title": "Vada pav",
+   "tier": "uncommon",
+   "accept": [
+    "vada pav"
+   ]
+  },
+  {
+   "id": "w:Katsu sando",
+   "name": "Katsu sando",
+   "title": "Katsu sando",
+   "tier": "uncommon",
+   "accept": [
+    "katsu sando",
+    "katsu sandwich"
+   ]
+  },
+  {
+   "id": "w:Bagel",
+   "name": "Bagel",
+   "title": "Bagel",
+   "tier": "uncommon",
+   "accept": [
+    "bagel"
+   ]
+  },
+  {
+   "id": "w:Croque madame",
+   "name": "Croque madame",
+   "title": "Croque madame",
+   "tier": "uncommon",
+   "accept": [
+    "croque madame"
+   ]
+  },
+  {
+   "id": "w:Dagwood sandwich",
+   "name": "Dagwood sandwich",
+   "title": "Dagwood sandwich",
+   "tier": "rare",
+   "accept": [
+    "dagwood sandwich"
+   ]
+  },
+  {
+   "id": "w:Fluffernutter",
+   "name": "Fluffernutter",
+   "title": "Fluffernutter",
+   "tier": "rare",
+   "accept": [
+    "fluffernutter"
+   ]
+  },
+  {
+   "id": "w:Elvis sandwich",
+   "name": "Elvis sandwich",
+   "title": "Elvis sandwich",
+   "tier": "rare",
+   "accept": [
+    "elvis sandwich"
+   ]
+  },
+  {
+   "id": "w:Hot brown",
+   "name": "Hot brown",
+   "title": "Hot brown",
+   "tier": "rare",
+   "accept": [
+    "hot brown"
+   ]
+  },
+  {
+   "id": "w:Italian beef",
+   "name": "Italian beef",
+   "title": "Italian beef",
+   "tier": "rare",
+   "accept": [
+    "italian beef"
+   ]
+  },
+  {
+   "id": "w:Pan bagnat",
+   "name": "Pan bagnat",
+   "title": "Pan bagnat",
+   "tier": "rare",
+   "accept": [
+    "pan bagnat"
+   ]
+  },
+  {
+   "id": "w:Piadina",
+   "name": "Piadina",
+   "title": "Piadina",
+   "tier": "rare",
+   "accept": [
+    "piadina"
+   ]
+  },
+  {
+   "id": "w:Smørrebrød",
+   "name": "Smørrebrød",
+   "title": "Smørrebrød",
+   "tier": "rare",
+   "accept": [
+    "smorrebrod"
+   ]
+  },
+  {
+   "id": "w:Spiedie",
+   "name": "Spiedie",
+   "title": "Spiedie",
+   "tier": "rare",
+   "accept": [
+    "spiedie"
+   ]
+  },
+  {
+   "id": "w:Horseshoe sandwich",
+   "name": "Horseshoe sandwich",
+   "title": "Horseshoe sandwich",
+   "tier": "rare",
+   "accept": [
+    "horseshoe sandwich"
+   ]
+  },
+  {
+   "id": "w:Loose meat sandwich",
+   "name": "Loose meat sandwich",
+   "title": "Loose meat sandwich",
+   "tier": "rare",
+   "accept": [
+    "loose meat sandwich"
+   ]
+  },
+  {
+   "id": "w:Bunny chow",
+   "name": "Bunny chow",
+   "title": "Bunny chow",
+   "tier": "buried",
+   "accept": [
+    "bunny chow"
+   ]
+  },
+  {
+   "id": "w:Kolaczki",
+   "name": "Kolaczki",
+   "title": "Kolaczki",
+   "tier": "buried",
+   "accept": [
+    "kolaczki"
+   ]
+  },
+  {
+   "id": "w:Gatsby (sandwich)",
+   "name": "Gatsby",
+   "title": "Gatsby (sandwich)",
+   "tier": "buried",
+   "accept": [
+    "gatsby"
+   ]
+  },
+  {
+   "id": "w:Bauru",
+   "name": "Bauru",
+   "title": "Bauru",
+   "tier": "buried",
+   "accept": [
+    "bauru"
+   ]
+  },
+  {
+   "id": "w:Barros Luco",
+   "name": "Barros Luco",
+   "title": "Barros Luco",
+   "tier": "buried",
+   "accept": [
+    "barros luco"
+   ]
+  },
+  {
+   "id": "w:Pambazo",
+   "name": "Pambazo",
+   "title": "Pambazo",
+   "tier": "buried",
+   "accept": [
+    "pambazo"
+   ]
+  },
+  {
+   "id": "w:Lampredotto",
+   "name": "Lampredotto",
+   "title": "Lampredotto",
+   "tier": "buried",
+   "accept": [
+    "lampredotto"
+   ]
+  },
+  {
+   "id": "w:Porchetta sandwich",
+   "name": "Porchetta sandwich",
+   "title": "Porchetta sandwich",
+   "tier": "buried",
+   "accept": [
+    "porchetta sandwich"
+   ]
+  },
+  {
+   "id": "w:Pork tenderloin sandwich",
+   "name": "Pork tenderloin sandwich",
+   "title": "Pork tenderloin sandwich",
+   "tier": "gem",
+   "accept": [
+    "pork tenderloin sandwich"
+   ]
+  },
+  {
+   "id": "w:Hot chicken sandwich",
+   "name": "Hot chicken sandwich",
+   "title": "Hot chicken sandwich",
+   "tier": "gem",
+   "accept": [
+    "hot chicken sandwich"
+   ]
+  },
+  {
+   "id": "w:Chacarero",
+   "name": "Chacarero",
+   "title": "Chacarero",
+   "tier": "gem",
+   "accept": [
+    "chacarero"
+   ]
+  },
+  {
+   "id": "w:Lomito",
+   "name": "Lomito",
+   "title": "Lomito",
+   "tier": "gem",
+   "accept": [
+    "lomito"
+   ]
+  },
+  {
+   "id": "w:Completo (food)",
+   "name": "Completo",
+   "title": "Completo (food)",
+   "tier": "gem",
+   "accept": [
+    "completo"
+   ]
+  },
+  {
+   "id": "w:Mitraillette",
+   "name": "Mitraillette",
+   "title": "Mitraillette",
+   "tier": "gem",
+   "accept": [
+    "mitraillette"
+   ]
+  },
+  {
+   "id": "w:Broodje kroket",
+   "name": "Broodje kroket",
+   "title": "Broodje kroket",
+   "tier": "gem",
+   "accept": [
+    "broodje kroket"
+   ]
+  },
+  {
+   "id": "w:Broodje haring",
+   "name": "Broodje haring",
+   "title": "Broodje haring",
+   "tier": "gem",
+   "accept": [
+    "broodje haring"
+   ]
+  },
+  {
+   "id": "w:Fischbrötchen",
+   "name": "Fischbrötchen",
+   "title": "Fischbrötchen",
+   "tier": "gem",
+   "accept": [
+    "fischbrotchen"
+   ]
+  }
+ ]
+}

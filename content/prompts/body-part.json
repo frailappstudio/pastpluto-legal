@@ -1,0 +1,1330 @@
+{
+ "id": "body-part",
+ "prompt": "Name a part of the human body",
+ "answers": [
+  {
+   "id": "w:Head",
+   "name": "Head",
+   "title": "Head",
+   "tier": "common",
+   "accept": [
+    "head"
+   ]
+  },
+  {
+   "id": "w:Hand",
+   "name": "Hand",
+   "title": "Hand",
+   "tier": "common",
+   "accept": [
+    "hand"
+   ]
+  },
+  {
+   "id": "w:Arm",
+   "name": "Arm",
+   "title": "Arm",
+   "tier": "common",
+   "accept": [
+    "arm"
+   ]
+  },
+  {
+   "id": "w:Leg",
+   "name": "Leg",
+   "title": "Leg",
+   "tier": "common",
+   "accept": [
+    "leg"
+   ]
+  },
+  {
+   "id": "w:Foot",
+   "name": "Foot",
+   "title": "Foot",
+   "tier": "common",
+   "accept": [
+    "foot"
+   ]
+  },
+  {
+   "id": "w:Eye",
+   "name": "Eye",
+   "title": "Eye",
+   "tier": "common",
+   "accept": [
+    "eye"
+   ]
+  },
+  {
+   "id": "w:Ear",
+   "name": "Ear",
+   "title": "Ear",
+   "tier": "common",
+   "accept": [
+    "ear"
+   ]
+  },
+  {
+   "id": "w:Nose",
+   "name": "Nose",
+   "title": "Nose",
+   "tier": "common",
+   "accept": [
+    "nose"
+   ]
+  },
+  {
+   "id": "w:Mouth",
+   "name": "Mouth",
+   "title": "Mouth",
+   "tier": "common",
+   "accept": [
+    "mouth"
+   ]
+  },
+  {
+   "id": "w:Finger",
+   "name": "Finger",
+   "title": "Finger",
+   "tier": "common",
+   "accept": [
+    "finger"
+   ]
+  },
+  {
+   "id": "w:Toe",
+   "name": "Toe",
+   "title": "Toe",
+   "tier": "common",
+   "accept": [
+    "toe"
+   ]
+  },
+  {
+   "id": "w:Knee",
+   "name": "Knee",
+   "title": "Knee",
+   "tier": "common",
+   "accept": [
+    "knee"
+   ]
+  },
+  {
+   "id": "w:Hair",
+   "name": "Hair",
+   "title": "Hair",
+   "tier": "common",
+   "accept": [
+    "hair"
+   ]
+  },
+  {
+   "id": "w:Heart",
+   "name": "Heart",
+   "title": "Heart",
+   "tier": "common",
+   "accept": [
+    "heart"
+   ]
+  },
+  {
+   "id": "w:Brain",
+   "name": "Brain",
+   "title": "Brain",
+   "tier": "common",
+   "accept": [
+    "brain"
+   ]
+  },
+  {
+   "id": "w:Back",
+   "name": "Back",
+   "title": "Back",
+   "tier": "common",
+   "accept": [
+    "back"
+   ]
+  },
+  {
+   "id": "w:Neck",
+   "name": "Neck",
+   "title": "Neck",
+   "tier": "common",
+   "accept": [
+    "neck"
+   ]
+  },
+  {
+   "id": "w:Shoulder",
+   "name": "Shoulder",
+   "title": "Shoulder",
+   "tier": "common",
+   "accept": [
+    "shoulder"
+   ]
+  },
+  {
+   "id": "w:Stomach",
+   "name": "Stomach",
+   "title": "Stomach",
+   "tier": "common",
+   "accept": [
+    "belly",
+    "stomach",
+    "tummy"
+   ]
+  },
+  {
+   "id": "w:Skin",
+   "name": "Skin",
+   "title": "Skin",
+   "tier": "common",
+   "accept": [
+    "skin"
+   ]
+  },
+  {
+   "id": "w:Elbow",
+   "name": "Elbow",
+   "title": "Elbow",
+   "tier": "known",
+   "accept": [
+    "elbow"
+   ]
+  },
+  {
+   "id": "w:Chest",
+   "name": "Chest",
+   "title": "Chest",
+   "tier": "known",
+   "accept": [
+    "chest"
+   ]
+  },
+  {
+   "id": "w:Wrist",
+   "name": "Wrist",
+   "title": "Wrist",
+   "tier": "known",
+   "accept": [
+    "wrist"
+   ]
+  },
+  {
+   "id": "w:Ankle",
+   "name": "Ankle",
+   "title": "Ankle",
+   "tier": "known",
+   "accept": [
+    "ankle"
+   ]
+  },
+  {
+   "id": "w:Thumb",
+   "name": "Thumb",
+   "title": "Thumb",
+   "tier": "known",
+   "accept": [
+    "thumb"
+   ]
+  },
+  {
+   "id": "w:Teeth",
+   "name": "Teeth",
+   "title": "Teeth",
+   "tier": "known",
+   "accept": [
+    "teeth",
+    "tooth"
+   ]
+  },
+  {
+   "id": "w:Tongue",
+   "name": "Tongue",
+   "title": "Tongue",
+   "tier": "known",
+   "accept": [
+    "tongue"
+   ]
+  },
+  {
+   "id": "w:Lips",
+   "name": "Lips",
+   "title": "Lips",
+   "tier": "known",
+   "accept": [
+    "lip",
+    "lips"
+   ]
+  },
+  {
+   "id": "w:Cheek",
+   "name": "Cheek",
+   "title": "Cheek",
+   "tier": "known",
+   "accept": [
+    "cheek"
+   ]
+  },
+  {
+   "id": "w:Chin",
+   "name": "Chin",
+   "title": "Chin",
+   "tier": "known",
+   "accept": [
+    "chin"
+   ]
+  },
+  {
+   "id": "w:Forehead",
+   "name": "Forehead",
+   "title": "Forehead",
+   "tier": "known",
+   "accept": [
+    "forehead"
+   ]
+  },
+  {
+   "id": "w:Eyebrow",
+   "name": "Eyebrow",
+   "title": "Eyebrow",
+   "tier": "known",
+   "accept": [
+    "brow",
+    "eyebrow",
+    "eyebrows"
+   ]
+  },
+  {
+   "id": "w:Waist",
+   "name": "Waist",
+   "title": "Waist",
+   "tier": "known",
+   "accept": [
+    "waist"
+   ]
+  },
+  {
+   "id": "w:Hip",
+   "name": "Hip",
+   "title": "Hip",
+   "tier": "known",
+   "accept": [
+    "hip"
+   ]
+  },
+  {
+   "id": "w:Thigh",
+   "name": "Thigh",
+   "title": "Thigh",
+   "tier": "known",
+   "accept": [
+    "thigh"
+   ]
+  },
+  {
+   "id": "w:Calf",
+   "name": "Calf",
+   "title": "Calf",
+   "tier": "known",
+   "accept": [
+    "calf",
+    "calves"
+   ]
+  },
+  {
+   "id": "w:Heel",
+   "name": "Heel",
+   "title": "Heel",
+   "tier": "known",
+   "accept": [
+    "heel"
+   ]
+  },
+  {
+   "id": "w:Palm",
+   "name": "Palm",
+   "title": "Palm",
+   "tier": "known",
+   "accept": [
+    "palm"
+   ]
+  },
+  {
+   "id": "w:Nail",
+   "name": "Nail",
+   "title": "Nail",
+   "tier": "known",
+   "accept": [
+    "nail",
+    "nails"
+   ]
+  },
+  {
+   "id": "w:Lungs",
+   "name": "Lungs",
+   "title": "Lungs",
+   "tier": "known",
+   "accept": [
+    "lung",
+    "lungs"
+   ]
+  },
+  {
+   "id": "w:Liver",
+   "name": "Liver",
+   "title": "Liver",
+   "tier": "known",
+   "accept": [
+    "liver"
+   ]
+  },
+  {
+   "id": "w:Kidney",
+   "name": "Kidney",
+   "title": "Kidney",
+   "tier": "known",
+   "accept": [
+    "kidney",
+    "kidneys"
+   ]
+  },
+  {
+   "id": "w:Bone",
+   "name": "Bone",
+   "title": "Bone",
+   "tier": "known",
+   "accept": [
+    "bone"
+   ]
+  },
+  {
+   "id": "w:Muscle",
+   "name": "Muscle",
+   "title": "Muscle",
+   "tier": "known",
+   "accept": [
+    "muscle"
+   ]
+  },
+  {
+   "id": "w:Spine",
+   "name": "Spine",
+   "title": "Spine",
+   "tier": "known",
+   "accept": [
+    "spine"
+   ]
+  },
+  {
+   "id": "w:Rib",
+   "name": "Rib",
+   "title": "Rib",
+   "tier": "known",
+   "accept": [
+    "rib"
+   ]
+  },
+  {
+   "id": "w:Skull",
+   "name": "Skull",
+   "title": "Skull",
+   "tier": "known",
+   "accept": [
+    "skull"
+   ]
+  },
+  {
+   "id": "w:Throat",
+   "name": "Throat",
+   "title": "Throat",
+   "tier": "known",
+   "accept": [
+    "throat"
+   ]
+  },
+  {
+   "id": "w:Belly button",
+   "name": "Belly button",
+   "title": "Belly button",
+   "tier": "known",
+   "accept": [
+    "belly button",
+    "navel"
+   ]
+  },
+  {
+   "id": "w:Face",
+   "name": "Face",
+   "title": "Face",
+   "tier": "known",
+   "accept": [
+    "face"
+   ]
+  },
+  {
+   "id": "w:Jaw",
+   "name": "Jaw",
+   "title": "Jaw",
+   "tier": "known",
+   "accept": [
+    "jaw"
+   ]
+  },
+  {
+   "id": "w:Fist",
+   "name": "Fist",
+   "title": "Fist",
+   "tier": "known",
+   "accept": [
+    "fist"
+   ]
+  },
+  {
+   "id": "w:Intestine",
+   "name": "Intestine",
+   "title": "Intestine",
+   "tier": "uncommon",
+   "accept": [
+    "bowel",
+    "bowels",
+    "gut",
+    "intestine",
+    "intestines"
+   ]
+  },
+  {
+   "id": "w:Bladder",
+   "name": "Bladder",
+   "title": "Bladder",
+   "tier": "uncommon",
+   "accept": [
+    "bladder"
+   ]
+  },
+  {
+   "id": "w:Pancreas",
+   "name": "Pancreas",
+   "title": "Pancreas",
+   "tier": "uncommon",
+   "accept": [
+    "pancreas"
+   ]
+  },
+  {
+   "id": "w:Spleen",
+   "name": "Spleen",
+   "title": "Spleen",
+   "tier": "uncommon",
+   "accept": [
+    "spleen"
+   ]
+  },
+  {
+   "id": "w:Gallbladder",
+   "name": "Gallbladder",
+   "title": "Gallbladder",
+   "tier": "uncommon",
+   "accept": [
+    "gallbladder"
+   ]
+  },
+  {
+   "id": "w:Appendix",
+   "name": "Appendix",
+   "title": "Appendix",
+   "tier": "uncommon",
+   "accept": [
+    "appendix"
+   ]
+  },
+  {
+   "id": "w:Colon",
+   "name": "Colon",
+   "title": "Colon",
+   "tier": "uncommon",
+   "accept": [
+    "colon"
+   ]
+  },
+  {
+   "id": "w:Oesophagus",
+   "name": "Oesophagus",
+   "title": "Oesophagus",
+   "tier": "uncommon",
+   "accept": [
+    "esophagus",
+    "oesophagus"
+   ]
+  },
+  {
+   "id": "w:Windpipe",
+   "name": "Windpipe",
+   "title": "Windpipe",
+   "tier": "uncommon",
+   "accept": [
+    "trachea",
+    "windpipe"
+   ]
+  },
+  {
+   "id": "w:Larynx",
+   "name": "Larynx",
+   "title": "Larynx",
+   "tier": "uncommon",
+   "accept": [
+    "larynx"
+   ]
+  },
+  {
+   "id": "w:Tonsils",
+   "name": "Tonsils",
+   "title": "Tonsils",
+   "tier": "uncommon",
+   "accept": [
+    "tonsil",
+    "tonsils"
+   ]
+  },
+  {
+   "id": "w:Uvula",
+   "name": "Uvula",
+   "title": "Uvula",
+   "tier": "uncommon",
+   "accept": [
+    "uvula"
+   ]
+  },
+  {
+   "id": "w:Eyelash",
+   "name": "Eyelash",
+   "title": "Eyelash",
+   "tier": "uncommon",
+   "accept": [
+    "eyelash",
+    "eyelashes"
+   ]
+  },
+  {
+   "id": "w:Pupil",
+   "name": "Pupil",
+   "title": "Pupil",
+   "tier": "uncommon",
+   "accept": [
+    "pupil"
+   ]
+  },
+  {
+   "id": "w:Iris",
+   "name": "Iris",
+   "title": "Iris",
+   "tier": "uncommon",
+   "accept": [
+    "iris"
+   ]
+  },
+  {
+   "id": "w:Retina",
+   "name": "Retina",
+   "title": "Retina",
+   "tier": "uncommon",
+   "accept": [
+    "retina"
+   ]
+  },
+  {
+   "id": "w:Eardrum",
+   "name": "Eardrum",
+   "title": "Eardrum",
+   "tier": "uncommon",
+   "accept": [
+    "eardrum"
+   ]
+  },
+  {
+   "id": "w:Earlobe",
+   "name": "Earlobe",
+   "title": "Earlobe",
+   "tier": "uncommon",
+   "accept": [
+    "earlobe"
+   ]
+  },
+  {
+   "id": "w:Armpit",
+   "name": "Armpit",
+   "title": "Armpit",
+   "tier": "uncommon",
+   "accept": [
+    "armpit"
+   ]
+  },
+  {
+   "id": "w:Groin",
+   "name": "Groin",
+   "title": "Groin",
+   "tier": "uncommon",
+   "accept": [
+    "groin"
+   ]
+  },
+  {
+   "id": "w:Shin",
+   "name": "Shin",
+   "title": "Shin",
+   "tier": "uncommon",
+   "accept": [
+    "shin"
+   ]
+  },
+  {
+   "id": "w:Kneecap",
+   "name": "Kneecap",
+   "title": "Kneecap",
+   "tier": "uncommon",
+   "accept": [
+    "knee cap",
+    "kneecap"
+   ]
+  },
+  {
+   "id": "w:Collarbone",
+   "name": "Collarbone",
+   "title": "Collarbone",
+   "tier": "uncommon",
+   "accept": [
+    "collar bone",
+    "collarbone"
+   ]
+  },
+  {
+   "id": "w:Shoulder blade",
+   "name": "Shoulder blade",
+   "title": "Shoulder blade",
+   "tier": "uncommon",
+   "accept": [
+    "shoulder blade"
+   ]
+  },
+  {
+   "id": "w:Pelvis",
+   "name": "Pelvis",
+   "title": "Pelvis",
+   "tier": "uncommon",
+   "accept": [
+    "pelvis"
+   ]
+  },
+  {
+   "id": "w:Femur",
+   "name": "Femur",
+   "title": "Femur",
+   "tier": "uncommon",
+   "accept": [
+    "femur"
+   ]
+  },
+  {
+   "id": "w:Tibia",
+   "name": "Tibia",
+   "title": "Tibia",
+   "tier": "uncommon",
+   "accept": [
+    "tibia"
+   ]
+  },
+  {
+   "id": "w:Humerus",
+   "name": "Humerus",
+   "title": "Humerus",
+   "tier": "uncommon",
+   "accept": [
+    "humerus"
+   ]
+  },
+  {
+   "id": "w:Sternum",
+   "name": "Sternum",
+   "title": "Sternum",
+   "tier": "uncommon",
+   "accept": [
+    "sternum"
+   ]
+  },
+  {
+   "id": "w:Knuckle",
+   "name": "Knuckle",
+   "title": "Knuckle",
+   "tier": "uncommon",
+   "accept": [
+    "knuckle"
+   ]
+  },
+  {
+   "id": "w:Sole",
+   "name": "Sole",
+   "title": "Sole",
+   "tier": "uncommon",
+   "accept": [
+    "sole"
+   ]
+  },
+  {
+   "id": "w:Temple",
+   "name": "Temple",
+   "title": "Temple",
+   "tier": "uncommon",
+   "accept": [
+    "temple"
+   ]
+  },
+  {
+   "id": "w:Scalp",
+   "name": "Scalp",
+   "title": "Scalp",
+   "tier": "uncommon",
+   "accept": [
+    "scalp"
+   ]
+  },
+  {
+   "id": "w:Index finger",
+   "name": "Index finger",
+   "title": "Index finger",
+   "tier": "uncommon",
+   "accept": [
+    "forefinger",
+    "index finger",
+    "pointer finger"
+   ]
+  },
+  {
+   "id": "w:Ring finger",
+   "name": "Ring finger",
+   "title": "Ring finger",
+   "tier": "uncommon",
+   "accept": [
+    "fourth finger",
+    "ring finger"
+   ]
+  },
+  {
+   "id": "w:Middle finger",
+   "name": "Middle finger",
+   "title": "Middle finger",
+   "tier": "uncommon",
+   "accept": [
+    "middle",
+    "middle finger"
+   ]
+  },
+  {
+   "id": "w:Cerebellum",
+   "name": "Cerebellum",
+   "title": "Cerebellum",
+   "tier": "rare",
+   "accept": [
+    "cerebellum",
+    "cerebrum"
+   ]
+  },
+  {
+   "id": "w:Hippocampus",
+   "name": "Hippocampus",
+   "title": "Hippocampus",
+   "tier": "rare",
+   "accept": [
+    "hippocampus"
+   ]
+  },
+  {
+   "id": "w:Amygdala",
+   "name": "Amygdala",
+   "title": "Amygdala",
+   "tier": "rare",
+   "accept": [
+    "amygdala"
+   ]
+  },
+  {
+   "id": "w:Thalamus",
+   "name": "Thalamus",
+   "title": "Thalamus",
+   "tier": "rare",
+   "accept": [
+    "thalamus"
+   ]
+  },
+  {
+   "id": "w:Hypothalamus",
+   "name": "Hypothalamus",
+   "title": "Hypothalamus",
+   "tier": "rare",
+   "accept": [
+    "hypothalamus"
+   ]
+  },
+  {
+   "id": "w:Pituitary gland",
+   "name": "Pituitary gland",
+   "title": "Pituitary gland",
+   "tier": "rare",
+   "accept": [
+    "pituitary gland"
+   ]
+  },
+  {
+   "id": "w:Thyroid",
+   "name": "Thyroid",
+   "title": "Thyroid",
+   "tier": "rare",
+   "accept": [
+    "thyroid"
+   ]
+  },
+  {
+   "id": "w:Diaphragm",
+   "name": "Diaphragm",
+   "title": "Diaphragm",
+   "tier": "rare",
+   "accept": [
+    "diaphragm"
+   ]
+  },
+  {
+   "id": "w:Aorta",
+   "name": "Aorta",
+   "title": "Aorta",
+   "tier": "rare",
+   "accept": [
+    "aorta"
+   ]
+  },
+  {
+   "id": "w:Ventricle",
+   "name": "Ventricle",
+   "title": "Ventricle",
+   "tier": "rare",
+   "accept": [
+    "ventricle"
+   ]
+  },
+  {
+   "id": "w:Atrium",
+   "name": "Atrium",
+   "title": "Atrium",
+   "tier": "rare",
+   "accept": [
+    "atrium"
+   ]
+  },
+  {
+   "id": "w:Vein",
+   "name": "Vein",
+   "title": "Vein",
+   "tier": "rare",
+   "accept": [
+    "vein"
+   ]
+  },
+  {
+   "id": "w:Artery",
+   "name": "Artery",
+   "title": "Artery",
+   "tier": "rare",
+   "accept": [
+    "artery"
+   ]
+  },
+  {
+   "id": "w:Tendon",
+   "name": "Tendon",
+   "title": "Tendon",
+   "tier": "rare",
+   "accept": [
+    "tendon"
+   ]
+  },
+  {
+   "id": "w:Ligament",
+   "name": "Ligament",
+   "title": "Ligament",
+   "tier": "rare",
+   "accept": [
+    "ligament"
+   ]
+  },
+  {
+   "id": "w:Cartilage",
+   "name": "Cartilage",
+   "title": "Cartilage",
+   "tier": "rare",
+   "accept": [
+    "cartilage"
+   ]
+  },
+  {
+   "id": "w:Achilles tendon",
+   "name": "Achilles tendon",
+   "title": "Achilles tendon",
+   "tier": "rare",
+   "accept": [
+    "achilles tendon"
+   ]
+  },
+  {
+   "id": "w:Hamstring",
+   "name": "Hamstring",
+   "title": "Hamstring",
+   "tier": "rare",
+   "accept": [
+    "hamstring"
+   ]
+  },
+  {
+   "id": "w:Biceps",
+   "name": "Biceps",
+   "title": "Biceps",
+   "tier": "rare",
+   "accept": [
+    "bicep",
+    "biceps"
+   ]
+  },
+  {
+   "id": "w:Triceps",
+   "name": "Triceps",
+   "title": "Triceps",
+   "tier": "rare",
+   "accept": [
+    "tricep",
+    "triceps"
+   ]
+  },
+  {
+   "id": "w:Deltoid",
+   "name": "Deltoid",
+   "title": "Deltoid",
+   "tier": "rare",
+   "accept": [
+    "deltoid"
+   ]
+  },
+  {
+   "id": "w:Trapezius",
+   "name": "Trapezius",
+   "title": "Trapezius",
+   "tier": "rare",
+   "accept": [
+    "trapezius"
+   ]
+  },
+  {
+   "id": "w:Cranium",
+   "name": "Cranium",
+   "title": "Cranium",
+   "tier": "rare",
+   "accept": [
+    "cranium"
+   ]
+  },
+  {
+   "id": "w:Mandible",
+   "name": "Mandible",
+   "title": "Mandible",
+   "tier": "rare",
+   "accept": [
+    "mandible"
+   ]
+  },
+  {
+   "id": "w:Clavicle",
+   "name": "Clavicle",
+   "title": "Clavicle",
+   "tier": "rare",
+   "accept": [
+    "clavicle"
+   ]
+  },
+  {
+   "id": "w:Scapula",
+   "name": "Scapula",
+   "title": "Scapula",
+   "tier": "rare",
+   "accept": [
+    "scapula"
+   ]
+  },
+  {
+   "id": "w:Radius",
+   "name": "Radius",
+   "title": "Radius",
+   "tier": "rare",
+   "accept": [
+    "radius"
+   ]
+  },
+  {
+   "id": "w:Ulna",
+   "name": "Ulna",
+   "title": "Ulna",
+   "tier": "rare",
+   "accept": [
+    "ulna"
+   ]
+  },
+  {
+   "id": "w:Patella",
+   "name": "Patella",
+   "title": "Patella",
+   "tier": "rare",
+   "accept": [
+    "patella"
+   ]
+  },
+  {
+   "id": "w:Coccyx",
+   "name": "Coccyx",
+   "title": "Coccyx",
+   "tier": "rare",
+   "accept": [
+    "coccyx"
+   ]
+  },
+  {
+   "id": "w:Sacrum",
+   "name": "Sacrum",
+   "title": "Sacrum",
+   "tier": "rare",
+   "accept": [
+    "sacrum"
+   ]
+  },
+  {
+   "id": "w:Vertebra",
+   "name": "Vertebra",
+   "title": "Vertebra",
+   "tier": "rare",
+   "accept": [
+    "vertebra"
+   ]
+  },
+  {
+   "id": "w:Philtrum",
+   "name": "Philtrum",
+   "title": "Philtrum",
+   "tier": "buried",
+   "accept": [
+    "philtrum"
+   ]
+  },
+  {
+   "id": "w:Tragus",
+   "name": "Tragus",
+   "title": "Tragus",
+   "tier": "buried",
+   "accept": [
+    "tragus"
+   ]
+  },
+  {
+   "id": "w:Cuticle",
+   "name": "Cuticle",
+   "title": "Cuticle",
+   "tier": "buried",
+   "accept": [
+    "cuticle"
+   ]
+  },
+  {
+   "id": "w:Epiglottis",
+   "name": "Epiglottis",
+   "title": "Epiglottis",
+   "tier": "buried",
+   "accept": [
+    "epiglottis"
+   ]
+  },
+  {
+   "id": "w:Duodenum",
+   "name": "Duodenum",
+   "title": "Duodenum",
+   "tier": "buried",
+   "accept": [
+    "duodenum"
+   ]
+  },
+  {
+   "id": "w:Jejunum",
+   "name": "Jejunum",
+   "title": "Jejunum",
+   "tier": "buried",
+   "accept": [
+    "jejunum"
+   ]
+  },
+  {
+   "id": "w:Ileum",
+   "name": "Ileum",
+   "title": "Ileum",
+   "tier": "buried",
+   "accept": [
+    "ileum"
+   ]
+  },
+  {
+   "id": "w:Pylorus",
+   "name": "Pylorus",
+   "title": "Pylorus",
+   "tier": "buried",
+   "accept": [
+    "pylorus"
+   ]
+  },
+  {
+   "id": "w:Ureter",
+   "name": "Ureter",
+   "title": "Ureter",
+   "tier": "buried",
+   "accept": [
+    "ureter"
+   ]
+  },
+  {
+   "id": "w:Urethra",
+   "name": "Urethra",
+   "title": "Urethra",
+   "tier": "buried",
+   "accept": [
+    "urethra"
+   ]
+  },
+  {
+   "id": "w:Sciatic nerve",
+   "name": "Sciatic nerve",
+   "title": "Sciatic nerve",
+   "tier": "buried",
+   "accept": [
+    "sciatic nerve"
+   ]
+  },
+  {
+   "id": "w:Vagus nerve",
+   "name": "Vagus nerve",
+   "title": "Vagus nerve",
+   "tier": "buried",
+   "accept": [
+    "vagus nerve"
+   ]
+  },
+  {
+   "id": "w:Metatarsal",
+   "name": "Metatarsal",
+   "title": "Metatarsal",
+   "tier": "buried",
+   "accept": [
+    "metatarsal"
+   ]
+  },
+  {
+   "id": "w:Metacarpal",
+   "name": "Metacarpal",
+   "title": "Metacarpal",
+   "tier": "buried",
+   "accept": [
+    "metacarpal"
+   ]
+  },
+  {
+   "id": "w:Phalanges",
+   "name": "Phalanges",
+   "title": "Phalanges",
+   "tier": "buried",
+   "accept": [
+    "phalanges"
+   ]
+  },
+  {
+   "id": "w:Cochlea",
+   "name": "Cochlea",
+   "title": "Cochlea",
+   "tier": "buried",
+   "accept": [
+    "cochlea"
+   ]
+  },
+  {
+   "id": "w:Fovea",
+   "name": "Fovea",
+   "title": "Fovea",
+   "tier": "buried",
+   "accept": [
+    "fovea"
+   ]
+  },
+  {
+   "id": "w:Pineal gland",
+   "name": "Pineal gland",
+   "title": "Pineal gland",
+   "tier": "gem",
+   "accept": [
+    "pineal gland"
+   ]
+  },
+  {
+   "id": "w:Hyoid bone",
+   "name": "Hyoid bone",
+   "title": "Hyoid bone",
+   "tier": "gem",
+   "accept": [
+    "hyoid bone"
+   ]
+  },
+  {
+   "id": "w:Stapes",
+   "name": "Stapes",
+   "title": "Stapes",
+   "tier": "gem",
+   "accept": [
+    "stapes"
+   ]
+  },
+  {
+   "id": "w:Incus",
+   "name": "Incus",
+   "title": "Incus",
+   "tier": "gem",
+   "accept": [
+    "incus"
+   ]
+  },
+  {
+   "id": "w:Malleus",
+   "name": "Malleus",
+   "title": "Malleus",
+   "tier": "gem",
+   "accept": [
+    "malleus"
+   ]
+  },
+  {
+   "id": "w:Corpus callosum",
+   "name": "Corpus callosum",
+   "title": "Corpus callosum",
+   "tier": "gem",
+   "accept": [
+    "corpus callosum"
+   ]
+  },
+  {
+   "id": "w:Medulla oblongata",
+   "name": "Medulla oblongata",
+   "title": "Medulla oblongata",
+   "tier": "gem",
+   "accept": [
+    "medulla oblongata"
+   ]
+  }
+ ]
+}

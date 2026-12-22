@@ -1,0 +1,1187 @@
+{
+ "id": "lake",
+ "prompt": "Name a lake",
+ "answers": [
+  {
+   "id": "w:Lake Victoria",
+   "name": "Lake Victoria",
+   "title": "Lake Victoria",
+   "tier": "common",
+   "accept": [
+    "lake victoria",
+    "victoria"
+   ]
+  },
+  {
+   "id": "w:Lake Superior",
+   "name": "Lake Superior",
+   "title": "Lake Superior",
+   "tier": "common",
+   "accept": [
+    "lake superior",
+    "superior"
+   ]
+  },
+  {
+   "id": "w:Lake Michigan",
+   "name": "Lake Michigan",
+   "title": "Lake Michigan",
+   "tier": "common",
+   "accept": [
+    "lake michigan",
+    "michigan"
+   ]
+  },
+  {
+   "id": "w:Lake Tahoe",
+   "name": "Lake Tahoe",
+   "title": "Lake Tahoe",
+   "tier": "common",
+   "accept": [
+    "lake tahoe",
+    "tahoe"
+   ]
+  },
+  {
+   "id": "w:Loch Ness",
+   "name": "Loch Ness",
+   "title": "Loch Ness",
+   "tier": "common",
+   "accept": [
+    "loch ness",
+    "ness"
+   ]
+  },
+  {
+   "id": "w:Lake Geneva",
+   "name": "Lake Geneva",
+   "title": "Lake Geneva",
+   "tier": "common",
+   "accept": [
+    "geneva",
+    "lac leman",
+    "lake geneva",
+    "lake leman"
+   ]
+  },
+  {
+   "id": "w:Lake Como",
+   "name": "Lake Como",
+   "title": "Lake Como",
+   "tier": "common",
+   "accept": [
+    "como",
+    "lake como"
+   ]
+  },
+  {
+   "id": "w:Lake Titicaca",
+   "name": "Lake Titicaca",
+   "title": "Lake Titicaca",
+   "tier": "common",
+   "accept": [
+    "lake titicaca",
+    "titicaca"
+   ]
+  },
+  {
+   "id": "w:Dead Sea",
+   "name": "Dead Sea",
+   "title": "Dead Sea",
+   "tier": "common",
+   "accept": [
+    "dead sea"
+   ]
+  },
+  {
+   "id": "w:Caspian Sea",
+   "name": "Caspian Sea",
+   "title": "Caspian Sea",
+   "tier": "common",
+   "accept": [
+    "caspian",
+    "caspian sea"
+   ]
+  },
+  {
+   "id": "w:Lake Huron",
+   "name": "Lake Huron",
+   "title": "Lake Huron",
+   "tier": "known",
+   "accept": [
+    "huron",
+    "lake huron"
+   ]
+  },
+  {
+   "id": "w:Lake Erie",
+   "name": "Lake Erie",
+   "title": "Lake Erie",
+   "tier": "known",
+   "accept": [
+    "erie",
+    "lake erie"
+   ]
+  },
+  {
+   "id": "w:Lake Ontario",
+   "name": "Lake Ontario",
+   "title": "Lake Ontario",
+   "tier": "known",
+   "accept": [
+    "lake ontario",
+    "ontario"
+   ]
+  },
+  {
+   "id": "w:Lake Baikal",
+   "name": "Lake Baikal",
+   "title": "Lake Baikal",
+   "tier": "known",
+   "accept": [
+    "baikal",
+    "lake baikal"
+   ]
+  },
+  {
+   "id": "w:Lake Tanganyika",
+   "name": "Lake Tanganyika",
+   "title": "Lake Tanganyika",
+   "tier": "known",
+   "accept": [
+    "lake tanganyika",
+    "tanganyika"
+   ]
+  },
+  {
+   "id": "w:Lake Malawi",
+   "name": "Lake Malawi",
+   "title": "Lake Malawi",
+   "tier": "known",
+   "accept": [
+    "lake malawi",
+    "lake nyasa",
+    "malawi",
+    "nyasa"
+   ]
+  },
+  {
+   "id": "w:Lake Chad",
+   "name": "Lake Chad",
+   "title": "Lake Chad",
+   "tier": "known",
+   "accept": [
+    "chad",
+    "lake chad"
+   ]
+  },
+  {
+   "id": "w:Lake Garda",
+   "name": "Lake Garda",
+   "title": "Lake Garda",
+   "tier": "known",
+   "accept": [
+    "garda",
+    "lake garda"
+   ]
+  },
+  {
+   "id": "w:Lake Constance",
+   "name": "Lake Constance",
+   "title": "Lake Constance",
+   "tier": "known",
+   "accept": [
+    "bodensee",
+    "constance",
+    "lake constance"
+   ]
+  },
+  {
+   "id": "w:Lake Windermere",
+   "name": "Lake Windermere",
+   "title": "Lake Windermere",
+   "tier": "known",
+   "accept": [
+    "lake windermere",
+    "windermere"
+   ]
+  },
+  {
+   "id": "w:Lake Placid",
+   "name": "Lake Placid",
+   "title": "Lake Placid",
+   "tier": "known",
+   "accept": [
+    "lake placid",
+    "placid"
+   ]
+  },
+  {
+   "id": "w:Great Salt Lake",
+   "name": "Great Salt Lake",
+   "title": "Great Salt Lake",
+   "tier": "known",
+   "accept": [
+    "great salt lake",
+    "salt lake"
+   ]
+  },
+  {
+   "id": "w:Crater Lake",
+   "name": "Crater Lake",
+   "title": "Crater Lake",
+   "tier": "known",
+   "accept": [
+    "crater",
+    "crater lake"
+   ]
+  },
+  {
+   "id": "w:Lake Louise",
+   "name": "Lake Louise",
+   "title": "Lake Louise",
+   "tier": "known",
+   "accept": [
+    "lake louise",
+    "louise"
+   ]
+  },
+  {
+   "id": "w:Lake Maggiore",
+   "name": "Lake Maggiore",
+   "title": "Lake Maggiore",
+   "tier": "known",
+   "accept": [
+    "lake maggiore",
+    "maggiore"
+   ]
+  },
+  {
+   "id": "w:Lake Lucerne",
+   "name": "Lake Lucerne",
+   "title": "Lake Lucerne",
+   "tier": "known",
+   "accept": [
+    "lake lucerne",
+    "lucerne"
+   ]
+  },
+  {
+   "id": "w:Lake Balaton",
+   "name": "Lake Balaton",
+   "title": "Lake Balaton",
+   "tier": "known",
+   "accept": [
+    "balaton",
+    "lake balaton"
+   ]
+  },
+  {
+   "id": "w:Lake Ladoga",
+   "name": "Lake Ladoga",
+   "title": "Lake Ladoga",
+   "tier": "known",
+   "accept": [
+    "ladoga",
+    "lake ladoga"
+   ]
+  },
+  {
+   "id": "w:Lake Onega",
+   "name": "Lake Onega",
+   "title": "Lake Onega",
+   "tier": "known",
+   "accept": [
+    "lake onega",
+    "onega"
+   ]
+  },
+  {
+   "id": "w:Lake Eyre",
+   "name": "Lake Eyre",
+   "title": "Lake Eyre",
+   "tier": "known",
+   "accept": [
+    "eyre",
+    "lake eyre"
+   ]
+  },
+  {
+   "id": "w:Lake Taupo",
+   "name": "Lake Taupo",
+   "title": "Lake Taupo",
+   "tier": "known",
+   "accept": [
+    "lake taupo",
+    "taupo"
+   ]
+  },
+  {
+   "id": "w:Lake Maracaibo",
+   "name": "Lake Maracaibo",
+   "title": "Lake Maracaibo",
+   "tier": "uncommon",
+   "accept": [
+    "lake maracaibo",
+    "maracaibo"
+   ]
+  },
+  {
+   "id": "w:Lake Nicaragua",
+   "name": "Lake Nicaragua",
+   "title": "Lake Nicaragua",
+   "tier": "uncommon",
+   "accept": [
+    "lake nicaragua",
+    "nicaragua"
+   ]
+  },
+  {
+   "id": "w:Lake Okeechobee",
+   "name": "Lake Okeechobee",
+   "title": "Lake Okeechobee",
+   "tier": "uncommon",
+   "accept": [
+    "lake okeechobee",
+    "okeechobee"
+   ]
+  },
+  {
+   "id": "w:Lake Champlain",
+   "name": "Lake Champlain",
+   "title": "Lake Champlain",
+   "tier": "uncommon",
+   "accept": [
+    "champlain",
+    "lake champlain"
+   ]
+  },
+  {
+   "id": "w:Lake Mead",
+   "name": "Lake Mead",
+   "title": "Lake Mead",
+   "tier": "uncommon",
+   "accept": [
+    "lake mead",
+    "mead"
+   ]
+  },
+  {
+   "id": "w:Lake Powell",
+   "name": "Lake Powell",
+   "title": "Lake Powell",
+   "tier": "uncommon",
+   "accept": [
+    "lake powell",
+    "powell"
+   ]
+  },
+  {
+   "id": "w:Lake Pontchartrain",
+   "name": "Lake Pontchartrain",
+   "title": "Lake Pontchartrain",
+   "tier": "uncommon",
+   "accept": [
+    "lake pontchartrain",
+    "pontchartrain"
+   ]
+  },
+  {
+   "id": "w:Lake Winnipeg",
+   "name": "Lake Winnipeg",
+   "title": "Lake Winnipeg",
+   "tier": "uncommon",
+   "accept": [
+    "lake winnipeg",
+    "winnipeg"
+   ]
+  },
+  {
+   "id": "w:Great Bear Lake",
+   "name": "Great Bear Lake",
+   "title": "Great Bear Lake",
+   "tier": "uncommon",
+   "accept": [
+    "great bear",
+    "great bear lake"
+   ]
+  },
+  {
+   "id": "w:Great Slave Lake",
+   "name": "Great Slave Lake",
+   "title": "Great Slave Lake",
+   "tier": "uncommon",
+   "accept": [
+    "great slave",
+    "great slave lake"
+   ]
+  },
+  {
+   "id": "w:Lake Athabasca",
+   "name": "Lake Athabasca",
+   "title": "Lake Athabasca",
+   "tier": "uncommon",
+   "accept": [
+    "athabasca",
+    "lake athabasca"
+   ]
+  },
+  {
+   "id": "w:Lake Nasser",
+   "name": "Lake Nasser",
+   "title": "Lake Nasser",
+   "tier": "uncommon",
+   "accept": [
+    "lake nasser",
+    "nasser"
+   ]
+  },
+  {
+   "id": "w:Lake Turkana",
+   "name": "Lake Turkana",
+   "title": "Lake Turkana",
+   "tier": "uncommon",
+   "accept": [
+    "lake turkana",
+    "turkana"
+   ]
+  },
+  {
+   "id": "w:Lake Kivu",
+   "name": "Lake Kivu",
+   "title": "Lake Kivu",
+   "tier": "uncommon",
+   "accept": [
+    "kivu",
+    "lake kivu"
+   ]
+  },
+  {
+   "id": "w:Lake Albert",
+   "name": "Lake Albert",
+   "title": "Lake Albert",
+   "tier": "uncommon",
+   "accept": [
+    "albert",
+    "lake albert"
+   ]
+  },
+  {
+   "id": "w:Lake Naivasha",
+   "name": "Lake Naivasha",
+   "title": "Lake Naivasha",
+   "tier": "uncommon",
+   "accept": [
+    "lake naivasha",
+    "naivasha"
+   ]
+  },
+  {
+   "id": "w:Lake Nakuru",
+   "name": "Lake Nakuru",
+   "title": "Lake Nakuru",
+   "tier": "uncommon",
+   "accept": [
+    "lake nakuru",
+    "nakuru"
+   ]
+  },
+  {
+   "id": "w:Lake Van",
+   "name": "Lake Van",
+   "title": "Lake Van",
+   "tier": "uncommon",
+   "accept": [
+    "lake van",
+    "van"
+   ]
+  },
+  {
+   "id": "w:Lake Urmia",
+   "name": "Lake Urmia",
+   "title": "Lake Urmia",
+   "tier": "uncommon",
+   "accept": [
+    "lake urmia",
+    "urmia"
+   ]
+  },
+  {
+   "id": "w:Lake Sevan",
+   "name": "Lake Sevan",
+   "title": "Lake Sevan",
+   "tier": "uncommon",
+   "accept": [
+    "lake sevan",
+    "sevan"
+   ]
+  },
+  {
+   "id": "w:Lake Issyk-Kul",
+   "name": "Lake Issyk-Kul",
+   "title": "Lake Issyk-Kul",
+   "tier": "uncommon",
+   "accept": [
+    "issyk kul",
+    "lake issyk kul"
+   ]
+  },
+  {
+   "id": "w:Aral Sea",
+   "name": "Aral Sea",
+   "title": "Aral Sea",
+   "tier": "uncommon",
+   "accept": [
+    "aral",
+    "aral sea"
+   ]
+  },
+  {
+   "id": "w:Lake Balkhash",
+   "name": "Lake Balkhash",
+   "title": "Lake Balkhash",
+   "tier": "uncommon",
+   "accept": [
+    "balkhash",
+    "lake balkhash"
+   ]
+  },
+  {
+   "id": "w:Lake Toba",
+   "name": "Lake Toba",
+   "title": "Lake Toba",
+   "tier": "uncommon",
+   "accept": [
+    "lake toba",
+    "toba"
+   ]
+  },
+  {
+   "id": "w:Lake Biwa",
+   "name": "Lake Biwa",
+   "title": "Lake Biwa",
+   "tier": "uncommon",
+   "accept": [
+    "biwa",
+    "lake biwa"
+   ]
+  },
+  {
+   "id": "w:Lake Inle",
+   "name": "Lake Inle",
+   "title": "Lake Inle",
+   "tier": "uncommon",
+   "accept": [
+    "inle",
+    "lake inle"
+   ]
+  },
+  {
+   "id": "w:Lake Tonle Sap",
+   "name": "Lake Tonle Sap",
+   "title": "Lake Tonle Sap",
+   "tier": "uncommon",
+   "accept": [
+    "lake tonle sap",
+    "tonle sap"
+   ]
+  },
+  {
+   "id": "w:Lake Dal",
+   "name": "Lake Dal",
+   "title": "Lake Dal",
+   "tier": "uncommon",
+   "accept": [
+    "dal",
+    "dal lake",
+    "lake dal"
+   ]
+  },
+  {
+   "id": "w:Lake Pichola",
+   "name": "Lake Pichola",
+   "title": "Lake Pichola",
+   "tier": "uncommon",
+   "accept": [
+    "lake pichola",
+    "pichola"
+   ]
+  },
+  {
+   "id": "w:Lake Manasarovar",
+   "name": "Lake Manasarovar",
+   "title": "Lake Manasarovar",
+   "tier": "uncommon",
+   "accept": [
+    "lake manasarovar",
+    "lake mansarovar",
+    "manasarovar"
+   ]
+  },
+  {
+   "id": "w:Lake Saif ul Malook",
+   "name": "Lake Saif ul Malook",
+   "title": "Lake Saif ul Malook",
+   "tier": "uncommon",
+   "accept": [
+    "lake saif ul malook",
+    "lake saiful muluk",
+    "saif ul malook",
+    "saiful muluk"
+   ]
+  },
+  {
+   "id": "w:Manchar Lake",
+   "name": "Manchar Lake",
+   "title": "Manchar Lake",
+   "tier": "uncommon",
+   "accept": [
+    "manchar",
+    "manchar lake"
+   ]
+  },
+  {
+   "id": "w:Keenjhar Lake",
+   "name": "Keenjhar Lake",
+   "title": "Keenjhar Lake",
+   "tier": "uncommon",
+   "accept": [
+    "keenjhar",
+    "keenjhar lake",
+    "kinjhar lake"
+   ]
+  },
+  {
+   "id": "w:Rawal Lake",
+   "name": "Rawal Lake",
+   "title": "Rawal Lake",
+   "tier": "uncommon",
+   "accept": [
+    "rawal",
+    "rawal lake"
+   ]
+  },
+  {
+   "id": "w:Tarbela Dam",
+   "name": "Tarbela Dam",
+   "title": "Tarbela Dam",
+   "tier": "uncommon",
+   "accept": [
+    "tarbela",
+    "tarbela dam"
+   ]
+  },
+  {
+   "id": "w:Lough Neagh",
+   "name": "Lough Neagh",
+   "title": "Lough Neagh",
+   "tier": "rare",
+   "accept": [
+    "lough neagh",
+    "neagh"
+   ]
+  },
+  {
+   "id": "w:Lough Erne",
+   "name": "Lough Erne",
+   "title": "Lough Erne",
+   "tier": "rare",
+   "accept": [
+    "erne",
+    "lough erne"
+   ]
+  },
+  {
+   "id": "w:Lough Corrib",
+   "name": "Lough Corrib",
+   "title": "Lough Corrib",
+   "tier": "rare",
+   "accept": [
+    "corrib",
+    "lough corrib"
+   ]
+  },
+  {
+   "id": "w:Lough Derg",
+   "name": "Lough Derg",
+   "title": "Lough Derg",
+   "tier": "rare",
+   "accept": [
+    "derg",
+    "lough derg"
+   ]
+  },
+  {
+   "id": "w:Loch Lomond",
+   "name": "Loch Lomond",
+   "title": "Loch Lomond",
+   "tier": "rare",
+   "accept": [
+    "loch lomond",
+    "lomond"
+   ]
+  },
+  {
+   "id": "w:Loch Awe",
+   "name": "Loch Awe",
+   "title": "Loch Awe",
+   "tier": "rare",
+   "accept": [
+    "awe",
+    "loch awe"
+   ]
+  },
+  {
+   "id": "w:Loch Tay",
+   "name": "Loch Tay",
+   "title": "Loch Tay",
+   "tier": "rare",
+   "accept": [
+    "loch tay",
+    "tay"
+   ]
+  },
+  {
+   "id": "w:Ullswater",
+   "name": "Ullswater",
+   "title": "Ullswater",
+   "tier": "rare",
+   "accept": [
+    "ullswater"
+   ]
+  },
+  {
+   "id": "w:Derwentwater",
+   "name": "Derwentwater",
+   "title": "Derwentwater",
+   "tier": "rare",
+   "accept": [
+    "derwent water",
+    "derwentwater"
+   ]
+  },
+  {
+   "id": "w:Coniston Water",
+   "name": "Coniston Water",
+   "title": "Coniston Water",
+   "tier": "rare",
+   "accept": [
+    "coniston",
+    "coniston water"
+   ]
+  },
+  {
+   "id": "w:Lake Bala",
+   "name": "Lake Bala",
+   "title": "Lake Bala",
+   "tier": "rare",
+   "accept": [
+    "bala",
+    "lake bala"
+   ]
+  },
+  {
+   "id": "w:Lake Vyrnwy",
+   "name": "Lake Vyrnwy",
+   "title": "Lake Vyrnwy",
+   "tier": "rare",
+   "accept": [
+    "lake vyrnwy",
+    "vyrnwy"
+   ]
+  },
+  {
+   "id": "w:Lake Annecy",
+   "name": "Lake Annecy",
+   "title": "Lake Annecy",
+   "tier": "rare",
+   "accept": [
+    "annecy",
+    "lake annecy"
+   ]
+  },
+  {
+   "id": "w:Lake Bourget",
+   "name": "Lake Bourget",
+   "title": "Lake Bourget",
+   "tier": "rare",
+   "accept": [
+    "bourget",
+    "lake bourget"
+   ]
+  },
+  {
+   "id": "w:Lake Neuchâtel",
+   "name": "Lake Neuchâtel",
+   "title": "Lake Neuchâtel",
+   "tier": "rare",
+   "accept": [
+    "lake neuchatel",
+    "neuchatel"
+   ]
+  },
+  {
+   "id": "w:Lake Zurich",
+   "name": "Lake Zurich",
+   "title": "Lake Zurich",
+   "tier": "rare",
+   "accept": [
+    "lake zurich",
+    "zurich"
+   ]
+  },
+  {
+   "id": "w:Lake Thun",
+   "name": "Lake Thun",
+   "title": "Lake Thun",
+   "tier": "rare",
+   "accept": [
+    "lake thun",
+    "thun"
+   ]
+  },
+  {
+   "id": "w:Lake Lugano",
+   "name": "Lake Lugano",
+   "title": "Lake Lugano",
+   "tier": "rare",
+   "accept": [
+    "lake lugano",
+    "lugano"
+   ]
+  },
+  {
+   "id": "w:Lake Ohrid",
+   "name": "Lake Ohrid",
+   "title": "Lake Ohrid",
+   "tier": "rare",
+   "accept": [
+    "lake ohrid",
+    "ohrid"
+   ]
+  },
+  {
+   "id": "w:Lake Prespa",
+   "name": "Lake Prespa",
+   "title": "Lake Prespa",
+   "tier": "rare",
+   "accept": [
+    "lake prespa",
+    "prespa"
+   ]
+  },
+  {
+   "id": "w:Lake Scutari",
+   "name": "Lake Scutari",
+   "title": "Lake Scutari",
+   "tier": "rare",
+   "accept": [
+    "lake scutari",
+    "lake skadar",
+    "scutari",
+    "skadar"
+   ]
+  },
+  {
+   "id": "w:Lake Vänern",
+   "name": "Lake Vänern",
+   "title": "Lake Vänern",
+   "tier": "rare",
+   "accept": [
+    "lake vanern",
+    "vanern"
+   ]
+  },
+  {
+   "id": "w:Lake Vättern",
+   "name": "Lake Vättern",
+   "title": "Lake Vättern",
+   "tier": "rare",
+   "accept": [
+    "lake vattern",
+    "vattern"
+   ]
+  },
+  {
+   "id": "w:Lake Mjøsa",
+   "name": "Lake Mjøsa",
+   "title": "Lake Mjøsa",
+   "tier": "rare",
+   "accept": [
+    "lake mjosa",
+    "mjosa"
+   ]
+  },
+  {
+   "id": "w:Lake Inari",
+   "name": "Lake Inari",
+   "title": "Lake Inari",
+   "tier": "rare",
+   "accept": [
+    "inari",
+    "lake inari"
+   ]
+  },
+  {
+   "id": "w:Lake Saimaa",
+   "name": "Lake Saimaa",
+   "title": "Lake Saimaa",
+   "tier": "rare",
+   "accept": [
+    "lake saimaa",
+    "saimaa"
+   ]
+  },
+  {
+   "id": "w:Lake Peipus",
+   "name": "Lake Peipus",
+   "title": "Lake Peipus",
+   "tier": "rare",
+   "accept": [
+    "lake peipus",
+    "peipus"
+   ]
+  },
+  {
+   "id": "w:Lake Vostok",
+   "name": "Lake Vostok",
+   "title": "Lake Vostok",
+   "tier": "rare",
+   "accept": [
+    "lake vostok",
+    "vostok"
+   ]
+  },
+  {
+   "id": "w:Lake Baringo",
+   "name": "Lake Baringo",
+   "title": "Lake Baringo",
+   "tier": "buried",
+   "accept": [
+    "baringo",
+    "lake baringo"
+   ]
+  },
+  {
+   "id": "w:Lake Bogoria",
+   "name": "Lake Bogoria",
+   "title": "Lake Bogoria",
+   "tier": "buried",
+   "accept": [
+    "bogoria",
+    "lake bogoria"
+   ]
+  },
+  {
+   "id": "w:Lake Natron",
+   "name": "Lake Natron",
+   "title": "Lake Natron",
+   "tier": "buried",
+   "accept": [
+    "lake natron",
+    "natron"
+   ]
+  },
+  {
+   "id": "w:Lake Assal",
+   "name": "Lake Assal",
+   "title": "Lake Assal",
+   "tier": "buried",
+   "accept": [
+    "assal",
+    "lake assal"
+   ]
+  },
+  {
+   "id": "w:Lake Retba",
+   "name": "Lake Retba",
+   "title": "Lake Retba",
+   "tier": "buried",
+   "accept": [
+    "lac rose",
+    "lake retba",
+    "retba"
+   ]
+  },
+  {
+   "id": "w:Lake Nyos",
+   "name": "Lake Nyos",
+   "title": "Lake Nyos",
+   "tier": "buried",
+   "accept": [
+    "lake nyos",
+    "nyos"
+   ]
+  },
+  {
+   "id": "w:Lake Kariba",
+   "name": "Lake Kariba",
+   "title": "Lake Kariba",
+   "tier": "buried",
+   "accept": [
+    "kariba",
+    "lake kariba"
+   ]
+  },
+  {
+   "id": "w:Lake Volta",
+   "name": "Lake Volta",
+   "title": "Lake Volta",
+   "tier": "buried",
+   "accept": [
+    "lake volta",
+    "volta"
+   ]
+  },
+  {
+   "id": "w:Lake Bangweulu",
+   "name": "Lake Bangweulu",
+   "title": "Lake Bangweulu",
+   "tier": "buried",
+   "accept": [
+    "bangweulu",
+    "lake bangweulu"
+   ]
+  },
+  {
+   "id": "w:Lake Mweru",
+   "name": "Lake Mweru",
+   "title": "Lake Mweru",
+   "tier": "buried",
+   "accept": [
+    "lake mweru",
+    "mweru"
+   ]
+  },
+  {
+   "id": "w:Lake Torrens",
+   "name": "Lake Torrens",
+   "title": "Lake Torrens",
+   "tier": "buried",
+   "accept": [
+    "lake torrens",
+    "torrens"
+   ]
+  },
+  {
+   "id": "w:Lake Hillier",
+   "name": "Lake Hillier",
+   "title": "Lake Hillier",
+   "tier": "buried",
+   "accept": [
+    "hillier",
+    "lake hillier"
+   ]
+  },
+  {
+   "id": "w:Lake Disappointment",
+   "name": "Lake Disappointment",
+   "title": "Lake Disappointment",
+   "tier": "buried",
+   "accept": [
+    "disappointment",
+    "lake disappointment"
+   ]
+  },
+  {
+   "id": "w:Lake Wakatipu",
+   "name": "Lake Wakatipu",
+   "title": "Lake Wakatipu",
+   "tier": "buried",
+   "accept": [
+    "lake wakatipu",
+    "wakatipu"
+   ]
+  },
+  {
+   "id": "w:Lake Te Anau",
+   "name": "Lake Te Anau",
+   "title": "Lake Te Anau",
+   "tier": "buried",
+   "accept": [
+    "lake te anau",
+    "te anau"
+   ]
+  },
+  {
+   "id": "w:Lake Pukaki",
+   "name": "Lake Pukaki",
+   "title": "Lake Pukaki",
+   "tier": "buried",
+   "accept": [
+    "lake pukaki",
+    "pukaki"
+   ]
+  },
+  {
+   "id": "w:Lake Tekapo",
+   "name": "Lake Tekapo",
+   "title": "Lake Tekapo",
+   "tier": "buried",
+   "accept": [
+    "lake tekapo",
+    "tekapo"
+   ]
+  },
+  {
+   "id": "w:Lake Rotorua",
+   "name": "Lake Rotorua",
+   "title": "Lake Rotorua",
+   "tier": "buried",
+   "accept": [
+    "lake rotorua",
+    "rotorua"
+   ]
+  },
+  {
+   "id": "w:Lake Vanda",
+   "name": "Lake Vanda",
+   "title": "Lake Vanda",
+   "tier": "gem",
+   "accept": [
+    "lake vanda",
+    "vanda"
+   ]
+  },
+  {
+   "id": "w:Lake Bonney",
+   "name": "Lake Bonney",
+   "title": "Lake Bonney",
+   "tier": "gem",
+   "accept": [
+    "bonney",
+    "lake bonney"
+   ]
+  },
+  {
+   "id": "w:Lake Fryxell",
+   "name": "Lake Fryxell",
+   "title": "Lake Fryxell",
+   "tier": "gem",
+   "accept": [
+    "fryxell",
+    "lake fryxell"
+   ]
+  },
+  {
+   "id": "w:Don Juan Pond",
+   "name": "Don Juan Pond",
+   "title": "Don Juan Pond",
+   "tier": "gem",
+   "accept": [
+    "don juan",
+    "don juan pond"
+   ]
+  },
+  {
+   "id": "w:Lake Untersee",
+   "name": "Lake Untersee",
+   "title": "Lake Untersee",
+   "tier": "gem",
+   "accept": [
+    "lake untersee",
+    "untersee"
+   ]
+  }
+ ]
+}

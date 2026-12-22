@@ -1,0 +1,1741 @@
+{
+ "id": "band",
+ "prompt": "Name a band",
+ "answers": [
+  {
+   "id": "w:The Beatles",
+   "name": "The Beatles",
+   "title": "The Beatles",
+   "tier": "common",
+   "accept": [
+    "beatles"
+   ]
+  },
+  {
+   "id": "w:Queen (band)",
+   "name": "Queen",
+   "title": "Queen (band)",
+   "tier": "common",
+   "accept": [
+    "queen"
+   ]
+  },
+  {
+   "id": "w:Coldplay",
+   "name": "Coldplay",
+   "title": "Coldplay",
+   "tier": "common",
+   "accept": [
+    "coldplay"
+   ]
+  },
+  {
+   "id": "w:Led Zeppelin",
+   "name": "Led Zeppelin",
+   "title": "Led Zeppelin",
+   "tier": "common",
+   "accept": [
+    "led zep",
+    "led zeppelin",
+    "zeppelin"
+   ]
+  },
+  {
+   "id": "w:Pink Floyd",
+   "name": "Pink Floyd",
+   "title": "Pink Floyd",
+   "tier": "common",
+   "accept": [
+    "floyd",
+    "pink floyd"
+   ]
+  },
+  {
+   "id": "w:The Rolling Stones",
+   "name": "The Rolling Stones",
+   "title": "The Rolling Stones",
+   "tier": "common",
+   "accept": [
+    "rolling stones",
+    "stones"
+   ]
+  },
+  {
+   "id": "w:U2",
+   "name": "U2",
+   "title": "U2",
+   "tier": "common",
+   "accept": [
+    "u2"
+   ]
+  },
+  {
+   "id": "w:Nirvana (band)",
+   "name": "Nirvana",
+   "title": "Nirvana (band)",
+   "tier": "common",
+   "accept": [
+    "nirvana"
+   ]
+  },
+  {
+   "id": "w:Metallica",
+   "name": "Metallica",
+   "title": "Metallica",
+   "tier": "common",
+   "accept": [
+    "metallica"
+   ]
+  },
+  {
+   "id": "w:AC/DC",
+   "name": "AC/DC",
+   "title": "AC/DC",
+   "tier": "common",
+   "accept": [
+    "ac dc",
+    "acdc"
+   ]
+  },
+  {
+   "id": "w:Linkin Park",
+   "name": "Linkin Park",
+   "title": "Linkin Park",
+   "tier": "common",
+   "accept": [
+    "linkin park"
+   ]
+  },
+  {
+   "id": "w:ABBA",
+   "name": "ABBA",
+   "title": "ABBA",
+   "tier": "common",
+   "accept": [
+    "abba"
+   ]
+  },
+  {
+   "id": "w:BTS",
+   "name": "BTS",
+   "title": "BTS",
+   "tier": "common",
+   "accept": [
+    "bts"
+   ]
+  },
+  {
+   "id": "w:Imagine Dragons",
+   "name": "Imagine Dragons",
+   "title": "Imagine Dragons",
+   "tier": "common",
+   "accept": [
+    "imagine dragons"
+   ]
+  },
+  {
+   "id": "w:One Direction",
+   "name": "One Direction",
+   "title": "One Direction",
+   "tier": "common",
+   "accept": [
+    "1d",
+    "one direction"
+   ]
+  },
+  {
+   "id": "w:Oasis (band)",
+   "name": "Oasis",
+   "title": "Oasis (band)",
+   "tier": "known",
+   "accept": [
+    "oasis"
+   ]
+  },
+  {
+   "id": "w:Radiohead",
+   "name": "Radiohead",
+   "title": "Radiohead",
+   "tier": "known",
+   "accept": [
+    "radiohead"
+   ]
+  },
+  {
+   "id": "w:Green Day",
+   "name": "Green Day",
+   "title": "Green Day",
+   "tier": "known",
+   "accept": [
+    "green day"
+   ]
+  },
+  {
+   "id": "w:Guns N' Roses",
+   "name": "Guns N' Roses",
+   "title": "Guns N' Roses",
+   "tier": "known",
+   "accept": [
+    "guns and roses",
+    "guns n roses"
+   ]
+  },
+  {
+   "id": "w:Bon Jovi",
+   "name": "Bon Jovi",
+   "title": "Bon Jovi",
+   "tier": "known",
+   "accept": [
+    "bon jovi"
+   ]
+  },
+  {
+   "id": "w:Aerosmith",
+   "name": "Aerosmith",
+   "title": "Aerosmith",
+   "tier": "known",
+   "accept": [
+    "aerosmith"
+   ]
+  },
+  {
+   "id": "w:Eagles (band)",
+   "name": "Eagles",
+   "title": "Eagles (band)",
+   "tier": "known",
+   "accept": [
+    "eagles"
+   ]
+  },
+  {
+   "id": "w:Fleetwood Mac",
+   "name": "Fleetwood Mac",
+   "title": "Fleetwood Mac",
+   "tier": "known",
+   "accept": [
+    "fleetwood mac"
+   ]
+  },
+  {
+   "id": "w:The Who",
+   "name": "The Who",
+   "title": "The Who",
+   "tier": "known",
+   "accept": [
+    "who"
+   ]
+  },
+  {
+   "id": "w:Black Sabbath",
+   "name": "Black Sabbath",
+   "title": "Black Sabbath",
+   "tier": "known",
+   "accept": [
+    "black sabbath",
+    "sabbath"
+   ]
+  },
+  {
+   "id": "w:Maroon 5",
+   "name": "Maroon 5",
+   "title": "Maroon 5",
+   "tier": "known",
+   "accept": [
+    "maroon 5"
+   ]
+  },
+  {
+   "id": "w:Red Hot Chili Peppers",
+   "name": "Red Hot Chili Peppers",
+   "title": "Red Hot Chili Peppers",
+   "tier": "known",
+   "accept": [
+    "chili peppers",
+    "red hot chili peppers",
+    "red hot chilli peppers",
+    "rhcp"
+   ]
+  },
+  {
+   "id": "w:Foo Fighters",
+   "name": "Foo Fighters",
+   "title": "Foo Fighters",
+   "tier": "known",
+   "accept": [
+    "foo fighters"
+   ]
+  },
+  {
+   "id": "w:The Killers",
+   "name": "The Killers",
+   "title": "The Killers",
+   "tier": "known",
+   "accept": [
+    "killers"
+   ]
+  },
+  {
+   "id": "w:Arctic Monkeys",
+   "name": "Arctic Monkeys",
+   "title": "Arctic Monkeys",
+   "tier": "known",
+   "accept": [
+    "arctic monkeys"
+   ]
+  },
+  {
+   "id": "w:Blur (band)",
+   "name": "Blur",
+   "title": "Blur (band)",
+   "tier": "known",
+   "accept": [
+    "blur"
+   ]
+  },
+  {
+   "id": "w:Muse (band)",
+   "name": "Muse",
+   "title": "Muse (band)",
+   "tier": "known",
+   "accept": [
+    "muse"
+   ]
+  },
+  {
+   "id": "w:Take That",
+   "name": "Take That",
+   "title": "Take That",
+   "tier": "known",
+   "accept": [
+    "take that"
+   ]
+  },
+  {
+   "id": "w:Spice Girls",
+   "name": "Spice Girls",
+   "title": "Spice Girls",
+   "tier": "known",
+   "accept": [
+    "spice girls"
+   ]
+  },
+  {
+   "id": "w:Backstreet Boys",
+   "name": "Backstreet Boys",
+   "title": "Backstreet Boys",
+   "tier": "known",
+   "accept": [
+    "backstreet boys",
+    "bsb"
+   ]
+  },
+  {
+   "id": "w:NSYNC",
+   "name": "NSYNC",
+   "title": "NSYNC",
+   "tier": "known",
+   "accept": [
+    "nsync"
+   ]
+  },
+  {
+   "id": "w:Bee Gees",
+   "name": "Bee Gees",
+   "title": "Bee Gees",
+   "tier": "known",
+   "accept": [
+    "bee gees"
+   ]
+  },
+  {
+   "id": "w:The Beach Boys",
+   "name": "The Beach Boys",
+   "title": "The Beach Boys",
+   "tier": "known",
+   "accept": [
+    "beach boys"
+   ]
+  },
+  {
+   "id": "w:Kiss (band)",
+   "name": "Kiss",
+   "title": "Kiss (band)",
+   "tier": "known",
+   "accept": [
+    "kiss"
+   ]
+  },
+  {
+   "id": "w:Iron Maiden",
+   "name": "Iron Maiden",
+   "title": "Iron Maiden",
+   "tier": "known",
+   "accept": [
+    "iron maiden"
+   ]
+  },
+  {
+   "id": "w:Pearl Jam",
+   "name": "Pearl Jam",
+   "title": "Pearl Jam",
+   "tier": "known",
+   "accept": [
+    "pearl jam"
+   ]
+  },
+  {
+   "id": "w:Blackpink",
+   "name": "Blackpink",
+   "title": "Blackpink",
+   "tier": "known",
+   "accept": [
+    "black pink",
+    "blackpink"
+   ]
+  },
+  {
+   "id": "w:Twenty One Pilots",
+   "name": "Twenty One Pilots",
+   "title": "Twenty One Pilots",
+   "tier": "known",
+   "accept": [
+    "21 pilots",
+    "twenty one pilots"
+   ]
+  },
+  {
+   "id": "w:Fall Out Boy",
+   "name": "Fall Out Boy",
+   "title": "Fall Out Boy",
+   "tier": "known",
+   "accept": [
+    "fall out boy"
+   ]
+  },
+  {
+   "id": "w:My Chemical Romance",
+   "name": "My Chemical Romance",
+   "title": "My Chemical Romance",
+   "tier": "known",
+   "accept": [
+    "mcr",
+    "my chemical romance"
+   ]
+  },
+  {
+   "id": "w:Paramore",
+   "name": "Paramore",
+   "title": "Paramore",
+   "tier": "known",
+   "accept": [
+    "paramore"
+   ]
+  },
+  {
+   "id": "w:The Doors",
+   "name": "The Doors",
+   "title": "The Doors",
+   "tier": "uncommon",
+   "accept": [
+    "doors"
+   ]
+  },
+  {
+   "id": "w:The Police",
+   "name": "The Police",
+   "title": "The Police",
+   "tier": "uncommon",
+   "accept": [
+    "police"
+   ]
+  },
+  {
+   "id": "w:Duran Duran",
+   "name": "Duran Duran",
+   "title": "Duran Duran",
+   "tier": "uncommon",
+   "accept": [
+    "duran duran"
+   ]
+  },
+  {
+   "id": "w:Depeche Mode",
+   "name": "Depeche Mode",
+   "title": "Depeche Mode",
+   "tier": "uncommon",
+   "accept": [
+    "depeche mode"
+   ]
+  },
+  {
+   "id": "w:The Cure",
+   "name": "The Cure",
+   "title": "The Cure",
+   "tier": "uncommon",
+   "accept": [
+    "cure"
+   ]
+  },
+  {
+   "id": "w:Genesis (band)",
+   "name": "Genesis",
+   "title": "Genesis (band)",
+   "tier": "uncommon",
+   "accept": [
+    "genesis"
+   ]
+  },
+  {
+   "id": "w:Dire Straits",
+   "name": "Dire Straits",
+   "title": "Dire Straits",
+   "tier": "uncommon",
+   "accept": [
+    "dire straits"
+   ]
+  },
+  {
+   "id": "w:Rush (band)",
+   "name": "Rush",
+   "title": "Rush (band)",
+   "tier": "uncommon",
+   "accept": [
+    "rush"
+   ]
+  },
+  {
+   "id": "w:Journey (band)",
+   "name": "Journey",
+   "title": "Journey (band)",
+   "tier": "uncommon",
+   "accept": [
+    "journey"
+   ]
+  },
+  {
+   "id": "w:Boston (band)",
+   "name": "Boston",
+   "title": "Boston (band)",
+   "tier": "uncommon",
+   "accept": [
+    "boston"
+   ]
+  },
+  {
+   "id": "w:Toto (band)",
+   "name": "Toto",
+   "title": "Toto (band)",
+   "tier": "uncommon",
+   "accept": [
+    "toto"
+   ]
+  },
+  {
+   "id": "w:Van Halen",
+   "name": "Van Halen",
+   "title": "Van Halen",
+   "tier": "uncommon",
+   "accept": [
+    "van halen"
+   ]
+  },
+  {
+   "id": "w:Def Leppard",
+   "name": "Def Leppard",
+   "title": "Def Leppard",
+   "tier": "uncommon",
+   "accept": [
+    "def leppard"
+   ]
+  },
+  {
+   "id": "w:Mötley Crüe",
+   "name": "Mötley Crüe",
+   "title": "Mötley Crüe",
+   "tier": "uncommon",
+   "accept": [
+    "motley crue"
+   ]
+  },
+  {
+   "id": "w:Slipknot",
+   "name": "Slipknot",
+   "title": "Slipknot",
+   "tier": "uncommon",
+   "accept": [
+    "slipknot"
+   ]
+  },
+  {
+   "id": "w:System of a Down",
+   "name": "System of a Down",
+   "title": "System of a Down",
+   "tier": "uncommon",
+   "accept": [
+    "system of a down"
+   ]
+  },
+  {
+   "id": "w:Rage Against the Machine",
+   "name": "Rage Against the Machine",
+   "title": "Rage Against the Machine",
+   "tier": "uncommon",
+   "accept": [
+    "rage against the machine",
+    "ratm"
+   ]
+  },
+  {
+   "id": "w:Weezer",
+   "name": "Weezer",
+   "title": "Weezer",
+   "tier": "uncommon",
+   "accept": [
+    "weezer"
+   ]
+  },
+  {
+   "id": "w:Blink-182",
+   "name": "Blink-182",
+   "title": "Blink-182",
+   "tier": "uncommon",
+   "accept": [
+    "blink 182"
+   ]
+  },
+  {
+   "id": "w:Sum 41",
+   "name": "Sum 41",
+   "title": "Sum 41",
+   "tier": "uncommon",
+   "accept": [
+    "sum 41"
+   ]
+  },
+  {
+   "id": "w:The Strokes",
+   "name": "The Strokes",
+   "title": "The Strokes",
+   "tier": "uncommon",
+   "accept": [
+    "strokes"
+   ]
+  },
+  {
+   "id": "w:Franz Ferdinand (band)",
+   "name": "Franz Ferdinand",
+   "title": "Franz Ferdinand (band)",
+   "tier": "uncommon",
+   "accept": [
+    "franz ferdinand"
+   ]
+  },
+  {
+   "id": "w:Kings of Leon",
+   "name": "Kings of Leon",
+   "title": "Kings of Leon",
+   "tier": "uncommon",
+   "accept": [
+    "kings of leon"
+   ]
+  },
+  {
+   "id": "w:Snow Patrol",
+   "name": "Snow Patrol",
+   "title": "Snow Patrol",
+   "tier": "uncommon",
+   "accept": [
+    "snow patrol"
+   ]
+  },
+  {
+   "id": "w:Keane (band)",
+   "name": "Keane",
+   "title": "Keane (band)",
+   "tier": "uncommon",
+   "accept": [
+    "keane"
+   ]
+  },
+  {
+   "id": "w:Travis (band)",
+   "name": "Travis",
+   "title": "Travis (band)",
+   "tier": "uncommon",
+   "accept": [
+    "travis"
+   ]
+  },
+  {
+   "id": "w:Sex Pistols",
+   "name": "Sex Pistols",
+   "title": "Sex Pistols",
+   "tier": "uncommon",
+   "accept": [
+    "sex pistols"
+   ]
+  },
+  {
+   "id": "w:The Clash",
+   "name": "The Clash",
+   "title": "The Clash",
+   "tier": "uncommon",
+   "accept": [
+    "clash"
+   ]
+  },
+  {
+   "id": "w:Ramones",
+   "name": "Ramones",
+   "title": "Ramones",
+   "tier": "uncommon",
+   "accept": [
+    "ramones"
+   ]
+  },
+  {
+   "id": "w:The Smiths",
+   "name": "The Smiths",
+   "title": "The Smiths",
+   "tier": "uncommon",
+   "accept": [
+    "smiths"
+   ]
+  },
+  {
+   "id": "w:Joy Division",
+   "name": "Joy Division",
+   "title": "Joy Division",
+   "tier": "uncommon",
+   "accept": [
+    "joy division"
+   ]
+  },
+  {
+   "id": "w:New Order (band)",
+   "name": "New Order",
+   "title": "New Order (band)",
+   "tier": "uncommon",
+   "accept": [
+    "new order"
+   ]
+  },
+  {
+   "id": "w:Pet Shop Boys",
+   "name": "Pet Shop Boys",
+   "title": "Pet Shop Boys",
+   "tier": "uncommon",
+   "accept": [
+    "pet shop boys"
+   ]
+  },
+  {
+   "id": "w:Wham!",
+   "name": "Wham!",
+   "title": "Wham!",
+   "tier": "uncommon",
+   "accept": [
+    "wham"
+   ]
+  },
+  {
+   "id": "w:Westlife",
+   "name": "Westlife",
+   "title": "Westlife",
+   "tier": "uncommon",
+   "accept": [
+    "westlife"
+   ]
+  },
+  {
+   "id": "w:Boyzone",
+   "name": "Boyzone",
+   "title": "Boyzone",
+   "tier": "uncommon",
+   "accept": [
+    "boyzone"
+   ]
+  },
+  {
+   "id": "w:Little Mix",
+   "name": "Little Mix",
+   "title": "Little Mix",
+   "tier": "uncommon",
+   "accept": [
+    "little mix"
+   ]
+  },
+  {
+   "id": "w:The Jackson 5",
+   "name": "The Jackson 5",
+   "title": "The Jackson 5",
+   "tier": "uncommon",
+   "accept": [
+    "jackson 5"
+   ]
+  },
+  {
+   "id": "w:Destiny's Child",
+   "name": "Destiny's Child",
+   "title": "Destiny's Child",
+   "tier": "uncommon",
+   "accept": [
+    "destinys child"
+   ]
+  },
+  {
+   "id": "w:TLC (group)",
+   "name": "TLC",
+   "title": "TLC (group)",
+   "tier": "uncommon",
+   "accept": [
+    "tlc"
+   ]
+  },
+  {
+   "id": "w:Vital Signs (band)",
+   "name": "Vital Signs",
+   "title": "Vital Signs (band)",
+   "tier": "uncommon",
+   "accept": [
+    "vital signs"
+   ]
+  },
+  {
+   "id": "w:Junoon",
+   "name": "Junoon",
+   "title": "Junoon",
+   "tier": "uncommon",
+   "accept": [
+    "junoon"
+   ]
+  },
+  {
+   "id": "w:Strings (band)",
+   "name": "Strings",
+   "title": "Strings (band)",
+   "tier": "uncommon",
+   "accept": [
+    "strings"
+   ]
+  },
+  {
+   "id": "w:Noori",
+   "name": "Noori",
+   "title": "Noori",
+   "tier": "uncommon",
+   "accept": [
+    "noori"
+   ]
+  },
+  {
+   "id": "w:Kraftwerk",
+   "name": "Kraftwerk",
+   "title": "Kraftwerk",
+   "tier": "rare",
+   "accept": [
+    "kraftwerk"
+   ]
+  },
+  {
+   "id": "w:Rammstein",
+   "name": "Rammstein",
+   "title": "Rammstein",
+   "tier": "rare",
+   "accept": [
+    "rammstein"
+   ]
+  },
+  {
+   "id": "w:Scorpions (band)",
+   "name": "Scorpions",
+   "title": "Scorpions (band)",
+   "tier": "rare",
+   "accept": [
+    "scorpions"
+   ]
+  },
+  {
+   "id": "w:Europe (band)",
+   "name": "Europe",
+   "title": "Europe (band)",
+   "tier": "rare",
+   "accept": [
+    "europe"
+   ]
+  },
+  {
+   "id": "w:Roxette",
+   "name": "Roxette",
+   "title": "Roxette",
+   "tier": "rare",
+   "accept": [
+    "roxette"
+   ]
+  },
+  {
+   "id": "w:Ace of Base",
+   "name": "Ace of Base",
+   "title": "Ace of Base",
+   "tier": "rare",
+   "accept": [
+    "ace of base"
+   ]
+  },
+  {
+   "id": "w:A-ha",
+   "name": "A-ha",
+   "title": "A-ha",
+   "tier": "rare",
+   "accept": [
+    "a ha"
+   ]
+  },
+  {
+   "id": "w:Sigur Rós",
+   "name": "Sigur Rós",
+   "title": "Sigur Rós",
+   "tier": "rare",
+   "accept": [
+    "sigur ros"
+   ]
+  },
+  {
+   "id": "w:Mumford & Sons",
+   "name": "Mumford & Sons",
+   "title": "Mumford & Sons",
+   "tier": "rare",
+   "accept": [
+    "mumford and sons"
+   ]
+  },
+  {
+   "id": "w:Vampire Weekend",
+   "name": "Vampire Weekend",
+   "title": "Vampire Weekend",
+   "tier": "rare",
+   "accept": [
+    "vampire weekend"
+   ]
+  },
+  {
+   "id": "w:Tame Impala",
+   "name": "Tame Impala",
+   "title": "Tame Impala",
+   "tier": "rare",
+   "accept": [
+    "tame impala"
+   ]
+  },
+  {
+   "id": "w:Gorillaz",
+   "name": "Gorillaz",
+   "title": "Gorillaz",
+   "tier": "rare",
+   "accept": [
+    "gorillaz"
+   ]
+  },
+  {
+   "id": "w:Daft Punk",
+   "name": "Daft Punk",
+   "title": "Daft Punk",
+   "tier": "rare",
+   "accept": [
+    "daft punk"
+   ]
+  },
+  {
+   "id": "w:The Chemical Brothers",
+   "name": "The Chemical Brothers",
+   "title": "The Chemical Brothers",
+   "tier": "rare",
+   "accept": [
+    "chemical brothers"
+   ]
+  },
+  {
+   "id": "w:Massive Attack",
+   "name": "Massive Attack",
+   "title": "Massive Attack",
+   "tier": "rare",
+   "accept": [
+    "massive attack"
+   ]
+  },
+  {
+   "id": "w:Portishead",
+   "name": "Portishead",
+   "title": "Portishead",
+   "tier": "rare",
+   "accept": [
+    "portishead"
+   ]
+  },
+  {
+   "id": "w:Pixies (band)",
+   "name": "Pixies",
+   "title": "Pixies (band)",
+   "tier": "rare",
+   "accept": [
+    "pixies"
+   ]
+  },
+  {
+   "id": "w:R.E.M.",
+   "name": "R.E.M.",
+   "title": "R.E.M.",
+   "tier": "rare",
+   "accept": [
+    "rem"
+   ]
+  },
+  {
+   "id": "w:Sonic Youth",
+   "name": "Sonic Youth",
+   "title": "Sonic Youth",
+   "tier": "rare",
+   "accept": [
+    "sonic youth"
+   ]
+  },
+  {
+   "id": "w:Talking Heads",
+   "name": "Talking Heads",
+   "title": "Talking Heads",
+   "tier": "rare",
+   "accept": [
+    "talking heads"
+   ]
+  },
+  {
+   "id": "w:Blondie (band)",
+   "name": "Blondie",
+   "title": "Blondie (band)",
+   "tier": "rare",
+   "accept": [
+    "blondie"
+   ]
+  },
+  {
+   "id": "w:The Velvet Underground",
+   "name": "The Velvet Underground",
+   "title": "The Velvet Underground",
+   "tier": "rare",
+   "accept": [
+    "velvet underground"
+   ]
+  },
+  {
+   "id": "w:The Kinks",
+   "name": "The Kinks",
+   "title": "The Kinks",
+   "tier": "rare",
+   "accept": [
+    "kinks"
+   ]
+  },
+  {
+   "id": "w:The Zombies",
+   "name": "The Zombies",
+   "title": "The Zombies",
+   "tier": "rare",
+   "accept": [
+    "zombies"
+   ]
+  },
+  {
+   "id": "w:The Byrds",
+   "name": "The Byrds",
+   "title": "The Byrds",
+   "tier": "rare",
+   "accept": [
+    "byrds"
+   ]
+  },
+  {
+   "id": "w:Creedence Clearwater Revival",
+   "name": "Creedence Clearwater Revival",
+   "title": "Creedence Clearwater Revival",
+   "tier": "rare",
+   "accept": [
+    "creedence clearwater revival"
+   ]
+  },
+  {
+   "id": "w:Lynyrd Skynyrd",
+   "name": "Lynyrd Skynyrd",
+   "title": "Lynyrd Skynyrd",
+   "tier": "rare",
+   "accept": [
+    "lynyrd skynyrd"
+   ]
+  },
+  {
+   "id": "w:ZZ Top",
+   "name": "ZZ Top",
+   "title": "ZZ Top",
+   "tier": "rare",
+   "accept": [
+    "zz top"
+   ]
+  },
+  {
+   "id": "w:Heart (band)",
+   "name": "Heart",
+   "title": "Heart (band)",
+   "tier": "rare",
+   "accept": [
+    "heart"
+   ]
+  },
+  {
+   "id": "w:Foreigner (band)",
+   "name": "Foreigner",
+   "title": "Foreigner (band)",
+   "tier": "rare",
+   "accept": [
+    "foreigner"
+   ]
+  },
+  {
+   "id": "w:Styx (band)",
+   "name": "Styx",
+   "title": "Styx (band)",
+   "tier": "rare",
+   "accept": [
+    "styx"
+   ]
+  },
+  {
+   "id": "w:Kansas (band)",
+   "name": "Kansas",
+   "title": "Kansas (band)",
+   "tier": "rare",
+   "accept": [
+    "kansas"
+   ]
+  },
+  {
+   "id": "w:Chicago (band)",
+   "name": "Chicago",
+   "title": "Chicago (band)",
+   "tier": "rare",
+   "accept": [
+    "chicago"
+   ]
+  },
+  {
+   "id": "w:Supertramp",
+   "name": "Supertramp",
+   "title": "Supertramp",
+   "tier": "rare",
+   "accept": [
+    "supertramp"
+   ]
+  },
+  {
+   "id": "w:Yes (band)",
+   "name": "Yes",
+   "title": "Yes (band)",
+   "tier": "rare",
+   "accept": [
+    "yes"
+   ]
+  },
+  {
+   "id": "w:King Crimson",
+   "name": "King Crimson",
+   "title": "King Crimson",
+   "tier": "rare",
+   "accept": [
+    "king crimson"
+   ]
+  },
+  {
+   "id": "w:Jethro Tull (band)",
+   "name": "Jethro Tull",
+   "title": "Jethro Tull (band)",
+   "tier": "rare",
+   "accept": [
+    "jethro tull"
+   ]
+  },
+  {
+   "id": "w:Deep Purple",
+   "name": "Deep Purple",
+   "title": "Deep Purple",
+   "tier": "rare",
+   "accept": [
+    "deep purple"
+   ]
+  },
+  {
+   "id": "w:Uriah Heep (band)",
+   "name": "Uriah Heep",
+   "title": "Uriah Heep (band)",
+   "tier": "rare",
+   "accept": [
+    "uriah heep"
+   ]
+  },
+  {
+   "id": "w:Judas Priest",
+   "name": "Judas Priest",
+   "title": "Judas Priest",
+   "tier": "rare",
+   "accept": [
+    "judas priest"
+   ]
+  },
+  {
+   "id": "w:Motörhead",
+   "name": "Motörhead",
+   "title": "Motörhead",
+   "tier": "rare",
+   "accept": [
+    "motorhead"
+   ]
+  },
+  {
+   "id": "w:Megadeth",
+   "name": "Megadeth",
+   "title": "Megadeth",
+   "tier": "rare",
+   "accept": [
+    "megadeth"
+   ]
+  },
+  {
+   "id": "w:Slayer",
+   "name": "Slayer",
+   "title": "Slayer",
+   "tier": "rare",
+   "accept": [
+    "slayer"
+   ]
+  },
+  {
+   "id": "w:Anthrax (American band)",
+   "name": "Anthrax",
+   "title": "Anthrax (American band)",
+   "tier": "rare",
+   "accept": [
+    "anthrax"
+   ]
+  },
+  {
+   "id": "w:Pantera",
+   "name": "Pantera",
+   "title": "Pantera",
+   "tier": "rare",
+   "accept": [
+    "pantera"
+   ]
+  },
+  {
+   "id": "w:Tool (band)",
+   "name": "Tool",
+   "title": "Tool (band)",
+   "tier": "rare",
+   "accept": [
+    "tool"
+   ]
+  },
+  {
+   "id": "w:Opeth",
+   "name": "Opeth",
+   "title": "Opeth",
+   "tier": "rare",
+   "accept": [
+    "opeth"
+   ]
+  },
+  {
+   "id": "w:Hanson (band)",
+   "name": "Hanson",
+   "title": "Hanson (band)",
+   "tier": "buried",
+   "accept": [
+    "hanson"
+   ]
+  },
+  {
+   "id": "w:O-Town",
+   "name": "O-Town",
+   "title": "O-Town",
+   "tier": "buried",
+   "accept": [
+    "o town"
+   ]
+  },
+  {
+   "id": "w:Dream Street",
+   "name": "Dream Street",
+   "title": "Dream Street",
+   "tier": "buried",
+   "accept": [
+    "dream street"
+   ]
+  },
+  {
+   "id": "w:98 Degrees",
+   "name": "98 Degrees",
+   "title": "98 Degrees",
+   "tier": "buried",
+   "accept": [
+    "98 degrees"
+   ]
+  },
+  {
+   "id": "w:Five (band)",
+   "name": "Five",
+   "title": "Five (band)",
+   "tier": "buried",
+   "accept": [
+    "five"
+   ]
+  },
+  {
+   "id": "w:Steps (pop group)",
+   "name": "Steps",
+   "title": "Steps (pop group)",
+   "tier": "buried",
+   "accept": [
+    "steps"
+   ]
+  },
+  {
+   "id": "w:S Club 7",
+   "name": "S Club 7",
+   "title": "S Club 7",
+   "tier": "buried",
+   "accept": [
+    "s club 7"
+   ]
+  },
+  {
+   "id": "w:Atomic Kitten",
+   "name": "Atomic Kitten",
+   "title": "Atomic Kitten",
+   "tier": "buried",
+   "accept": [
+    "atomic kitten"
+   ]
+  },
+  {
+   "id": "w:Sugababes",
+   "name": "Sugababes",
+   "title": "Sugababes",
+   "tier": "buried",
+   "accept": [
+    "sugababes"
+   ]
+  },
+  {
+   "id": "w:Girls Aloud",
+   "name": "Girls Aloud",
+   "title": "Girls Aloud",
+   "tier": "buried",
+   "accept": [
+    "girls aloud"
+   ]
+  },
+  {
+   "id": "w:B*Witched",
+   "name": "B*Witched",
+   "title": "B*Witched",
+   "tier": "buried",
+   "accept": [
+    "b witched"
+   ]
+  },
+  {
+   "id": "w:Eiffel 65",
+   "name": "Eiffel 65",
+   "title": "Eiffel 65",
+   "tier": "buried",
+   "accept": [
+    "eiffel 65"
+   ]
+  },
+  {
+   "id": "w:Aqua (band)",
+   "name": "Aqua",
+   "title": "Aqua (band)",
+   "tier": "buried",
+   "accept": [
+    "aqua"
+   ]
+  },
+  {
+   "id": "w:Vengaboys",
+   "name": "Vengaboys",
+   "title": "Vengaboys",
+   "tier": "buried",
+   "accept": [
+    "vengaboys"
+   ]
+  },
+  {
+   "id": "w:Mr. President (band)",
+   "name": "Mr. President",
+   "title": "Mr. President (band)",
+   "tier": "buried",
+   "accept": [
+    "mr president"
+   ]
+  },
+  {
+   "id": "w:Haddaway",
+   "name": "Haddaway",
+   "title": "Haddaway",
+   "tier": "buried",
+   "accept": [
+    "haddaway"
+   ]
+  },
+  {
+   "id": "w:2 Unlimited",
+   "name": "2 Unlimited",
+   "title": "2 Unlimited",
+   "tier": "buried",
+   "accept": [
+    "2 unlimited"
+   ]
+  },
+  {
+   "id": "w:Culture Club",
+   "name": "Culture Club",
+   "title": "Culture Club",
+   "tier": "buried",
+   "accept": [
+    "culture club"
+   ]
+  },
+  {
+   "id": "w:Soft Cell",
+   "name": "Soft Cell",
+   "title": "Soft Cell",
+   "tier": "buried",
+   "accept": [
+    "soft cell"
+   ]
+  },
+  {
+   "id": "w:Erasure",
+   "name": "Erasure",
+   "title": "Erasure",
+   "tier": "buried",
+   "accept": [
+    "erasure"
+   ]
+  },
+  {
+   "id": "w:Yazoo (band)",
+   "name": "Yazoo",
+   "title": "Yazoo (band)",
+   "tier": "buried",
+   "accept": [
+    "yazoo"
+   ]
+  },
+  {
+   "id": "w:Human League",
+   "name": "Human League",
+   "title": "Human League",
+   "tier": "buried",
+   "accept": [
+    "human league"
+   ]
+  },
+  {
+   "id": "w:Spandau Ballet",
+   "name": "Spandau Ballet",
+   "title": "Spandau Ballet",
+   "tier": "buried",
+   "accept": [
+    "spandau ballet"
+   ]
+  },
+  {
+   "id": "w:ABC (band)",
+   "name": "ABC",
+   "title": "ABC (band)",
+   "tier": "buried",
+   "accept": [
+    "abc"
+   ]
+  },
+  {
+   "id": "w:Level 42",
+   "name": "Level 42",
+   "title": "Level 42",
+   "tier": "buried",
+   "accept": [
+    "level 42"
+   ]
+  },
+  {
+   "id": "w:Madness (band)",
+   "name": "Madness",
+   "title": "Madness (band)",
+   "tier": "buried",
+   "accept": [
+    "madness"
+   ]
+  },
+  {
+   "id": "w:The Specials",
+   "name": "The Specials",
+   "title": "The Specials",
+   "tier": "buried",
+   "accept": [
+    "specials"
+   ]
+  },
+  {
+   "id": "w:UB40",
+   "name": "UB40",
+   "title": "UB40",
+   "tier": "buried",
+   "accept": [
+    "ub40"
+   ]
+  },
+  {
+   "id": "w:Bad Manners",
+   "name": "Bad Manners",
+   "title": "Bad Manners",
+   "tier": "buried",
+   "accept": [
+    "bad manners"
+   ]
+  },
+  {
+   "id": "w:Dexys Midnight Runners",
+   "name": "Dexys Midnight Runners",
+   "title": "Dexys Midnight Runners",
+   "tier": "buried",
+   "accept": [
+    "dexys midnight runners"
+   ]
+  },
+  {
+   "id": "w:Haircut 100",
+   "name": "Haircut 100",
+   "title": "Haircut 100",
+   "tier": "buried",
+   "accept": [
+    "haircut 100"
+   ]
+  },
+  {
+   "id": "w:Tears for Fears",
+   "name": "Tears for Fears",
+   "title": "Tears for Fears",
+   "tier": "buried",
+   "accept": [
+    "tears for fears"
+   ]
+  },
+  {
+   "id": "w:Simple Minds",
+   "name": "Simple Minds",
+   "title": "Simple Minds",
+   "tier": "buried",
+   "accept": [
+    "simple minds"
+   ]
+  },
+  {
+   "id": "w:Can (band)",
+   "name": "Can",
+   "title": "Can (band)",
+   "tier": "gem",
+   "accept": [
+    "can"
+   ]
+  },
+  {
+   "id": "w:Neu!",
+   "name": "Neu!",
+   "title": "Neu!",
+   "tier": "gem",
+   "accept": [
+    "neu"
+   ]
+  },
+  {
+   "id": "w:Faust (band)",
+   "name": "Faust",
+   "title": "Faust (band)",
+   "tier": "gem",
+   "accept": [
+    "faust"
+   ]
+  },
+  {
+   "id": "w:Tangerine Dream",
+   "name": "Tangerine Dream",
+   "title": "Tangerine Dream",
+   "tier": "gem",
+   "accept": [
+    "tangerine dream"
+   ]
+  },
+  {
+   "id": "w:Popol Vuh (band)",
+   "name": "Popol Vuh",
+   "title": "Popol Vuh (band)",
+   "tier": "gem",
+   "accept": [
+    "popol vuh"
+   ]
+  },
+  {
+   "id": "w:Amon Düül II",
+   "name": "Amon Düül II",
+   "title": "Amon Düül II",
+   "tier": "gem",
+   "accept": [
+    "amon duul ii"
+   ]
+  },
+  {
+   "id": "w:Cluster (band)",
+   "name": "Cluster",
+   "title": "Cluster (band)",
+   "tier": "gem",
+   "accept": [
+    "cluster"
+   ]
+  },
+  {
+   "id": "w:Harmonia (band)",
+   "name": "Harmonia",
+   "title": "Harmonia (band)",
+   "tier": "gem",
+   "accept": [
+    "harmonia"
+   ]
+  },
+  {
+   "id": "w:Throbbing Gristle",
+   "name": "Throbbing Gristle",
+   "title": "Throbbing Gristle",
+   "tier": "gem",
+   "accept": [
+    "throbbing gristle"
+   ]
+  },
+  {
+   "id": "w:Cabaret Voltaire (band)",
+   "name": "Cabaret Voltaire",
+   "title": "Cabaret Voltaire (band)",
+   "tier": "gem",
+   "accept": [
+    "cabaret voltaire"
+   ]
+  },
+  {
+   "id": "w:Swans (band)",
+   "name": "Swans",
+   "title": "Swans (band)",
+   "tier": "gem",
+   "accept": [
+    "swans"
+   ]
+  },
+  {
+   "id": "w:Neurosis (band)",
+   "name": "Neurosis",
+   "title": "Neurosis (band)",
+   "tier": "gem",
+   "accept": [
+    "neurosis"
+   ]
+  },
+  {
+   "id": "w:Godspeed You! Black Emperor",
+   "name": "Godspeed You! Black Emperor",
+   "title": "Godspeed You! Black Emperor",
+   "tier": "gem",
+   "accept": [
+    "godspeed you black emperor"
+   ]
+  },
+  {
+   "id": "w:Mogwai",
+   "name": "Mogwai",
+   "title": "Mogwai",
+   "tier": "gem",
+   "accept": [
+    "mogwai"
+   ]
+  },
+  {
+   "id": "w:Explosions in the Sky",
+   "name": "Explosions in the Sky",
+   "title": "Explosions in the Sky",
+   "tier": "gem",
+   "accept": [
+    "explosions in the sky"
+   ]
+  },
+  {
+   "id": "w:Slint",
+   "name": "Slint",
+   "title": "Slint",
+   "tier": "gem",
+   "accept": [
+    "slint"
+   ]
+  },
+  {
+   "id": "w:Mission of Burma",
+   "name": "Mission of Burma",
+   "title": "Mission of Burma",
+   "tier": "gem",
+   "accept": [
+    "mission of burma"
+   ]
+  },
+  {
+   "id": "w:Wire (band)",
+   "name": "Wire",
+   "title": "Wire (band)",
+   "tier": "gem",
+   "accept": [
+    "wire"
+   ]
+  },
+  {
+   "id": "w:Gang of Four (band)",
+   "name": "Gang of Four",
+   "title": "Gang of Four (band)",
+   "tier": "gem",
+   "accept": [
+    "gang of four"
+   ]
+  },
+  {
+   "id": "w:Television (band)",
+   "name": "Television",
+   "title": "Television (band)",
+   "tier": "gem",
+   "accept": [
+    "television"
+   ]
+  },
+  {
+   "id": "w:Pere Ubu",
+   "name": "Pere Ubu",
+   "title": "Pere Ubu",
+   "tier": "gem",
+   "accept": [
+    "pere ubu"
+   ]
+  }
+ ]
+}

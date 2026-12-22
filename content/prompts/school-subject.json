@@ -1,0 +1,902 @@
+{
+ "id": "school-subject",
+ "prompt": "Name a school subject",
+ "answers": [
+  {
+   "id": "w:Maths",
+   "name": "Maths",
+   "title": "Maths",
+   "tier": "common",
+   "accept": [
+    "math",
+    "mathematics",
+    "maths"
+   ]
+  },
+  {
+   "id": "w:English",
+   "name": "English",
+   "title": "English",
+   "tier": "common",
+   "accept": [
+    "english",
+    "english language",
+    "english literature"
+   ]
+  },
+  {
+   "id": "w:Science",
+   "name": "Science",
+   "title": "Science",
+   "tier": "common",
+   "accept": [
+    "science",
+    "sciences"
+   ]
+  },
+  {
+   "id": "w:History",
+   "name": "History",
+   "title": "History",
+   "tier": "common",
+   "accept": [
+    "history"
+   ]
+  },
+  {
+   "id": "w:Geography",
+   "name": "Geography",
+   "title": "Geography",
+   "tier": "common",
+   "accept": [
+    "geog",
+    "geography"
+   ]
+  },
+  {
+   "id": "w:Art",
+   "name": "Art",
+   "title": "Art",
+   "tier": "common",
+   "accept": [
+    "art",
+    "art and design",
+    "fine art"
+   ]
+  },
+  {
+   "id": "w:Music",
+   "name": "Music",
+   "title": "Music",
+   "tier": "common",
+   "accept": [
+    "music"
+   ]
+  },
+  {
+   "id": "w:Physical education",
+   "name": "Physical education",
+   "title": "Physical education",
+   "tier": "common",
+   "accept": [
+    "gym",
+    "pe",
+    "phys ed",
+    "physical ed",
+    "physical education"
+   ]
+  },
+  {
+   "id": "w:Biology",
+   "name": "Biology",
+   "title": "Biology",
+   "tier": "common",
+   "accept": [
+    "biology"
+   ]
+  },
+  {
+   "id": "w:Chemistry",
+   "name": "Chemistry",
+   "title": "Chemistry",
+   "tier": "common",
+   "accept": [
+    "chemistry"
+   ]
+  },
+  {
+   "id": "w:Physics",
+   "name": "Physics",
+   "title": "Physics",
+   "tier": "common",
+   "accept": [
+    "physics"
+   ]
+  },
+  {
+   "id": "w:Computer science",
+   "name": "Computer science",
+   "title": "Computer science",
+   "tier": "common",
+   "accept": [
+    "computer science",
+    "computer studies",
+    "computers",
+    "computing",
+    "cs",
+    "ict",
+    "it"
+   ]
+  },
+  {
+   "id": "w:Spanish",
+   "name": "Spanish",
+   "title": "Spanish",
+   "tier": "known",
+   "accept": [
+    "spanish"
+   ]
+  },
+  {
+   "id": "w:French",
+   "name": "French",
+   "title": "French",
+   "tier": "known",
+   "accept": [
+    "french"
+   ]
+  },
+  {
+   "id": "w:German",
+   "name": "German",
+   "title": "German",
+   "tier": "known",
+   "accept": [
+    "german"
+   ]
+  },
+  {
+   "id": "w:Drama",
+   "name": "Drama",
+   "title": "Drama",
+   "tier": "known",
+   "accept": [
+    "drama",
+    "theatre"
+   ]
+  },
+  {
+   "id": "w:Religious studies",
+   "name": "Religious studies",
+   "title": "Religious studies",
+   "tier": "known",
+   "accept": [
+    "re",
+    "religion",
+    "religious education",
+    "religious studies"
+   ]
+  },
+  {
+   "id": "w:Economics",
+   "name": "Economics",
+   "title": "Economics",
+   "tier": "known",
+   "accept": [
+    "economics"
+   ]
+  },
+  {
+   "id": "w:Business studies",
+   "name": "Business studies",
+   "title": "Business studies",
+   "tier": "known",
+   "accept": [
+    "business",
+    "business studies"
+   ]
+  },
+  {
+   "id": "w:Psychology",
+   "name": "Psychology",
+   "title": "Psychology",
+   "tier": "known",
+   "accept": [
+    "psychology"
+   ]
+  },
+  {
+   "id": "w:Sociology",
+   "name": "Sociology",
+   "title": "Sociology",
+   "tier": "known",
+   "accept": [
+    "sociology"
+   ]
+  },
+  {
+   "id": "w:Politics",
+   "name": "Politics",
+   "title": "Politics",
+   "tier": "known",
+   "accept": [
+    "politics"
+   ]
+  },
+  {
+   "id": "w:Design and technology",
+   "name": "Design and technology",
+   "title": "Design and technology",
+   "tier": "known",
+   "accept": [
+    "d and t",
+    "design and technology",
+    "design technology",
+    "dt"
+   ]
+  },
+  {
+   "id": "w:Home economics",
+   "name": "Home economics",
+   "title": "Home economics",
+   "tier": "known",
+   "accept": [
+    "home ec",
+    "home economics"
+   ]
+  },
+  {
+   "id": "w:Literature",
+   "name": "Literature",
+   "title": "Literature",
+   "tier": "known",
+   "accept": [
+    "literature"
+   ]
+  },
+  {
+   "id": "w:Latin",
+   "name": "Latin",
+   "title": "Latin",
+   "tier": "known",
+   "accept": [
+    "latin"
+   ]
+  },
+  {
+   "id": "w:Health education",
+   "name": "Health education",
+   "title": "Health education",
+   "tier": "known",
+   "accept": [
+    "health education"
+   ]
+  },
+  {
+   "id": "w:Algebra",
+   "name": "Algebra",
+   "title": "Algebra",
+   "tier": "known",
+   "accept": [
+    "algebra"
+   ]
+  },
+  {
+   "id": "w:Geometry",
+   "name": "Geometry",
+   "title": "Geometry",
+   "tier": "known",
+   "accept": [
+    "geometry"
+   ]
+  },
+  {
+   "id": "w:Calculus",
+   "name": "Calculus",
+   "title": "Calculus",
+   "tier": "known",
+   "accept": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "w:Statistics",
+   "name": "Statistics",
+   "title": "Statistics",
+   "tier": "known",
+   "accept": [
+    "statistics"
+   ]
+  },
+  {
+   "id": "w:Islamic studies",
+   "name": "Islamic studies",
+   "title": "Islamic studies",
+   "tier": "known",
+   "accept": [
+    "islamiat",
+    "islamic studies",
+    "islamiyat"
+   ]
+  },
+  {
+   "id": "w:Urdu",
+   "name": "Urdu",
+   "title": "Urdu",
+   "tier": "known",
+   "accept": [
+    "urdu"
+   ]
+  },
+  {
+   "id": "w:Arabic",
+   "name": "Arabic",
+   "title": "Arabic",
+   "tier": "known",
+   "accept": [
+    "arabic"
+   ]
+  },
+  {
+   "id": "w:Civics",
+   "name": "Civics",
+   "title": "Civics",
+   "tier": "known",
+   "accept": [
+    "civics"
+   ]
+  },
+  {
+   "id": "w:Social studies",
+   "name": "Social studies",
+   "title": "Social studies",
+   "tier": "known",
+   "accept": [
+    "social science",
+    "social studies"
+   ]
+  },
+  {
+   "id": "w:Accounting",
+   "name": "Accounting",
+   "title": "Accounting",
+   "tier": "known",
+   "accept": [
+    "accounting"
+   ]
+  },
+  {
+   "id": "w:Law",
+   "name": "Law",
+   "title": "Law",
+   "tier": "known",
+   "accept": [
+    "law"
+   ]
+  },
+  {
+   "id": "w:Philosophy",
+   "name": "Philosophy",
+   "title": "Philosophy",
+   "tier": "known",
+   "accept": [
+    "philosophy"
+   ]
+  },
+  {
+   "id": "w:Photography",
+   "name": "Photography",
+   "title": "Photography",
+   "tier": "known",
+   "accept": [
+    "photography"
+   ]
+  },
+  {
+   "id": "w:Woodwork",
+   "name": "Woodwork",
+   "title": "Woodwork",
+   "tier": "known",
+   "accept": [
+    "carpentry",
+    "wood shop",
+    "wood work",
+    "woodwork"
+   ]
+  },
+  {
+   "id": "w:Trigonometry",
+   "name": "Trigonometry",
+   "title": "Trigonometry",
+   "tier": "uncommon",
+   "accept": [
+    "trigonometry"
+   ]
+  },
+  {
+   "id": "w:Ethics",
+   "name": "Ethics",
+   "title": "Ethics",
+   "tier": "uncommon",
+   "accept": [
+    "ethics"
+   ]
+  },
+  {
+   "id": "w:Media studies",
+   "name": "Media studies",
+   "title": "Media studies",
+   "tier": "uncommon",
+   "accept": [
+    "media studies"
+   ]
+  },
+  {
+   "id": "w:Textiles",
+   "name": "Textiles",
+   "title": "Textiles",
+   "tier": "uncommon",
+   "accept": [
+    "textiles"
+   ]
+  },
+  {
+   "id": "w:Food technology",
+   "name": "Food technology",
+   "title": "Food technology",
+   "tier": "uncommon",
+   "accept": [
+    "food technology"
+   ]
+  },
+  {
+   "id": "w:Graphic design",
+   "name": "Graphic design",
+   "title": "Graphic design",
+   "tier": "uncommon",
+   "accept": [
+    "graphic design"
+   ]
+  },
+  {
+   "id": "w:Dance",
+   "name": "Dance",
+   "title": "Dance",
+   "tier": "uncommon",
+   "accept": [
+    "dance"
+   ]
+  },
+  {
+   "id": "w:Citizenship",
+   "name": "Citizenship",
+   "title": "Citizenship",
+   "tier": "uncommon",
+   "accept": [
+    "citizenship"
+   ]
+  },
+  {
+   "id": "w:Environmental science",
+   "name": "Environmental science",
+   "title": "Environmental science",
+   "tier": "uncommon",
+   "accept": [
+    "environmental science"
+   ]
+  },
+  {
+   "id": "w:Geology",
+   "name": "Geology",
+   "title": "Geology",
+   "tier": "uncommon",
+   "accept": [
+    "geology"
+   ]
+  },
+  {
+   "id": "w:Astronomy",
+   "name": "Astronomy",
+   "title": "Astronomy",
+   "tier": "uncommon",
+   "accept": [
+    "astronomy"
+   ]
+  },
+  {
+   "id": "w:Anthropology",
+   "name": "Anthropology",
+   "title": "Anthropology",
+   "tier": "uncommon",
+   "accept": [
+    "anthropology"
+   ]
+  },
+  {
+   "id": "w:Archaeology",
+   "name": "Archaeology",
+   "title": "Archaeology",
+   "tier": "uncommon",
+   "accept": [
+    "archaeology"
+   ]
+  },
+  {
+   "id": "w:Classics",
+   "name": "Classics",
+   "title": "Classics",
+   "tier": "uncommon",
+   "accept": [
+    "classics"
+   ]
+  },
+  {
+   "id": "w:Ancient Greek",
+   "name": "Ancient Greek",
+   "title": "Ancient Greek",
+   "tier": "uncommon",
+   "accept": [
+    "ancient greek"
+   ]
+  },
+  {
+   "id": "w:Mandarin",
+   "name": "Mandarin",
+   "title": "Mandarin",
+   "tier": "uncommon",
+   "accept": [
+    "mandarin"
+   ]
+  },
+  {
+   "id": "w:Japanese",
+   "name": "Japanese",
+   "title": "Japanese",
+   "tier": "uncommon",
+   "accept": [
+    "japanese"
+   ]
+  },
+  {
+   "id": "w:Italian",
+   "name": "Italian",
+   "title": "Italian",
+   "tier": "uncommon",
+   "accept": [
+    "italian"
+   ]
+  },
+  {
+   "id": "w:Russian",
+   "name": "Russian",
+   "title": "Russian",
+   "tier": "uncommon",
+   "accept": [
+    "russian"
+   ]
+  },
+  {
+   "id": "w:Portuguese",
+   "name": "Portuguese",
+   "title": "Portuguese",
+   "tier": "uncommon",
+   "accept": [
+    "portuguese"
+   ]
+  },
+  {
+   "id": "w:Linguistics",
+   "name": "Linguistics",
+   "title": "Linguistics",
+   "tier": "uncommon",
+   "accept": [
+    "linguistics"
+   ]
+  },
+  {
+   "id": "w:Engineering",
+   "name": "Engineering",
+   "title": "Engineering",
+   "tier": "uncommon",
+   "accept": [
+    "engineering"
+   ]
+  },
+  {
+   "id": "w:Electronics",
+   "name": "Electronics",
+   "title": "Electronics",
+   "tier": "uncommon",
+   "accept": [
+    "electronics"
+   ]
+  },
+  {
+   "id": "w:Robotics",
+   "name": "Robotics",
+   "title": "Robotics",
+   "tier": "uncommon",
+   "accept": [
+    "robotics"
+   ]
+  },
+  {
+   "id": "w:Pakistan studies",
+   "name": "Pakistan studies",
+   "title": "Pakistan studies",
+   "tier": "uncommon",
+   "accept": [
+    "pak studies",
+    "pakistan studies"
+   ]
+  },
+  {
+   "id": "w:Mechanics",
+   "name": "Mechanics",
+   "title": "Mechanics",
+   "tier": "uncommon",
+   "accept": [
+    "mechanics"
+   ]
+  },
+  {
+   "id": "w:Rhetoric",
+   "name": "Rhetoric",
+   "title": "Rhetoric",
+   "tier": "rare",
+   "accept": [
+    "rhetoric"
+   ]
+  },
+  {
+   "id": "w:Logic",
+   "name": "Logic",
+   "title": "Logic",
+   "tier": "rare",
+   "accept": [
+    "logic"
+   ]
+  },
+  {
+   "id": "w:Metalwork",
+   "name": "Metalwork",
+   "title": "Metalwork",
+   "tier": "rare",
+   "accept": [
+    "metal shop",
+    "metal work",
+    "metalwork"
+   ]
+  },
+  {
+   "id": "w:Needlework",
+   "name": "Needlework",
+   "title": "Needlework",
+   "tier": "rare",
+   "accept": [
+    "needlework",
+    "sewing"
+   ]
+  },
+  {
+   "id": "w:Typing",
+   "name": "Typing",
+   "title": "Typing",
+   "tier": "rare",
+   "accept": [
+    "keyboarding",
+    "typing"
+   ]
+  },
+  {
+   "id": "w:Shorthand",
+   "name": "Shorthand",
+   "title": "Shorthand",
+   "tier": "rare",
+   "accept": [
+    "shorthand"
+   ]
+  },
+  {
+   "id": "w:Calligraphy",
+   "name": "Calligraphy",
+   "title": "Calligraphy",
+   "tier": "rare",
+   "accept": [
+    "calligraphy"
+   ]
+  },
+  {
+   "id": "w:Penmanship",
+   "name": "Penmanship",
+   "title": "Penmanship",
+   "tier": "rare",
+   "accept": [
+    "penmanship"
+   ]
+  },
+  {
+   "id": "w:Elocution",
+   "name": "Elocution",
+   "title": "Elocution",
+   "tier": "rare",
+   "accept": [
+    "elocution"
+   ]
+  },
+  {
+   "id": "w:Domestic science",
+   "name": "Domestic science",
+   "title": "Domestic science",
+   "tier": "rare",
+   "accept": [
+    "domestic science",
+    "home science"
+   ]
+  },
+  {
+   "id": "w:Agriculture",
+   "name": "Agriculture",
+   "title": "Agriculture",
+   "tier": "rare",
+   "accept": [
+    "agriculture"
+   ]
+  },
+  {
+   "id": "w:Forestry",
+   "name": "Forestry",
+   "title": "Forestry",
+   "tier": "rare",
+   "accept": [
+    "forestry"
+   ]
+  },
+  {
+   "id": "w:Marine science",
+   "name": "Marine science",
+   "title": "Marine science",
+   "tier": "rare",
+   "accept": [
+    "marine science"
+   ]
+  },
+  {
+   "id": "w:Oceanography",
+   "name": "Oceanography",
+   "title": "Oceanography",
+   "tier": "rare",
+   "accept": [
+    "oceanography"
+   ]
+  },
+  {
+   "id": "w:Meteorology",
+   "name": "Meteorology",
+   "title": "Meteorology",
+   "tier": "rare",
+   "accept": [
+    "meteorology"
+   ]
+  },
+  {
+   "id": "w:Heraldry",
+   "name": "Heraldry",
+   "title": "Heraldry",
+   "tier": "buried",
+   "accept": [
+    "heraldry"
+   ]
+  },
+  {
+   "id": "w:Palaeography",
+   "name": "Palaeography",
+   "title": "Palaeography",
+   "tier": "buried",
+   "accept": [
+    "palaeography"
+   ]
+  },
+  {
+   "id": "w:Numismatics",
+   "name": "Numismatics",
+   "title": "Numismatics",
+   "tier": "buried",
+   "accept": [
+    "numismatics"
+   ]
+  },
+  {
+   "id": "w:Epigraphy",
+   "name": "Epigraphy",
+   "title": "Epigraphy",
+   "tier": "buried",
+   "accept": [
+    "epigraphy"
+   ]
+  },
+  {
+   "id": "w:Phonics",
+   "name": "Phonics",
+   "title": "Phonics",
+   "tier": "buried",
+   "accept": [
+    "phonics"
+   ]
+  },
+  {
+   "id": "w:Orienteering",
+   "name": "Orienteering",
+   "title": "Orienteering",
+   "tier": "buried",
+   "accept": [
+    "orienteering"
+   ]
+  },
+  {
+   "id": "w:Fencing",
+   "name": "Fencing",
+   "title": "Fencing",
+   "tier": "buried",
+   "accept": [
+    "fencing"
+   ]
+  },
+  {
+   "id": "w:Equestrianism",
+   "name": "Equestrianism",
+   "title": "Equestrianism",
+   "tier": "buried",
+   "accept": [
+    "equestrianism"
+   ]
+  },
+  {
+   "id": "w:Etiquette",
+   "name": "Etiquette",
+   "title": "Etiquette",
+   "tier": "gem",
+   "accept": [
+    "etiquette"
+   ]
+  },
+  {
+   "id": "w:Cookery",
+   "name": "Cookery",
+   "title": "Cookery",
+   "tier": "gem",
+   "accept": [
+    "cookery",
+    "cooking"
+   ]
+  },
+  {
+   "id": "w:Hygiene",
+   "name": "Hygiene",
+   "title": "Hygiene",
+   "tier": "gem",
+   "accept": [
+    "hygiene"
+   ]
+  },
+  {
+   "id": "w:Scripture",
+   "name": "Scripture",
+   "title": "Scripture",
+   "tier": "gem",
+   "accept": [
+    "bible study",
+    "scripture"
+   ]
+  },
+  {
+   "id": "w:Religious instruction",
+   "name": "Religious instruction",
+   "title": "Religious instruction",
+   "tier": "gem",
+   "accept": [
+    "religious instruction"
+   ]
+  }
+ ]
+}

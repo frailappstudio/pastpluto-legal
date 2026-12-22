@@ -1,0 +1,2002 @@
+{
+ "id": "pokemon",
+ "prompt": "Name a Pokémon",
+ "answers": [
+  {
+   "id": "w:Pikachu",
+   "name": "Pikachu",
+   "title": "Pikachu",
+   "tier": "common",
+   "accept": [
+    "pika",
+    "pikachu"
+   ]
+  },
+  {
+   "id": "w:Charmander",
+   "name": "Charmander",
+   "title": "Charmander",
+   "tier": "common",
+   "accept": [
+    "charmander"
+   ]
+  },
+  {
+   "id": "w:Squirtle",
+   "name": "Squirtle",
+   "title": "Squirtle",
+   "tier": "common",
+   "accept": [
+    "squirtle"
+   ]
+  },
+  {
+   "id": "w:Bulbasaur",
+   "name": "Bulbasaur",
+   "title": "Bulbasaur",
+   "tier": "common",
+   "accept": [
+    "bulbasaur"
+   ]
+  },
+  {
+   "id": "w:Charizard",
+   "name": "Charizard",
+   "title": "Charizard",
+   "tier": "common",
+   "accept": [
+    "charizard",
+    "zard"
+   ]
+  },
+  {
+   "id": "w:Eevee",
+   "name": "Eevee",
+   "title": "Eevee",
+   "tier": "common",
+   "accept": [
+    "eevee",
+    "evee"
+   ]
+  },
+  {
+   "id": "w:Jigglypuff",
+   "name": "Jigglypuff",
+   "title": "Jigglypuff",
+   "tier": "common",
+   "accept": [
+    "jiggly puff",
+    "jigglypuff"
+   ]
+  },
+  {
+   "id": "w:Mewtwo",
+   "name": "Mewtwo",
+   "title": "Mewtwo",
+   "tier": "common",
+   "accept": [
+    "mew two",
+    "mew2",
+    "mewtwo"
+   ]
+  },
+  {
+   "id": "w:Snorlax",
+   "name": "Snorlax",
+   "title": "Snorlax",
+   "tier": "common",
+   "accept": [
+    "snorlax"
+   ]
+  },
+  {
+   "id": "w:Gengar",
+   "name": "Gengar",
+   "title": "Gengar",
+   "tier": "common",
+   "accept": [
+    "gengar"
+   ]
+  },
+  {
+   "id": "w:Mew",
+   "name": "Mew",
+   "title": "Mew",
+   "tier": "common",
+   "accept": [
+    "mew"
+   ]
+  },
+  {
+   "id": "w:Psyduck",
+   "name": "Psyduck",
+   "title": "Psyduck",
+   "tier": "common",
+   "accept": [
+    "psy duck",
+    "psyduck"
+   ]
+  },
+  {
+   "id": "w:Meowth",
+   "name": "Meowth",
+   "title": "Meowth",
+   "tier": "common",
+   "accept": [
+    "meowth"
+   ]
+  },
+  {
+   "id": "w:Blastoise",
+   "name": "Blastoise",
+   "title": "Blastoise",
+   "tier": "known",
+   "accept": [
+    "blastoise"
+   ]
+  },
+  {
+   "id": "w:Venusaur",
+   "name": "Venusaur",
+   "title": "Venusaur",
+   "tier": "known",
+   "accept": [
+    "venusaur"
+   ]
+  },
+  {
+   "id": "w:Ditto",
+   "name": "Ditto",
+   "title": "Ditto",
+   "tier": "known",
+   "accept": [
+    "ditto"
+   ]
+  },
+  {
+   "id": "w:Togepi",
+   "name": "Togepi",
+   "title": "Togepi",
+   "tier": "known",
+   "accept": [
+    "togepi"
+   ]
+  },
+  {
+   "id": "w:Lucario",
+   "name": "Lucario",
+   "title": "Lucario",
+   "tier": "known",
+   "accept": [
+    "lucario"
+   ]
+  },
+  {
+   "id": "w:Gyarados",
+   "name": "Gyarados",
+   "title": "Gyarados",
+   "tier": "known",
+   "accept": [
+    "gyarados"
+   ]
+  },
+  {
+   "id": "w:Dragonite",
+   "name": "Dragonite",
+   "title": "Dragonite",
+   "tier": "known",
+   "accept": [
+    "dragonite"
+   ]
+  },
+  {
+   "id": "w:Onix",
+   "name": "Onix",
+   "title": "Onix",
+   "tier": "known",
+   "accept": [
+    "onix"
+   ]
+  },
+  {
+   "id": "w:Machamp",
+   "name": "Machamp",
+   "title": "Machamp",
+   "tier": "known",
+   "accept": [
+    "machamp"
+   ]
+  },
+  {
+   "id": "w:Magikarp",
+   "name": "Magikarp",
+   "title": "Magikarp",
+   "tier": "known",
+   "accept": [
+    "magikarp"
+   ]
+  },
+  {
+   "id": "w:Vulpix",
+   "name": "Vulpix",
+   "title": "Vulpix",
+   "tier": "known",
+   "accept": [
+    "vulpix"
+   ]
+  },
+  {
+   "id": "w:Ninetales",
+   "name": "Ninetales",
+   "title": "Ninetales",
+   "tier": "known",
+   "accept": [
+    "ninetales"
+   ]
+  },
+  {
+   "id": "w:Zubat",
+   "name": "Zubat",
+   "title": "Zubat",
+   "tier": "known",
+   "accept": [
+    "zubat"
+   ]
+  },
+  {
+   "id": "w:Geodude",
+   "name": "Geodude",
+   "title": "Geodude",
+   "tier": "known",
+   "accept": [
+    "geodude"
+   ]
+  },
+  {
+   "id": "w:Raichu",
+   "name": "Raichu",
+   "title": "Raichu",
+   "tier": "known",
+   "accept": [
+    "raichu"
+   ]
+  },
+  {
+   "id": "w:Pidgey",
+   "name": "Pidgey",
+   "title": "Pidgey",
+   "tier": "known",
+   "accept": [
+    "pidgey"
+   ]
+  },
+  {
+   "id": "w:Rattata",
+   "name": "Rattata",
+   "title": "Rattata",
+   "tier": "known",
+   "accept": [
+    "rattata"
+   ]
+  },
+  {
+   "id": "w:Charmeleon",
+   "name": "Charmeleon",
+   "title": "Charmeleon",
+   "tier": "known",
+   "accept": [
+    "charmeleon"
+   ]
+  },
+  {
+   "id": "w:Ivysaur",
+   "name": "Ivysaur",
+   "title": "Ivysaur",
+   "tier": "known",
+   "accept": [
+    "ivysaur"
+   ]
+  },
+  {
+   "id": "w:Wartortle",
+   "name": "Wartortle",
+   "title": "Wartortle",
+   "tier": "known",
+   "accept": [
+    "wartortle"
+   ]
+  },
+  {
+   "id": "w:Squirtle Squad",
+   "name": "Squirtle Squad",
+   "title": "Squirtle Squad",
+   "tier": "known",
+   "accept": [
+    "squirtle squad"
+   ]
+  },
+  {
+   "id": "w:Mimikyu",
+   "name": "Mimikyu",
+   "title": "Mimikyu",
+   "tier": "known",
+   "accept": [
+    "mimikyu"
+   ]
+  },
+  {
+   "id": "w:Greninja",
+   "name": "Greninja",
+   "title": "Greninja",
+   "tier": "known",
+   "accept": [
+    "greninja"
+   ]
+  },
+  {
+   "id": "w:Gardevoir",
+   "name": "Gardevoir",
+   "title": "Gardevoir",
+   "tier": "known",
+   "accept": [
+    "gardevoir"
+   ]
+  },
+  {
+   "id": "w:Garchomp",
+   "name": "Garchomp",
+   "title": "Garchomp",
+   "tier": "known",
+   "accept": [
+    "garchomp"
+   ]
+  },
+  {
+   "id": "w:Umbreon",
+   "name": "Umbreon",
+   "title": "Umbreon",
+   "tier": "known",
+   "accept": [
+    "umbreon"
+   ]
+  },
+  {
+   "id": "w:Espeon",
+   "name": "Espeon",
+   "title": "Espeon",
+   "tier": "known",
+   "accept": [
+    "espeon"
+   ]
+  },
+  {
+   "id": "w:Vaporeon",
+   "name": "Vaporeon",
+   "title": "Vaporeon",
+   "tier": "known",
+   "accept": [
+    "vaporeon"
+   ]
+  },
+  {
+   "id": "w:Jolteon",
+   "name": "Jolteon",
+   "title": "Jolteon",
+   "tier": "known",
+   "accept": [
+    "jolteon"
+   ]
+  },
+  {
+   "id": "w:Flareon",
+   "name": "Flareon",
+   "title": "Flareon",
+   "tier": "known",
+   "accept": [
+    "flareon"
+   ]
+  },
+  {
+   "id": "w:Sylveon",
+   "name": "Sylveon",
+   "title": "Sylveon",
+   "tier": "known",
+   "accept": [
+    "sylveon"
+   ]
+  },
+  {
+   "id": "w:Leafeon",
+   "name": "Leafeon",
+   "title": "Leafeon",
+   "tier": "known",
+   "accept": [
+    "leafeon"
+   ]
+  },
+  {
+   "id": "w:Glaceon",
+   "name": "Glaceon",
+   "title": "Glaceon",
+   "tier": "known",
+   "accept": [
+    "glaceon"
+   ]
+  },
+  {
+   "id": "w:Lapras",
+   "name": "Lapras",
+   "title": "Lapras",
+   "tier": "known",
+   "accept": [
+    "lapras"
+   ]
+  },
+  {
+   "id": "w:Arcanine",
+   "name": "Arcanine",
+   "title": "Arcanine",
+   "tier": "known",
+   "accept": [
+    "arcanine"
+   ]
+  },
+  {
+   "id": "w:Abra",
+   "name": "Abra",
+   "title": "Abra",
+   "tier": "known",
+   "accept": [
+    "abra"
+   ]
+  },
+  {
+   "id": "w:Kadabra",
+   "name": "Kadabra",
+   "title": "Kadabra",
+   "tier": "known",
+   "accept": [
+    "kadabra"
+   ]
+  },
+  {
+   "id": "w:Alakazam",
+   "name": "Alakazam",
+   "title": "Alakazam",
+   "tier": "known",
+   "accept": [
+    "alakazam"
+   ]
+  },
+  {
+   "id": "w:Cubone",
+   "name": "Cubone",
+   "title": "Cubone",
+   "tier": "known",
+   "accept": [
+    "cubone"
+   ]
+  },
+  {
+   "id": "w:Marowak",
+   "name": "Marowak",
+   "title": "Marowak",
+   "tier": "known",
+   "accept": [
+    "marowak"
+   ]
+  },
+  {
+   "id": "w:Slowpoke",
+   "name": "Slowpoke",
+   "title": "Slowpoke",
+   "tier": "known",
+   "accept": [
+    "slowpoke"
+   ]
+  },
+  {
+   "id": "w:Rayquaza",
+   "name": "Rayquaza",
+   "title": "Rayquaza",
+   "tier": "known",
+   "accept": [
+    "rayquaza"
+   ]
+  },
+  {
+   "id": "w:Lugia",
+   "name": "Lugia",
+   "title": "Lugia",
+   "tier": "known",
+   "accept": [
+    "lugia"
+   ]
+  },
+  {
+   "id": "w:Ho-Oh",
+   "name": "Ho-Oh",
+   "title": "Ho-Oh",
+   "tier": "known",
+   "accept": [
+    "ho oh",
+    "hooh"
+   ]
+  },
+  {
+   "id": "w:Articuno",
+   "name": "Articuno",
+   "title": "Articuno",
+   "tier": "known",
+   "accept": [
+    "articuno"
+   ]
+  },
+  {
+   "id": "w:Zapdos",
+   "name": "Zapdos",
+   "title": "Zapdos",
+   "tier": "known",
+   "accept": [
+    "zapdos"
+   ]
+  },
+  {
+   "id": "w:Moltres",
+   "name": "Moltres",
+   "title": "Moltres",
+   "tier": "known",
+   "accept": [
+    "moltres"
+   ]
+  },
+  {
+   "id": "w:Treecko",
+   "name": "Treecko",
+   "title": "Treecko",
+   "tier": "uncommon",
+   "accept": [
+    "treecko"
+   ]
+  },
+  {
+   "id": "w:Torchic",
+   "name": "Torchic",
+   "title": "Torchic",
+   "tier": "uncommon",
+   "accept": [
+    "torchic"
+   ]
+  },
+  {
+   "id": "w:Mudkip",
+   "name": "Mudkip",
+   "title": "Mudkip",
+   "tier": "uncommon",
+   "accept": [
+    "mudkip"
+   ]
+  },
+  {
+   "id": "w:Chikorita",
+   "name": "Chikorita",
+   "title": "Chikorita",
+   "tier": "uncommon",
+   "accept": [
+    "chikorita"
+   ]
+  },
+  {
+   "id": "w:Cyndaquil",
+   "name": "Cyndaquil",
+   "title": "Cyndaquil",
+   "tier": "uncommon",
+   "accept": [
+    "cyndaquil"
+   ]
+  },
+  {
+   "id": "w:Totodile",
+   "name": "Totodile",
+   "title": "Totodile",
+   "tier": "uncommon",
+   "accept": [
+    "totodile"
+   ]
+  },
+  {
+   "id": "w:Chimchar",
+   "name": "Chimchar",
+   "title": "Chimchar",
+   "tier": "uncommon",
+   "accept": [
+    "chimchar"
+   ]
+  },
+  {
+   "id": "w:Piplup",
+   "name": "Piplup",
+   "title": "Piplup",
+   "tier": "uncommon",
+   "accept": [
+    "piplup"
+   ]
+  },
+  {
+   "id": "w:Turtwig",
+   "name": "Turtwig",
+   "title": "Turtwig",
+   "tier": "uncommon",
+   "accept": [
+    "turtwig"
+   ]
+  },
+  {
+   "id": "w:Snivy",
+   "name": "Snivy",
+   "title": "Snivy",
+   "tier": "uncommon",
+   "accept": [
+    "snivy"
+   ]
+  },
+  {
+   "id": "w:Tepig",
+   "name": "Tepig",
+   "title": "Tepig",
+   "tier": "uncommon",
+   "accept": [
+    "tepig"
+   ]
+  },
+  {
+   "id": "w:Oshawott",
+   "name": "Oshawott",
+   "title": "Oshawott",
+   "tier": "uncommon",
+   "accept": [
+    "oshawott"
+   ]
+  },
+  {
+   "id": "w:Chespin",
+   "name": "Chespin",
+   "title": "Chespin",
+   "tier": "uncommon",
+   "accept": [
+    "chespin"
+   ]
+  },
+  {
+   "id": "w:Fennekin",
+   "name": "Fennekin",
+   "title": "Fennekin",
+   "tier": "uncommon",
+   "accept": [
+    "fennekin"
+   ]
+  },
+  {
+   "id": "w:Froakie",
+   "name": "Froakie",
+   "title": "Froakie",
+   "tier": "uncommon",
+   "accept": [
+    "froakie"
+   ]
+  },
+  {
+   "id": "w:Rowlet",
+   "name": "Rowlet",
+   "title": "Rowlet",
+   "tier": "uncommon",
+   "accept": [
+    "rowlet"
+   ]
+  },
+  {
+   "id": "w:Litten",
+   "name": "Litten",
+   "title": "Litten",
+   "tier": "uncommon",
+   "accept": [
+    "litten"
+   ]
+  },
+  {
+   "id": "w:Popplio",
+   "name": "Popplio",
+   "title": "Popplio",
+   "tier": "uncommon",
+   "accept": [
+    "popplio"
+   ]
+  },
+  {
+   "id": "w:Grookey",
+   "name": "Grookey",
+   "title": "Grookey",
+   "tier": "uncommon",
+   "accept": [
+    "grookey"
+   ]
+  },
+  {
+   "id": "w:Scorbunny",
+   "name": "Scorbunny",
+   "title": "Scorbunny",
+   "tier": "uncommon",
+   "accept": [
+    "scorbunny"
+   ]
+  },
+  {
+   "id": "w:Sobble",
+   "name": "Sobble",
+   "title": "Sobble",
+   "tier": "uncommon",
+   "accept": [
+    "sobble"
+   ]
+  },
+  {
+   "id": "w:Sprigatito",
+   "name": "Sprigatito",
+   "title": "Sprigatito",
+   "tier": "uncommon",
+   "accept": [
+    "sprigatito"
+   ]
+  },
+  {
+   "id": "w:Fuecoco",
+   "name": "Fuecoco",
+   "title": "Fuecoco",
+   "tier": "uncommon",
+   "accept": [
+    "fuecoco"
+   ]
+  },
+  {
+   "id": "w:Quaxly",
+   "name": "Quaxly",
+   "title": "Quaxly",
+   "tier": "uncommon",
+   "accept": [
+    "quaxly"
+   ]
+  },
+  {
+   "id": "w:Rotom",
+   "name": "Rotom",
+   "title": "Rotom",
+   "tier": "uncommon",
+   "accept": [
+    "rotom"
+   ]
+  },
+  {
+   "id": "w:Magnemite",
+   "name": "Magnemite",
+   "title": "Magnemite",
+   "tier": "uncommon",
+   "accept": [
+    "magnemite"
+   ]
+  },
+  {
+   "id": "w:Staryu",
+   "name": "Staryu",
+   "title": "Staryu",
+   "tier": "uncommon",
+   "accept": [
+    "staryu"
+   ]
+  },
+  {
+   "id": "w:Starmie",
+   "name": "Starmie",
+   "title": "Starmie",
+   "tier": "uncommon",
+   "accept": [
+    "starmie"
+   ]
+  },
+  {
+   "id": "w:Scyther",
+   "name": "Scyther",
+   "title": "Scyther",
+   "tier": "uncommon",
+   "accept": [
+    "scyther"
+   ]
+  },
+  {
+   "id": "w:Pinsir",
+   "name": "Pinsir",
+   "title": "Pinsir",
+   "tier": "uncommon",
+   "accept": [
+    "pinsir"
+   ]
+  },
+  {
+   "id": "w:Tauros",
+   "name": "Tauros",
+   "title": "Tauros",
+   "tier": "uncommon",
+   "accept": [
+    "tauros"
+   ]
+  },
+  {
+   "id": "w:Kangaskhan",
+   "name": "Kangaskhan",
+   "title": "Kangaskhan",
+   "tier": "uncommon",
+   "accept": [
+    "kangaskhan"
+   ]
+  },
+  {
+   "id": "w:Chansey",
+   "name": "Chansey",
+   "title": "Chansey",
+   "tier": "uncommon",
+   "accept": [
+    "chansey"
+   ]
+  },
+  {
+   "id": "w:Blissey",
+   "name": "Blissey",
+   "title": "Blissey",
+   "tier": "uncommon",
+   "accept": [
+    "blissey"
+   ]
+  },
+  {
+   "id": "w:Togekiss",
+   "name": "Togekiss",
+   "title": "Togekiss",
+   "tier": "uncommon",
+   "accept": [
+    "togekiss"
+   ]
+  },
+  {
+   "id": "w:Blaziken",
+   "name": "Blaziken",
+   "title": "Blaziken",
+   "tier": "uncommon",
+   "accept": [
+    "blaziken"
+   ]
+  },
+  {
+   "id": "w:Sceptile",
+   "name": "Sceptile",
+   "title": "Sceptile",
+   "tier": "uncommon",
+   "accept": [
+    "sceptile"
+   ]
+  },
+  {
+   "id": "w:Swampert",
+   "name": "Swampert",
+   "title": "Swampert",
+   "tier": "uncommon",
+   "accept": [
+    "swampert"
+   ]
+  },
+  {
+   "id": "w:Salamence",
+   "name": "Salamence",
+   "title": "Salamence",
+   "tier": "uncommon",
+   "accept": [
+    "salamence"
+   ]
+  },
+  {
+   "id": "w:Metagross",
+   "name": "Metagross",
+   "title": "Metagross",
+   "tier": "uncommon",
+   "accept": [
+    "metagross"
+   ]
+  },
+  {
+   "id": "w:Tyranitar",
+   "name": "Tyranitar",
+   "title": "Tyranitar",
+   "tier": "uncommon",
+   "accept": [
+    "tyranitar"
+   ]
+  },
+  {
+   "id": "w:Scizor",
+   "name": "Scizor",
+   "title": "Scizor",
+   "tier": "uncommon",
+   "accept": [
+    "scizor"
+   ]
+  },
+  {
+   "id": "w:Heracross",
+   "name": "Heracross",
+   "title": "Heracross",
+   "tier": "uncommon",
+   "accept": [
+    "heracross"
+   ]
+  },
+  {
+   "id": "w:Kingdra",
+   "name": "Kingdra",
+   "title": "Kingdra",
+   "tier": "uncommon",
+   "accept": [
+    "kingdra"
+   ]
+  },
+  {
+   "id": "w:Steelix",
+   "name": "Steelix",
+   "title": "Steelix",
+   "tier": "uncommon",
+   "accept": [
+    "steelix"
+   ]
+  },
+  {
+   "id": "w:Houndoom",
+   "name": "Houndoom",
+   "title": "Houndoom",
+   "tier": "uncommon",
+   "accept": [
+    "houndoom"
+   ]
+  },
+  {
+   "id": "w:Absol",
+   "name": "Absol",
+   "title": "Absol",
+   "tier": "uncommon",
+   "accept": [
+    "absol"
+   ]
+  },
+  {
+   "id": "w:Milotic",
+   "name": "Milotic",
+   "title": "Milotic",
+   "tier": "uncommon",
+   "accept": [
+    "milotic"
+   ]
+  },
+  {
+   "id": "w:Kyogre",
+   "name": "Kyogre",
+   "title": "Kyogre",
+   "tier": "rare",
+   "accept": [
+    "kyogre"
+   ]
+  },
+  {
+   "id": "w:Groudon",
+   "name": "Groudon",
+   "title": "Groudon",
+   "tier": "rare",
+   "accept": [
+    "groudon"
+   ]
+  },
+  {
+   "id": "w:Dialga",
+   "name": "Dialga",
+   "title": "Dialga",
+   "tier": "rare",
+   "accept": [
+    "dialga"
+   ]
+  },
+  {
+   "id": "w:Palkia",
+   "name": "Palkia",
+   "title": "Palkia",
+   "tier": "rare",
+   "accept": [
+    "palkia"
+   ]
+  },
+  {
+   "id": "w:Giratina",
+   "name": "Giratina",
+   "title": "Giratina",
+   "tier": "rare",
+   "accept": [
+    "giratina"
+   ]
+  },
+  {
+   "id": "w:Arceus",
+   "name": "Arceus",
+   "title": "Arceus",
+   "tier": "rare",
+   "accept": [
+    "arceus"
+   ]
+  },
+  {
+   "id": "w:Reshiram",
+   "name": "Reshiram",
+   "title": "Reshiram",
+   "tier": "rare",
+   "accept": [
+    "reshiram"
+   ]
+  },
+  {
+   "id": "w:Zekrom",
+   "name": "Zekrom",
+   "title": "Zekrom",
+   "tier": "rare",
+   "accept": [
+    "zekrom"
+   ]
+  },
+  {
+   "id": "w:Kyurem",
+   "name": "Kyurem",
+   "title": "Kyurem",
+   "tier": "rare",
+   "accept": [
+    "kyurem"
+   ]
+  },
+  {
+   "id": "w:Xerneas",
+   "name": "Xerneas",
+   "title": "Xerneas",
+   "tier": "rare",
+   "accept": [
+    "xerneas"
+   ]
+  },
+  {
+   "id": "w:Yveltal",
+   "name": "Yveltal",
+   "title": "Yveltal",
+   "tier": "rare",
+   "accept": [
+    "yveltal"
+   ]
+  },
+  {
+   "id": "w:Zygarde",
+   "name": "Zygarde",
+   "title": "Zygarde",
+   "tier": "rare",
+   "accept": [
+    "zygarde"
+   ]
+  },
+  {
+   "id": "w:Solgaleo",
+   "name": "Solgaleo",
+   "title": "Solgaleo",
+   "tier": "rare",
+   "accept": [
+    "solgaleo"
+   ]
+  },
+  {
+   "id": "w:Lunala",
+   "name": "Lunala",
+   "title": "Lunala",
+   "tier": "rare",
+   "accept": [
+    "lunala"
+   ]
+  },
+  {
+   "id": "w:Necrozma",
+   "name": "Necrozma",
+   "title": "Necrozma",
+   "tier": "rare",
+   "accept": [
+    "necrozma"
+   ]
+  },
+  {
+   "id": "w:Zacian",
+   "name": "Zacian",
+   "title": "Zacian",
+   "tier": "rare",
+   "accept": [
+    "zacian"
+   ]
+  },
+  {
+   "id": "w:Zamazenta",
+   "name": "Zamazenta",
+   "title": "Zamazenta",
+   "tier": "rare",
+   "accept": [
+    "zamazenta"
+   ]
+  },
+  {
+   "id": "w:Eternatus",
+   "name": "Eternatus",
+   "title": "Eternatus",
+   "tier": "rare",
+   "accept": [
+    "eternatus"
+   ]
+  },
+  {
+   "id": "w:Koraidon",
+   "name": "Koraidon",
+   "title": "Koraidon",
+   "tier": "rare",
+   "accept": [
+    "koraidon"
+   ]
+  },
+  {
+   "id": "w:Miraidon",
+   "name": "Miraidon",
+   "title": "Miraidon",
+   "tier": "rare",
+   "accept": [
+    "miraidon"
+   ]
+  },
+  {
+   "id": "w:Celebi",
+   "name": "Celebi",
+   "title": "Celebi",
+   "tier": "rare",
+   "accept": [
+    "celebi"
+   ]
+  },
+  {
+   "id": "w:Jirachi",
+   "name": "Jirachi",
+   "title": "Jirachi",
+   "tier": "rare",
+   "accept": [
+    "jirachi"
+   ]
+  },
+  {
+   "id": "w:Deoxys",
+   "name": "Deoxys",
+   "title": "Deoxys",
+   "tier": "rare",
+   "accept": [
+    "deoxys"
+   ]
+  },
+  {
+   "id": "w:Darkrai",
+   "name": "Darkrai",
+   "title": "Darkrai",
+   "tier": "rare",
+   "accept": [
+    "darkrai"
+   ]
+  },
+  {
+   "id": "w:Shaymin",
+   "name": "Shaymin",
+   "title": "Shaymin",
+   "tier": "rare",
+   "accept": [
+    "shaymin"
+   ]
+  },
+  {
+   "id": "w:Victini",
+   "name": "Victini",
+   "title": "Victini",
+   "tier": "rare",
+   "accept": [
+    "victini"
+   ]
+  },
+  {
+   "id": "w:Keldeo",
+   "name": "Keldeo",
+   "title": "Keldeo",
+   "tier": "rare",
+   "accept": [
+    "keldeo"
+   ]
+  },
+  {
+   "id": "w:Meloetta",
+   "name": "Meloetta",
+   "title": "Meloetta",
+   "tier": "rare",
+   "accept": [
+    "meloetta"
+   ]
+  },
+  {
+   "id": "w:Genesect",
+   "name": "Genesect",
+   "title": "Genesect",
+   "tier": "rare",
+   "accept": [
+    "genesect"
+   ]
+  },
+  {
+   "id": "w:Diancie",
+   "name": "Diancie",
+   "title": "Diancie",
+   "tier": "rare",
+   "accept": [
+    "diancie"
+   ]
+  },
+  {
+   "id": "w:Hoopa",
+   "name": "Hoopa",
+   "title": "Hoopa",
+   "tier": "rare",
+   "accept": [
+    "hoopa"
+   ]
+  },
+  {
+   "id": "w:Volcanion",
+   "name": "Volcanion",
+   "title": "Volcanion",
+   "tier": "rare",
+   "accept": [
+    "volcanion"
+   ]
+  },
+  {
+   "id": "w:Magearna",
+   "name": "Magearna",
+   "title": "Magearna",
+   "tier": "rare",
+   "accept": [
+    "magearna"
+   ]
+  },
+  {
+   "id": "w:Marshadow",
+   "name": "Marshadow",
+   "title": "Marshadow",
+   "tier": "rare",
+   "accept": [
+    "marshadow"
+   ]
+  },
+  {
+   "id": "w:Zeraora",
+   "name": "Zeraora",
+   "title": "Zeraora",
+   "tier": "rare",
+   "accept": [
+    "zeraora"
+   ]
+  },
+  {
+   "id": "w:Farfetch'd",
+   "name": "Farfetch'd",
+   "title": "Farfetch'd",
+   "tier": "buried",
+   "accept": [
+    "farfetch d",
+    "farfetchd"
+   ]
+  },
+  {
+   "id": "w:Mr. Mime",
+   "name": "Mr. Mime",
+   "title": "Mr. Mime",
+   "tier": "buried",
+   "accept": [
+    "mister mime",
+    "mr mime"
+   ]
+  },
+  {
+   "id": "w:Lickitung",
+   "name": "Lickitung",
+   "title": "Lickitung",
+   "tier": "buried",
+   "accept": [
+    "lickitung"
+   ]
+  },
+  {
+   "id": "w:Exeggutor",
+   "name": "Exeggutor",
+   "title": "Exeggutor",
+   "tier": "buried",
+   "accept": [
+    "exeggutor"
+   ]
+  },
+  {
+   "id": "w:Muk",
+   "name": "Muk",
+   "title": "Muk",
+   "tier": "buried",
+   "accept": [
+    "muk"
+   ]
+  },
+  {
+   "id": "w:Grimer",
+   "name": "Grimer",
+   "title": "Grimer",
+   "tier": "buried",
+   "accept": [
+    "grimer"
+   ]
+  },
+  {
+   "id": "w:Slowbro",
+   "name": "Slowbro",
+   "title": "Slowbro",
+   "tier": "buried",
+   "accept": [
+    "slowbro"
+   ]
+  },
+  {
+   "id": "w:Dodrio",
+   "name": "Dodrio",
+   "title": "Dodrio",
+   "tier": "buried",
+   "accept": [
+    "dodrio"
+   ]
+  },
+  {
+   "id": "w:Dewgong",
+   "name": "Dewgong",
+   "title": "Dewgong",
+   "tier": "buried",
+   "accept": [
+    "dewgong"
+   ]
+  },
+  {
+   "id": "w:Cloyster",
+   "name": "Cloyster",
+   "title": "Cloyster",
+   "tier": "buried",
+   "accept": [
+    "cloyster"
+   ]
+  },
+  {
+   "id": "w:Tangela",
+   "name": "Tangela",
+   "title": "Tangela",
+   "tier": "buried",
+   "accept": [
+    "tangela"
+   ]
+  },
+  {
+   "id": "w:Horsea",
+   "name": "Horsea",
+   "title": "Horsea",
+   "tier": "buried",
+   "accept": [
+    "horsea"
+   ]
+  },
+  {
+   "id": "w:Seadra",
+   "name": "Seadra",
+   "title": "Seadra",
+   "tier": "buried",
+   "accept": [
+    "seadra"
+   ]
+  },
+  {
+   "id": "w:Goldeen",
+   "name": "Goldeen",
+   "title": "Goldeen",
+   "tier": "buried",
+   "accept": [
+    "goldeen"
+   ]
+  },
+  {
+   "id": "w:Seaking",
+   "name": "Seaking",
+   "title": "Seaking",
+   "tier": "buried",
+   "accept": [
+    "seaking"
+   ]
+  },
+  {
+   "id": "w:Porygon",
+   "name": "Porygon",
+   "title": "Porygon",
+   "tier": "buried",
+   "accept": [
+    "porygon"
+   ]
+  },
+  {
+   "id": "w:Omanyte",
+   "name": "Omanyte",
+   "title": "Omanyte",
+   "tier": "buried",
+   "accept": [
+    "omanyte"
+   ]
+  },
+  {
+   "id": "w:Kabuto",
+   "name": "Kabuto",
+   "title": "Kabuto",
+   "tier": "buried",
+   "accept": [
+    "kabuto"
+   ]
+  },
+  {
+   "id": "w:Aerodactyl",
+   "name": "Aerodactyl",
+   "title": "Aerodactyl",
+   "tier": "buried",
+   "accept": [
+    "aerodactyl"
+   ]
+  },
+  {
+   "id": "w:Dratini",
+   "name": "Dratini",
+   "title": "Dratini",
+   "tier": "buried",
+   "accept": [
+    "dratini"
+   ]
+  },
+  {
+   "id": "w:Dragonair",
+   "name": "Dragonair",
+   "title": "Dragonair",
+   "tier": "buried",
+   "accept": [
+    "dragonair"
+   ]
+  },
+  {
+   "id": "w:Sandshrew",
+   "name": "Sandshrew",
+   "title": "Sandshrew",
+   "tier": "buried",
+   "accept": [
+    "sandshrew"
+   ]
+  },
+  {
+   "id": "w:Sandslash",
+   "name": "Sandslash",
+   "title": "Sandslash",
+   "tier": "buried",
+   "accept": [
+    "sandslash"
+   ]
+  },
+  {
+   "id": "w:Nidoran",
+   "name": "Nidoran",
+   "title": "Nidoran",
+   "tier": "buried",
+   "accept": [
+    "nidoran",
+    "nidoran f",
+    "nidoran m"
+   ]
+  },
+  {
+   "id": "w:Nidoking",
+   "name": "Nidoking",
+   "title": "Nidoking",
+   "tier": "buried",
+   "accept": [
+    "nidoking"
+   ]
+  },
+  {
+   "id": "w:Nidoqueen",
+   "name": "Nidoqueen",
+   "title": "Nidoqueen",
+   "tier": "buried",
+   "accept": [
+    "nidoqueen"
+   ]
+  },
+  {
+   "id": "w:Clefairy",
+   "name": "Clefairy",
+   "title": "Clefairy",
+   "tier": "buried",
+   "accept": [
+    "clefairy"
+   ]
+  },
+  {
+   "id": "w:Clefable",
+   "name": "Clefable",
+   "title": "Clefable",
+   "tier": "buried",
+   "accept": [
+    "clefable"
+   ]
+  },
+  {
+   "id": "w:Paras",
+   "name": "Paras",
+   "title": "Paras",
+   "tier": "buried",
+   "accept": [
+    "paras"
+   ]
+  },
+  {
+   "id": "w:Parasect",
+   "name": "Parasect",
+   "title": "Parasect",
+   "tier": "buried",
+   "accept": [
+    "parasect"
+   ]
+  },
+  {
+   "id": "w:Venonat",
+   "name": "Venonat",
+   "title": "Venonat",
+   "tier": "buried",
+   "accept": [
+    "venonat"
+   ]
+  },
+  {
+   "id": "w:Venomoth",
+   "name": "Venomoth",
+   "title": "Venomoth",
+   "tier": "buried",
+   "accept": [
+    "venomoth"
+   ]
+  },
+  {
+   "id": "w:Diglett",
+   "name": "Diglett",
+   "title": "Diglett",
+   "tier": "buried",
+   "accept": [
+    "diglett"
+   ]
+  },
+  {
+   "id": "w:Dugtrio",
+   "name": "Dugtrio",
+   "title": "Dugtrio",
+   "tier": "buried",
+   "accept": [
+    "dugtrio"
+   ]
+  },
+  {
+   "id": "w:Mankey",
+   "name": "Mankey",
+   "title": "Mankey",
+   "tier": "buried",
+   "accept": [
+    "mankey"
+   ]
+  },
+  {
+   "id": "w:Primeape",
+   "name": "Primeape",
+   "title": "Primeape",
+   "tier": "buried",
+   "accept": [
+    "primeape"
+   ]
+  },
+  {
+   "id": "w:Growlithe",
+   "name": "Growlithe",
+   "title": "Growlithe",
+   "tier": "buried",
+   "accept": [
+    "growlithe"
+   ]
+  },
+  {
+   "id": "w:Poliwag",
+   "name": "Poliwag",
+   "title": "Poliwag",
+   "tier": "buried",
+   "accept": [
+    "poliwag"
+   ]
+  },
+  {
+   "id": "w:Poliwhirl",
+   "name": "Poliwhirl",
+   "title": "Poliwhirl",
+   "tier": "buried",
+   "accept": [
+    "poliwhirl"
+   ]
+  },
+  {
+   "id": "w:Poliwrath",
+   "name": "Poliwrath",
+   "title": "Poliwrath",
+   "tier": "buried",
+   "accept": [
+    "poliwrath"
+   ]
+  },
+  {
+   "id": "w:Weedle",
+   "name": "Weedle",
+   "title": "Weedle",
+   "tier": "buried",
+   "accept": [
+    "weedle"
+   ]
+  },
+  {
+   "id": "w:Kakuna",
+   "name": "Kakuna",
+   "title": "Kakuna",
+   "tier": "buried",
+   "accept": [
+    "kakuna"
+   ]
+  },
+  {
+   "id": "w:Beedrill",
+   "name": "Beedrill",
+   "title": "Beedrill",
+   "tier": "buried",
+   "accept": [
+    "beedrill"
+   ]
+  },
+  {
+   "id": "w:Stakataka",
+   "name": "Stakataka",
+   "title": "Stakataka",
+   "tier": "gem",
+   "accept": [
+    "stakataka"
+   ]
+  },
+  {
+   "id": "w:Blacephalon",
+   "name": "Blacephalon",
+   "title": "Blacephalon",
+   "tier": "gem",
+   "accept": [
+    "blacephalon"
+   ]
+  },
+  {
+   "id": "w:Poipole",
+   "name": "Poipole",
+   "title": "Poipole",
+   "tier": "gem",
+   "accept": [
+    "poipole"
+   ]
+  },
+  {
+   "id": "w:Naganadel",
+   "name": "Naganadel",
+   "title": "Naganadel",
+   "tier": "gem",
+   "accept": [
+    "naganadel"
+   ]
+  },
+  {
+   "id": "w:Kartana",
+   "name": "Kartana",
+   "title": "Kartana",
+   "tier": "gem",
+   "accept": [
+    "kartana"
+   ]
+  },
+  {
+   "id": "w:Celesteela",
+   "name": "Celesteela",
+   "title": "Celesteela",
+   "tier": "gem",
+   "accept": [
+    "celesteela"
+   ]
+  },
+  {
+   "id": "w:Pheromosa",
+   "name": "Pheromosa",
+   "title": "Pheromosa",
+   "tier": "gem",
+   "accept": [
+    "pheromosa"
+   ]
+  },
+  {
+   "id": "w:Buzzwole",
+   "name": "Buzzwole",
+   "title": "Buzzwole",
+   "tier": "gem",
+   "accept": [
+    "buzzwole"
+   ]
+  },
+  {
+   "id": "w:Xurkitree",
+   "name": "Xurkitree",
+   "title": "Xurkitree",
+   "tier": "gem",
+   "accept": [
+    "xurkitree"
+   ]
+  },
+  {
+   "id": "w:Guzzlord",
+   "name": "Guzzlord",
+   "title": "Guzzlord",
+   "tier": "gem",
+   "accept": [
+    "guzzlord"
+   ]
+  },
+  {
+   "id": "w:Nihilego",
+   "name": "Nihilego",
+   "title": "Nihilego",
+   "tier": "gem",
+   "accept": [
+    "nihilego"
+   ]
+  },
+  {
+   "id": "w:Cosmog",
+   "name": "Cosmog",
+   "title": "Cosmog",
+   "tier": "gem",
+   "accept": [
+    "cosmog"
+   ]
+  },
+  {
+   "id": "w:Cosmoem",
+   "name": "Cosmoem",
+   "title": "Cosmoem",
+   "tier": "gem",
+   "accept": [
+    "cosmoem"
+   ]
+  },
+  {
+   "id": "w:Tapu Koko",
+   "name": "Tapu Koko",
+   "title": "Tapu Koko",
+   "tier": "gem",
+   "accept": [
+    "koko",
+    "tapu koko"
+   ]
+  },
+  {
+   "id": "w:Tapu Lele",
+   "name": "Tapu Lele",
+   "title": "Tapu Lele",
+   "tier": "gem",
+   "accept": [
+    "lele",
+    "tapu lele"
+   ]
+  },
+  {
+   "id": "w:Tapu Bulu",
+   "name": "Tapu Bulu",
+   "title": "Tapu Bulu",
+   "tier": "gem",
+   "accept": [
+    "bulu",
+    "tapu bulu"
+   ]
+  },
+  {
+   "id": "w:Tapu Fini",
+   "name": "Tapu Fini",
+   "title": "Tapu Fini",
+   "tier": "gem",
+   "accept": [
+    "fini",
+    "tapu fini"
+   ]
+  },
+  {
+   "id": "w:Type: Null",
+   "name": "Type: Null",
+   "title": "Type: Null",
+   "tier": "gem",
+   "accept": [
+    "type null"
+   ]
+  },
+  {
+   "id": "w:Silvally",
+   "name": "Silvally",
+   "title": "Silvally",
+   "tier": "gem",
+   "accept": [
+    "silvally"
+   ]
+  },
+  {
+   "id": "w:Pyukumuku",
+   "name": "Pyukumuku",
+   "title": "Pyukumuku",
+   "tier": "gem",
+   "accept": [
+    "pyukumuku"
+   ]
+  },
+  {
+   "id": "w:Comfey",
+   "name": "Comfey",
+   "title": "Comfey",
+   "tier": "gem",
+   "accept": [
+    "comfey"
+   ]
+  },
+  {
+   "id": "w:Oranguru",
+   "name": "Oranguru",
+   "title": "Oranguru",
+   "tier": "gem",
+   "accept": [
+    "oranguru"
+   ]
+  },
+  {
+   "id": "w:Passimian",
+   "name": "Passimian",
+   "title": "Passimian",
+   "tier": "gem",
+   "accept": [
+    "passimian"
+   ]
+  },
+  {
+   "id": "w:Wimpod",
+   "name": "Wimpod",
+   "title": "Wimpod",
+   "tier": "gem",
+   "accept": [
+    "wimpod"
+   ]
+  },
+  {
+   "id": "w:Golisopod",
+   "name": "Golisopod",
+   "title": "Golisopod",
+   "tier": "gem",
+   "accept": [
+    "golisopod"
+   ]
+  },
+  {
+   "id": "w:Sandygast",
+   "name": "Sandygast",
+   "title": "Sandygast",
+   "tier": "gem",
+   "accept": [
+    "sandygast"
+   ]
+  },
+  {
+   "id": "w:Palossand",
+   "name": "Palossand",
+   "title": "Palossand",
+   "tier": "gem",
+   "accept": [
+    "palossand"
+   ]
+  },
+  {
+   "id": "w:Minior",
+   "name": "Minior",
+   "title": "Minior",
+   "tier": "gem",
+   "accept": [
+    "minior"
+   ]
+  },
+  {
+   "id": "w:Komala",
+   "name": "Komala",
+   "title": "Komala",
+   "tier": "gem",
+   "accept": [
+    "komala"
+   ]
+  },
+  {
+   "id": "w:Turtonator",
+   "name": "Turtonator",
+   "title": "Turtonator",
+   "tier": "gem",
+   "accept": [
+    "turtonator"
+   ]
+  },
+  {
+   "id": "w:Togedemaru",
+   "name": "Togedemaru",
+   "title": "Togedemaru",
+   "tier": "gem",
+   "accept": [
+    "togedemaru"
+   ]
+  },
+  {
+   "id": "w:Bruxish",
+   "name": "Bruxish",
+   "title": "Bruxish",
+   "tier": "gem",
+   "accept": [
+    "bruxish"
+   ]
+  },
+  {
+   "id": "w:Drampa",
+   "name": "Drampa",
+   "title": "Drampa",
+   "tier": "gem",
+   "accept": [
+    "drampa"
+   ]
+  },
+  {
+   "id": "w:Dhelmise",
+   "name": "Dhelmise",
+   "title": "Dhelmise",
+   "tier": "gem",
+   "accept": [
+    "dhelmise"
+   ]
+  }
+ ]
+}

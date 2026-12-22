@@ -1,0 +1,550 @@
+{
+ "id": "shakespeare-play",
+ "prompt": "Name a play by William Shakespeare",
+ "answers": [
+  {
+   "id": "Q41567",
+   "name": "Hamlet",
+   "title": "Hamlet",
+   "tier": "common",
+   "views": 1618522,
+   "accept": [
+    "halmet",
+    "hamlet",
+    "hamlet prince of denmark",
+    "hamletian",
+    "tragedy of hamlet",
+    "tragedy of hamlet prince of denmark",
+    "tragicall historie of hamlet prince of denmarke"
+   ]
+  },
+  {
+   "id": "Q83186",
+   "name": "Romeo and Juliet",
+   "title": "Romeo and Juliet",
+   "tier": "common",
+   "views": 1038381,
+   "accept": [
+    "la excelentisima y lamentable tragedia de romeo y julieta",
+    "la tragedia de romeo y julieta",
+    "romeo and iuliet",
+    "romeo and juilet",
+    "romeo and juiliet",
+    "romeo and julet",
+    "romeo and julia",
+    "romeo and julie",
+    "romeo and juliet",
+    "romeo and juliet act 5",
+    "romeo and juliette",
+    "romio and julliet",
+    "tragedy romeo and juliet",
+    "una excelente tragedia engreida de romeo y iuliet"
+   ]
+  },
+  {
+   "id": "Q130283",
+   "name": "Macbeth",
+   "title": "Macbeth",
+   "tier": "common",
+   "views": 852520,
+   "accept": [
+    "bards play",
+    "mac beth",
+    "macbeth",
+    "macbethian",
+    "scottish play",
+    "tragedy of macbeth"
+   ]
+  },
+  {
+   "id": "Q104871",
+   "name": "A Midsummer Night's Dream",
+   "title": "A Midsummer Night's Dream",
+   "tier": "common",
+   "views": 693100,
+   "accept": [
+    "a mid summer nights dream",
+    "a middsummer nights dream",
+    "a midsommer nights dreame",
+    "a midsummer night dream",
+    "a midsummer nights dream",
+    "a midsummer nights dream act iv",
+    "a midsummernights dream",
+    "a midsummers dream",
+    "a midsummers night dream",
+    "midsummer night dream",
+    "midsummer nights dream",
+    "midsummers night dream",
+    "midsummers night dreame"
+   ]
+  },
+  {
+   "id": "Q26833",
+   "name": "Othello",
+   "title": "Othello",
+   "tier": "known",
+   "views": 638668,
+   "accept": [
+    "othello",
+    "othello the moor of venice",
+    "othelo",
+    "tragedie of othello the moore of venice",
+    "tragedy of othello"
+   ]
+  },
+  {
+   "id": "Q181598",
+   "name": "King Lear",
+   "title": "King Lear",
+   "tier": "known",
+   "views": 495050,
+   "accept": [
+    "king lear",
+    "life and death of king lear",
+    "tragedie of king lear",
+    "tragedy of king lear"
+   ]
+  },
+  {
+   "id": "Q86440",
+   "name": "The Tempest",
+   "title": "The Tempest",
+   "tier": "known",
+   "views": 461999,
+   "accept": [
+    "tempest",
+    "twempes"
+   ]
+  },
+  {
+   "id": "Q221211",
+   "name": "Twelfth Night",
+   "title": "Twelfth Night",
+   "tier": "known",
+   "views": 444486,
+   "accept": [
+    "12th night",
+    "twelf night",
+    "twelfe night",
+    "twelfth knight",
+    "twelfth night",
+    "twelfth night or what you will",
+    "twelfth nights",
+    "twelth night"
+   ]
+  },
+  {
+   "id": "Q130851",
+   "name": "Much Ado About Nothing",
+   "title": "Much Ado About Nothing",
+   "tier": "known",
+   "views": 433837,
+   "accept": [
+    "much ado",
+    "much ado about nothing",
+    "much adoe about nothing"
+   ]
+  },
+  {
+   "id": "Q332387",
+   "name": "The Taming of the Shrew",
+   "title": "The Taming of the Shrew",
+   "tier": "known",
+   "views": 359614,
+   "accept": [
+    "taming of a shrew",
+    "taming of the shew",
+    "taming of the shrew",
+    "taming of the shrew act 1"
+   ]
+  },
+  {
+   "id": "Q206400",
+   "name": "The Merchant of Venice",
+   "title": "The Merchant of Venice",
+   "tier": "known",
+   "views": 341445,
+   "accept": [
+    "a merchant of venice",
+    "comicall historie of the merchant of venice",
+    "merchant of vencie",
+    "merchant of venice",
+    "most excellent historie of the merchant of venice"
+   ]
+  },
+  {
+   "id": "Q237572",
+   "name": "As You Like It",
+   "title": "As You Like It",
+   "tier": "uncommon",
+   "views": 288377,
+   "accept": [
+    "as you like it"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "known"
+  },
+  {
+   "id": "Q215750",
+   "name": "Julius Caesar",
+   "title": "Julius Caesar (play)",
+   "tier": "known",
+   "views": 245308,
+   "accept": [
+    "julius caesar",
+    "julius caesar play",
+    "julius caeser",
+    "tragedy of julius caesar"
+   ],
+   "note": "recall, not lookups",
+   "autoTier": "uncommon"
+  },
+  {
+   "id": "Q652011",
+   "name": "Richard III",
+   "title": "Richard III (play)",
+   "tier": "uncommon",
+   "views": 204422,
+   "accept": [
+    "king richard iii",
+    "richard iii",
+    "tragedy of richard the third"
+   ]
+  },
+  {
+   "id": "Q272169",
+   "name": "Titus Andronicus",
+   "title": "Titus Andronicus",
+   "tier": "uncommon",
+   "views": 197779,
+   "accept": [
+    "lamentable tragedy of titus andronicus",
+    "titus andronicus",
+    "tragedy of titus andronicus"
+   ]
+  },
+  {
+   "id": "Q743194",
+   "name": "The Winter's Tale",
+   "title": "The Winter's Tale",
+   "tier": "uncommon",
+   "views": 168163,
+   "accept": [
+    "a winters tale",
+    "winters tale"
+   ]
+  },
+  {
+   "id": "Q463126",
+   "name": "Coriolanus",
+   "title": "Coriolanus",
+   "tier": "uncommon",
+   "views": 163715,
+   "accept": [
+    "caius marcius coriolanus",
+    "coriolanus",
+    "tragedy of coriolanus"
+   ]
+  },
+  {
+   "id": "Q606830",
+   "name": "Antony and Cleopatra",
+   "title": "Antony and Cleopatra",
+   "tier": "uncommon",
+   "views": 156531,
+   "accept": [
+    "anthonie and cleopatra",
+    "anthony and cleopatra",
+    "antonio e cleopatra",
+    "antony and cleopatra",
+    "tragedy of anthony and cleopatra"
+   ]
+  },
+  {
+   "id": "Q495954",
+   "name": "Henry V",
+   "title": "Henry V (play)",
+   "tier": "uncommon",
+   "views": 150967,
+   "accept": [
+    "henry v",
+    "king henry v",
+    "life of henry the fifth",
+    "life of king henry the fifth"
+   ]
+  },
+  {
+   "id": "Q506505",
+   "name": "The Comedy of Errors",
+   "title": "The Comedy of Errors",
+   "tier": "uncommon",
+   "views": 124156,
+   "accept": [
+    "a comedy of errors",
+    "comedie of errors",
+    "comedy of errors"
+   ]
+  },
+  {
+   "id": "Q631855",
+   "name": "Henry IV, Part 1",
+   "title": "Henry IV, Part 1",
+   "tier": "uncommon",
+   "views": 111122,
+   "accept": [
+    "1 henry iv",
+    "first part of henry the fourth",
+    "first part of king henry the fourth",
+    "henry iv",
+    "henry iv part 1",
+    "henry iv part i",
+    "henry iv part one",
+    "henry iv parts 1",
+    "king henry iv part 1"
+   ]
+  },
+  {
+   "id": "Q649562",
+   "name": "Richard II",
+   "title": "Richard II (play)",
+   "tier": "uncommon",
+   "views": 106594,
+   "accept": [
+    "king richard ii",
+    "life and death of richard the second",
+    "richard ii",
+    "tragedy of king richard the second"
+   ]
+  },
+  {
+   "id": "Q183304",
+   "name": "Troilus and Cressida",
+   "title": "Troilus and Cressida",
+   "tier": "rare",
+   "views": 103344,
+   "accept": [
+    "famous historie of troylus and cresseid",
+    "tragedy of troilus and cressida",
+    "troilis and cressida",
+    "troilus and cressida"
+   ]
+  },
+  {
+   "id": "Q128610",
+   "name": "Love's Labour's Lost",
+   "title": "Love's Labour's Lost",
+   "tier": "rare",
+   "views": 102662,
+   "accept": [
+    "loues labors lost",
+    "loves labor lost",
+    "loves labors lost",
+    "loves labour lost",
+    "loves labours lost"
+   ]
+  },
+  {
+   "id": "Q665446",
+   "name": "Measure for Measure",
+   "title": "Measure for Measure",
+   "tier": "rare",
+   "views": 94038,
+   "accept": [
+    "measure for measure"
+   ]
+  },
+  {
+   "id": "Q844836",
+   "name": "The Merry Wives of Windsor",
+   "title": "The Merry Wives of Windsor",
+   "tier": "rare",
+   "views": 89254,
+   "accept": [
+    "merry wives of windsor"
+   ]
+  },
+  {
+   "id": "Q730212",
+   "name": "Cymbeline",
+   "title": "Cymbeline",
+   "tier": "rare",
+   "views": 87820,
+   "accept": [
+    "cymbeline",
+    "cymbeline king of britaine",
+    "tragedy of cymbeline"
+   ]
+  },
+  {
+   "id": "Q506865",
+   "name": "All's Well That Ends Well",
+   "title": "All's Well That Ends Well",
+   "tier": "rare",
+   "views": 73729,
+   "accept": [
+    "all is well that ends well",
+    "alls well that ends well"
+   ]
+  },
+  {
+   "id": "Q232042",
+   "name": "The Two Gentlemen of Verona",
+   "title": "The Two Gentlemen of Verona",
+   "tier": "rare",
+   "views": 73332,
+   "accept": [
+    "gentlemen of verona",
+    "two gentleman of verona",
+    "two gentlemen of verona"
+   ]
+  },
+  {
+   "id": "Q584729",
+   "name": "Pericles, Prince of Tyre",
+   "title": "Pericles, Prince of Tyre",
+   "tier": "rare",
+   "views": 52092,
+   "accept": [
+    "pericles",
+    "pericles of tyre",
+    "pericles prince of tyre"
+   ]
+  },
+  {
+   "id": "Q284641",
+   "name": "Timon of Athens",
+   "title": "Timon of Athens",
+   "tier": "rare",
+   "views": 51556,
+   "accept": [
+    "life of timon of athens",
+    "life of tymon of athens",
+    "timon of athens",
+    "tymon of athens"
+   ]
+  },
+  {
+   "id": "Q672059",
+   "name": "Henry VIII",
+   "title": "Henry VIII (play)",
+   "tier": "rare",
+   "views": 50413,
+   "accept": [
+    "henry the eighth",
+    "henry viii",
+    "king henry viii",
+    "life of king henry the eighth"
+   ]
+  },
+  {
+   "id": "Q643236",
+   "name": "Henry VI, Part 1",
+   "title": "Henry VI, Part 1",
+   "tier": "buried",
+   "views": 48933,
+   "accept": [
+    "1 henry vi",
+    "first part of henry the sixth",
+    "first part of king henry the sixth",
+    "henry vi",
+    "henry vi part 1",
+    "henry vi part i",
+    "henry vi part one"
+   ]
+  },
+  {
+   "id": "Q661222",
+   "name": "King John",
+   "title": "King John (play)",
+   "tier": "buried",
+   "views": 48408,
+   "accept": [
+    "k john",
+    "king john",
+    "life and death of king john"
+   ]
+  },
+  {
+   "id": "Q1232349",
+   "name": "Henry IV, Part 2",
+   "title": "Henry IV, Part 2",
+   "tier": "buried",
+   "views": 39897,
+   "accept": [
+    "2 henry iv",
+    "henry iv part 2",
+    "henry iv part ii",
+    "henry iv part two",
+    "king henry iv part 2",
+    "second part of henry the fourth",
+    "second part of king henry the fourth"
+   ]
+  },
+  {
+   "id": "Q53590",
+   "name": "The Two Noble Kinsmen",
+   "title": "The Two Noble Kinsmen",
+   "tier": "buried",
+   "views": 30987,
+   "accept": [
+    "2 noble kinsmen",
+    "two noble kinsmen"
+   ]
+  },
+  {
+   "id": "Q1232635",
+   "name": "Edward III",
+   "title": "Edward III (play)",
+   "tier": "buried",
+   "views": 28880,
+   "accept": [
+    "edward iii",
+    "raigne of king edward the third"
+   ]
+  },
+  {
+   "id": "Q1241754",
+   "name": "Henry VI, Part 3",
+   "title": "Henry VI, Part 3",
+   "tier": "buried",
+   "views": 24103,
+   "accept": [
+    "3 henry vi",
+    "henry vi part 3",
+    "henry vi part iii",
+    "henry vi part three",
+    "king henry vi part 3",
+    "third part of henry the sixth",
+    "third part of king henry the sixth"
+   ]
+  },
+  {
+   "id": "Q1236216",
+   "name": "Henry VI, Part 2",
+   "title": "Henry VI, Part 2",
+   "tier": "gem",
+   "views": 23365,
+   "accept": [
+    "2 henry vi",
+    "henry vi part 2",
+    "henry vi part ii",
+    "henry vi part two",
+    "second part of henry the sixth",
+    "second part of king henry the sixth"
+   ]
+  },
+  {
+   "id": "Q2749746",
+   "name": "Love's Labour's Won",
+   "title": "Love's Labour's Won",
+   "tier": "gem",
+   "views": 22245,
+   "accept": [
+    "loue labours wonne",
+    "loves labors won",
+    "loves labours won",
+    "loves labours wonne"
+   ]
+  }
+ ]
+}

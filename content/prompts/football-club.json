@@ -1,0 +1,1341 @@
+{
+ "id": "football-club",
+ "prompt": "Name a football (soccer) club",
+ "answers": [
+  {
+   "id": "w:Real Madrid",
+   "name": "Real Madrid",
+   "title": "Real Madrid",
+   "tier": "common",
+   "accept": [
+    "madrid",
+    "real",
+    "real madrid"
+   ]
+  },
+  {
+   "id": "w:FC Barcelona",
+   "name": "FC Barcelona",
+   "title": "FC Barcelona",
+   "tier": "common",
+   "accept": [
+    "barca",
+    "barcelona",
+    "fc barcelona"
+   ]
+  },
+  {
+   "id": "w:Manchester United",
+   "name": "Manchester United",
+   "title": "Manchester United",
+   "tier": "common",
+   "accept": [
+    "man u",
+    "man united",
+    "man utd",
+    "manchester united",
+    "manchester utd",
+    "united"
+   ]
+  },
+  {
+   "id": "w:Liverpool F.C.",
+   "name": "Liverpool F.C.",
+   "title": "Liverpool F.C.",
+   "tier": "common",
+   "accept": [
+    "liverpool",
+    "liverpool fc"
+   ]
+  },
+  {
+   "id": "w:Chelsea F.C.",
+   "name": "Chelsea F.C.",
+   "title": "Chelsea F.C.",
+   "tier": "common",
+   "accept": [
+    "chelsea",
+    "chelsea fc"
+   ]
+  },
+  {
+   "id": "w:Arsenal F.C.",
+   "name": "Arsenal F.C.",
+   "title": "Arsenal F.C.",
+   "tier": "common",
+   "accept": [
+    "arsenal",
+    "arsenal fc"
+   ]
+  },
+  {
+   "id": "w:Manchester City F.C.",
+   "name": "Manchester City F.C.",
+   "title": "Manchester City F.C.",
+   "tier": "common",
+   "accept": [
+    "city",
+    "man city",
+    "manchester city",
+    "manchester city fc"
+   ]
+  },
+  {
+   "id": "w:Bayern Munich",
+   "name": "Bayern Munich",
+   "title": "Bayern Munich",
+   "tier": "common",
+   "accept": [
+    "bayern",
+    "bayern munchen",
+    "bayern munich",
+    "fc bayern"
+   ]
+  },
+  {
+   "id": "w:Juventus F.C.",
+   "name": "Juventus F.C.",
+   "title": "Juventus F.C.",
+   "tier": "common",
+   "accept": [
+    "juve",
+    "juventus",
+    "juventus fc"
+   ]
+  },
+  {
+   "id": "w:AC Milan",
+   "name": "AC Milan",
+   "title": "AC Milan",
+   "tier": "common",
+   "accept": [
+    "ac milan",
+    "milan"
+   ]
+  },
+  {
+   "id": "w:Paris Saint-Germain F.C.",
+   "name": "Paris Saint-Germain F.C.",
+   "title": "Paris Saint-Germain F.C.",
+   "tier": "common",
+   "accept": [
+    "paris saint germain",
+    "paris saint germain fc",
+    "psg"
+   ]
+  },
+  {
+   "id": "w:Inter Milan",
+   "name": "Inter Milan",
+   "title": "Inter Milan",
+   "tier": "common",
+   "accept": [
+    "inter",
+    "inter milan",
+    "internazionale"
+   ]
+  },
+  {
+   "id": "w:Tottenham Hotspur F.C.",
+   "name": "Tottenham Hotspur F.C.",
+   "title": "Tottenham Hotspur F.C.",
+   "tier": "known",
+   "accept": [
+    "spurs",
+    "tottenham",
+    "tottenham hotspur",
+    "tottenham hotspur fc"
+   ]
+  },
+  {
+   "id": "w:Atlético Madrid",
+   "name": "Atlético Madrid",
+   "title": "Atlético Madrid",
+   "tier": "known",
+   "accept": [
+    "atletico",
+    "atletico madrid"
+   ]
+  },
+  {
+   "id": "w:Borussia Dortmund",
+   "name": "Borussia Dortmund",
+   "title": "Borussia Dortmund",
+   "tier": "known",
+   "accept": [
+    "borussia dortmund",
+    "bvb",
+    "dortmund"
+   ]
+  },
+  {
+   "id": "w:Ajax (football club)",
+   "name": "Ajax",
+   "title": "Ajax (football club)",
+   "tier": "known",
+   "accept": [
+    "ajax"
+   ]
+  },
+  {
+   "id": "w:Celtic F.C.",
+   "name": "Celtic F.C.",
+   "title": "Celtic F.C.",
+   "tier": "known",
+   "accept": [
+    "celtic",
+    "celtic fc"
+   ]
+  },
+  {
+   "id": "w:Rangers F.C.",
+   "name": "Rangers F.C.",
+   "title": "Rangers F.C.",
+   "tier": "known",
+   "accept": [
+    "glasgow rangers",
+    "rangers",
+    "rangers fc"
+   ]
+  },
+  {
+   "id": "w:Everton F.C.",
+   "name": "Everton F.C.",
+   "title": "Everton F.C.",
+   "tier": "known",
+   "accept": [
+    "everton",
+    "everton fc"
+   ]
+  },
+  {
+   "id": "w:Newcastle United F.C.",
+   "name": "Newcastle United F.C.",
+   "title": "Newcastle United F.C.",
+   "tier": "known",
+   "accept": [
+    "newcastle",
+    "newcastle united",
+    "newcastle united fc"
+   ]
+  },
+  {
+   "id": "w:West Ham United F.C.",
+   "name": "West Ham United F.C.",
+   "title": "West Ham United F.C.",
+   "tier": "known",
+   "accept": [
+    "west ham",
+    "west ham united",
+    "west ham united fc"
+   ]
+  },
+  {
+   "id": "w:Leicester City F.C.",
+   "name": "Leicester City F.C.",
+   "title": "Leicester City F.C.",
+   "tier": "known",
+   "accept": [
+    "leicester",
+    "leicester city",
+    "leicester city fc"
+   ]
+  },
+  {
+   "id": "w:AS Roma",
+   "name": "AS Roma",
+   "title": "AS Roma",
+   "tier": "known",
+   "accept": [
+    "as roma",
+    "roma"
+   ]
+  },
+  {
+   "id": "w:S.S.C. Napoli",
+   "name": "S.S.C. Napoli",
+   "title": "S.S.C. Napoli",
+   "tier": "known",
+   "accept": [
+    "napoli",
+    "ssc napoli"
+   ]
+  },
+  {
+   "id": "w:Benfica",
+   "name": "Benfica",
+   "title": "Benfica",
+   "tier": "known",
+   "accept": [
+    "benfica",
+    "sl benfica"
+   ]
+  },
+  {
+   "id": "w:FC Porto",
+   "name": "FC Porto",
+   "title": "FC Porto",
+   "tier": "known",
+   "accept": [
+    "fc porto",
+    "porto"
+   ]
+  },
+  {
+   "id": "w:Galatasaray S.K.",
+   "name": "Galatasaray S.K.",
+   "title": "Galatasaray S.K.",
+   "tier": "known",
+   "accept": [
+    "galatasaray",
+    "galatasaray sk"
+   ]
+  },
+  {
+   "id": "w:Fenerbahçe S.K.",
+   "name": "Fenerbahçe S.K.",
+   "title": "Fenerbahçe S.K.",
+   "tier": "known",
+   "accept": [
+    "fenerbahce",
+    "fenerbahce sk"
+   ]
+  },
+  {
+   "id": "w:Olympique de Marseille",
+   "name": "Olympique de Marseille",
+   "title": "Olympique de Marseille",
+   "tier": "known",
+   "accept": [
+    "marseille",
+    "olympique de marseille"
+   ]
+  },
+  {
+   "id": "w:Olympique Lyonnais",
+   "name": "Olympique Lyonnais",
+   "title": "Olympique Lyonnais",
+   "tier": "known",
+   "accept": [
+    "lyon",
+    "olympique lyonnais"
+   ]
+  },
+  {
+   "id": "w:Boca Juniors",
+   "name": "Boca Juniors",
+   "title": "Boca Juniors",
+   "tier": "known",
+   "accept": [
+    "boca",
+    "boca juniors"
+   ]
+  },
+  {
+   "id": "w:River Plate",
+   "name": "River Plate",
+   "title": "River Plate",
+   "tier": "known",
+   "accept": [
+    "river",
+    "river plate"
+   ]
+  },
+  {
+   "id": "w:Flamengo",
+   "name": "Flamengo",
+   "title": "Flamengo",
+   "tier": "known",
+   "accept": [
+    "cr flamengo",
+    "flamengo"
+   ]
+  },
+  {
+   "id": "w:Inter Miami CF",
+   "name": "Inter Miami CF",
+   "title": "Inter Miami CF",
+   "tier": "known",
+   "accept": [
+    "inter miami",
+    "inter miami cf",
+    "miami"
+   ]
+  },
+  {
+   "id": "w:Al Nassr FC",
+   "name": "Al Nassr FC",
+   "title": "Al Nassr FC",
+   "tier": "known",
+   "accept": [
+    "al nassr",
+    "al nassr fc",
+    "nassr"
+   ]
+  },
+  {
+   "id": "w:Al Hilal SFC",
+   "name": "Al Hilal SFC",
+   "title": "Al Hilal SFC",
+   "tier": "known",
+   "accept": [
+    "al hilal",
+    "al hilal sfc",
+    "hilal"
+   ]
+  },
+  {
+   "id": "w:Aston Villa F.C.",
+   "name": "Aston Villa F.C.",
+   "title": "Aston Villa F.C.",
+   "tier": "uncommon",
+   "accept": [
+    "aston villa",
+    "aston villa fc",
+    "villa"
+   ]
+  },
+  {
+   "id": "w:Leeds United F.C.",
+   "name": "Leeds United F.C.",
+   "title": "Leeds United F.C.",
+   "tier": "uncommon",
+   "accept": [
+    "leeds",
+    "leeds united",
+    "leeds united fc"
+   ]
+  },
+  {
+   "id": "w:Wolverhampton Wanderers F.C.",
+   "name": "Wolverhampton Wanderers F.C.",
+   "title": "Wolverhampton Wanderers F.C.",
+   "tier": "uncommon",
+   "accept": [
+    "wolverhampton",
+    "wolverhampton wanderers fc",
+    "wolves"
+   ]
+  },
+  {
+   "id": "w:Southampton F.C.",
+   "name": "Southampton F.C.",
+   "title": "Southampton F.C.",
+   "tier": "uncommon",
+   "accept": [
+    "saints",
+    "southampton",
+    "southampton fc"
+   ]
+  },
+  {
+   "id": "w:Brighton & Hove Albion F.C.",
+   "name": "Brighton & Hove Albion F.C.",
+   "title": "Brighton & Hove Albion F.C.",
+   "tier": "uncommon",
+   "accept": [
+    "brighton",
+    "brighton and hove albion fc"
+   ]
+  },
+  {
+   "id": "w:Crystal Palace F.C.",
+   "name": "Crystal Palace F.C.",
+   "title": "Crystal Palace F.C.",
+   "tier": "uncommon",
+   "accept": [
+    "crystal palace",
+    "crystal palace fc",
+    "palace"
+   ]
+  },
+  {
+   "id": "w:Fulham F.C.",
+   "name": "Fulham F.C.",
+   "title": "Fulham F.C.",
+   "tier": "uncommon",
+   "accept": [
+    "fulham",
+    "fulham fc"
+   ]
+  },
+  {
+   "id": "w:Nottingham Forest F.C.",
+   "name": "Nottingham Forest F.C.",
+   "title": "Nottingham Forest F.C.",
+   "tier": "uncommon",
+   "accept": [
+    "forest",
+    "nottingham forest",
+    "nottingham forest fc"
+   ]
+  },
+  {
+   "id": "w:Sevilla FC",
+   "name": "Sevilla FC",
+   "title": "Sevilla FC",
+   "tier": "uncommon",
+   "accept": [
+    "sevilla",
+    "sevilla fc"
+   ]
+  },
+  {
+   "id": "w:Valencia CF",
+   "name": "Valencia CF",
+   "title": "Valencia CF",
+   "tier": "uncommon",
+   "accept": [
+    "valencia",
+    "valencia cf"
+   ]
+  },
+  {
+   "id": "w:Villarreal CF",
+   "name": "Villarreal CF",
+   "title": "Villarreal CF",
+   "tier": "uncommon",
+   "accept": [
+    "villarreal",
+    "villarreal cf"
+   ]
+  },
+  {
+   "id": "w:Athletic Bilbao",
+   "name": "Athletic Bilbao",
+   "title": "Athletic Bilbao",
+   "tier": "uncommon",
+   "accept": [
+    "athletic bilbao",
+    "athletic club",
+    "bilbao"
+   ]
+  },
+  {
+   "id": "w:Real Betis",
+   "name": "Real Betis",
+   "title": "Real Betis",
+   "tier": "uncommon",
+   "accept": [
+    "betis",
+    "real betis"
+   ]
+  },
+  {
+   "id": "w:Lazio",
+   "name": "Lazio",
+   "title": "Lazio",
+   "tier": "uncommon",
+   "accept": [
+    "lazio"
+   ]
+  },
+  {
+   "id": "w:Fiorentina",
+   "name": "Fiorentina",
+   "title": "Fiorentina",
+   "tier": "uncommon",
+   "accept": [
+    "acf fiorentina",
+    "fiorentina"
+   ]
+  },
+  {
+   "id": "w:Atalanta B.C.",
+   "name": "Atalanta B.C.",
+   "title": "Atalanta B.C.",
+   "tier": "uncommon",
+   "accept": [
+    "atalanta",
+    "atalanta bc"
+   ]
+  },
+  {
+   "id": "w:Sporting CP",
+   "name": "Sporting CP",
+   "title": "Sporting CP",
+   "tier": "uncommon",
+   "accept": [
+    "sporting",
+    "sporting cp",
+    "sporting lisbon"
+   ]
+  },
+  {
+   "id": "w:PSV Eindhoven",
+   "name": "PSV Eindhoven",
+   "title": "PSV Eindhoven",
+   "tier": "uncommon",
+   "accept": [
+    "psv",
+    "psv eindhoven"
+   ]
+  },
+  {
+   "id": "w:Feyenoord",
+   "name": "Feyenoord",
+   "title": "Feyenoord",
+   "tier": "uncommon",
+   "accept": [
+    "feyenoord"
+   ]
+  },
+  {
+   "id": "w:Bayer Leverkusen",
+   "name": "Bayer Leverkusen",
+   "title": "Bayer Leverkusen",
+   "tier": "uncommon",
+   "accept": [
+    "bayer leverkusen",
+    "leverkusen"
+   ]
+  },
+  {
+   "id": "w:RB Leipzig",
+   "name": "RB Leipzig",
+   "title": "RB Leipzig",
+   "tier": "uncommon",
+   "accept": [
+    "leipzig",
+    "rb leipzig"
+   ]
+  },
+  {
+   "id": "w:Schalke 04",
+   "name": "Schalke 04",
+   "title": "Schalke 04",
+   "tier": "uncommon",
+   "accept": [
+    "schalke",
+    "schalke 04"
+   ]
+  },
+  {
+   "id": "w:AS Monaco",
+   "name": "AS Monaco",
+   "title": "AS Monaco",
+   "tier": "uncommon",
+   "accept": [
+    "as monaco",
+    "monaco"
+   ]
+  },
+  {
+   "id": "w:Beşiktaş J.K.",
+   "name": "Beşiktaş J.K.",
+   "title": "Beşiktaş J.K.",
+   "tier": "uncommon",
+   "accept": [
+    "besiktas",
+    "besiktas jk"
+   ]
+  },
+  {
+   "id": "w:Santos FC",
+   "name": "Santos FC",
+   "title": "Santos FC",
+   "tier": "uncommon",
+   "accept": [
+    "santos",
+    "santos fc"
+   ]
+  },
+  {
+   "id": "w:Corinthians",
+   "name": "Corinthians",
+   "title": "Corinthians",
+   "tier": "uncommon",
+   "accept": [
+    "corinthians",
+    "sc corinthians"
+   ]
+  },
+  {
+   "id": "w:Palmeiras",
+   "name": "Palmeiras",
+   "title": "Palmeiras",
+   "tier": "uncommon",
+   "accept": [
+    "palmeiras",
+    "se palmeiras"
+   ]
+  },
+  {
+   "id": "w:LA Galaxy",
+   "name": "LA Galaxy",
+   "title": "LA Galaxy",
+   "tier": "uncommon",
+   "accept": [
+    "galaxy",
+    "la galaxy"
+   ]
+  },
+  {
+   "id": "w:Al Ahly SC",
+   "name": "Al Ahly SC",
+   "title": "Al Ahly SC",
+   "tier": "uncommon",
+   "accept": [
+    "ahly",
+    "al ahly",
+    "al ahly sc"
+   ]
+  },
+  {
+   "id": "w:Zamalek SC",
+   "name": "Zamalek SC",
+   "title": "Zamalek SC",
+   "tier": "uncommon",
+   "accept": [
+    "zamalek",
+    "zamalek sc"
+   ]
+  },
+  {
+   "id": "w:Red Star Belgrade",
+   "name": "Red Star Belgrade",
+   "title": "Red Star Belgrade",
+   "tier": "rare",
+   "accept": [
+    "crvena zvezda",
+    "red star",
+    "red star belgrade"
+   ]
+  },
+  {
+   "id": "w:Dinamo Zagreb",
+   "name": "Dinamo Zagreb",
+   "title": "Dinamo Zagreb",
+   "tier": "rare",
+   "accept": [
+    "dinamo",
+    "dinamo zagreb"
+   ]
+  },
+  {
+   "id": "w:Dynamo Kyiv",
+   "name": "Dynamo Kyiv",
+   "title": "Dynamo Kyiv",
+   "tier": "rare",
+   "accept": [
+    "dynamo",
+    "dynamo kiev",
+    "dynamo kyiv"
+   ]
+  },
+  {
+   "id": "w:Shakhtar Donetsk",
+   "name": "Shakhtar Donetsk",
+   "title": "Shakhtar Donetsk",
+   "tier": "rare",
+   "accept": [
+    "shakhtar",
+    "shakhtar donetsk"
+   ]
+  },
+  {
+   "id": "w:Spartak Moscow",
+   "name": "Spartak Moscow",
+   "title": "Spartak Moscow",
+   "tier": "rare",
+   "accept": [
+    "spartak",
+    "spartak moscow"
+   ]
+  },
+  {
+   "id": "w:Zenit Saint Petersburg",
+   "name": "Zenit Saint Petersburg",
+   "title": "Zenit Saint Petersburg",
+   "tier": "rare",
+   "accept": [
+    "zenit",
+    "zenit saint petersburg"
+   ]
+  },
+  {
+   "id": "w:Olympiacos F.C.",
+   "name": "Olympiacos F.C.",
+   "title": "Olympiacos F.C.",
+   "tier": "rare",
+   "accept": [
+    "olympiacos",
+    "olympiacos fc",
+    "olympiakos"
+   ]
+  },
+  {
+   "id": "w:Panathinaikos F.C.",
+   "name": "Panathinaikos F.C.",
+   "title": "Panathinaikos F.C.",
+   "tier": "rare",
+   "accept": [
+    "panathinaikos",
+    "panathinaikos fc"
+   ]
+  },
+  {
+   "id": "w:Red Bull Salzburg",
+   "name": "Red Bull Salzburg",
+   "title": "Red Bull Salzburg",
+   "tier": "rare",
+   "accept": [
+    "red bull salzburg",
+    "salzburg"
+   ]
+  },
+  {
+   "id": "w:Club Brugge KV",
+   "name": "Club Brugge KV",
+   "title": "Club Brugge KV",
+   "tier": "rare",
+   "accept": [
+    "brugge",
+    "club brugge",
+    "club brugge kv"
+   ]
+  },
+  {
+   "id": "w:Anderlecht",
+   "name": "Anderlecht",
+   "title": "Anderlecht",
+   "tier": "rare",
+   "accept": [
+    "anderlecht"
+   ]
+  },
+  {
+   "id": "w:Malmö FF",
+   "name": "Malmö FF",
+   "title": "Malmö FF",
+   "tier": "rare",
+   "accept": [
+    "malmo",
+    "malmo ff"
+   ]
+  },
+  {
+   "id": "w:Rosenborg BK",
+   "name": "Rosenborg BK",
+   "title": "Rosenborg BK",
+   "tier": "rare",
+   "accept": [
+    "rosenborg",
+    "rosenborg bk"
+   ]
+  },
+  {
+   "id": "w:Legia Warsaw",
+   "name": "Legia Warsaw",
+   "title": "Legia Warsaw",
+   "tier": "rare",
+   "accept": [
+    "legia",
+    "legia warsaw"
+   ]
+  },
+  {
+   "id": "w:Slavia Prague",
+   "name": "Slavia Prague",
+   "title": "Slavia Prague",
+   "tier": "rare",
+   "accept": [
+    "slavia",
+    "slavia prague"
+   ]
+  },
+  {
+   "id": "w:Ferencváros",
+   "name": "Ferencváros",
+   "title": "Ferencváros",
+   "tier": "rare",
+   "accept": [
+    "ferencvaros"
+   ]
+  },
+  {
+   "id": "w:Maccabi Tel Aviv",
+   "name": "Maccabi Tel Aviv",
+   "title": "Maccabi Tel Aviv",
+   "tier": "rare",
+   "accept": [
+    "maccabi",
+    "maccabi tel aviv"
+   ]
+  },
+  {
+   "id": "w:Peñarol",
+   "name": "Peñarol",
+   "title": "Peñarol",
+   "tier": "rare",
+   "accept": [
+    "penarol"
+   ]
+  },
+  {
+   "id": "w:Colo-Colo",
+   "name": "Colo-Colo",
+   "title": "Colo-Colo",
+   "tier": "rare",
+   "accept": [
+    "colo colo"
+   ]
+  },
+  {
+   "id": "w:Club América",
+   "name": "Club América",
+   "title": "Club América",
+   "tier": "rare",
+   "accept": [
+    "club america"
+   ]
+  },
+  {
+   "id": "w:Chivas Guadalajara",
+   "name": "Chivas Guadalajara",
+   "title": "Chivas Guadalajara",
+   "tier": "rare",
+   "accept": [
+    "chivas",
+    "chivas guadalajara"
+   ]
+  },
+  {
+   "id": "w:Seattle Sounders FC",
+   "name": "Seattle Sounders FC",
+   "title": "Seattle Sounders FC",
+   "tier": "rare",
+   "accept": [
+    "seattle sounders",
+    "seattle sounders fc",
+    "sounders"
+   ]
+  },
+  {
+   "id": "w:Orlando Pirates",
+   "name": "Orlando Pirates",
+   "title": "Orlando Pirates",
+   "tier": "rare",
+   "accept": [
+    "orlando pirates",
+    "pirates"
+   ]
+  },
+  {
+   "id": "w:Kaizer Chiefs",
+   "name": "Kaizer Chiefs",
+   "title": "Kaizer Chiefs",
+   "tier": "rare",
+   "accept": [
+    "kaizer",
+    "kaizer chiefs"
+   ]
+  },
+  {
+   "id": "w:Mamelodi Sundowns",
+   "name": "Mamelodi Sundowns",
+   "title": "Mamelodi Sundowns",
+   "tier": "rare",
+   "accept": [
+    "mamelodi sundowns",
+    "sundowns"
+   ]
+  },
+  {
+   "id": "w:Persepolis F.C.",
+   "name": "Persepolis F.C.",
+   "title": "Persepolis F.C.",
+   "tier": "rare",
+   "accept": [
+    "persepolis",
+    "persepolis fc"
+   ]
+  },
+  {
+   "id": "w:Kashima Antlers",
+   "name": "Kashima Antlers",
+   "title": "Kashima Antlers",
+   "tier": "rare",
+   "accept": [
+    "kashima",
+    "kashima antlers"
+   ]
+  },
+  {
+   "id": "w:Urawa Red Diamonds",
+   "name": "Urawa Red Diamonds",
+   "title": "Urawa Red Diamonds",
+   "tier": "rare",
+   "accept": [
+    "urawa",
+    "urawa red diamonds"
+   ]
+  },
+  {
+   "id": "w:Jeonbuk Hyundai Motors",
+   "name": "Jeonbuk Hyundai Motors",
+   "title": "Jeonbuk Hyundai Motors",
+   "tier": "rare",
+   "accept": [
+    "jeonbuk",
+    "jeonbuk hyundai motors"
+   ]
+  },
+  {
+   "id": "w:Mohun Bagan",
+   "name": "Mohun Bagan",
+   "title": "Mohun Bagan",
+   "tier": "rare",
+   "accept": [
+    "mohun bagan",
+    "mohun bagan sg"
+   ]
+  },
+  {
+   "id": "w:Hamburger SV",
+   "name": "Hamburger SV",
+   "title": "Hamburger SV",
+   "tier": "buried",
+   "accept": [
+    "hamburg",
+    "hamburger sv",
+    "hsv"
+   ]
+  },
+  {
+   "id": "w:Werder Bremen",
+   "name": "Werder Bremen",
+   "title": "Werder Bremen",
+   "tier": "buried",
+   "accept": [
+    "bremen",
+    "werder bremen"
+   ]
+  },
+  {
+   "id": "w:Eintracht Frankfurt",
+   "name": "Eintracht Frankfurt",
+   "title": "Eintracht Frankfurt",
+   "tier": "buried",
+   "accept": [
+    "eintracht frankfurt",
+    "frankfurt"
+   ]
+  },
+  {
+   "id": "w:VfB Stuttgart",
+   "name": "VfB Stuttgart",
+   "title": "VfB Stuttgart",
+   "tier": "buried",
+   "accept": [
+    "stuttgart",
+    "vfb stuttgart"
+   ]
+  },
+  {
+   "id": "w:Borussia Mönchengladbach",
+   "name": "Borussia Mönchengladbach",
+   "title": "Borussia Mönchengladbach",
+   "tier": "buried",
+   "accept": [
+    "borussia monchengladbach",
+    "gladbach",
+    "monchengladbach"
+   ]
+  },
+  {
+   "id": "w:Girona FC",
+   "name": "Girona FC",
+   "title": "Girona FC",
+   "tier": "buried",
+   "accept": [
+    "girona",
+    "girona fc"
+   ]
+  },
+  {
+   "id": "w:Real Sociedad",
+   "name": "Real Sociedad",
+   "title": "Real Sociedad",
+   "tier": "buried",
+   "accept": [
+    "real sociedad",
+    "sociedad"
+   ]
+  },
+  {
+   "id": "w:Celta Vigo",
+   "name": "Celta Vigo",
+   "title": "Celta Vigo",
+   "tier": "buried",
+   "accept": [
+    "celta",
+    "celta vigo"
+   ]
+  },
+  {
+   "id": "w:Deportivo La Coruña",
+   "name": "Deportivo La Coruña",
+   "title": "Deportivo La Coruña",
+   "tier": "buried",
+   "accept": [
+    "depor",
+    "deportivo",
+    "deportivo la coruna"
+   ]
+  },
+  {
+   "id": "w:Torino FC",
+   "name": "Torino FC",
+   "title": "Torino FC",
+   "tier": "buried",
+   "accept": [
+    "torino",
+    "torino fc"
+   ]
+  },
+  {
+   "id": "w:Sampdoria",
+   "name": "Sampdoria",
+   "title": "Sampdoria",
+   "tier": "buried",
+   "accept": [
+    "sampdoria",
+    "uc sampdoria"
+   ]
+  },
+  {
+   "id": "w:Parma",
+   "name": "Parma",
+   "title": "Parma",
+   "tier": "buried",
+   "accept": [
+    "parma",
+    "parma calcio"
+   ]
+  },
+  {
+   "id": "w:Lille OSC",
+   "name": "Lille OSC",
+   "title": "Lille OSC",
+   "tier": "buried",
+   "accept": [
+    "lille",
+    "lille osc"
+   ]
+  },
+  {
+   "id": "w:AS Saint-Étienne",
+   "name": "AS Saint-Étienne",
+   "title": "AS Saint-Étienne",
+   "tier": "buried",
+   "accept": [
+    "as saint etienne",
+    "saint etienne",
+    "st etienne"
+   ]
+  },
+  {
+   "id": "w:Stade Rennais",
+   "name": "Stade Rennais",
+   "title": "Stade Rennais",
+   "tier": "buried",
+   "accept": [
+    "rennes",
+    "stade rennais"
+   ]
+  },
+  {
+   "id": "w:FC Basel",
+   "name": "FC Basel",
+   "title": "FC Basel",
+   "tier": "buried",
+   "accept": [
+    "basel",
+    "fc basel"
+   ]
+  },
+  {
+   "id": "w:Young Boys",
+   "name": "Young Boys",
+   "title": "Young Boys",
+   "tier": "buried",
+   "accept": [
+    "bsc young boys",
+    "young boys"
+   ]
+  },
+  {
+   "id": "w:Ludogorets Razgrad",
+   "name": "Ludogorets Razgrad",
+   "title": "Ludogorets Razgrad",
+   "tier": "buried",
+   "accept": [
+    "ludogorets",
+    "ludogorets razgrad"
+   ]
+  },
+  {
+   "id": "w:Steaua București",
+   "name": "Steaua București",
+   "title": "Steaua București",
+   "tier": "buried",
+   "accept": [
+    "fcsb",
+    "steaua",
+    "steaua bucuresti"
+   ]
+  },
+  {
+   "id": "w:TP Mazembe",
+   "name": "TP Mazembe",
+   "title": "TP Mazembe",
+   "tier": "buried",
+   "accept": [
+    "mazembe",
+    "tp mazembe"
+   ]
+  },
+  {
+   "id": "w:Espérance de Tunis",
+   "name": "Espérance de Tunis",
+   "title": "Espérance de Tunis",
+   "tier": "buried",
+   "accept": [
+    "esperance",
+    "esperance de tunis"
+   ]
+  },
+  {
+   "id": "w:Enyimba",
+   "name": "Enyimba",
+   "title": "Enyimba",
+   "tier": "buried",
+   "accept": [
+    "enyimba",
+    "enyimba fc"
+   ]
+  },
+  {
+   "id": "w:Accrington Stanley",
+   "name": "Accrington Stanley",
+   "title": "Accrington Stanley",
+   "tier": "gem",
+   "accept": [
+    "accrington",
+    "accrington stanley"
+   ]
+  },
+  {
+   "id": "w:Wrexham A.F.C.",
+   "name": "Wrexham A.F.C.",
+   "title": "Wrexham A.F.C.",
+   "tier": "gem",
+   "accept": [
+    "wrexham",
+    "wrexham afc"
+   ]
+  },
+  {
+   "id": "w:Stenhousemuir",
+   "name": "Stenhousemuir",
+   "title": "Stenhousemuir",
+   "tier": "gem",
+   "accept": [
+    "stenhousemuir",
+    "stenny"
+   ]
+  },
+  {
+   "id": "w:Arbroath F.C.",
+   "name": "Arbroath F.C.",
+   "title": "Arbroath F.C.",
+   "tier": "gem",
+   "accept": [
+    "arbroath",
+    "arbroath fc"
+   ]
+  },
+  {
+   "id": "w:Queen of the South",
+   "name": "Queen of the South",
+   "title": "Queen of the South",
+   "tier": "gem",
+   "accept": [
+    "queen of the south",
+    "queens"
+   ]
+  },
+  {
+   "id": "w:Plymouth Argyle",
+   "name": "Plymouth Argyle",
+   "title": "Plymouth Argyle",
+   "tier": "gem",
+   "accept": [
+    "plymouth",
+    "plymouth argyle"
+   ]
+  },
+  {
+   "id": "w:Tranmere Rovers",
+   "name": "Tranmere Rovers",
+   "title": "Tranmere Rovers",
+   "tier": "gem",
+   "accept": [
+    "tranmere",
+    "tranmere rovers"
+   ]
+  },
+  {
+   "id": "w:Grimsby Town",
+   "name": "Grimsby Town",
+   "title": "Grimsby Town",
+   "tier": "gem",
+   "accept": [
+    "grimsby",
+    "grimsby town"
+   ]
+  },
+  {
+   "id": "w:Sutton United",
+   "name": "Sutton United",
+   "title": "Sutton United",
+   "tier": "gem",
+   "accept": [
+    "sutton",
+    "sutton united"
+   ]
+  },
+  {
+   "id": "w:Shamrock Rovers",
+   "name": "Shamrock Rovers",
+   "title": "Shamrock Rovers",
+   "tier": "gem",
+   "accept": [
+    "shamrock",
+    "shamrock rovers"
+   ]
+  },
+  {
+   "id": "w:Linfield F.C.",
+   "name": "Linfield F.C.",
+   "title": "Linfield F.C.",
+   "tier": "gem",
+   "accept": [
+    "linfield",
+    "linfield fc"
+   ]
+  },
+  {
+   "id": "w:The New Saints F.C.",
+   "name": "The New Saints F.C.",
+   "title": "The New Saints F.C.",
+   "tier": "gem",
+   "accept": [
+    "new saints",
+    "new saints fc",
+    "tns"
+   ]
+  }
+ ]
+}

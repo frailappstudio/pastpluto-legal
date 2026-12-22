@@ -1,0 +1,239 @@
+{
+ "id": "ghibli-film",
+ "prompt": "Name a Studio Ghibli film",
+ "answers": [
+  {
+   "id": "w:Spirited Away",
+   "name": "Spirited Away",
+   "title": "Spirited Away",
+   "tier": "common",
+   "accept": [
+    "spirited away"
+   ]
+  },
+  {
+   "id": "w:My Neighbor Totoro",
+   "name": "My Neighbor Totoro",
+   "title": "My Neighbor Totoro",
+   "tier": "common",
+   "accept": [
+    "my neighbor totoro",
+    "totoro"
+   ]
+  },
+  {
+   "id": "w:Howl's Moving Castle (film)",
+   "name": "Howl's Moving Castle",
+   "title": "Howl's Moving Castle (film)",
+   "tier": "common",
+   "accept": [
+    "howl",
+    "howls moving castle"
+   ]
+  },
+  {
+   "id": "w:Princess Mononoke",
+   "name": "Princess Mononoke",
+   "title": "Princess Mononoke",
+   "tier": "common",
+   "accept": [
+    "princess mononoke"
+   ]
+  },
+  {
+   "id": "w:Ponyo",
+   "name": "Ponyo",
+   "title": "Ponyo",
+   "tier": "known",
+   "accept": [
+    "ponyo"
+   ]
+  },
+  {
+   "id": "w:Kiki's Delivery Service",
+   "name": "Kiki's Delivery Service",
+   "title": "Kiki's Delivery Service",
+   "tier": "known",
+   "accept": [
+    "kiki",
+    "kikis delivery service"
+   ]
+  },
+  {
+   "id": "w:The Boy and the Heron",
+   "name": "The Boy and the Heron",
+   "title": "The Boy and the Heron",
+   "tier": "known",
+   "accept": [
+    "boy and the heron"
+   ]
+  },
+  {
+   "id": "w:Grave of the Fireflies",
+   "name": "Grave of the Fireflies",
+   "title": "Grave of the Fireflies",
+   "tier": "known",
+   "accept": [
+    "grave of the fireflies"
+   ]
+  },
+  {
+   "id": "w:Castle in the Sky",
+   "name": "Castle in the Sky",
+   "title": "Castle in the Sky",
+   "tier": "known",
+   "accept": [
+    "castle in the sky",
+    "laputa"
+   ]
+  },
+  {
+   "id": "w:Nausicaä of the Valley of the Wind (film)",
+   "name": "Nausicaä of the Valley of the Wind",
+   "title": "Nausicaä of the Valley of the Wind (film)",
+   "tier": "uncommon",
+   "accept": [
+    "nausicaa",
+    "nausicaa of the valley of the wind"
+   ]
+  },
+  {
+   "id": "w:The Wind Rises",
+   "name": "The Wind Rises",
+   "title": "The Wind Rises",
+   "tier": "uncommon",
+   "accept": [
+    "wind rises"
+   ]
+  },
+  {
+   "id": "w:Porco Rosso",
+   "name": "Porco Rosso",
+   "title": "Porco Rosso",
+   "tier": "uncommon",
+   "accept": [
+    "porco rosso"
+   ]
+  },
+  {
+   "id": "w:Arrietty",
+   "name": "Arrietty",
+   "title": "Arrietty",
+   "tier": "uncommon",
+   "accept": [
+    "arrietty",
+    "borrowers",
+    "secret world of arrietty"
+   ]
+  },
+  {
+   "id": "w:Whisper of the Heart",
+   "name": "Whisper of the Heart",
+   "title": "Whisper of the Heart",
+   "tier": "uncommon",
+   "accept": [
+    "whisper of the heart"
+   ]
+  },
+  {
+   "id": "w:The Tale of the Princess Kaguya (film)",
+   "name": "The Tale of the Princess Kaguya",
+   "title": "The Tale of the Princess Kaguya (film)",
+   "tier": "uncommon",
+   "accept": [
+    "princess kaguya",
+    "tale of the princess kaguya"
+   ]
+  },
+  {
+   "id": "w:The Cat Returns",
+   "name": "The Cat Returns",
+   "title": "The Cat Returns",
+   "tier": "rare",
+   "accept": [
+    "cat returns"
+   ]
+  },
+  {
+   "id": "w:When Marnie Was There",
+   "name": "When Marnie Was There",
+   "title": "When Marnie Was There",
+   "tier": "rare",
+   "accept": [
+    "when marnie was there"
+   ]
+  },
+  {
+   "id": "w:From Up on Poppy Hill",
+   "name": "From Up on Poppy Hill",
+   "title": "From Up on Poppy Hill",
+   "tier": "rare",
+   "accept": [
+    "from up on poppy hill"
+   ]
+  },
+  {
+   "id": "w:Pom Poko",
+   "name": "Pom Poko",
+   "title": "Pom Poko",
+   "tier": "rare",
+   "accept": [
+    "pom poko"
+   ]
+  },
+  {
+   "id": "w:Only Yesterday (1991 film)",
+   "name": "Only Yesterday",
+   "title": "Only Yesterday (1991 film)",
+   "tier": "rare",
+   "accept": [
+    "only yesterday"
+   ]
+  },
+  {
+   "id": "w:Tales from Earthsea (film)",
+   "name": "Tales from Earthsea",
+   "title": "Tales from Earthsea (film)",
+   "tier": "rare",
+   "accept": [
+    "tales from earthsea"
+   ]
+  },
+  {
+   "id": "w:Ocean Waves (film)",
+   "name": "Ocean Waves",
+   "title": "Ocean Waves (film)",
+   "tier": "buried",
+   "accept": [
+    "ocean waves"
+   ]
+  },
+  {
+   "id": "w:My Neighbors the Yamadas",
+   "name": "My Neighbors the Yamadas",
+   "title": "My Neighbors the Yamadas",
+   "tier": "buried",
+   "accept": [
+    "my neighbors the yamadas"
+   ]
+  },
+  {
+   "id": "w:The Red Turtle",
+   "name": "The Red Turtle",
+   "title": "The Red Turtle",
+   "tier": "buried",
+   "accept": [
+    "red turtle"
+   ]
+  },
+  {
+   "id": "w:Earwig and the Witch",
+   "name": "Earwig and the Witch",
+   "title": "Earwig and the Witch",
+   "tier": "gem",
+   "accept": [
+    "earwig and the witch"
+   ]
+  }
+ ]
+}

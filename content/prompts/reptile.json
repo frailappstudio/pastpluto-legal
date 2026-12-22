@@ -1,0 +1,1375 @@
+{
+ "id": "reptile",
+ "prompt": "Name a reptile",
+ "answers": [
+  {
+   "id": "w:Snake",
+   "name": "Snake",
+   "title": "Snake",
+   "tier": "common",
+   "accept": [
+    "serpent",
+    "snake",
+    "snakes"
+   ]
+  },
+  {
+   "id": "w:Crocodile",
+   "name": "Crocodile",
+   "title": "Crocodile",
+   "tier": "common",
+   "accept": [
+    "croc",
+    "crocodile",
+    "crocodiles"
+   ]
+  },
+  {
+   "id": "w:Lizard",
+   "name": "Lizard",
+   "title": "Lizard",
+   "tier": "common",
+   "accept": [
+    "lizard",
+    "lizards"
+   ]
+  },
+  {
+   "id": "w:Turtle",
+   "name": "Turtle",
+   "title": "Turtle",
+   "tier": "common",
+   "accept": [
+    "terrapin",
+    "turtle",
+    "turtles"
+   ]
+  },
+  {
+   "id": "w:Alligator",
+   "name": "Alligator",
+   "title": "Alligator",
+   "tier": "common",
+   "accept": [
+    "alligator",
+    "alligators",
+    "gator"
+   ]
+  },
+  {
+   "id": "w:Tortoise",
+   "name": "Tortoise",
+   "title": "Tortoise",
+   "tier": "common",
+   "accept": [
+    "tortoise"
+   ]
+  },
+  {
+   "id": "w:Chameleon",
+   "name": "Chameleon",
+   "title": "Chameleon",
+   "tier": "common",
+   "accept": [
+    "chameleon"
+   ]
+  },
+  {
+   "id": "w:Iguana",
+   "name": "Iguana",
+   "title": "Iguana",
+   "tier": "common",
+   "accept": [
+    "iguana"
+   ]
+  },
+  {
+   "id": "w:Komodo dragon",
+   "name": "Komodo dragon",
+   "title": "Komodo dragon",
+   "tier": "common",
+   "accept": [
+    "komodo",
+    "komodo dragon",
+    "komodo dragons"
+   ]
+  },
+  {
+   "id": "w:Gecko",
+   "name": "Gecko",
+   "title": "Gecko",
+   "tier": "common",
+   "accept": [
+    "gecko"
+   ]
+  },
+  {
+   "id": "w:Cobra",
+   "name": "Cobra",
+   "title": "Cobra",
+   "tier": "known",
+   "accept": [
+    "cobra"
+   ]
+  },
+  {
+   "id": "w:Python",
+   "name": "Python",
+   "title": "Python",
+   "tier": "known",
+   "accept": [
+    "python",
+    "pythons"
+   ]
+  },
+  {
+   "id": "w:Rattlesnake",
+   "name": "Rattlesnake",
+   "title": "Rattlesnake",
+   "tier": "known",
+   "accept": [
+    "rattler",
+    "rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Anaconda",
+   "name": "Anaconda",
+   "title": "Anaconda",
+   "tier": "known",
+   "accept": [
+    "anaconda"
+   ]
+  },
+  {
+   "id": "w:Boa constrictor",
+   "name": "Boa constrictor",
+   "title": "Boa constrictor",
+   "tier": "known",
+   "accept": [
+    "boa",
+    "boa constrictor"
+   ]
+  },
+  {
+   "id": "w:King cobra",
+   "name": "King cobra",
+   "title": "King cobra",
+   "tier": "known",
+   "accept": [
+    "hamadryad",
+    "king cobra"
+   ]
+  },
+  {
+   "id": "w:Black mamba",
+   "name": "Black mamba",
+   "title": "Black mamba",
+   "tier": "known",
+   "accept": [
+    "black mamba"
+   ]
+  },
+  {
+   "id": "w:Viper",
+   "name": "Viper",
+   "title": "Viper",
+   "tier": "known",
+   "accept": [
+    "viper"
+   ]
+  },
+  {
+   "id": "w:Bearded dragon",
+   "name": "Bearded dragon",
+   "title": "Bearded dragon",
+   "tier": "known",
+   "accept": [
+    "bearded dragon"
+   ]
+  },
+  {
+   "id": "w:Monitor lizard",
+   "name": "Monitor lizard",
+   "title": "Monitor lizard",
+   "tier": "known",
+   "accept": [
+    "monitor",
+    "monitor lizard"
+   ]
+  },
+  {
+   "id": "w:Sea turtle",
+   "name": "Sea turtle",
+   "title": "Sea turtle",
+   "tier": "known",
+   "accept": [
+    "marine turtle",
+    "sea turtle"
+   ]
+  },
+  {
+   "id": "w:Leatherback sea turtle",
+   "name": "Leatherback sea turtle",
+   "title": "Leatherback sea turtle",
+   "tier": "known",
+   "accept": [
+    "leatherback sea turtle"
+   ]
+  },
+  {
+   "id": "w:Galápagos tortoise",
+   "name": "Galápagos tortoise",
+   "title": "Galápagos tortoise",
+   "tier": "known",
+   "accept": [
+    "galapagos tortoise",
+    "giant tortoise"
+   ]
+  },
+  {
+   "id": "w:Nile crocodile",
+   "name": "Nile crocodile",
+   "title": "Nile crocodile",
+   "tier": "known",
+   "accept": [
+    "nile crocodile"
+   ]
+  },
+  {
+   "id": "w:Saltwater crocodile",
+   "name": "Saltwater crocodile",
+   "title": "Saltwater crocodile",
+   "tier": "known",
+   "accept": [
+    "saltwater crocodile"
+   ]
+  },
+  {
+   "id": "w:American alligator",
+   "name": "American alligator",
+   "title": "American alligator",
+   "tier": "known",
+   "accept": [
+    "american alligator"
+   ]
+  },
+  {
+   "id": "w:Gharial",
+   "name": "Gharial",
+   "title": "Gharial",
+   "tier": "known",
+   "accept": [
+    "gavial",
+    "gharial"
+   ]
+  },
+  {
+   "id": "w:Caiman",
+   "name": "Caiman",
+   "title": "Caiman",
+   "tier": "known",
+   "accept": [
+    "caiman"
+   ]
+  },
+  {
+   "id": "w:Skink",
+   "name": "Skink",
+   "title": "Skink",
+   "tier": "known",
+   "accept": [
+    "skink"
+   ]
+  },
+  {
+   "id": "w:Anole",
+   "name": "Anole",
+   "title": "Anole",
+   "tier": "known",
+   "accept": [
+    "anole",
+    "anoles",
+    "green anole"
+   ]
+  },
+  {
+   "id": "w:Frilled lizard",
+   "name": "Frilled lizard",
+   "title": "Frilled lizard",
+   "tier": "known",
+   "accept": [
+    "frilled lizard"
+   ]
+  },
+  {
+   "id": "w:Gila monster",
+   "name": "Gila monster",
+   "title": "Gila monster",
+   "tier": "known",
+   "accept": [
+    "gila",
+    "gila monster"
+   ]
+  },
+  {
+   "id": "w:Thorny devil",
+   "name": "Thorny devil",
+   "title": "Thorny devil",
+   "tier": "known",
+   "accept": [
+    "moloch",
+    "moloch horridus",
+    "thorny devil"
+   ]
+  },
+  {
+   "id": "w:Basilisk",
+   "name": "Basilisk",
+   "title": "Basilisk",
+   "tier": "known",
+   "accept": [
+    "basilisk",
+    "jesus christ lizard",
+    "jesus lizard"
+   ]
+  },
+  {
+   "id": "w:Tuatara",
+   "name": "Tuatara",
+   "title": "Tuatara",
+   "tier": "known",
+   "accept": [
+    "sphenodon",
+    "tuatara"
+   ]
+  },
+  {
+   "id": "w:Slow worm",
+   "name": "Slow worm",
+   "title": "Slow worm",
+   "tier": "known",
+   "accept": [
+    "blindworm",
+    "slow worm",
+    "slowworm"
+   ]
+  },
+  {
+   "id": "w:Garter snake",
+   "name": "Garter snake",
+   "title": "Garter snake",
+   "tier": "known",
+   "accept": [
+    "garter snake"
+   ]
+  },
+  {
+   "id": "w:Corn snake",
+   "name": "Corn snake",
+   "title": "Corn snake",
+   "tier": "known",
+   "accept": [
+    "corn snake"
+   ]
+  },
+  {
+   "id": "w:Ball python",
+   "name": "Ball python",
+   "title": "Ball python",
+   "tier": "known",
+   "accept": [
+    "ball python"
+   ]
+  },
+  {
+   "id": "w:Boomslang",
+   "name": "Boomslang",
+   "title": "Boomslang",
+   "tier": "known",
+   "accept": [
+    "boomslang"
+   ]
+  },
+  {
+   "id": "w:Sidewinder",
+   "name": "Sidewinder",
+   "title": "Sidewinder",
+   "tier": "uncommon",
+   "accept": [
+    "sidewinder"
+   ]
+  },
+  {
+   "id": "w:Taipan",
+   "name": "Taipan",
+   "title": "Taipan",
+   "tier": "uncommon",
+   "accept": [
+    "taipan"
+   ]
+  },
+  {
+   "id": "w:Copperhead",
+   "name": "Copperhead",
+   "title": "Copperhead",
+   "tier": "uncommon",
+   "accept": [
+    "copperhead"
+   ]
+  },
+  {
+   "id": "w:Water moccasin",
+   "name": "Water moccasin",
+   "title": "Water moccasin",
+   "tier": "uncommon",
+   "accept": [
+    "cottonmouth",
+    "water moccasin"
+   ]
+  },
+  {
+   "id": "w:Coral snake",
+   "name": "Coral snake",
+   "title": "Coral snake",
+   "tier": "uncommon",
+   "accept": [
+    "coral",
+    "coral snake"
+   ]
+  },
+  {
+   "id": "w:Fer-de-lance",
+   "name": "Fer-de-lance",
+   "title": "Fer-de-lance",
+   "tier": "uncommon",
+   "accept": [
+    "fer de lance"
+   ]
+  },
+  {
+   "id": "w:Bushmaster",
+   "name": "Bushmaster",
+   "title": "Bushmaster",
+   "tier": "uncommon",
+   "accept": [
+    "bushmaster"
+   ]
+  },
+  {
+   "id": "w:Puff adder",
+   "name": "Puff adder",
+   "title": "Puff adder",
+   "tier": "uncommon",
+   "accept": [
+    "puff adder"
+   ]
+  },
+  {
+   "id": "w:Gaboon viper",
+   "name": "Gaboon viper",
+   "title": "Gaboon viper",
+   "tier": "uncommon",
+   "accept": [
+    "gaboon viper"
+   ]
+  },
+  {
+   "id": "w:Rinkhals",
+   "name": "Rinkhals",
+   "title": "Rinkhals",
+   "tier": "uncommon",
+   "accept": [
+    "rinkhals"
+   ]
+  },
+  {
+   "id": "w:Krait",
+   "name": "Krait",
+   "title": "Krait",
+   "tier": "uncommon",
+   "accept": [
+    "krait"
+   ]
+  },
+  {
+   "id": "w:Russell's viper",
+   "name": "Russell's viper",
+   "title": "Russell's viper",
+   "tier": "uncommon",
+   "accept": [
+    "russells viper"
+   ]
+  },
+  {
+   "id": "w:Saw-scaled viper",
+   "name": "Saw-scaled viper",
+   "title": "Saw-scaled viper",
+   "tier": "uncommon",
+   "accept": [
+    "saw scaled viper"
+   ]
+  },
+  {
+   "id": "w:Green tree python",
+   "name": "Green tree python",
+   "title": "Green tree python",
+   "tier": "uncommon",
+   "accept": [
+    "green tree python"
+   ]
+  },
+  {
+   "id": "w:Reticulated python",
+   "name": "Reticulated python",
+   "title": "Reticulated python",
+   "tier": "uncommon",
+   "accept": [
+    "reticulated python"
+   ]
+  },
+  {
+   "id": "w:Burmese python",
+   "name": "Burmese python",
+   "title": "Burmese python",
+   "tier": "uncommon",
+   "accept": [
+    "burmese python"
+   ]
+  },
+  {
+   "id": "w:Carpet python",
+   "name": "Carpet python",
+   "title": "Carpet python",
+   "tier": "uncommon",
+   "accept": [
+    "carpet python"
+   ]
+  },
+  {
+   "id": "w:Rainbow boa",
+   "name": "Rainbow boa",
+   "title": "Rainbow boa",
+   "tier": "uncommon",
+   "accept": [
+    "rainbow boa"
+   ]
+  },
+  {
+   "id": "w:Emerald tree boa",
+   "name": "Emerald tree boa",
+   "title": "Emerald tree boa",
+   "tier": "uncommon",
+   "accept": [
+    "emerald tree boa"
+   ]
+  },
+  {
+   "id": "w:Hognose snake",
+   "name": "Hognose snake",
+   "title": "Hognose snake",
+   "tier": "uncommon",
+   "accept": [
+    "hog nosed snake",
+    "hognose",
+    "hognose snake",
+    "hognosed snake"
+   ]
+  },
+  {
+   "id": "w:Milk snake",
+   "name": "Milk snake",
+   "title": "Milk snake",
+   "tier": "uncommon",
+   "accept": [
+    "milk snake"
+   ]
+  },
+  {
+   "id": "w:Kingsnake",
+   "name": "Kingsnake",
+   "title": "Kingsnake",
+   "tier": "uncommon",
+   "accept": [
+    "kingsnake"
+   ]
+  },
+  {
+   "id": "w:Rat snake",
+   "name": "Rat snake",
+   "title": "Rat snake",
+   "tier": "uncommon",
+   "accept": [
+    "rat snake"
+   ]
+  },
+  {
+   "id": "w:Eastern diamondback rattlesnake",
+   "name": "Eastern diamondback rattlesnake",
+   "title": "Eastern diamondback rattlesnake",
+   "tier": "uncommon",
+   "accept": [
+    "eastern diamondback rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Texas horned lizard",
+   "name": "Texas horned lizard",
+   "title": "Texas horned lizard",
+   "tier": "uncommon",
+   "accept": [
+    "texas horned lizard"
+   ]
+  },
+  {
+   "id": "w:Chuckwalla",
+   "name": "Chuckwalla",
+   "title": "Chuckwalla",
+   "tier": "uncommon",
+   "accept": [
+    "chuckwalla"
+   ]
+  },
+  {
+   "id": "w:Marine iguana",
+   "name": "Marine iguana",
+   "title": "Marine iguana",
+   "tier": "uncommon",
+   "accept": [
+    "marine iguana"
+   ]
+  },
+  {
+   "id": "w:Green iguana",
+   "name": "Green iguana",
+   "title": "Green iguana",
+   "tier": "uncommon",
+   "accept": [
+    "green iguana"
+   ]
+  },
+  {
+   "id": "w:Leopard gecko",
+   "name": "Leopard gecko",
+   "title": "Leopard gecko",
+   "tier": "uncommon",
+   "accept": [
+    "leopard gecko"
+   ]
+  },
+  {
+   "id": "w:Tokay gecko",
+   "name": "Tokay gecko",
+   "title": "Tokay gecko",
+   "tier": "uncommon",
+   "accept": [
+    "tokay gecko"
+   ]
+  },
+  {
+   "id": "w:Crested gecko",
+   "name": "Crested gecko",
+   "title": "Crested gecko",
+   "tier": "uncommon",
+   "accept": [
+    "crested gecko"
+   ]
+  },
+  {
+   "id": "w:Day gecko",
+   "name": "Day gecko",
+   "title": "Day gecko",
+   "tier": "uncommon",
+   "accept": [
+    "day gecko"
+   ]
+  },
+  {
+   "id": "w:Veiled chameleon",
+   "name": "Veiled chameleon",
+   "title": "Veiled chameleon",
+   "tier": "uncommon",
+   "accept": [
+    "veiled chameleon"
+   ]
+  },
+  {
+   "id": "w:Panther chameleon",
+   "name": "Panther chameleon",
+   "title": "Panther chameleon",
+   "tier": "uncommon",
+   "accept": [
+    "panther chameleon"
+   ]
+  },
+  {
+   "id": "w:Jackson's chameleon",
+   "name": "Jackson's chameleon",
+   "title": "Jackson's chameleon",
+   "tier": "uncommon",
+   "accept": [
+    "jacksons chameleon"
+   ]
+  },
+  {
+   "id": "w:Blue-tongued skink",
+   "name": "Blue-tongued skink",
+   "title": "Blue-tongued skink",
+   "tier": "uncommon",
+   "accept": [
+    "blue tongued skink"
+   ]
+  },
+  {
+   "id": "w:Glass lizard",
+   "name": "Glass lizard",
+   "title": "Glass lizard",
+   "tier": "uncommon",
+   "accept": [
+    "glass lizard"
+   ]
+  },
+  {
+   "id": "w:Alligator snapping turtle",
+   "name": "Alligator snapping turtle",
+   "title": "Alligator snapping turtle",
+   "tier": "uncommon",
+   "accept": [
+    "alligator snapping turtle"
+   ]
+  },
+  {
+   "id": "w:Snapping turtle",
+   "name": "Snapping turtle",
+   "title": "Snapping turtle",
+   "tier": "uncommon",
+   "accept": [
+    "snapping turtle"
+   ]
+  },
+  {
+   "id": "w:Box turtle",
+   "name": "Box turtle",
+   "title": "Box turtle",
+   "tier": "uncommon",
+   "accept": [
+    "box turtle"
+   ]
+  },
+  {
+   "id": "w:Red-eared slider",
+   "name": "Red-eared slider",
+   "title": "Red-eared slider",
+   "tier": "uncommon",
+   "accept": [
+    "red eared slider"
+   ]
+  },
+  {
+   "id": "w:Painted turtle",
+   "name": "Painted turtle",
+   "title": "Painted turtle",
+   "tier": "uncommon",
+   "accept": [
+    "painted turtle"
+   ]
+  },
+  {
+   "id": "w:Softshell turtle",
+   "name": "Softshell turtle",
+   "title": "Softshell turtle",
+   "tier": "uncommon",
+   "accept": [
+    "softshell turtle"
+   ]
+  },
+  {
+   "id": "w:Hawksbill sea turtle",
+   "name": "Hawksbill sea turtle",
+   "title": "Hawksbill sea turtle",
+   "tier": "uncommon",
+   "accept": [
+    "hawksbill sea turtle"
+   ]
+  },
+  {
+   "id": "w:Green sea turtle",
+   "name": "Green sea turtle",
+   "title": "Green sea turtle",
+   "tier": "uncommon",
+   "accept": [
+    "green sea turtle"
+   ]
+  },
+  {
+   "id": "w:Loggerhead sea turtle",
+   "name": "Loggerhead sea turtle",
+   "title": "Loggerhead sea turtle",
+   "tier": "uncommon",
+   "accept": [
+    "loggerhead sea turtle"
+   ]
+  },
+  {
+   "id": "w:Olive ridley sea turtle",
+   "name": "Olive ridley sea turtle",
+   "title": "Olive ridley sea turtle",
+   "tier": "uncommon",
+   "accept": [
+    "olive ridley sea turtle"
+   ]
+  },
+  {
+   "id": "w:Mugger crocodile",
+   "name": "Mugger crocodile",
+   "title": "Mugger crocodile",
+   "tier": "rare",
+   "accept": [
+    "marsh crocodile",
+    "mugger",
+    "mugger crocodile"
+   ]
+  },
+  {
+   "id": "w:Dwarf crocodile",
+   "name": "Dwarf crocodile",
+   "title": "Dwarf crocodile",
+   "tier": "rare",
+   "accept": [
+    "dwarf crocodile"
+   ]
+  },
+  {
+   "id": "w:Orinoco crocodile",
+   "name": "Orinoco crocodile",
+   "title": "Orinoco crocodile",
+   "tier": "rare",
+   "accept": [
+    "orinoco crocodile"
+   ]
+  },
+  {
+   "id": "w:Philippine crocodile",
+   "name": "Philippine crocodile",
+   "title": "Philippine crocodile",
+   "tier": "rare",
+   "accept": [
+    "philippine crocodile"
+   ]
+  },
+  {
+   "id": "w:Siamese crocodile",
+   "name": "Siamese crocodile",
+   "title": "Siamese crocodile",
+   "tier": "rare",
+   "accept": [
+    "siamese crocodile"
+   ]
+  },
+  {
+   "id": "w:Chinese alligator",
+   "name": "Chinese alligator",
+   "title": "Chinese alligator",
+   "tier": "rare",
+   "accept": [
+    "chinese alligator"
+   ]
+  },
+  {
+   "id": "w:Black caiman",
+   "name": "Black caiman",
+   "title": "Black caiman",
+   "tier": "rare",
+   "accept": [
+    "black caiman"
+   ]
+  },
+  {
+   "id": "w:Spectacled caiman",
+   "name": "Spectacled caiman",
+   "title": "Spectacled caiman",
+   "tier": "rare",
+   "accept": [
+    "spectacled caiman"
+   ]
+  },
+  {
+   "id": "w:Dwarf caiman",
+   "name": "Dwarf caiman",
+   "title": "Dwarf caiman",
+   "tier": "rare",
+   "accept": [
+    "dwarf caiman"
+   ]
+  },
+  {
+   "id": "w:Yacare caiman",
+   "name": "Yacare caiman",
+   "title": "Yacare caiman",
+   "tier": "rare",
+   "accept": [
+    "yacare caiman"
+   ]
+  },
+  {
+   "id": "w:Tomistoma",
+   "name": "Tomistoma",
+   "title": "Tomistoma",
+   "tier": "rare",
+   "accept": [
+    "tomistoma"
+   ]
+  },
+  {
+   "id": "w:False gharial",
+   "name": "False gharial",
+   "title": "False gharial",
+   "tier": "rare",
+   "accept": [
+    "false gharial"
+   ]
+  },
+  {
+   "id": "w:Slender-snouted crocodile",
+   "name": "Slender-snouted crocodile",
+   "title": "Slender-snouted crocodile",
+   "tier": "rare",
+   "accept": [
+    "slender snouted crocodile"
+   ]
+  },
+  {
+   "id": "w:Sunda gharial",
+   "name": "Sunda gharial",
+   "title": "Sunda gharial",
+   "tier": "rare",
+   "accept": [
+    "sunda gharial"
+   ]
+  },
+  {
+   "id": "w:Australian freshwater crocodile",
+   "name": "Australian freshwater crocodile",
+   "title": "Australian freshwater crocodile",
+   "tier": "rare",
+   "accept": [
+    "australian freshwater crocodile"
+   ]
+  },
+  {
+   "id": "w:Mexican mole lizard",
+   "name": "Mexican mole lizard",
+   "title": "Mexican mole lizard",
+   "tier": "rare",
+   "accept": [
+    "mexican mole lizard"
+   ]
+  },
+  {
+   "id": "w:Uromastyx",
+   "name": "Uromastyx",
+   "title": "Uromastyx",
+   "tier": "buried",
+   "accept": [
+    "uromastyx"
+   ]
+  },
+  {
+   "id": "w:Plated lizard",
+   "name": "Plated lizard",
+   "title": "Plated lizard",
+   "tier": "buried",
+   "accept": [
+    "plated lizard"
+   ]
+  },
+  {
+   "id": "w:Tegu",
+   "name": "Tegu",
+   "title": "Tegu",
+   "tier": "buried",
+   "accept": [
+    "tegu",
+    "tegus"
+   ]
+  },
+  {
+   "id": "w:Argentine black and white tegu",
+   "name": "Argentine black and white tegu",
+   "title": "Argentine black and white tegu",
+   "tier": "buried",
+   "accept": [
+    "argentine black and white tegu"
+   ]
+  },
+  {
+   "id": "w:Caiman lizard",
+   "name": "Caiman lizard",
+   "title": "Caiman lizard",
+   "tier": "buried",
+   "accept": [
+    "caiman lizard"
+   ]
+  },
+  {
+   "id": "w:Water monitor",
+   "name": "Water monitor",
+   "title": "Water monitor",
+   "tier": "buried",
+   "accept": [
+    "water monitor"
+   ]
+  },
+  {
+   "id": "w:Nile monitor",
+   "name": "Nile monitor",
+   "title": "Nile monitor",
+   "tier": "buried",
+   "accept": [
+    "nile monitor"
+   ]
+  },
+  {
+   "id": "w:Perentie",
+   "name": "Perentie",
+   "title": "Perentie",
+   "tier": "buried",
+   "accept": [
+    "perentie"
+   ]
+  },
+  {
+   "id": "w:Lace monitor",
+   "name": "Lace monitor",
+   "title": "Lace monitor",
+   "tier": "buried",
+   "accept": [
+    "lace monitor"
+   ]
+  },
+  {
+   "id": "w:Crocodile monitor",
+   "name": "Crocodile monitor",
+   "title": "Crocodile monitor",
+   "tier": "buried",
+   "accept": [
+    "crocodile monitor"
+   ]
+  },
+  {
+   "id": "w:Mangrove monitor",
+   "name": "Mangrove monitor",
+   "title": "Mangrove monitor",
+   "tier": "buried",
+   "accept": [
+    "mangrove monitor"
+   ]
+  },
+  {
+   "id": "w:Savannah monitor",
+   "name": "Savannah monitor",
+   "title": "Savannah monitor",
+   "tier": "buried",
+   "accept": [
+    "savannah monitor"
+   ]
+  },
+  {
+   "id": "w:Asian water monitor",
+   "name": "Asian water monitor",
+   "title": "Asian water monitor",
+   "tier": "buried",
+   "accept": [
+    "asian water monitor"
+   ]
+  },
+  {
+   "id": "w:Earless monitor lizard",
+   "name": "Earless monitor lizard",
+   "title": "Earless monitor lizard",
+   "tier": "buried",
+   "accept": [
+    "earless monitor lizard"
+   ]
+  },
+  {
+   "id": "w:Horned lizard",
+   "name": "Horned lizard",
+   "title": "Horned lizard",
+   "tier": "buried",
+   "accept": [
+    "horned lizard"
+   ]
+  },
+  {
+   "id": "w:Collared lizard",
+   "name": "Collared lizard",
+   "title": "Collared lizard",
+   "tier": "buried",
+   "accept": [
+    "collared lizard"
+   ]
+  },
+  {
+   "id": "w:Fence lizard",
+   "name": "Fence lizard",
+   "title": "Fence lizard",
+   "tier": "buried",
+   "accept": [
+    "fence lizard"
+   ]
+  },
+  {
+   "id": "w:Whiptail",
+   "name": "Whiptail",
+   "title": "Whiptail",
+   "tier": "buried",
+   "accept": [
+    "whiptail"
+   ]
+  },
+  {
+   "id": "w:Racerunner",
+   "name": "Racerunner",
+   "title": "Racerunner",
+   "tier": "buried",
+   "accept": [
+    "racerunner"
+   ]
+  },
+  {
+   "id": "w:Sand lizard",
+   "name": "Sand lizard",
+   "title": "Sand lizard",
+   "tier": "buried",
+   "accept": [
+    "sand lizard"
+   ]
+  },
+  {
+   "id": "w:Wall lizard",
+   "name": "Wall lizard",
+   "title": "Wall lizard",
+   "tier": "buried",
+   "accept": [
+    "wall lizard"
+   ]
+  },
+  {
+   "id": "w:Common lizard",
+   "name": "Common lizard",
+   "title": "Common lizard",
+   "tier": "buried",
+   "accept": [
+    "common lizard"
+   ]
+  },
+  {
+   "id": "w:Viviparous lizard",
+   "name": "Viviparous lizard",
+   "title": "Viviparous lizard",
+   "tier": "buried",
+   "accept": [
+    "viviparous lizard"
+   ]
+  },
+  {
+   "id": "w:Ocellated lizard",
+   "name": "Ocellated lizard",
+   "title": "Ocellated lizard",
+   "tier": "buried",
+   "accept": [
+    "ocellated lizard"
+   ]
+  },
+  {
+   "id": "w:Eyed lizard",
+   "name": "Eyed lizard",
+   "title": "Eyed lizard",
+   "tier": "buried",
+   "accept": [
+    "eyed lizard"
+   ]
+  },
+  {
+   "id": "w:Sea snake",
+   "name": "Sea snake",
+   "title": "Sea snake",
+   "tier": "gem",
+   "accept": [
+    "sea snake"
+   ]
+  },
+  {
+   "id": "w:Yellow-bellied sea snake",
+   "name": "Yellow-bellied sea snake",
+   "title": "Yellow-bellied sea snake",
+   "tier": "gem",
+   "accept": [
+    "yellow bellied sea snake"
+   ]
+  },
+  {
+   "id": "w:Banded sea krait",
+   "name": "Banded sea krait",
+   "title": "Banded sea krait",
+   "tier": "gem",
+   "accept": [
+    "banded sea krait"
+   ]
+  },
+  {
+   "id": "w:Olive sea snake",
+   "name": "Olive sea snake",
+   "title": "Olive sea snake",
+   "tier": "gem",
+   "accept": [
+    "olive sea snake"
+   ]
+  },
+  {
+   "id": "w:Turtle-headed sea snake",
+   "name": "Turtle-headed sea snake",
+   "title": "Turtle-headed sea snake",
+   "tier": "gem",
+   "accept": [
+    "turtle headed sea snake"
+   ]
+  },
+  {
+   "id": "w:Elephant trunk snake",
+   "name": "Elephant trunk snake",
+   "title": "Elephant trunk snake",
+   "tier": "gem",
+   "accept": [
+    "elephant trunk snake"
+   ]
+  },
+  {
+   "id": "w:File snake",
+   "name": "File snake",
+   "title": "File snake",
+   "tier": "gem",
+   "accept": [
+    "file snake"
+   ]
+  },
+  {
+   "id": "w:Wart snake",
+   "name": "Wart snake",
+   "title": "Wart snake",
+   "tier": "gem",
+   "accept": [
+    "wart snake"
+   ]
+  },
+  {
+   "id": "w:Mole snake",
+   "name": "Mole snake",
+   "title": "Mole snake",
+   "tier": "gem",
+   "accept": [
+    "mole snake"
+   ]
+  },
+  {
+   "id": "w:Twig snake",
+   "name": "Twig snake",
+   "title": "Twig snake",
+   "tier": "gem",
+   "accept": [
+    "twig snake"
+   ]
+  },
+  {
+   "id": "w:Vine snake",
+   "name": "Vine snake",
+   "title": "Vine snake",
+   "tier": "gem",
+   "accept": [
+    "vine snake"
+   ]
+  },
+  {
+   "id": "w:Flying snake",
+   "name": "Flying snake",
+   "title": "Flying snake",
+   "tier": "gem",
+   "accept": [
+    "flying snake"
+   ]
+  },
+  {
+   "id": "w:Paradise tree snake",
+   "name": "Paradise tree snake",
+   "title": "Paradise tree snake",
+   "tier": "gem",
+   "accept": [
+    "paradise tree snake"
+   ]
+  },
+  {
+   "id": "w:Golden tree snake",
+   "name": "Golden tree snake",
+   "title": "Golden tree snake",
+   "tier": "gem",
+   "accept": [
+    "golden tree snake"
+   ]
+  },
+  {
+   "id": "w:Long-nosed tree snake",
+   "name": "Long-nosed tree snake",
+   "title": "Long-nosed tree snake",
+   "tier": "gem",
+   "accept": [
+    "long nosed tree snake"
+   ]
+  },
+  {
+   "id": "w:Mussurana",
+   "name": "Mussurana",
+   "title": "Mussurana",
+   "tier": "gem",
+   "accept": [
+    "mussurana"
+   ]
+  },
+  {
+   "id": "w:Cat-eyed snake",
+   "name": "Cat-eyed snake",
+   "title": "Cat-eyed snake",
+   "tier": "gem",
+   "accept": [
+    "cat eyed snake"
+   ]
+  },
+  {
+   "id": "w:Blunt-headed tree snake",
+   "name": "Blunt-headed tree snake",
+   "title": "Blunt-headed tree snake",
+   "tier": "gem",
+   "accept": [
+    "blunt headed tree snake"
+   ]
+  },
+  {
+   "id": "w:Eyelash viper",
+   "name": "Eyelash viper",
+   "title": "Eyelash viper",
+   "tier": "gem",
+   "accept": [
+    "eyelash viper"
+   ]
+  },
+  {
+   "id": "w:Sharp-nosed viper",
+   "name": "Sharp-nosed viper",
+   "title": "Sharp-nosed viper",
+   "tier": "gem",
+   "accept": [
+    "sharp nosed viper"
+   ]
+  }
+ ]
+}

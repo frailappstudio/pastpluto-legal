@@ -1,0 +1,1424 @@
+{
+ "id": "clothing-brand",
+ "prompt": "Name a clothing brand",
+ "answers": [
+  {
+   "id": "w:Nike, Inc.",
+   "name": "Nike, Inc.",
+   "title": "Nike, Inc.",
+   "tier": "common",
+   "accept": [
+    "nike",
+    "nike inc"
+   ]
+  },
+  {
+   "id": "w:Adidas",
+   "name": "Adidas",
+   "title": "Adidas",
+   "tier": "common",
+   "accept": [
+    "adidas"
+   ]
+  },
+  {
+   "id": "w:Gucci",
+   "name": "Gucci",
+   "title": "Gucci",
+   "tier": "common",
+   "accept": [
+    "gucci"
+   ]
+  },
+  {
+   "id": "w:Zara (retailer)",
+   "name": "Zara",
+   "title": "Zara (retailer)",
+   "tier": "common",
+   "accept": [
+    "zara"
+   ]
+  },
+  {
+   "id": "w:H&M",
+   "name": "H&M",
+   "title": "H&M",
+   "tier": "common",
+   "accept": [
+    "h and m",
+    "hennes and mauritz",
+    "hm"
+   ]
+  },
+  {
+   "id": "w:Levi Strauss & Co.",
+   "name": "Levi Strauss & Co.",
+   "title": "Levi Strauss & Co.",
+   "tier": "common",
+   "accept": [
+    "levi",
+    "levi strauss and co",
+    "levis"
+   ]
+  },
+  {
+   "id": "w:Puma (brand)",
+   "name": "Puma",
+   "title": "Puma (brand)",
+   "tier": "common",
+   "accept": [
+    "puma"
+   ]
+  },
+  {
+   "id": "w:Louis Vuitton",
+   "name": "Louis Vuitton",
+   "title": "Louis Vuitton",
+   "tier": "common",
+   "accept": [
+    "louis vuitton",
+    "lv"
+   ]
+  },
+  {
+   "id": "w:Uniqlo",
+   "name": "Uniqlo",
+   "title": "Uniqlo",
+   "tier": "common",
+   "accept": [
+    "uniqlo"
+   ]
+  },
+  {
+   "id": "w:Under Armour",
+   "name": "Under Armour",
+   "title": "Under Armour",
+   "tier": "known",
+   "accept": [
+    "ua",
+    "under armour"
+   ]
+  },
+  {
+   "id": "w:Reebok",
+   "name": "Reebok",
+   "title": "Reebok",
+   "tier": "known",
+   "accept": [
+    "reebok"
+   ]
+  },
+  {
+   "id": "w:New Balance",
+   "name": "New Balance",
+   "title": "New Balance",
+   "tier": "known",
+   "accept": [
+    "new balance"
+   ]
+  },
+  {
+   "id": "w:Converse (shoe company)",
+   "name": "Converse",
+   "title": "Converse (shoe company)",
+   "tier": "known",
+   "accept": [
+    "converse"
+   ]
+  },
+  {
+   "id": "w:Vans",
+   "name": "Vans",
+   "title": "Vans",
+   "tier": "known",
+   "accept": [
+    "vans"
+   ]
+  },
+  {
+   "id": "w:Champion (brand)",
+   "name": "Champion",
+   "title": "Champion (brand)",
+   "tier": "known",
+   "accept": [
+    "champion"
+   ]
+  },
+  {
+   "id": "w:Gap Inc.",
+   "name": "Gap Inc.",
+   "title": "Gap Inc.",
+   "tier": "known",
+   "accept": [
+    "gap",
+    "gap inc"
+   ]
+  },
+  {
+   "id": "w:Tommy Hilfiger",
+   "name": "Tommy Hilfiger",
+   "title": "Tommy Hilfiger",
+   "tier": "known",
+   "accept": [
+    "tommy",
+    "tommy hilfiger"
+   ]
+  },
+  {
+   "id": "w:Calvin Klein",
+   "name": "Calvin Klein",
+   "title": "Calvin Klein",
+   "tier": "known",
+   "accept": [
+    "calvin",
+    "calvin klein",
+    "ck"
+   ]
+  },
+  {
+   "id": "w:Ralph Lauren Corporation",
+   "name": "Ralph Lauren Corporation",
+   "title": "Ralph Lauren Corporation",
+   "tier": "known",
+   "accept": [
+    "polo",
+    "polo ralph lauren",
+    "ralph lauren",
+    "ralph lauren corporation"
+   ]
+  },
+  {
+   "id": "w:Lacoste",
+   "name": "Lacoste",
+   "title": "Lacoste",
+   "tier": "known",
+   "accept": [
+    "lacoste"
+   ]
+  },
+  {
+   "id": "w:Burberry",
+   "name": "Burberry",
+   "title": "Burberry",
+   "tier": "known",
+   "accept": [
+    "burberry"
+   ]
+  },
+  {
+   "id": "w:Prada",
+   "name": "Prada",
+   "title": "Prada",
+   "tier": "known",
+   "accept": [
+    "prada"
+   ]
+  },
+  {
+   "id": "w:Versace",
+   "name": "Versace",
+   "title": "Versace",
+   "tier": "known",
+   "accept": [
+    "versace"
+   ]
+  },
+  {
+   "id": "w:Armani",
+   "name": "Armani",
+   "title": "Armani",
+   "tier": "known",
+   "accept": [
+    "armani",
+    "emporio armani",
+    "giorgio armani"
+   ]
+  },
+  {
+   "id": "w:Dolce & Gabbana",
+   "name": "Dolce & Gabbana",
+   "title": "Dolce & Gabbana",
+   "tier": "known",
+   "accept": [
+    "d and g",
+    "dolce and gabbana",
+    "dolce gabbana"
+   ]
+  },
+  {
+   "id": "w:Hugo Boss",
+   "name": "Hugo Boss",
+   "title": "Hugo Boss",
+   "tier": "known",
+   "accept": [
+    "boss",
+    "hugo boss"
+   ]
+  },
+  {
+   "id": "w:Diesel (brand)",
+   "name": "Diesel",
+   "title": "Diesel (brand)",
+   "tier": "known",
+   "accept": [
+    "diesel"
+   ]
+  },
+  {
+   "id": "w:Guess (clothing)",
+   "name": "Guess",
+   "title": "Guess (clothing)",
+   "tier": "known",
+   "accept": [
+    "guess"
+   ]
+  },
+  {
+   "id": "w:Forever 21",
+   "name": "Forever 21",
+   "title": "Forever 21",
+   "tier": "known",
+   "accept": [
+    "forever 21"
+   ]
+  },
+  {
+   "id": "w:Primark",
+   "name": "Primark",
+   "title": "Primark",
+   "tier": "known",
+   "accept": [
+    "primark"
+   ]
+  },
+  {
+   "id": "w:Next plc",
+   "name": "Next plc",
+   "title": "Next plc",
+   "tier": "known",
+   "accept": [
+    "next",
+    "next plc"
+   ]
+  },
+  {
+   "id": "w:Marks & Spencer",
+   "name": "Marks & Spencer",
+   "title": "Marks & Spencer",
+   "tier": "known",
+   "accept": [
+    "marks and spencer"
+   ]
+  },
+  {
+   "id": "w:Mango (retailer)",
+   "name": "Mango",
+   "title": "Mango (retailer)",
+   "tier": "known",
+   "accept": [
+    "mango"
+   ]
+  },
+  {
+   "id": "w:Shein",
+   "name": "Shein",
+   "title": "Shein",
+   "tier": "known",
+   "accept": [
+    "shein"
+   ]
+  },
+  {
+   "id": "w:Fila (company)",
+   "name": "Fila",
+   "title": "Fila (company)",
+   "tier": "known",
+   "accept": [
+    "fila"
+   ]
+  },
+  {
+   "id": "w:Lululemon",
+   "name": "Lululemon",
+   "title": "Lululemon",
+   "tier": "known",
+   "accept": [
+    "lulu lemon",
+    "lululemon"
+   ]
+  },
+  {
+   "id": "w:The North Face",
+   "name": "The North Face",
+   "title": "The North Face",
+   "tier": "known",
+   "accept": [
+    "north face",
+    "tnf"
+   ]
+  },
+  {
+   "id": "w:Patagonia, Inc.",
+   "name": "Patagonia, Inc.",
+   "title": "Patagonia, Inc.",
+   "tier": "known",
+   "accept": [
+    "patagonia",
+    "patagonia inc"
+   ]
+  },
+  {
+   "id": "w:Columbia Sportswear",
+   "name": "Columbia Sportswear",
+   "title": "Columbia Sportswear",
+   "tier": "known",
+   "accept": [
+    "columbia sportswear"
+   ]
+  },
+  {
+   "id": "w:Timberland (company)",
+   "name": "Timberland",
+   "title": "Timberland (company)",
+   "tier": "known",
+   "accept": [
+    "timberland"
+   ]
+  },
+  {
+   "id": "w:Carhartt",
+   "name": "Carhartt",
+   "title": "Carhartt",
+   "tier": "known",
+   "accept": [
+    "carhartt"
+   ]
+  },
+  {
+   "id": "w:Dickies (brand)",
+   "name": "Dickies",
+   "title": "Dickies (brand)",
+   "tier": "known",
+   "accept": [
+    "dickies"
+   ]
+  },
+  {
+   "id": "w:Wrangler (jeans)",
+   "name": "Wrangler",
+   "title": "Wrangler (jeans)",
+   "tier": "known",
+   "accept": [
+    "wrangler"
+   ]
+  },
+  {
+   "id": "w:Lee (jeans)",
+   "name": "Lee",
+   "title": "Lee (jeans)",
+   "tier": "known",
+   "accept": [
+    "lee"
+   ]
+  },
+  {
+   "id": "w:Supreme (brand)",
+   "name": "Supreme",
+   "title": "Supreme (brand)",
+   "tier": "known",
+   "accept": [
+    "supreme"
+   ]
+  },
+  {
+   "id": "w:Off-White",
+   "name": "Off-White",
+   "title": "Off-White",
+   "tier": "known",
+   "accept": [
+    "off white"
+   ]
+  },
+  {
+   "id": "w:Balenciaga",
+   "name": "Balenciaga",
+   "title": "Balenciaga",
+   "tier": "known",
+   "accept": [
+    "balenciaga"
+   ]
+  },
+  {
+   "id": "w:Dior",
+   "name": "Dior",
+   "title": "Dior",
+   "tier": "known",
+   "accept": [
+    "christian dior",
+    "dior"
+   ]
+  },
+  {
+   "id": "w:Hermès",
+   "name": "Hermès",
+   "title": "Hermès",
+   "tier": "known",
+   "accept": [
+    "hermes"
+   ]
+  },
+  {
+   "id": "w:Fendi",
+   "name": "Fendi",
+   "title": "Fendi",
+   "tier": "known",
+   "accept": [
+    "fendi"
+   ]
+  },
+  {
+   "id": "w:Givenchy",
+   "name": "Givenchy",
+   "title": "Givenchy",
+   "tier": "known",
+   "accept": [
+    "givenchy"
+   ]
+  },
+  {
+   "id": "w:Valentino (fashion house)",
+   "name": "Valentino",
+   "title": "Valentino (fashion house)",
+   "tier": "known",
+   "accept": [
+    "valentino"
+   ]
+  },
+  {
+   "id": "w:Abercrombie & Fitch",
+   "name": "Abercrombie & Fitch",
+   "title": "Abercrombie & Fitch",
+   "tier": "uncommon",
+   "accept": [
+    "a and f",
+    "abercrombie",
+    "abercrombie and fitch"
+   ]
+  },
+  {
+   "id": "w:American Eagle Outfitters",
+   "name": "American Eagle Outfitters",
+   "title": "American Eagle Outfitters",
+   "tier": "uncommon",
+   "accept": [
+    "american eagle",
+    "american eagle outfitters"
+   ]
+  },
+  {
+   "id": "w:Hollister Co.",
+   "name": "Hollister Co.",
+   "title": "Hollister Co.",
+   "tier": "uncommon",
+   "accept": [
+    "hollister",
+    "hollister co"
+   ]
+  },
+  {
+   "id": "w:Old Navy",
+   "name": "Old Navy",
+   "title": "Old Navy",
+   "tier": "uncommon",
+   "accept": [
+    "old navy"
+   ]
+  },
+  {
+   "id": "w:Banana Republic",
+   "name": "Banana Republic",
+   "title": "Banana Republic",
+   "tier": "uncommon",
+   "accept": [
+    "banana republic"
+   ]
+  },
+  {
+   "id": "w:J.Crew",
+   "name": "J.Crew",
+   "title": "J.Crew",
+   "tier": "uncommon",
+   "accept": [
+    "jcrew"
+   ]
+  },
+  {
+   "id": "w:Urban Outfitters",
+   "name": "Urban Outfitters",
+   "title": "Urban Outfitters",
+   "tier": "uncommon",
+   "accept": [
+    "urban outfitters"
+   ]
+  },
+  {
+   "id": "w:Topshop",
+   "name": "Topshop",
+   "title": "Topshop",
+   "tier": "uncommon",
+   "accept": [
+    "topshop"
+   ]
+  },
+  {
+   "id": "w:River Island",
+   "name": "River Island",
+   "title": "River Island",
+   "tier": "uncommon",
+   "accept": [
+    "river island"
+   ]
+  },
+  {
+   "id": "w:Superdry",
+   "name": "Superdry",
+   "title": "Superdry",
+   "tier": "uncommon",
+   "accept": [
+    "super dry",
+    "superdry"
+   ]
+  },
+  {
+   "id": "w:Fred Perry (brand)",
+   "name": "Fred Perry",
+   "title": "Fred Perry (brand)",
+   "tier": "uncommon",
+   "accept": [
+    "fred perry"
+   ]
+  },
+  {
+   "id": "w:Ben Sherman",
+   "name": "Ben Sherman",
+   "title": "Ben Sherman",
+   "tier": "uncommon",
+   "accept": [
+    "ben sherman"
+   ]
+  },
+  {
+   "id": "w:Barbour",
+   "name": "Barbour",
+   "title": "Barbour",
+   "tier": "uncommon",
+   "accept": [
+    "barbour",
+    "barbour jacket"
+   ]
+  },
+  {
+   "id": "w:Jack Wolfskin",
+   "name": "Jack Wolfskin",
+   "title": "Jack Wolfskin",
+   "tier": "uncommon",
+   "accept": [
+    "jack wolfskin"
+   ]
+  },
+  {
+   "id": "w:Asics",
+   "name": "Asics",
+   "title": "Asics",
+   "tier": "uncommon",
+   "accept": [
+    "asics"
+   ]
+  },
+  {
+   "id": "w:Mizuno",
+   "name": "Mizuno",
+   "title": "Mizuno",
+   "tier": "uncommon",
+   "accept": [
+    "mizuno"
+   ]
+  },
+  {
+   "id": "w:Umbro",
+   "name": "Umbro",
+   "title": "Umbro",
+   "tier": "uncommon",
+   "accept": [
+    "umbro"
+   ]
+  },
+  {
+   "id": "w:Kappa (company)",
+   "name": "Kappa",
+   "title": "Kappa (company)",
+   "tier": "uncommon",
+   "accept": [
+    "kappa"
+   ]
+  },
+  {
+   "id": "w:Le Coq Sportif",
+   "name": "Le Coq Sportif",
+   "title": "Le Coq Sportif",
+   "tier": "uncommon",
+   "accept": [
+    "le coq sportif"
+   ]
+  },
+  {
+   "id": "w:Ellesse",
+   "name": "Ellesse",
+   "title": "Ellesse",
+   "tier": "uncommon",
+   "accept": [
+    "ellesse"
+   ]
+  },
+  {
+   "id": "w:Sergio Tacchini",
+   "name": "Sergio Tacchini",
+   "title": "Sergio Tacchini",
+   "tier": "uncommon",
+   "accept": [
+    "sergio tacchini"
+   ]
+  },
+  {
+   "id": "w:Gymshark",
+   "name": "Gymshark",
+   "title": "Gymshark",
+   "tier": "uncommon",
+   "accept": [
+    "gymshark"
+   ]
+  },
+  {
+   "id": "w:Fashion Nova",
+   "name": "Fashion Nova",
+   "title": "Fashion Nova",
+   "tier": "uncommon",
+   "accept": [
+    "fashion nova"
+   ]
+  },
+  {
+   "id": "w:Boohoo",
+   "name": "Boohoo",
+   "title": "Boohoo",
+   "tier": "uncommon",
+   "accept": [
+    "boohoo"
+   ]
+  },
+  {
+   "id": "w:ASOS",
+   "name": "ASOS",
+   "title": "ASOS",
+   "tier": "uncommon",
+   "accept": [
+    "asos"
+   ]
+  },
+  {
+   "id": "w:Khaadi",
+   "name": "Khaadi",
+   "title": "Khaadi",
+   "tier": "uncommon",
+   "accept": [
+    "khaadi"
+   ]
+  },
+  {
+   "id": "w:Sapphire",
+   "name": "Sapphire",
+   "title": "Sapphire",
+   "tier": "uncommon",
+   "accept": [
+    "sapphire"
+   ]
+  },
+  {
+   "id": "w:Gul Ahmed",
+   "name": "Gul Ahmed",
+   "title": "Gul Ahmed",
+   "tier": "uncommon",
+   "accept": [
+    "gul ahmed"
+   ]
+  },
+  {
+   "id": "w:J.",
+   "name": "J.",
+   "title": "J.",
+   "tier": "uncommon",
+   "accept": [
+    "j",
+    "j dot",
+    "junaid jamshed"
+   ]
+  },
+  {
+   "id": "w:Outfitters",
+   "name": "Outfitters",
+   "title": "Outfitters",
+   "tier": "uncommon",
+   "accept": [
+    "outfitters"
+   ]
+  },
+  {
+   "id": "w:Bonanza Satrangi",
+   "name": "Bonanza Satrangi",
+   "title": "Bonanza Satrangi",
+   "tier": "uncommon",
+   "accept": [
+    "bonanza satrangi"
+   ]
+  },
+  {
+   "id": "w:Alkaram Studio",
+   "name": "Alkaram Studio",
+   "title": "Alkaram Studio",
+   "tier": "uncommon",
+   "accept": [
+    "alkaram studio"
+   ]
+  },
+  {
+   "id": "w:Nishat Linen",
+   "name": "Nishat Linen",
+   "title": "Nishat Linen",
+   "tier": "uncommon",
+   "accept": [
+    "nishat linen"
+   ]
+  },
+  {
+   "id": "w:Limelight",
+   "name": "Limelight",
+   "title": "Limelight",
+   "tier": "uncommon",
+   "accept": [
+    "limelight"
+   ]
+  },
+  {
+   "id": "w:Sana Safinaz",
+   "name": "Sana Safinaz",
+   "title": "Sana Safinaz",
+   "tier": "uncommon",
+   "accept": [
+    "sana safinaz"
+   ]
+  },
+  {
+   "id": "w:Maria B.",
+   "name": "Maria B.",
+   "title": "Maria B.",
+   "tier": "uncommon",
+   "accept": [
+    "maria b"
+   ]
+  },
+  {
+   "id": "w:Breakout",
+   "name": "Breakout",
+   "title": "Breakout",
+   "tier": "uncommon",
+   "accept": [
+    "breakout"
+   ]
+  },
+  {
+   "id": "w:Engine (brand)",
+   "name": "Engine",
+   "title": "Engine (brand)",
+   "tier": "uncommon",
+   "accept": [
+    "engine"
+   ]
+  },
+  {
+   "id": "w:Stüssy",
+   "name": "Stüssy",
+   "title": "Stüssy",
+   "tier": "rare",
+   "accept": [
+    "stussy"
+   ]
+  },
+  {
+   "id": "w:A Bathing Ape",
+   "name": "A Bathing Ape",
+   "title": "A Bathing Ape",
+   "tier": "rare",
+   "accept": [
+    "a bathing ape",
+    "bape"
+   ]
+  },
+  {
+   "id": "w:Comme des Garçons",
+   "name": "Comme des Garçons",
+   "title": "Comme des Garçons",
+   "tier": "rare",
+   "accept": [
+    "cdg",
+    "comme des garcons"
+   ]
+  },
+  {
+   "id": "w:Issey Miyake",
+   "name": "Issey Miyake",
+   "title": "Issey Miyake",
+   "tier": "rare",
+   "accept": [
+    "issey miyake"
+   ]
+  },
+  {
+   "id": "w:Yohji Yamamoto",
+   "name": "Yohji Yamamoto",
+   "title": "Yohji Yamamoto",
+   "tier": "rare",
+   "accept": [
+    "yohji yamamoto"
+   ]
+  },
+  {
+   "id": "w:Kenzo",
+   "name": "Kenzo",
+   "title": "Kenzo",
+   "tier": "rare",
+   "accept": [
+    "kenzo"
+   ]
+  },
+  {
+   "id": "w:Sacai",
+   "name": "Sacai",
+   "title": "Sacai",
+   "tier": "rare",
+   "accept": [
+    "sacai"
+   ]
+  },
+  {
+   "id": "w:Visvim",
+   "name": "Visvim",
+   "title": "Visvim",
+   "tier": "rare",
+   "accept": [
+    "visvim"
+   ]
+  },
+  {
+   "id": "w:Carhartt WIP",
+   "name": "Carhartt WIP",
+   "title": "Carhartt WIP",
+   "tier": "rare",
+   "accept": [
+    "carhartt wip"
+   ]
+  },
+  {
+   "id": "w:Dr. Martens",
+   "name": "Dr. Martens",
+   "title": "Dr. Martens",
+   "tier": "rare",
+   "accept": [
+    "doc martens",
+    "docs",
+    "dr martens"
+   ]
+  },
+  {
+   "id": "w:Clarks",
+   "name": "Clarks",
+   "title": "Clarks",
+   "tier": "rare",
+   "accept": [
+    "clarks"
+   ]
+  },
+  {
+   "id": "w:Kickers",
+   "name": "Kickers",
+   "title": "Kickers",
+   "tier": "rare",
+   "accept": [
+    "kickers"
+   ]
+  },
+  {
+   "id": "w:Hush Puppies",
+   "name": "Hush Puppies",
+   "title": "Hush Puppies",
+   "tier": "rare",
+   "accept": [
+    "hush puppies"
+   ]
+  },
+  {
+   "id": "w:Vivienne Westwood",
+   "name": "Vivienne Westwood",
+   "title": "Vivienne Westwood",
+   "tier": "rare",
+   "accept": [
+    "vivienne westwood"
+   ]
+  },
+  {
+   "id": "w:Alexander McQueen",
+   "name": "Alexander McQueen",
+   "title": "Alexander McQueen",
+   "tier": "rare",
+   "accept": [
+    "alexander mcqueen",
+    "mcqueen"
+   ]
+  },
+  {
+   "id": "w:Stella McCartney",
+   "name": "Stella McCartney",
+   "title": "Stella McCartney",
+   "tier": "rare",
+   "accept": [
+    "stella",
+    "stella mccartney"
+   ]
+  },
+  {
+   "id": "w:Paul Smith",
+   "name": "Paul Smith",
+   "title": "Paul Smith",
+   "tier": "rare",
+   "accept": [
+    "paul smith"
+   ]
+  },
+  {
+   "id": "w:Mulberry",
+   "name": "Mulberry",
+   "title": "Mulberry",
+   "tier": "rare",
+   "accept": [
+    "mulberry"
+   ]
+  },
+  {
+   "id": "w:Jil Sander",
+   "name": "Jil Sander",
+   "title": "Jil Sander",
+   "tier": "rare",
+   "accept": [
+    "jil sander"
+   ]
+  },
+  {
+   "id": "w:Acne Studios",
+   "name": "Acne Studios",
+   "title": "Acne Studios",
+   "tier": "rare",
+   "accept": [
+    "acne studios"
+   ]
+  },
+  {
+   "id": "w:Ganni",
+   "name": "Ganni",
+   "title": "Ganni",
+   "tier": "rare",
+   "accept": [
+    "ganni"
+   ]
+  },
+  {
+   "id": "w:Isabel Marant",
+   "name": "Isabel Marant",
+   "title": "Isabel Marant",
+   "tier": "rare",
+   "accept": [
+    "isabel marant"
+   ]
+  },
+  {
+   "id": "w:Zadig & Voltaire",
+   "name": "Zadig & Voltaire",
+   "title": "Zadig & Voltaire",
+   "tier": "rare",
+   "accept": [
+    "zadig and voltaire"
+   ]
+  },
+  {
+   "id": "w:Sandro",
+   "name": "Sandro",
+   "title": "Sandro",
+   "tier": "rare",
+   "accept": [
+    "sandro"
+   ]
+  },
+  {
+   "id": "w:Maje",
+   "name": "Maje",
+   "title": "Maje",
+   "tier": "rare",
+   "accept": [
+    "maje"
+   ]
+  },
+  {
+   "id": "w:Ba&sh",
+   "name": "Ba&sh",
+   "title": "Ba&sh",
+   "tier": "rare",
+   "accept": [
+    "ba and sh"
+   ]
+  },
+  {
+   "id": "w:Sézane",
+   "name": "Sézane",
+   "title": "Sézane",
+   "tier": "rare",
+   "accept": [
+    "sezane"
+   ]
+  },
+  {
+   "id": "w:Pepe Jeans",
+   "name": "Pepe Jeans",
+   "title": "Pepe Jeans",
+   "tier": "buried",
+   "accept": [
+    "pepe jeans"
+   ]
+  },
+  {
+   "id": "w:Replay",
+   "name": "Replay",
+   "title": "Replay",
+   "tier": "buried",
+   "accept": [
+    "replay"
+   ]
+  },
+  {
+   "id": "w:Energie",
+   "name": "Energie",
+   "title": "Energie",
+   "tier": "buried",
+   "accept": [
+    "energie"
+   ]
+  },
+  {
+   "id": "w:Killah",
+   "name": "Killah",
+   "title": "Killah",
+   "tier": "buried",
+   "accept": [
+    "killah"
+   ]
+  },
+  {
+   "id": "w:Pull&Bear",
+   "name": "Pull&Bear",
+   "title": "Pull&Bear",
+   "tier": "buried",
+   "accept": [
+    "pull and bear"
+   ]
+  },
+  {
+   "id": "w:Bershka",
+   "name": "Bershka",
+   "title": "Bershka",
+   "tier": "buried",
+   "accept": [
+    "bershka"
+   ]
+  },
+  {
+   "id": "w:Stradivarius",
+   "name": "Stradivarius",
+   "title": "Stradivarius",
+   "tier": "buried",
+   "accept": [
+    "stradivarius"
+   ]
+  },
+  {
+   "id": "w:Massimo Dutti",
+   "name": "Massimo Dutti",
+   "title": "Massimo Dutti",
+   "tier": "buried",
+   "accept": [
+    "massimo dutti"
+   ]
+  },
+  {
+   "id": "w:Oysho",
+   "name": "Oysho",
+   "title": "Oysho",
+   "tier": "buried",
+   "accept": [
+    "oysho"
+   ]
+  },
+  {
+   "id": "w:Desigual",
+   "name": "Desigual",
+   "title": "Desigual",
+   "tier": "buried",
+   "accept": [
+    "desigual"
+   ]
+  },
+  {
+   "id": "w:Cortefiel",
+   "name": "Cortefiel",
+   "title": "Cortefiel",
+   "tier": "buried",
+   "accept": [
+    "cortefiel"
+   ]
+  },
+  {
+   "id": "w:Springfield",
+   "name": "Springfield",
+   "title": "Springfield",
+   "tier": "buried",
+   "accept": [
+    "springfield"
+   ]
+  },
+  {
+   "id": "w:Tous",
+   "name": "Tous",
+   "title": "Tous",
+   "tier": "buried",
+   "accept": [
+    "tous"
+   ]
+  },
+  {
+   "id": "w:Bimba y Lola",
+   "name": "Bimba y Lola",
+   "title": "Bimba y Lola",
+   "tier": "buried",
+   "accept": [
+    "bimba y lola"
+   ]
+  },
+  {
+   "id": "w:Loewe",
+   "name": "Loewe",
+   "title": "Loewe",
+   "tier": "buried",
+   "accept": [
+    "loewe"
+   ]
+  },
+  {
+   "id": "w:Camper",
+   "name": "Camper",
+   "title": "Camper",
+   "tier": "buried",
+   "accept": [
+    "camper"
+   ]
+  },
+  {
+   "id": "w:Pronovias",
+   "name": "Pronovias",
+   "title": "Pronovias",
+   "tier": "buried",
+   "accept": [
+    "pronovias"
+   ]
+  },
+  {
+   "id": "w:Scotch & Soda",
+   "name": "Scotch & Soda",
+   "title": "Scotch & Soda",
+   "tier": "buried",
+   "accept": [
+    "scotch and soda"
+   ]
+  },
+  {
+   "id": "w:G-Star Raw",
+   "name": "G-Star Raw",
+   "title": "G-Star Raw",
+   "tier": "buried",
+   "accept": [
+    "g star",
+    "g star raw",
+    "gstar"
+   ]
+  },
+  {
+   "id": "w:Tommy Jeans",
+   "name": "Tommy Jeans",
+   "title": "Tommy Jeans",
+   "tier": "buried",
+   "accept": [
+    "tommy jeans"
+   ]
+  },
+  {
+   "id": "w:Nudie Jeans",
+   "name": "Nudie Jeans",
+   "title": "Nudie Jeans",
+   "tier": "buried",
+   "accept": [
+    "nudie jeans"
+   ]
+  },
+  {
+   "id": "w:Cheap Monday",
+   "name": "Cheap Monday",
+   "title": "Cheap Monday",
+   "tier": "buried",
+   "accept": [
+    "cheap monday"
+   ]
+  },
+  {
+   "id": "w:Pierre Cardin",
+   "name": "Pierre Cardin",
+   "title": "Pierre Cardin",
+   "tier": "gem",
+   "accept": [
+    "pierre cardin"
+   ]
+  },
+  {
+   "id": "w:Cacharel",
+   "name": "Cacharel",
+   "title": "Cacharel",
+   "tier": "gem",
+   "accept": [
+    "cacharel"
+   ]
+  },
+  {
+   "id": "w:Lanvin",
+   "name": "Lanvin",
+   "title": "Lanvin",
+   "tier": "gem",
+   "accept": [
+    "lanvin"
+   ]
+  },
+  {
+   "id": "w:Balmain",
+   "name": "Balmain",
+   "title": "Balmain",
+   "tier": "gem",
+   "accept": [
+    "balmain"
+   ]
+  },
+  {
+   "id": "w:Rochas",
+   "name": "Rochas",
+   "title": "Rochas",
+   "tier": "gem",
+   "accept": [
+    "rochas"
+   ]
+  },
+  {
+   "id": "w:Courrèges",
+   "name": "Courrèges",
+   "title": "Courrèges",
+   "tier": "gem",
+   "accept": [
+    "courreges"
+   ]
+  },
+  {
+   "id": "w:Paco Rabanne",
+   "name": "Paco Rabanne",
+   "title": "Paco Rabanne",
+   "tier": "gem",
+   "accept": [
+    "paco rabanne"
+   ]
+  },
+  {
+   "id": "w:Hanae Mori",
+   "name": "Hanae Mori",
+   "title": "Hanae Mori",
+   "tier": "gem",
+   "accept": [
+    "hanae mori"
+   ]
+  },
+  {
+   "id": "w:Emanuel Ungaro",
+   "name": "Emanuel Ungaro",
+   "title": "Emanuel Ungaro",
+   "tier": "gem",
+   "accept": [
+    "emanuel ungaro"
+   ]
+  },
+  {
+   "id": "w:Jean Patou",
+   "name": "Jean Patou",
+   "title": "Jean Patou",
+   "tier": "gem",
+   "accept": [
+    "jean patou"
+   ]
+  },
+  {
+   "id": "w:Mugler",
+   "name": "Mugler",
+   "title": "Mugler",
+   "tier": "gem",
+   "accept": [
+    "mugler"
+   ]
+  },
+  {
+   "id": "w:Chloé",
+   "name": "Chloé",
+   "title": "Chloé",
+   "tier": "gem",
+   "accept": [
+    "chloe"
+   ]
+  },
+  {
+   "id": "w:Céline",
+   "name": "Céline",
+   "title": "Céline",
+   "tier": "gem",
+   "accept": [
+    "celine"
+   ]
+  },
+  {
+   "id": "w:Saint Laurent (brand)",
+   "name": "Saint Laurent",
+   "title": "Saint Laurent (brand)",
+   "tier": "gem",
+   "accept": [
+    "saint laurent",
+    "ysl"
+   ]
+  }
+ ]
+}

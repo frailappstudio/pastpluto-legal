@@ -1,0 +1,1246 @@
+{
+ "id": "snake",
+ "prompt": "Name a type of snake",
+ "answers": [
+  {
+   "id": "w:King cobra",
+   "name": "King cobra",
+   "title": "King cobra",
+   "tier": "common",
+   "accept": [
+    "king cobra"
+   ]
+  },
+  {
+   "id": "w:Rattlesnake",
+   "name": "Rattlesnake",
+   "title": "Rattlesnake",
+   "tier": "common",
+   "accept": [
+    "rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Boa constrictor",
+   "name": "Boa",
+   "title": "Boa constrictor",
+   "tier": "common",
+   "accept": [
+    "boa",
+    "boa constrictor"
+   ]
+  },
+  {
+   "id": "w:Viper",
+   "name": "Viper",
+   "title": "Viper",
+   "tier": "common",
+   "accept": [
+    "viper"
+   ]
+  },
+  {
+   "id": "w:Cobra",
+   "name": "Cobra",
+   "title": "Cobra",
+   "tier": "common",
+   "accept": [
+    "cobra"
+   ]
+  },
+  {
+   "id": "w:Pythonidae",
+   "name": "Python",
+   "title": "Pythonidae",
+   "tier": "common",
+   "accept": [
+    "python",
+    "pythonidae"
+   ]
+  },
+  {
+   "id": "w:Eunectes",
+   "name": "Anaconda",
+   "title": "Eunectes",
+   "tier": "common",
+   "accept": [
+    "anaconda",
+    "eunectes"
+   ]
+  },
+  {
+   "id": "w:Black mamba",
+   "name": "Black mamba",
+   "title": "Black mamba",
+   "tier": "known",
+   "accept": [
+    "black mamba"
+   ]
+  },
+  {
+   "id": "w:Garter snake",
+   "name": "Garter snake",
+   "title": "Garter snake",
+   "tier": "known",
+   "accept": [
+    "garter",
+    "garter snake"
+   ]
+  },
+  {
+   "id": "w:Corn snake",
+   "name": "Corn snake",
+   "title": "Corn snake",
+   "tier": "known",
+   "accept": [
+    "corn",
+    "corn snake"
+   ]
+  },
+  {
+   "id": "w:Grass snake",
+   "name": "Grass snake",
+   "title": "Grass snake",
+   "tier": "known",
+   "accept": [
+    "grass",
+    "grass snake"
+   ]
+  },
+  {
+   "id": "w:Vipera berus",
+   "name": "Adder",
+   "title": "Vipera berus",
+   "tier": "known",
+   "accept": [
+    "adder",
+    "common adder",
+    "european adder",
+    "vipera berus"
+   ]
+  },
+  {
+   "id": "w:Ball python",
+   "name": "Royal python",
+   "title": "Ball python",
+   "tier": "known",
+   "accept": [
+    "ball python",
+    "royal python"
+   ]
+  },
+  {
+   "id": "w:Green anaconda",
+   "name": "Green anaconda",
+   "title": "Green anaconda",
+   "tier": "known",
+   "accept": [
+    "green anaconda"
+   ]
+  },
+  {
+   "id": "w:Agkistrodon contortrix",
+   "name": "Copperhead",
+   "title": "Agkistrodon contortrix",
+   "tier": "known",
+   "accept": [
+    "agkistrodon contortrix",
+    "copperhead",
+    "eastern copperhead"
+   ]
+  },
+  {
+   "id": "w:Agkistrodon piscivorus",
+   "name": "Cottonmouth",
+   "title": "Agkistrodon piscivorus",
+   "tier": "known",
+   "accept": [
+    "agkistrodon piscivorus",
+    "cottonmouth",
+    "water moccasin"
+   ]
+  },
+  {
+   "id": "w:Coral snake",
+   "name": "Coral snake",
+   "title": "Coral snake",
+   "tier": "known",
+   "accept": [
+    "coral",
+    "coral snake"
+   ]
+  },
+  {
+   "id": "w:Inland taipan",
+   "name": "Inland taipan",
+   "title": "Inland taipan",
+   "tier": "uncommon",
+   "accept": [
+    "inland taipan"
+   ]
+  },
+  {
+   "id": "w:Burmese python",
+   "name": "Burmese python",
+   "title": "Burmese python",
+   "tier": "uncommon",
+   "accept": [
+    "burmese python"
+   ]
+  },
+  {
+   "id": "w:Eastern brown snake",
+   "name": "Eastern brown snake",
+   "title": "Eastern brown snake",
+   "tier": "uncommon",
+   "accept": [
+    "eastern brown",
+    "eastern brown snake"
+   ]
+  },
+  {
+   "id": "w:Reticulated python",
+   "name": "Reticulated python",
+   "title": "Reticulated python",
+   "tier": "uncommon",
+   "accept": [
+    "reticulated python"
+   ]
+  },
+  {
+   "id": "w:Puff adder",
+   "name": "Puff adder",
+   "title": "Puff adder",
+   "tier": "uncommon",
+   "accept": [
+    "puff adder"
+   ]
+  },
+  {
+   "id": "w:Eastern diamondback rattlesnake",
+   "name": "Eastern diamondback rattlesnake",
+   "title": "Eastern diamondback rattlesnake",
+   "tier": "uncommon",
+   "accept": [
+    "eastern diamondback rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Gaboon viper",
+   "name": "Gaboon viper",
+   "title": "Gaboon viper",
+   "tier": "uncommon",
+   "accept": [
+    "gaboon viper"
+   ]
+  },
+  {
+   "id": "w:Bushmaster",
+   "name": "Bushmaster",
+   "title": "Bushmaster",
+   "tier": "uncommon",
+   "accept": [
+    "bushmaster"
+   ]
+  },
+  {
+   "id": "w:Boomslang",
+   "name": "Boomslang",
+   "title": "Boomslang",
+   "tier": "uncommon",
+   "accept": [
+    "boomslang"
+   ]
+  },
+  {
+   "id": "w:Pit viper",
+   "name": "Pit viper",
+   "title": "Pit viper",
+   "tier": "uncommon",
+   "accept": [
+    "pit viper"
+   ]
+  },
+  {
+   "id": "w:Krait",
+   "name": "Krait",
+   "title": "Krait",
+   "tier": "uncommon",
+   "accept": [
+    "krait"
+   ]
+  },
+  {
+   "id": "w:Timber rattlesnake",
+   "name": "Timber rattlesnake",
+   "title": "Timber rattlesnake",
+   "tier": "uncommon",
+   "accept": [
+    "timber rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Indian cobra",
+   "name": "Indian cobra",
+   "title": "Indian cobra",
+   "tier": "uncommon",
+   "accept": [
+    "indian cobra"
+   ]
+  },
+  {
+   "id": "w:Death adder",
+   "name": "Death adder",
+   "title": "Death adder",
+   "tier": "uncommon",
+   "accept": [
+    "death adder"
+   ]
+  },
+  {
+   "id": "w:Eastern green mamba",
+   "name": "Green mamba",
+   "title": "Eastern green mamba",
+   "tier": "uncommon",
+   "accept": [
+    "eastern green mamba",
+    "green mamba"
+   ]
+  },
+  {
+   "id": "w:Kingsnake",
+   "name": "King snake",
+   "title": "Kingsnake",
+   "tier": "uncommon",
+   "accept": [
+    "king",
+    "king snake",
+    "kingsnake"
+   ]
+  },
+  {
+   "id": "w:Crotalus cerastes",
+   "name": "Sidewinder",
+   "title": "Crotalus cerastes",
+   "tier": "uncommon",
+   "accept": [
+    "crotalus cerastes",
+    "sidewinder",
+    "sidewinder rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Coral reef snakes",
+   "name": "Sea snake",
+   "title": "Coral reef snakes",
+   "tier": "uncommon",
+   "accept": [
+    "coral reef snakes",
+    "sea",
+    "sea snake"
+   ]
+  },
+  {
+   "id": "w:Milk snake",
+   "name": "Milk snake",
+   "title": "Milk snake",
+   "tier": "uncommon",
+   "accept": [
+    "milk",
+    "milk snake"
+   ]
+  },
+  {
+   "id": "w:Crotalus atrox",
+   "name": "Western diamondback",
+   "title": "Crotalus atrox",
+   "tier": "uncommon",
+   "accept": [
+    "crotalus atrox",
+    "diamondback",
+    "western diamondback",
+    "western diamondback rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Rat snake",
+   "name": "Rat snake",
+   "title": "Rat snake",
+   "tier": "uncommon",
+   "accept": [
+    "rat",
+    "rat snake"
+   ]
+  },
+  {
+   "id": "w:Tiger snake",
+   "name": "Tiger snake",
+   "title": "Tiger snake",
+   "tier": "uncommon",
+   "accept": [
+    "tiger",
+    "tiger snake"
+   ]
+  },
+  {
+   "id": "w:Hognose",
+   "name": "Hognose snake",
+   "title": "Hognose",
+   "tier": "uncommon",
+   "accept": [
+    "hognose",
+    "hognose snake"
+   ]
+  },
+  {
+   "id": "w:Spitting cobra",
+   "name": "Spitting cobra",
+   "title": "Spitting cobra",
+   "tier": "uncommon",
+   "accept": [
+    "spitting cobra"
+   ]
+  },
+  {
+   "id": "w:Oxyuranus",
+   "name": "Taipan",
+   "title": "Oxyuranus",
+   "tier": "uncommon",
+   "accept": [
+    "oxyuranus",
+    "taipan"
+   ]
+  },
+  {
+   "id": "w:Emerald tree boa",
+   "name": "Emerald tree boa",
+   "title": "Emerald tree boa",
+   "tier": "rare",
+   "accept": [
+    "emerald tree boa"
+   ]
+  },
+  {
+   "id": "w:Green tree python",
+   "name": "Green tree python",
+   "title": "Green tree python",
+   "tier": "rare",
+   "accept": [
+    "green tree python"
+   ]
+  },
+  {
+   "id": "w:Bullsnake",
+   "name": "Bullsnake",
+   "title": "Bullsnake",
+   "tier": "rare",
+   "accept": [
+    "bullsnake"
+   ]
+  },
+  {
+   "id": "w:Coachwhip",
+   "name": "Coachwhip",
+   "title": "Coachwhip",
+   "tier": "rare",
+   "accept": [
+    "coachwhip"
+   ]
+  },
+  {
+   "id": "w:Russell's viper",
+   "name": "Russell's viper",
+   "title": "Russell's viper",
+   "tier": "rare",
+   "accept": [
+    "russells viper"
+   ]
+  },
+  {
+   "id": "w:Rinkhals",
+   "name": "Rinkhals",
+   "title": "Rinkhals",
+   "tier": "rare",
+   "accept": [
+    "rinkhals"
+   ]
+  },
+  {
+   "id": "w:Saw-scaled viper",
+   "name": "Saw-scaled viper",
+   "title": "Saw-scaled viper",
+   "tier": "rare",
+   "accept": [
+    "saw scaled viper"
+   ]
+  },
+  {
+   "id": "w:Egyptian cobra",
+   "name": "Egyptian cobra",
+   "title": "Egyptian cobra",
+   "tier": "rare",
+   "accept": [
+    "egyptian cobra"
+   ]
+  },
+  {
+   "id": "w:Yellow-bellied sea snake",
+   "name": "Yellow-bellied sea snake",
+   "title": "Yellow-bellied sea snake",
+   "tier": "rare",
+   "accept": [
+    "yellow bellied sea",
+    "yellow bellied sea snake"
+   ]
+  },
+  {
+   "id": "w:Red-bellied black snake",
+   "name": "Red-bellied black snake",
+   "title": "Red-bellied black snake",
+   "tier": "rare",
+   "accept": [
+    "red bellied black",
+    "red bellied black snake"
+   ]
+  },
+  {
+   "id": "w:Smooth snake",
+   "name": "Smooth snake",
+   "title": "Smooth snake",
+   "tier": "rare",
+   "accept": [
+    "smooth",
+    "smooth snake"
+   ]
+  },
+  {
+   "id": "w:Eastern indigo snake",
+   "name": "Eastern indigo snake",
+   "title": "Eastern indigo snake",
+   "tier": "rare",
+   "accept": [
+    "eastern indigo",
+    "eastern indigo snake"
+   ]
+  },
+  {
+   "id": "w:Rainbow boa",
+   "name": "Rainbow boa",
+   "title": "Rainbow boa",
+   "tier": "rare",
+   "accept": [
+    "rainbow boa"
+   ]
+  },
+  {
+   "id": "w:Bothrops asper",
+   "name": "Fer de lance",
+   "title": "Bothrops asper",
+   "tier": "rare",
+   "accept": [
+    "bothrops asper",
+    "fer de lance"
+   ]
+  },
+  {
+   "id": "w:Eastern racer",
+   "name": "Eastern racer",
+   "title": "Eastern racer",
+   "tier": "rare",
+   "accept": [
+    "eastern racer"
+   ]
+  },
+  {
+   "id": "w:Rosy boa",
+   "name": "Rosy boa",
+   "title": "Rosy boa",
+   "tier": "rare",
+   "accept": [
+    "rosy boa"
+   ]
+  },
+  {
+   "id": "w:African rock python",
+   "name": "African rock python",
+   "title": "African rock python",
+   "tier": "rare",
+   "accept": [
+    "african rock python"
+   ]
+  },
+  {
+   "id": "w:Indian python",
+   "name": "Indian python",
+   "title": "Indian python",
+   "tier": "rare",
+   "accept": [
+    "indian python"
+   ]
+  },
+  {
+   "id": "w:Mulga snake",
+   "name": "Mulga snake",
+   "title": "Mulga snake",
+   "tier": "rare",
+   "accept": [
+    "mulga",
+    "mulga snake"
+   ]
+  },
+  {
+   "id": "w:Cape cobra",
+   "name": "Cape cobra",
+   "title": "Cape cobra",
+   "tier": "rare",
+   "accept": [
+    "cape cobra"
+   ]
+  },
+  {
+   "id": "w:Bush viper",
+   "name": "Bush viper",
+   "title": "Bush viper",
+   "tier": "rare",
+   "accept": [
+    "bush viper"
+   ]
+  },
+  {
+   "id": "w:Brown tree snake",
+   "name": "Brown tree snake",
+   "title": "Brown tree snake",
+   "tier": "rare",
+   "accept": [
+    "brown tree",
+    "brown tree snake"
+   ]
+  },
+  {
+   "id": "w:Banded krait",
+   "name": "Banded krait",
+   "title": "Banded krait",
+   "tier": "rare",
+   "accept": [
+    "banded krait"
+   ]
+  },
+  {
+   "id": "w:Scarlet kingsnake",
+   "name": "Scarlet kingsnake",
+   "title": "Scarlet kingsnake",
+   "tier": "rare",
+   "accept": [
+    "scarlet kingsnake"
+   ]
+  },
+  {
+   "id": "w:Golden lancehead",
+   "name": "Golden lancehead",
+   "title": "Golden lancehead",
+   "tier": "rare",
+   "accept": [
+    "golden lancehead"
+   ]
+  },
+  {
+   "id": "w:Blood python",
+   "name": "Blood python",
+   "title": "Blood python",
+   "tier": "rare",
+   "accept": [
+    "blood python"
+   ]
+  },
+  {
+   "id": "w:Mozambique spitting cobra",
+   "name": "Mozambique spitting cobra",
+   "title": "Mozambique spitting cobra",
+   "tier": "rare",
+   "accept": [
+    "mozambique spitting cobra"
+   ]
+  },
+  {
+   "id": "w:California kingsnake",
+   "name": "California kingsnake",
+   "title": "California kingsnake",
+   "tier": "rare",
+   "accept": [
+    "california kingsnake"
+   ]
+  },
+  {
+   "id": "w:Monocled cobra",
+   "name": "Monocled cobra",
+   "title": "Monocled cobra",
+   "tier": "rare",
+   "accept": [
+    "monocled cobra"
+   ]
+  },
+  {
+   "id": "w:Crotalus scutulatus",
+   "name": "Mojave rattlesnake",
+   "title": "Crotalus scutulatus",
+   "tier": "rare",
+   "accept": [
+    "crotalus scutulatus",
+    "mojave rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Morelia spilota",
+   "name": "Carpet python",
+   "title": "Morelia spilota",
+   "tier": "rare",
+   "accept": [
+    "carpet python",
+    "morelia spilota"
+   ]
+  },
+  {
+   "id": "w:Common krait",
+   "name": "Common krait",
+   "title": "Common krait",
+   "tier": "rare",
+   "accept": [
+    "common krait"
+   ]
+  },
+  {
+   "id": "w:Vipera aspis",
+   "name": "Asp",
+   "title": "Vipera aspis",
+   "tier": "rare",
+   "accept": [
+    "asp",
+    "asp viper",
+    "vipera aspis"
+   ]
+  },
+  {
+   "id": "w:Cerastes cerastes",
+   "name": "Horned viper",
+   "title": "Cerastes cerastes",
+   "tier": "rare",
+   "accept": [
+    "cerastes cerastes",
+    "desert horned viper",
+    "horned viper"
+   ]
+  },
+  {
+   "id": "w:Bothriechis schlegelii",
+   "name": "Eyelash viper",
+   "title": "Bothriechis schlegelii",
+   "tier": "rare",
+   "accept": [
+    "bothriechis schlegelii",
+    "eyelash viper"
+   ]
+  },
+  {
+   "id": "w:Rough green snake",
+   "name": "Rough green snake",
+   "title": "Rough green snake",
+   "tier": "buried",
+   "accept": [
+    "rough green",
+    "rough green snake"
+   ]
+  },
+  {
+   "id": "w:Queen snake",
+   "name": "Queen snake",
+   "title": "Queen snake",
+   "tier": "buried",
+   "accept": [
+    "queen",
+    "queen snake"
+   ]
+  },
+  {
+   "id": "w:Aesculapian snake",
+   "name": "Aesculapian snake",
+   "title": "Aesculapian snake",
+   "tier": "buried",
+   "accept": [
+    "aesculapian",
+    "aesculapian snake"
+   ]
+  },
+  {
+   "id": "w:Kenyan sand boa",
+   "name": "Kenyan sand boa",
+   "title": "Kenyan sand boa",
+   "tier": "buried",
+   "accept": [
+    "kenyan sand boa"
+   ]
+  },
+  {
+   "id": "w:Rhinoceros viper",
+   "name": "Rhinoceros viper",
+   "title": "Rhinoceros viper",
+   "tier": "buried",
+   "accept": [
+    "rhinoceros viper"
+   ]
+  },
+  {
+   "id": "w:Forest cobra",
+   "name": "Forest cobra",
+   "title": "Forest cobra",
+   "tier": "buried",
+   "accept": [
+    "forest cobra"
+   ]
+  },
+  {
+   "id": "w:Cape coral snake",
+   "name": "Cape coral snake",
+   "title": "Cape coral snake",
+   "tier": "buried",
+   "accept": [
+    "cape coral",
+    "cape coral snake"
+   ]
+  },
+  {
+   "id": "w:Jararaca",
+   "name": "Jararaca",
+   "title": "Jararaca",
+   "tier": "buried",
+   "accept": [
+    "jararaca"
+   ]
+  },
+  {
+   "id": "w:Banded water snake",
+   "name": "Banded water snake",
+   "title": "Banded water snake",
+   "tier": "buried",
+   "accept": [
+    "banded water",
+    "banded water snake"
+   ]
+  },
+  {
+   "id": "w:Dekay's brown snake",
+   "name": "Dekay's brown snake",
+   "title": "Dekay's brown snake",
+   "tier": "buried",
+   "accept": [
+    "dekays brown",
+    "dekays brown snake"
+   ]
+  },
+  {
+   "id": "w:Dugite",
+   "name": "Dugite",
+   "title": "Dugite",
+   "tier": "buried",
+   "accept": [
+    "dugite"
+   ]
+  },
+  {
+   "id": "w:Western brown snake",
+   "name": "Western brown snake",
+   "title": "Western brown snake",
+   "tier": "buried",
+   "accept": [
+    "western brown",
+    "western brown snake"
+   ]
+  },
+  {
+   "id": "w:Elephant trunk snake",
+   "name": "Elephant trunk snake",
+   "title": "Elephant trunk snake",
+   "tier": "buried",
+   "accept": [
+    "elephant trunk",
+    "elephant trunk snake"
+   ]
+  },
+  {
+   "id": "w:Woma python",
+   "name": "Woma python",
+   "title": "Woma python",
+   "tier": "buried",
+   "accept": [
+    "woma python"
+   ]
+  },
+  {
+   "id": "w:Black-headed python",
+   "name": "Black-headed python",
+   "title": "Black-headed python",
+   "tier": "buried",
+   "accept": [
+    "black headed python"
+   ]
+  },
+  {
+   "id": "w:Olive python",
+   "name": "Olive python",
+   "title": "Olive python",
+   "tier": "buried",
+   "accept": [
+    "olive python"
+   ]
+  },
+  {
+   "id": "w:Children's python",
+   "name": "Children's python",
+   "title": "Children's python",
+   "tier": "buried",
+   "accept": [
+    "childrens python"
+   ]
+  },
+  {
+   "id": "w:Yellow anaconda",
+   "name": "Yellow anaconda",
+   "title": "Yellow anaconda",
+   "tier": "buried",
+   "accept": [
+    "yellow anaconda"
+   ]
+  },
+  {
+   "id": "w:Dumeril's boa",
+   "name": "Dumeril's boa",
+   "title": "Dumeril's boa",
+   "tier": "buried",
+   "accept": [
+    "dumerils boa"
+   ]
+  },
+  {
+   "id": "w:Sunbeam snake",
+   "name": "Sunbeam snake",
+   "title": "Sunbeam snake",
+   "tier": "buried",
+   "accept": [
+    "sunbeam",
+    "sunbeam snake"
+   ]
+  },
+  {
+   "id": "w:Jameson's mamba",
+   "name": "Jameson's mamba",
+   "title": "Jameson's mamba",
+   "tier": "buried",
+   "accept": [
+    "jamesons mamba"
+   ]
+  },
+  {
+   "id": "w:Western green mamba",
+   "name": "Western green mamba",
+   "title": "Western green mamba",
+   "tier": "buried",
+   "accept": [
+    "western green mamba"
+   ]
+  },
+  {
+   "id": "w:Malayan pit viper",
+   "name": "Malayan pit viper",
+   "title": "Malayan pit viper",
+   "tier": "buried",
+   "accept": [
+    "malayan pit viper"
+   ]
+  },
+  {
+   "id": "w:White-lipped pit viper",
+   "name": "White-lipped pit viper",
+   "title": "White-lipped pit viper",
+   "tier": "buried",
+   "accept": [
+    "white lipped pit viper"
+   ]
+  },
+  {
+   "id": "w:Pygmy rattlesnake",
+   "name": "Pygmy rattlesnake",
+   "title": "Pygmy rattlesnake",
+   "tier": "buried",
+   "accept": [
+    "pygmy rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Prairie rattlesnake",
+   "name": "Prairie rattlesnake",
+   "title": "Prairie rattlesnake",
+   "tier": "buried",
+   "accept": [
+    "prairie rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Massasauga",
+   "name": "Massasauga",
+   "title": "Massasauga",
+   "tier": "buried",
+   "accept": [
+    "massasauga"
+   ]
+  },
+  {
+   "id": "w:Tropical rattlesnake",
+   "name": "Tropical rattlesnake",
+   "title": "Tropical rattlesnake",
+   "tier": "buried",
+   "accept": [
+    "tropical rattlesnake"
+   ]
+  },
+  {
+   "id": "w:Nose-horned viper",
+   "name": "Nose-horned viper",
+   "title": "Nose-horned viper",
+   "tier": "buried",
+   "accept": [
+    "nose horned viper"
+   ]
+  },
+  {
+   "id": "w:Levant viper",
+   "name": "Levant viper",
+   "title": "Levant viper",
+   "tier": "buried",
+   "accept": [
+    "levant viper"
+   ]
+  },
+  {
+   "id": "w:Steppe viper",
+   "name": "Steppe viper",
+   "title": "Steppe viper",
+   "tier": "buried",
+   "accept": [
+    "steppe viper"
+   ]
+  },
+  {
+   "id": "w:Rubber boa",
+   "name": "Rubber boa",
+   "title": "Rubber boa",
+   "tier": "buried",
+   "accept": [
+    "rubber boa"
+   ]
+  },
+  {
+   "id": "w:Paradise tree snake",
+   "name": "Paradise tree snake",
+   "title": "Paradise tree snake",
+   "tier": "buried",
+   "accept": [
+    "paradise tree",
+    "paradise tree snake"
+   ]
+  },
+  {
+   "id": "w:Mussurana",
+   "name": "Mussurana",
+   "title": "Mussurana",
+   "tier": "buried",
+   "accept": [
+    "mussurana"
+   ]
+  },
+  {
+   "id": "w:Amazon tree boa",
+   "name": "Amazon tree boa",
+   "title": "Amazon tree boa",
+   "tier": "buried",
+   "accept": [
+    "amazon tree boa"
+   ]
+  },
+  {
+   "id": "w:Cuban boa",
+   "name": "Cuban boa",
+   "title": "Cuban boa",
+   "tier": "buried",
+   "accept": [
+    "cuban boa"
+   ]
+  },
+  {
+   "id": "w:San Francisco garter snake",
+   "name": "San Francisco garter snake",
+   "title": "San Francisco garter snake",
+   "tier": "buried",
+   "accept": [
+    "san francisco garter",
+    "san francisco garter snake"
+   ]
+  },
+  {
+   "id": "w:Common death adder",
+   "name": "Common death adder",
+   "title": "Common death adder",
+   "tier": "buried",
+   "accept": [
+    "common death adder"
+   ]
+  },
+  {
+   "id": "w:Lowland copperhead",
+   "name": "Lowland copperhead",
+   "title": "Lowland copperhead",
+   "tier": "buried",
+   "accept": [
+    "lowland copperhead"
+   ]
+  },
+  {
+   "id": "w:Beaked sea snake",
+   "name": "Beaked sea snake",
+   "title": "Beaked sea snake",
+   "tier": "buried",
+   "accept": [
+    "beaked sea",
+    "beaked sea snake"
+   ]
+  },
+  {
+   "id": "w:Many-banded krait",
+   "name": "Many-banded krait",
+   "title": "Many-banded krait",
+   "tier": "buried",
+   "accept": [
+    "many banded krait"
+   ]
+  },
+  {
+   "id": "w:Chinese cobra",
+   "name": "Chinese cobra",
+   "title": "Chinese cobra",
+   "tier": "buried",
+   "accept": [
+    "chinese cobra"
+   ]
+  },
+  {
+   "id": "w:Javan spitting cobra",
+   "name": "Javan spitting cobra",
+   "title": "Javan spitting cobra",
+   "tier": "buried",
+   "accept": [
+    "javan spitting cobra"
+   ]
+  },
+  {
+   "id": "w:Barbados threadsnake",
+   "name": "Barbados threadsnake",
+   "title": "Barbados threadsnake",
+   "tier": "gem",
+   "accept": [
+    "barbados threadsnake"
+   ]
+  },
+  {
+   "id": "w:Tentacled snake",
+   "name": "Tentacled snake",
+   "title": "Tentacled snake",
+   "tier": "gem",
+   "accept": [
+    "tentacled",
+    "tentacled snake"
+   ]
+  },
+  {
+   "id": "w:Dragon snake",
+   "name": "Dragon snake",
+   "title": "Dragon snake",
+   "tier": "gem",
+   "accept": [
+    "dragon",
+    "dragon snake"
+   ]
+  },
+  {
+   "id": "w:Round Island boa",
+   "name": "Round Island boa",
+   "title": "Round Island boa",
+   "tier": "gem",
+   "accept": [
+    "round island boa"
+   ]
+  },
+  {
+   "id": "w:Brahminy blind snake",
+   "name": "Brahminy blind snake",
+   "title": "Brahminy blind snake",
+   "tier": "gem",
+   "accept": [
+    "brahminy blind",
+    "brahminy blind snake"
+   ]
+  },
+  {
+   "id": "w:Spider-tailed horned viper",
+   "name": "Spider-tailed horned viper",
+   "title": "Spider-tailed horned viper",
+   "tier": "gem",
+   "accept": [
+    "spider tailed horned viper"
+   ]
+  },
+  {
+   "id": "w:Calabar python",
+   "name": "Calabar python",
+   "title": "Calabar python",
+   "tier": "gem",
+   "accept": [
+    "calabar python"
+   ]
+  },
+  {
+   "id": "w:Mexican burrowing python",
+   "name": "Mexican burrowing python",
+   "title": "Mexican burrowing python",
+   "tier": "gem",
+   "accept": [
+    "mexican burrowing python"
+   ]
+  },
+  {
+   "id": "w:Shield-nosed cobra",
+   "name": "Shield-nosed cobra",
+   "title": "Shield-nosed cobra",
+   "tier": "gem",
+   "accept": [
+    "shield nosed cobra"
+   ]
+  },
+  {
+   "id": "w:Mud snake",
+   "name": "Mud snake",
+   "title": "Mud snake",
+   "tier": "gem",
+   "accept": [
+    "mud",
+    "mud snake"
+   ]
+  },
+  {
+   "id": "w:Bandy-bandy",
+   "name": "Bandy-bandy",
+   "title": "Bandy-bandy",
+   "tier": "gem",
+   "accept": [
+    "bandy bandy"
+   ]
+  }
+ ]
+}

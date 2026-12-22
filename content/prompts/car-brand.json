@@ -1,0 +1,1779 @@
+{
+ "id": "car-brand",
+ "prompt": "Name a car brand",
+ "answers": [
+  {
+   "id": "Q53268",
+   "name": "Toyota",
+   "title": "Toyota",
+   "tier": "common",
+   "accept": [
+    "toyota",
+    "toyota jidosha",
+    "toyota jidosha kabushiki kaisha",
+    "toyota jidosha kabushiki kaisha toyota",
+    "toyota jidosha kk",
+    "toyota motor",
+    "toyota motor corporation",
+    "toyotacom",
+    "toyotas",
+    "toyta"
+   ]
+  },
+  {
+   "id": "Q44294",
+   "name": "Ford Motor Company",
+   "title": "Ford Motor Company",
+   "tier": "common",
+   "accept": [
+    "fomoco",
+    "ford",
+    "ford company",
+    "ford motor",
+    "ford motor co",
+    "ford motor comp",
+    "ford motor company",
+    "ford motor corporation",
+    "ford motors"
+   ]
+  },
+  {
+   "id": "Q26678",
+   "name": "BMW",
+   "title": "BMW",
+   "tier": "common",
+   "accept": [
+    "bavarian motor works",
+    "bayerische motoren werke ag",
+    "bayerische motoren werke aktiengesellschaft",
+    "bayerische motorenwerke",
+    "bayrische motoren werke",
+    "bmw",
+    "bmw ag"
+   ]
+  },
+  {
+   "id": "Q36008",
+   "name": "Mercedes-Benz",
+   "title": "Mercedes-Benz",
+   "tier": "common",
+   "accept": [
+    "benz",
+    "mercades benz",
+    "mercedes",
+    "mercedes benz",
+    "mercedes benz ag",
+    "mercedes benzcom",
+    "mercedesbenz",
+    "mercedez benz"
+   ]
+  },
+  {
+   "id": "Q27586",
+   "name": "Ferrari",
+   "title": "Ferrari",
+   "tier": "common",
+   "accept": [
+    "farrari",
+    "ferari",
+    "ferarri",
+    "ferarris",
+    "ferrari",
+    "ferrari nv",
+    "ferrari spa",
+    "ferraricom",
+    "ferraris"
+   ]
+  },
+  {
+   "id": "Q478214",
+   "name": "Tesla, Inc.",
+   "title": "Tesla, Inc.",
+   "tier": "common",
+   "accept": [
+    "t sla",
+    "t3sla",
+    "tesla",
+    "tesla inc",
+    "tesla india",
+    "tesla motors",
+    "tesla motors inc",
+    "tesla motors netherlands bv",
+    "tsla"
+   ]
+  },
+  {
+   "id": "Q9584",
+   "name": "Honda",
+   "title": "Honda",
+   "tier": "common",
+   "accept": [
+    "honda",
+    "honda giken kogyo",
+    "honda giken kogyo kk",
+    "honda motor co ltd",
+    "honda motor co ltd tokyo",
+    "honda motor company ltd"
+   ]
+  },
+  {
+   "id": "Q23317",
+   "name": "Audi",
+   "title": "Audi",
+   "tier": "common",
+   "accept": [
+    "audi",
+    "audi ag",
+    "audi ag ingolstadt"
+   ]
+  },
+  {
+   "id": "Q35886",
+   "name": "Lamborghini",
+   "title": "Lamborghini",
+   "tier": "known",
+   "accept": [
+    "automobili lamborghini spa",
+    "lamberghini",
+    "lambergini",
+    "lamboghini",
+    "lambogini",
+    "lamborghini",
+    "lamborghini spa",
+    "lamborghinicom",
+    "lamborghinis",
+    "lamborginhi",
+    "lamborgini",
+    "lambourghini",
+    "lambourgini",
+    "lambroghini",
+    "lamburgini",
+    "lumborgini"
+   ]
+  },
+  {
+   "id": "Q40993",
+   "name": "Porsche",
+   "title": "Porsche",
+   "tier": "known",
+   "accept": [
+    "dr ing hc f porsche ag",
+    "porche",
+    "porsche",
+    "porsche ag",
+    "porschede",
+    "porsches",
+    "porsh",
+    "porshe"
+   ]
+  },
+  {
+   "id": "Q20165",
+   "name": "Nissan",
+   "title": "Nissan",
+   "tier": "known",
+   "accept": [
+    "nissan",
+    "nissan jidosha kabushiki gaisha",
+    "nissan motor co",
+    "nissan motor co ltd",
+    "nissan motor company",
+    "nissan motor company ltd",
+    "nissan motors"
+   ]
+  },
+  {
+   "id": "Q246",
+   "name": "Volkswagen",
+   "title": "Volkswagen",
+   "tier": "known",
+   "accept": [
+    "folkswagon",
+    "v w",
+    "volks wagen",
+    "volkswagen",
+    "volkswagen car",
+    "volkswagen cars",
+    "volkswagen ev",
+    "volkswagens",
+    "volkswagon",
+    "vw"
+   ]
+  },
+  {
+   "id": "Q29570",
+   "name": "Chevrolet",
+   "title": "Chevrolet",
+   "tier": "known",
+   "accept": [
+    "cheverolet",
+    "chevolet",
+    "chevrolet",
+    "chevroletcom",
+    "chevrolets",
+    "chevy",
+    "shevrolet"
+   ]
+  },
+  {
+   "id": "Q55931",
+   "name": "Hyundai Motor Company",
+   "title": "Hyundai Motor Company",
+   "tier": "known",
+   "accept": [
+    "hyeondae",
+    "hyondae",
+    "hyundai",
+    "hyundai motor",
+    "hyundai motor co",
+    "hyundai motor company",
+    "hyundai motor corporation",
+    "hyundai motor europe",
+    "hyundaicom"
+   ]
+  },
+  {
+   "id": "Q35349",
+   "name": "Kia",
+   "title": "Kia",
+   "tier": "known",
+   "accept": [
+    "kia",
+    "kia corp",
+    "kia corporation",
+    "kia motors",
+    "kia motors corporation",
+    "kia motors corporation seoul",
+    "kyungsung precision industry"
+   ]
+  },
+  {
+   "id": "Q30113",
+   "name": "Jeep",
+   "title": "Jeep",
+   "tier": "known",
+   "accept": [
+    "jeeep",
+    "jeep",
+    "jeeps"
+   ]
+  },
+  {
+   "id": "Q35996",
+   "name": "Mazda",
+   "title": "Mazda",
+   "tier": "known",
+   "accept": [
+    "masda",
+    "matsuda kabushiki gaisha",
+    "mazda",
+    "mazda motor",
+    "mazda motor corporation"
+   ]
+  },
+  {
+   "id": "Q27401",
+   "name": "Bugatti",
+   "title": "Bugatti",
+   "tier": "known",
+   "accept": [
+    "automobiles ettore bugatti",
+    "bugati",
+    "bugatti",
+    "bugatti 8",
+    "buggati",
+    "buggatti"
+   ]
+  },
+  {
+   "id": "Q215293",
+   "name": "Volvo Cars",
+   "title": "Volvo Cars",
+   "tier": "known",
+   "accept": [
+    "volvo",
+    "volvo car",
+    "volvo car ab",
+    "volvo car corporation ab",
+    "volvo car group",
+    "volvo cars"
+   ]
+  },
+  {
+   "id": "Q35907",
+   "name": "Land Rover",
+   "title": "Land Rover",
+   "tier": "known",
+   "accept": [
+    "land rover",
+    "land rover ltd",
+    "land rovers",
+    "landrover"
+   ]
+  },
+  {
+   "id": "Q234803",
+   "name": "Rolls-Royce Motor Cars",
+   "title": "Rolls-Royce Motor Cars",
+   "tier": "known",
+   "accept": [
+    "rolls royce",
+    "rolls royce motor cars",
+    "rolls royce motor cars limited"
+   ]
+  },
+  {
+   "id": "Q27224",
+   "name": "Bentley",
+   "title": "Bentley",
+   "tier": "known",
+   "accept": [
+    "bentley",
+    "bentley motors"
+   ]
+  },
+  {
+   "id": "Q30055",
+   "name": "Jaguar Cars",
+   "title": "Jaguar Cars",
+   "tier": "known",
+   "accept": [
+    "jag",
+    "jaguar",
+    "jaguar car",
+    "jaguar cars",
+    "jaguar cars ltd",
+    "jaguarcom"
+   ]
+  },
+  {
+   "id": "Q35919",
+   "name": "Lexus",
+   "title": "Lexus",
+   "tier": "known",
+   "accept": [
+    "lexus"
+   ]
+  },
+  {
+   "id": "Q27597",
+   "name": "Fiat Automobiles",
+   "title": "Fiat",
+   "tier": "known",
+   "accept": [
+    "fabbrica italiana automobili torino",
+    "fiat",
+    "fiat automobiles",
+    "fiat automobiles spa"
+   ]
+  },
+  {
+   "id": "Q172741",
+   "name": "Subaru",
+   "title": "Subaru",
+   "tier": "known",
+   "accept": [
+    "subaru",
+    "suburu"
+   ]
+  },
+  {
+   "id": "Q27564",
+   "name": "Dodge",
+   "title": "Dodge",
+   "tier": "uncommon",
+   "accept": [
+    "dadge",
+    "dodge",
+    "dodge brothers"
+   ]
+  },
+  {
+   "id": "Q36033",
+   "name": "Mitsubishi Motors",
+   "title": "Mitsubishi Motors",
+   "tier": "uncommon",
+   "accept": [
+    "mitsubishi",
+    "mitsubishi cars",
+    "mitsubishi jidosha",
+    "mitsubishi jidosha kogyo",
+    "mitsubishi jidosha kogyo kk",
+    "mitsubishi logo",
+    "mitsubishi motor",
+    "mitsubishi motors",
+    "mitsubishi motors corporation"
+   ]
+  },
+  {
+   "id": "Q181642",
+   "name": "Suzuki",
+   "title": "Suzuki",
+   "tier": "uncommon",
+   "accept": [
+    "suzki",
+    "suzuki",
+    "suzuki kabushiki kaisha",
+    "suzuki loom works",
+    "suzuki motor",
+    "suzuki motor corporation",
+    "suzukicom",
+    "szki",
+    "szuki"
+   ]
+  },
+  {
+   "id": "Q6742",
+   "name": "Peugeot",
+   "title": "Peugeot",
+   "tier": "uncommon",
+   "accept": [
+    "pegueot",
+    "peueot",
+    "peugeot",
+    "peugeot automobiles",
+    "peugeot uk",
+    "peugeotcom",
+    "peugot",
+    "puegeot",
+    "pugeot"
+   ]
+  },
+  {
+   "id": "Q6686",
+   "name": "Renault",
+   "title": "Renault",
+   "tier": "uncommon",
+   "accept": [
+    "groupe renault",
+    "renault",
+    "renault sa"
+   ]
+  },
+  {
+   "id": "Q27436",
+   "name": "Cadillac",
+   "title": "Cadillac",
+   "tier": "uncommon",
+   "accept": [
+    "cadallac",
+    "cadilac",
+    "cadillac",
+    "cadillac motor car division",
+    "cadillacs",
+    "cadillick"
+   ]
+  },
+  {
+   "id": "Q116232",
+   "name": "Mini",
+   "title": "Mini (marque)",
+   "tier": "uncommon",
+   "accept": [
+    "mini",
+    "mini marque"
+   ]
+  },
+  {
+   "id": "Q1351854",
+   "name": "McLaren Automotive",
+   "title": "McLaren Automotive",
+   "tier": "uncommon",
+   "accept": [
+    "mclaren",
+    "mclaren automobile",
+    "mclaren automotive",
+    "mclaren automotive limited",
+    "mclaren cars",
+    "mclaren cars limited",
+    "tag mclaren research and development limited"
+   ]
+  },
+  {
+   "id": "Q27074",
+   "name": "Aston Martin",
+   "title": "Aston Martin",
+   "tier": "uncommon",
+   "accept": [
+    "aston martin",
+    "aston martin holdings",
+    "aston martin lagonda",
+    "aston martin lagonda global holdings",
+    "aston martin lagonda holdings",
+    "aston martin lagonda holdings plc",
+    "aston martin lagonda limited",
+    "aston martins",
+    "aston matrin",
+    "astonmartin"
+   ]
+  },
+  {
+   "id": "Q35962",
+   "name": "Maserati",
+   "title": "Maserati",
+   "tier": "uncommon",
+   "accept": [
+    "masarati",
+    "maserati",
+    "maserati 4c",
+    "maserati spa",
+    "maseraticom"
+   ]
+  },
+  {
+   "id": "Q26921",
+   "name": "Alfa Romeo",
+   "title": "Alfa Romeo",
+   "tier": "uncommon",
+   "accept": [
+    "alfa",
+    "alfa romeo",
+    "alfa romeo automobiles spa",
+    "alfa romeo spa",
+    "alfa romeo v8",
+    "alfa romeos",
+    "alfaromeo",
+    "alfaromeocom",
+    "alpha romeo",
+    "anonima lombarda fabbrica automobili"
+   ]
+  },
+  {
+   "id": "Q6746",
+   "name": "Citroën",
+   "title": "Citroën",
+   "tier": "uncommon",
+   "accept": [
+    "automobiles citroen sa",
+    "citreon",
+    "citroeen",
+    "citroen",
+    "citroen d5",
+    "citroencom"
+   ]
+  },
+  {
+   "id": "Q29637",
+   "name": "Skoda Auto",
+   "title": "Škoda Auto",
+   "tier": "uncommon",
+   "accept": [
+    "automobilovy koncern skoda as",
+    "skoda",
+    "skoda auto",
+    "skoda auto as",
+    "skoda automobilova as"
+   ]
+  },
+  {
+   "id": "Q188217",
+   "name": "SEAT",
+   "title": "SEAT",
+   "tier": "uncommon",
+   "accept": [
+    "seat",
+    "seat sa",
+    "sociedad espanola de automoviles de turismo"
+   ]
+  },
+  {
+   "id": "Q40966",
+   "name": "Opel",
+   "title": "Opel",
+   "tier": "uncommon",
+   "accept": [
+    "opel",
+    "opel automobile gmbh"
+   ]
+  },
+  {
+   "id": "Q27423",
+   "name": "BYD Auto",
+   "title": "BYD Auto",
+   "tier": "uncommon",
+   "accept": [
+    "build your dreams",
+    "byd",
+    "byd auto",
+    "bydauto"
+   ]
+  },
+  {
+   "id": "Q28993",
+   "name": "GMC",
+   "title": "GMC (automobile)",
+   "tier": "uncommon",
+   "accept": [
+    "gmc",
+    "gmc automobiles",
+    "gmc vehicles"
+   ]
+  },
+  {
+   "id": "Q27415",
+   "name": "Buick",
+   "title": "Buick",
+   "tier": "uncommon",
+   "accept": [
+    "buick",
+    "buicks"
+   ]
+  },
+  {
+   "id": "Q181114",
+   "name": "Chrysler",
+   "title": "Chrysler",
+   "tier": "uncommon",
+   "accept": [
+    "chrsyler",
+    "chrysler",
+    "chrysler 72",
+    "chrysler group",
+    "chrysler llc",
+    "chrystler",
+    "crysler",
+    "daimlerchrysler usa",
+    "fca north america",
+    "fca us",
+    "fca us llc",
+    "fiat chrysler automobiles north america",
+    "fiat chrysler automobiles us",
+    "stellantis north america"
+   ]
+  },
+  {
+   "id": "Q53097",
+   "name": "Acura",
+   "title": "Acura",
+   "tier": "uncommon",
+   "accept": [
+    "accura",
+    "acura",
+    "acura brand"
+   ]
+  },
+  {
+   "id": "Q29714",
+   "name": "Infiniti",
+   "title": "Infiniti",
+   "tier": "uncommon",
+   "accept": [
+    "infiniti"
+   ]
+  },
+  {
+   "id": "Q216796",
+   "name": "Lincoln Motor Company",
+   "title": "Lincoln Motor Company",
+   "tier": "uncommon",
+   "accept": [
+    "lincoln",
+    "lincoln ford",
+    "lincoln motor co",
+    "lincoln motor company"
+   ]
+  },
+  {
+   "id": "Q59187",
+   "name": "Vauxhall Motors",
+   "title": "Vauxhall Motors",
+   "tier": "uncommon",
+   "accept": [
+    "general motors uk limited",
+    "gmuk",
+    "vauxhall",
+    "vauxhall motor cars",
+    "vauxhall motors"
+   ]
+  },
+  {
+   "id": "Q165708",
+   "name": "Ram Trucks",
+   "title": "Ram Trucks",
+   "tier": "uncommon",
+   "accept": [
+    "ram",
+    "ram trucks"
+   ]
+  },
+  {
+   "id": "Q40990",
+   "name": "Pontiac",
+   "title": "Pontiac (automobile)",
+   "tier": "rare",
+   "accept": [
+    "pontiac",
+    "pontiac automobiles",
+    "pontiac cars"
+   ]
+  },
+  {
+   "id": "Q213487",
+   "name": "Hummer",
+   "title": "Hummer",
+   "tier": "rare",
+   "accept": [
+    "hummer",
+    "hummers"
+   ]
+  },
+  {
+   "id": "Q173082",
+   "name": "Dacia",
+   "title": "Dacia",
+   "tier": "rare",
+   "accept": [
+    "dacia",
+    "dakia"
+   ]
+  },
+  {
+   "id": "Q29803",
+   "name": "Isuzu",
+   "title": "Isuzu",
+   "tier": "rare",
+   "accept": [
+    "isuzu",
+    "isuzu jidosha kabushiki kaisha",
+    "isuzu motors",
+    "izuzu"
+   ]
+  },
+  {
+   "id": "Q27511",
+   "name": "Daihatsu",
+   "title": "Daihatsu",
+   "tier": "rare",
+   "accept": [
+    "daihatsu"
+   ]
+  },
+  {
+   "id": "Q35935",
+   "name": "Lotus Cars",
+   "title": "Lotus Cars",
+   "tier": "rare",
+   "accept": [
+    "lotus",
+    "lotus cars",
+    "lotus cars limited"
+   ]
+  },
+  {
+   "id": "Q48957",
+   "name": "Saab Automobile",
+   "title": "Saab Automobile",
+   "tier": "rare",
+   "accept": [
+    "project 92",
+    "saab",
+    "saab automobile",
+    "saab automobile ab",
+    "saab automotive",
+    "svenska aeroplan aktiebolaget",
+    "x9248"
+   ]
+  },
+  {
+   "id": "Q35676",
+   "name": "Lada",
+   "title": "Lada",
+   "tier": "rare",
+   "accept": [
+    "lada",
+    "ladaru"
+   ]
+  },
+  {
+   "id": "Q188514",
+   "name": "Tata Motors",
+   "title": "Tata Motors",
+   "tier": "rare",
+   "accept": [
+    "tata",
+    "tata motor",
+    "tata motors",
+    "tata motors limited",
+    "tata motors ltd",
+    "tml commercial vehicles"
+   ]
+  },
+  {
+   "id": "Q21451523",
+   "name": "Genesis Motor",
+   "title": "Genesis Motor",
+   "tier": "rare",
+   "accept": [
+    "genesis",
+    "genesis motor",
+    "genesis motor llc",
+    "genesis motors",
+    "genesiscom"
+   ]
+  },
+  {
+   "id": "Q4047174",
+   "name": "Polestar",
+   "title": "Polestar",
+   "tier": "rare",
+   "accept": [
+    "polestar",
+    "polestar ab",
+    "polestar performance ab",
+    "polestar racing"
+   ]
+  },
+  {
+   "id": "Q7338847",
+   "name": "Rivian",
+   "title": "Rivian",
+   "tier": "rare",
+   "accept": [
+    "avera automotive",
+    "mainstream motors",
+    "rivian",
+    "rivian automotive"
+   ]
+  },
+  {
+   "id": "Q28027517",
+   "name": "Lucid Motors",
+   "title": "Lucid Motors",
+   "tier": "rare",
+   "accept": [
+    "atieva",
+    "lucid",
+    "lucid motors"
+   ]
+  },
+  {
+   "id": "Q156490",
+   "name": "Smart",
+   "title": "Smart (marque)",
+   "tier": "rare",
+   "accept": [
+    "micro compact car",
+    "smart",
+    "swatch mercedes art"
+   ]
+  },
+  {
+   "id": "Q1881443",
+   "name": "MG Motor",
+   "title": "MG Motor",
+   "tier": "rare",
+   "accept": [
+    "mg",
+    "mg motor",
+    "mg motor uk",
+    "mg motors",
+    "morris garages"
+   ]
+  },
+  {
+   "id": "Q35594",
+   "name": "Koenigsegg",
+   "title": "Koenigsegg",
+   "tier": "rare",
+   "accept": [
+    "koeniggsegg",
+    "koenigseg",
+    "koenigsegg",
+    "koenigsegg ab",
+    "koenigsegg automotive",
+    "koenigsegg automotive ab",
+    "koeninsegg"
+   ]
+  },
+  {
+   "id": "Q749239",
+   "name": "Pagani",
+   "title": "Pagani Automobili",
+   "tier": "rare",
+   "accept": [
+    "pagani",
+    "pagani automobili",
+    "pagani automobili spa",
+    "pagani spa",
+    "paganicom"
+   ]
+  },
+  {
+   "id": "Q35896",
+   "name": "Lancia",
+   "title": "Lancia",
+   "tier": "rare",
+   "accept": [
+    "lancia",
+    "lancia automobiles spa"
+   ]
+  },
+  {
+   "id": "Q27483",
+   "name": "Daewoo Motors",
+   "title": "Daewoo Motors",
+   "tier": "rare",
+   "accept": [
+    "daewoo",
+    "daewoo motor",
+    "daewoo motors",
+    "gm daewoo",
+    "gm daewoo motors"
+   ]
+  },
+  {
+   "id": "Q848620",
+   "name": "Rover Company",
+   "title": "Rover Company",
+   "tier": "rare",
+   "accept": [
+    "rover",
+    "rover company"
+   ]
+  },
+  {
+   "id": "Q848059",
+   "name": "Mahindra & Mahindra",
+   "title": "Mahindra & Mahindra",
+   "tier": "rare",
+   "accept": [
+    "k c mahindra",
+    "mahindra",
+    "mahindra and mahindra",
+    "mahindra and mahindra limited"
+   ]
+  },
+  {
+   "id": "Q569235",
+   "name": "Saturn Corporation",
+   "title": "Saturn Corporation",
+   "tier": "rare",
+   "accept": [
+    "saturn",
+    "saturn corporation"
+   ]
+  },
+  {
+   "id": "Q204327",
+   "name": "Oldsmobile",
+   "title": "Oldsmobile",
+   "tier": "rare",
+   "accept": [
+    "oldsmobile",
+    "oldsmobiles"
+   ]
+  },
+  {
+   "id": "Q1124857",
+   "name": "Plymouth",
+   "title": "Plymouth (automobile)",
+   "tier": "rare",
+   "accept": [
+    "plymouth",
+    "plymouth automobiles",
+    "plymouth car",
+    "plymouth vehicles"
+   ]
+  },
+  {
+   "id": "Q35989",
+   "name": "Maybach",
+   "title": "Maybach",
+   "tier": "rare",
+   "accept": [
+    "maybach",
+    "maybachcom",
+    "maybachs",
+    "mayback"
+   ]
+  },
+  {
+   "id": "Q591001",
+   "name": "Chery",
+   "title": "Chery",
+   "tier": "rare",
+   "accept": [
+    "chery",
+    "chery automobile",
+    "chirey",
+    "qirui"
+   ]
+  },
+  {
+   "id": "Q739000",
+   "name": "Geely",
+   "title": "Geely",
+   "tier": "rare",
+   "accept": [
+    "geely",
+    "geely holding group",
+    "jeely",
+    "zgh",
+    "zhejiang geely holding group",
+    "zhejiang geely holding group co ltd"
+   ]
+  },
+  {
+   "id": "Q29921278",
+   "name": "NIO",
+   "title": "Nio Inc.",
+   "tier": "rare",
+   "accept": [
+    "nio",
+    "nio inc"
+   ]
+  },
+  {
+   "id": "Q1241608",
+   "name": "DeLorean Motor Company",
+   "title": "DeLorean Motor Company",
+   "tier": "rare",
+   "accept": [
+    "de lorean motor company",
+    "delorean",
+    "delorean motor company",
+    "dmc"
+   ]
+  },
+  {
+   "id": "Q1134042",
+   "name": "Range Rover",
+   "title": "Range Rover",
+   "tier": "rare",
+   "accept": [
+    "land rover range rover",
+    "range rover",
+    "range rover ii",
+    "range rovers",
+    "rangerover"
+   ]
+  },
+  {
+   "id": "Q8352675",
+   "name": "Cupra",
+   "title": "Cupra (marque)",
+   "tier": "buried",
+   "accept": [
+    "cupra",
+    "seat cupra"
+   ]
+  },
+  {
+   "id": "Q16040593",
+   "name": "DS Automobiles",
+   "title": "DS Automobiles",
+   "tier": "buried",
+   "accept": [
+    "ds automobiles",
+    "ds automotive"
+   ]
+  },
+  {
+   "id": "Q153681",
+   "name": "Trabant",
+   "title": "Trabant",
+   "tier": "buried",
+   "accept": [
+    "traban",
+    "trabant",
+    "trabi",
+    "trebant"
+   ]
+  },
+  {
+   "id": "Q503487",
+   "name": "Scion",
+   "title": "Scion (automobile)",
+   "tier": "buried",
+   "accept": [
+    "scion"
+   ]
+  },
+  {
+   "id": "Q27543",
+   "name": "Datsun",
+   "title": "Datsun",
+   "tier": "buried",
+   "accept": [
+    "datson",
+    "datsun"
+   ]
+  },
+  {
+   "id": "Q827306",
+   "name": "Proton Holdings",
+   "title": "Proton Holdings",
+   "tier": "buried",
+   "accept": [
+    "phb",
+    "proton",
+    "proton holdings",
+    "proton holdings berhad",
+    "proton holdings bhd"
+   ]
+  },
+  {
+   "id": "Q29281",
+   "name": "Holden",
+   "title": "Holden",
+   "tier": "buried",
+   "accept": [
+    "general motors holdens ltd",
+    "gm holden",
+    "gm holden ltd holden",
+    "holden",
+    "holden ltd"
+   ]
+  },
+  {
+   "id": "Q1117001",
+   "name": "Great Wall Motor",
+   "title": "Great Wall Motor",
+   "tier": "buried",
+   "accept": [
+    "great wall",
+    "great wall auto",
+    "great wall motor",
+    "great wall motor co ltd",
+    "great wall motor company",
+    "great wall motor company limited",
+    "great wall motors",
+    "gwm"
+   ]
+  },
+  {
+   "id": "Q63035278",
+   "name": "Xpeng",
+   "title": "XPeng",
+   "tier": "buried",
+   "accept": [
+    "xiaopeng motors",
+    "xpeng",
+    "xpeng inc",
+    "xpeng motors"
+   ]
+  },
+  {
+   "id": "Q1420893",
+   "name": "Fisker Inc.",
+   "title": "Fisker Inc.",
+   "tier": "buried",
+   "accept": [
+    "fisker",
+    "fisker inc"
+   ]
+  },
+  {
+   "id": "Q7334368",
+   "name": "Rimac Automobili",
+   "title": "Rimac Automobili",
+   "tier": "buried",
+   "accept": [
+    "rimac",
+    "rimac automobile",
+    "rimac automobiles",
+    "rimac automobili",
+    "rimac automobilli",
+    "rimac concept s"
+   ]
+  },
+  {
+   "id": "Q26944",
+   "name": "Alpine",
+   "title": "Automobiles Alpine",
+   "tier": "buried",
+   "accept": [
+    "alpine",
+    "alpine renault",
+    "societe des automobiles alpine sas"
+   ]
+  },
+  {
+   "id": "Q1140388",
+   "name": "Triumph Motor Company",
+   "title": "Triumph Motor Company",
+   "tier": "buried",
+   "accept": [
+    "triumph",
+    "triumph motor company"
+   ]
+  },
+  {
+   "id": "Q781156",
+   "name": "Austin Motor Company",
+   "title": "Austin Motor Company",
+   "tier": "buried",
+   "accept": [
+    "austin",
+    "austin company",
+    "austin motor company",
+    "austin motor company limited"
+   ]
+  },
+  {
+   "id": "Q938876",
+   "name": "Studebaker",
+   "title": "Studebaker",
+   "tier": "buried",
+   "accept": [
+    "studebaker",
+    "studebaker cars"
+   ]
+  },
+  {
+   "id": "Q40971",
+   "name": "Packard",
+   "title": "Packard",
+   "tier": "buried",
+   "accept": [
+    "packard",
+    "packard motor car company"
+   ]
+  },
+  {
+   "id": "Q963718",
+   "name": "Maruti Suzuki",
+   "title": "Maruti Suzuki",
+   "tier": "buried",
+   "accept": [
+    "maruti",
+    "maruti suzuki",
+    "maruti suzuki india",
+    "maruti suzuki india limited",
+    "maruti udyog",
+    "maruti udyog limited",
+    "marutisuzuki"
+   ]
+  },
+  {
+   "id": "Q221869",
+   "name": "SsangYong Motor",
+   "title": "KG Mobility",
+   "tier": "buried",
+   "accept": [
+    "kg mobility",
+    "kgm",
+    "ssang yong",
+    "ssangyong",
+    "ssangyong motor",
+    "ssangyong motors",
+    "ssanyong"
+   ]
+  },
+  {
+   "id": "Q1476369",
+   "name": "Perodua",
+   "title": "Perodua",
+   "tier": "buried",
+   "accept": [
+    "perodua"
+   ]
+  },
+  {
+   "id": "Q613883",
+   "name": "Mercury",
+   "title": "Mercury (automobile)",
+   "tier": "buried",
+   "accept": [
+    "ford motor company mercury division",
+    "mercury",
+    "mercury automobile",
+    "mercury division",
+    "mercury v8"
+   ]
+  },
+  {
+   "id": "Q27790533",
+   "name": "Haval",
+   "title": "Haval",
+   "tier": "buried",
+   "accept": [
+    "haval"
+   ]
+  },
+  {
+   "id": "Q106621124",
+   "name": "Zeekr",
+   "title": "Zeekr",
+   "tier": "buried",
+   "accept": [
+    "zeekr",
+    "zhejiang zeekr intelligent technology co ltd"
+   ]
+  },
+  {
+   "id": "Q98139925",
+   "name": "Li Auto",
+   "title": "Li Auto",
+   "tier": "buried",
+   "accept": [
+    "beijing chj information technology co ltd",
+    "beijing co wheels technology co ltd",
+    "leading ideal inc",
+    "li auto",
+    "li auto inc",
+    "li xiang"
+   ]
+  },
+  {
+   "id": "Q26823",
+   "name": "Abarth",
+   "title": "Abarth",
+   "tier": "buried",
+   "accept": [
+    "abarth"
+   ]
+  },
+  {
+   "id": "Q202888",
+   "name": "Ariel Motor Company",
+   "title": "Ariel Motor Company",
+   "tier": "buried",
+   "accept": [
+    "ariel",
+    "ariel motor company",
+    "ariel motor company ltd"
+   ]
+  },
+  {
+   "id": "Q1165625",
+   "name": "Morgan Motor Company",
+   "title": "Morgan Motor Company",
+   "tier": "buried",
+   "accept": [
+    "morgan",
+    "morgan motor company"
+   ]
+  },
+  {
+   "id": "Q838832",
+   "name": "Caterham Cars",
+   "title": "Caterham Cars",
+   "tier": "buried",
+   "accept": [
+    "caterham",
+    "caterham cars",
+    "caterham cars ltd",
+    "caterhams"
+   ]
+  },
+  {
+   "id": "Q46937",
+   "name": "TVR",
+   "title": "TVR",
+   "tier": "buried",
+   "accept": [
+    "tvr"
+   ]
+  },
+  {
+   "id": "Q4167479",
+   "name": "Reliant",
+   "title": "Reliant",
+   "tier": "buried",
+   "accept": [
+    "reliant"
+   ]
+  },
+  {
+   "id": "Q226483",
+   "name": "AMC",
+   "title": "AMC",
+   "tier": "buried",
+   "accept": [
+    "amc"
+   ]
+  },
+  {
+   "id": "Q1422710",
+   "name": "Hindustan Motors",
+   "title": "Hindustan Motors",
+   "tier": "buried",
+   "accept": [
+    "hindustan motors",
+    "hindustan motors limited"
+   ]
+  },
+  {
+   "id": "Q27582",
+   "name": "Duesenberg",
+   "title": "Duesenberg",
+   "tier": "buried",
+   "accept": [
+    "deusenberg",
+    "duesenberg",
+    "duesenburg",
+    "dusenberg",
+    "dusenburg"
+   ]
+  },
+  {
+   "id": "Q13635788",
+   "name": "Hennessey Performance Engineering",
+   "title": "Hennessey Performance Engineering",
+   "tier": "buried",
+   "accept": [
+    "hennessey",
+    "hennessey performance engineering",
+    "hpe"
+   ]
+  },
+  {
+   "id": "Q1361906",
+   "name": "Saleen",
+   "title": "Saleen",
+   "tier": "buried",
+   "accept": [
+    "saleen"
+   ]
+  },
+  {
+   "id": "Q776997",
+   "name": "Morris Motors",
+   "title": "Morris Motors",
+   "tier": "buried",
+   "accept": [
+    "morris",
+    "morris motor",
+    "morris motors"
+   ]
+  },
+  {
+   "id": "Q27555283",
+   "name": "Lynk & Co",
+   "title": "Lynk & Co",
+   "tier": "buried",
+   "accept": [
+    "lynk and co"
+   ]
+  },
+  {
+   "id": "Q108757682",
+   "name": "Ineos Automotive",
+   "title": "Ineos Automotive",
+   "tier": "buried",
+   "accept": [
+    "ineos",
+    "ineos automotive",
+    "ineos automotive limited"
+   ]
+  },
+  {
+   "id": "Q56660561",
+   "name": "VinFast",
+   "title": "VinFast",
+   "tier": "buried",
+   "accept": [
+    "vin fast",
+    "vinfast"
+   ]
+  },
+  {
+   "id": "Q6039733",
+   "name": "Togg",
+   "title": "Togg",
+   "tier": "buried",
+   "accept": [
+    "togg",
+    "turkeys automobile joint venture group inc"
+   ]
+  },
+  {
+   "id": "Q29366",
+   "name": "Changan Automobile",
+   "title": "Changan Automobile",
+   "tier": "buried",
+   "accept": [
+    "chanagan",
+    "changan",
+    "changan auto",
+    "changan automobile",
+    "changan automobile co ltd",
+    "changan automobile company",
+    "changan automobile group",
+    "china changan automobile",
+    "china changan automobile group",
+    "chongqing changan automobile co ltd"
+   ]
+  },
+  {
+   "id": "Q910401",
+   "name": "SAIC Motor",
+   "title": "SAIC Motor",
+   "tier": "buried",
+   "accept": [
+    "saic",
+    "saic motor",
+    "saic motor corp",
+    "saic motor corporation limited",
+    "shanghai automotive industry corporation"
+   ]
+  },
+  {
+   "id": "Q1552770",
+   "name": "GAC Group",
+   "title": "GAC Group",
+   "tier": "buried",
+   "accept": [
+    "gac",
+    "gac group",
+    "guangzhou automobile group"
+   ]
+  },
+  {
+   "id": "Q123574937",
+   "name": "Xiaomi Auto",
+   "title": "Xiaomi Auto",
+   "tier": "buried",
+   "accept": [
+    "xiaomi",
+    "xiaomi auto",
+    "xiaomi automobile co ltd",
+    "xiaomi ev"
+   ]
+  },
+  {
+   "id": "Q1542124",
+   "name": "Noble Automotive",
+   "title": "Noble Automotive",
+   "tier": "gem",
+   "accept": [
+    "noble",
+    "noble automotive",
+    "noble automotive ltd"
+   ]
+  },
+  {
+   "id": "Q1554515",
+   "name": "Gumpert",
+   "title": "Gumpert",
+   "tier": "gem",
+   "accept": [
+    "gumpert"
+   ]
+  },
+  {
+   "id": "Q1128836",
+   "name": "Spyker Cars",
+   "title": "Spyker Cars",
+   "tier": "gem",
+   "accept": [
+    "saab spyker cars",
+    "spyker",
+    "spyker cars",
+    "spyker cars nv",
+    "spyker nv"
+   ]
+  },
+  {
+   "id": "Q1572859",
+   "name": "Ultima Sports",
+   "title": "Ultima Sports Ltd",
+   "tier": "gem",
+   "accept": [
+    "ultima",
+    "ultima sports"
+   ]
+  },
+  {
+   "id": "Q694506",
+   "name": "Wiesmann",
+   "title": "Wiesmann GmbH",
+   "tier": "gem",
+   "accept": [
+    "wiesmann",
+    "wiesmann gt"
+   ]
+  },
+  {
+   "id": "Q27571",
+   "name": "Donkervoort",
+   "title": "Donkervoort",
+   "tier": "gem",
+   "accept": [
+    "donkervoort",
+    "donkervoort automobielen",
+    "donkevoort"
+   ]
+  },
+  {
+   "id": "Q27392",
+   "name": "Bristol Cars",
+   "title": "Bristol Cars",
+   "tier": "gem",
+   "accept": [
+    "bristol",
+    "bristol cars"
+   ]
+  },
+  {
+   "id": "Q45464",
+   "name": "Tatra",
+   "title": "Tatra (company)",
+   "tier": "gem",
+   "accept": [
+    "tatra",
+    "tatra trucks",
+    "tatra trucks as"
+   ]
+  },
+  {
+   "id": "Q30348",
+   "name": "Jensen Motors",
+   "title": "Jensen Motors",
+   "tier": "gem",
+   "accept": [
+    "jensen",
+    "jensen motors"
+   ]
+  },
+  {
+   "id": "Q29068",
+   "name": "Hispano-Suiza",
+   "title": "Hispano-Suiza",
+   "tier": "gem",
+   "accept": [
+    "hispano suiza",
+    "hispano suiza h8a"
+   ]
+  },
+  {
+   "id": "Q173085",
+   "name": "De Tomaso",
+   "title": "De Tomaso",
+   "tier": "gem",
+   "accept": [
+    "de tomaso",
+    "detomaso"
+   ]
+  },
+  {
+   "id": "Q27377",
+   "name": "Borgward",
+   "title": "Borgward",
+   "tier": "gem",
+   "accept": [
+    "borgward"
+   ]
+  },
+  {
+   "id": "Q1544816",
+   "name": "Hillman",
+   "title": "Hillman",
+   "tier": "gem",
+   "accept": [
+    "hillman"
+   ]
+  },
+  {
+   "id": "Q40978",
+   "name": "Pierce-Arrow Motor Car Company",
+   "title": "Pierce-Arrow Motor Car Company",
+   "tier": "gem",
+   "accept": [
+    "pierce arrow",
+    "pierce arrow motor car company",
+    "pierce arrow motor company"
+   ]
+  },
+  {
+   "id": "Q1343045",
+   "name": "Iran Khodro",
+   "title": "Iran Khodro",
+   "tier": "gem",
+   "accept": [
+    "ikco",
+    "iran khodro",
+    "iran khodro company",
+    "iran national"
+   ]
+  },
+  {
+   "id": "Q59181",
+   "name": "Wartburg",
+   "title": "Wartburg (marque)",
+   "tier": "gem",
+   "accept": [
+    "wartburg"
+   ]
+  },
+  {
+   "id": "Q15770",
+   "name": "Zastava Automobiles",
+   "title": "Zastava Automobiles",
+   "tier": "gem",
+   "accept": [
+    "yugo",
+    "zastava",
+    "zastava automobiles",
+    "zastava automobili"
+   ]
+  },
+  {
+   "id": "Q722400",
+   "name": "Tucker Car Corporation",
+   "title": "Preston Tucker",
+   "tier": "gem",
+   "accept": [
+    "preston thomas tucker",
+    "preston tucker",
+    "tucker",
+    "tucker car company",
+    "tucker car corporation",
+    "tucker corporation"
+   ]
+  },
+  {
+   "id": "Q1636194",
+   "name": "Humber Limited",
+   "title": "Humber Limited",
+   "tier": "gem",
+   "accept": [
+    "humber",
+    "humber limited"
+   ]
+  },
+  {
+   "id": "Q28616",
+   "name": "GAZ",
+   "title": "GAZ",
+   "tier": "gem",
+   "accept": [
+    "gaz"
+   ]
+  },
+  {
+   "id": "Q167016",
+   "name": "Ginetta Cars",
+   "title": "Ginetta Cars",
+   "tier": "gem",
+   "accept": [
+    "ginetta",
+    "ginetta cars"
+   ]
+  },
+  {
+   "id": "Q173357",
+   "name": "Simca",
+   "title": "Simca",
+   "tier": "gem",
+   "accept": [
+    "simca",
+    "simca vehicles",
+    "societe industrielle de mecanique et de carosserie auto"
+   ]
+  },
+  {
+   "id": "Q27110",
+   "name": "Autobianchi",
+   "title": "Autobianchi",
+   "tier": "gem",
+   "accept": [
+    "auto bianchi",
+    "autobianchi",
+    "autobianchi spa",
+    "autobianci"
+   ]
+  }
+ ]
+}

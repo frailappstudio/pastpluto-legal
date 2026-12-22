@@ -1,0 +1,769 @@
+{
+ "id": "superhero",
+ "prompt": "Name a superhero",
+ "answers": [
+  {
+   "id": "w:Superman",
+   "name": "Superman",
+   "title": "Superman",
+   "tier": "common",
+   "accept": [
+    "superman"
+   ]
+  },
+  {
+   "id": "w:Batman",
+   "name": "Batman",
+   "title": "Batman",
+   "tier": "common",
+   "accept": [
+    "batman"
+   ]
+  },
+  {
+   "id": "w:Spider-Man",
+   "name": "Spider-Man",
+   "title": "Spider-Man",
+   "tier": "common",
+   "accept": [
+    "spider man",
+    "spiderman"
+   ]
+  },
+  {
+   "id": "w:Wonder Woman",
+   "name": "Wonder Woman",
+   "title": "Wonder Woman",
+   "tier": "common",
+   "accept": [
+    "wonder woman"
+   ]
+  },
+  {
+   "id": "w:Iron Man",
+   "name": "Iron Man",
+   "title": "Iron Man",
+   "tier": "common",
+   "accept": [
+    "iron man",
+    "ironman"
+   ]
+  },
+  {
+   "id": "w:Captain America",
+   "name": "Captain America",
+   "title": "Captain America",
+   "tier": "common",
+   "accept": [
+    "captain america"
+   ]
+  },
+  {
+   "id": "w:Thor",
+   "name": "Thor",
+   "title": "Thor",
+   "tier": "common",
+   "accept": [
+    "thor"
+   ]
+  },
+  {
+   "id": "w:Hulk",
+   "name": "Hulk",
+   "title": "Hulk",
+   "tier": "common",
+   "accept": [
+    "hulk"
+   ]
+  },
+  {
+   "id": "w:Flash (comics)",
+   "name": "Flash",
+   "title": "Flash (comics)",
+   "tier": "common",
+   "accept": [
+    "flash"
+   ]
+  },
+  {
+   "id": "w:Aquaman",
+   "name": "Aquaman",
+   "title": "Aquaman",
+   "tier": "common",
+   "accept": [
+    "aquaman"
+   ]
+  },
+  {
+   "id": "w:Black Panther (character)",
+   "name": "Black Panther",
+   "title": "Black Panther (character)",
+   "tier": "known",
+   "accept": [
+    "black panther"
+   ]
+  },
+  {
+   "id": "w:Wolverine (character)",
+   "name": "Wolverine",
+   "title": "Wolverine (character)",
+   "tier": "known",
+   "accept": [
+    "wolverine"
+   ]
+  },
+  {
+   "id": "w:Deadpool",
+   "name": "Deadpool",
+   "title": "Deadpool",
+   "tier": "known",
+   "accept": [
+    "deadpool"
+   ]
+  },
+  {
+   "id": "w:Black Widow (Natasha Romanoff)",
+   "name": "Black Widow",
+   "title": "Black Widow (Natasha Romanoff)",
+   "tier": "known",
+   "accept": [
+    "black widow"
+   ]
+  },
+  {
+   "id": "w:Hawkeye (Clint Barton)",
+   "name": "Hawkeye",
+   "title": "Hawkeye (Clint Barton)",
+   "tier": "known",
+   "accept": [
+    "hawkeye"
+   ]
+  },
+  {
+   "id": "w:Doctor Strange",
+   "name": "Doctor Strange",
+   "title": "Doctor Strange",
+   "tier": "known",
+   "accept": [
+    "doctor strange",
+    "dr strange"
+   ]
+  },
+  {
+   "id": "w:Ant-Man",
+   "name": "Ant-Man",
+   "title": "Ant-Man",
+   "tier": "known",
+   "accept": [
+    "ant man",
+    "antman"
+   ]
+  },
+  {
+   "id": "w:Captain Marvel (Carol Danvers)",
+   "name": "Captain Marvel",
+   "title": "Captain Marvel (Carol Danvers)",
+   "tier": "known",
+   "accept": [
+    "captain marvel"
+   ]
+  },
+  {
+   "id": "w:Green Lantern",
+   "name": "Green Lantern",
+   "title": "Green Lantern",
+   "tier": "known",
+   "accept": [
+    "green lantern"
+   ]
+  },
+  {
+   "id": "w:Supergirl",
+   "name": "Supergirl",
+   "title": "Supergirl",
+   "tier": "known",
+   "accept": [
+    "supergirl"
+   ]
+  },
+  {
+   "id": "w:Batgirl",
+   "name": "Batgirl",
+   "title": "Batgirl",
+   "tier": "known",
+   "accept": [
+    "batgirl"
+   ]
+  },
+  {
+   "id": "w:Robin (character)",
+   "name": "Robin",
+   "title": "Robin (character)",
+   "tier": "known",
+   "accept": [
+    "robin"
+   ]
+  },
+  {
+   "id": "w:Daredevil",
+   "name": "Daredevil",
+   "title": "Daredevil",
+   "tier": "known",
+   "accept": [
+    "daredevil"
+   ]
+  },
+  {
+   "id": "w:Cyclops (Marvel Comics)",
+   "name": "Cyclops",
+   "title": "Cyclops (Marvel Comics)",
+   "tier": "known",
+   "accept": [
+    "cyclops"
+   ]
+  },
+  {
+   "id": "w:Storm (Marvel Comics)",
+   "name": "Storm",
+   "title": "Storm (Marvel Comics)",
+   "tier": "known",
+   "accept": [
+    "storm"
+   ]
+  },
+  {
+   "id": "w:Scarlet Witch",
+   "name": "Scarlet Witch",
+   "title": "Scarlet Witch",
+   "tier": "known",
+   "accept": [
+    "scarlet witch"
+   ]
+  },
+  {
+   "id": "w:Cyborg (DC Comics)",
+   "name": "Cyborg",
+   "title": "Cyborg (DC Comics)",
+   "tier": "known",
+   "accept": [
+    "cyborg"
+   ]
+  },
+  {
+   "id": "w:Shazam (character)",
+   "name": "Shazam",
+   "title": "Shazam (character)",
+   "tier": "known",
+   "accept": [
+    "shazam"
+   ]
+  },
+  {
+   "id": "w:Green Arrow",
+   "name": "Green Arrow",
+   "title": "Green Arrow",
+   "tier": "uncommon",
+   "accept": [
+    "green arrow"
+   ]
+  },
+  {
+   "id": "w:Vision (Marvel Comics)",
+   "name": "Vision",
+   "title": "Vision (Marvel Comics)",
+   "tier": "uncommon",
+   "accept": [
+    "vision"
+   ]
+  },
+  {
+   "id": "w:Beast (Marvel Comics)",
+   "name": "Beast",
+   "title": "Beast (Marvel Comics)",
+   "tier": "uncommon",
+   "accept": [
+    "beast"
+   ]
+  },
+  {
+   "id": "w:Rogue (Marvel Comics)",
+   "name": "Rogue",
+   "title": "Rogue (Marvel Comics)",
+   "tier": "uncommon",
+   "accept": [
+    "rogue"
+   ]
+  },
+  {
+   "id": "w:Gambit (comics)",
+   "name": "Gambit",
+   "title": "Gambit (comics)",
+   "tier": "uncommon",
+   "accept": [
+    "gambit"
+   ]
+  },
+  {
+   "id": "w:Nightcrawler (comics)",
+   "name": "Nightcrawler",
+   "title": "Nightcrawler (comics)",
+   "tier": "uncommon",
+   "accept": [
+    "nightcrawler"
+   ]
+  },
+  {
+   "id": "w:Professor X",
+   "name": "Professor X",
+   "title": "Professor X",
+   "tier": "uncommon",
+   "accept": [
+    "professor x"
+   ]
+  },
+  {
+   "id": "w:Star-Lord",
+   "name": "Star-Lord",
+   "title": "Star-Lord",
+   "tier": "uncommon",
+   "accept": [
+    "star lord"
+   ]
+  },
+  {
+   "id": "w:Groot",
+   "name": "Groot",
+   "title": "Groot",
+   "tier": "uncommon",
+   "accept": [
+    "groot"
+   ]
+  },
+  {
+   "id": "w:Rocket Raccoon",
+   "name": "Rocket Raccoon",
+   "title": "Rocket Raccoon",
+   "tier": "uncommon",
+   "accept": [
+    "rocket raccoon"
+   ]
+  },
+  {
+   "id": "w:Gamora",
+   "name": "Gamora",
+   "title": "Gamora",
+   "tier": "uncommon",
+   "accept": [
+    "gamora"
+   ]
+  },
+  {
+   "id": "w:Nightwing",
+   "name": "Nightwing",
+   "title": "Nightwing",
+   "tier": "uncommon",
+   "accept": [
+    "nightwing"
+   ]
+  },
+  {
+   "id": "w:Catwoman",
+   "name": "Catwoman",
+   "title": "Catwoman",
+   "tier": "uncommon",
+   "accept": [
+    "catwoman"
+   ]
+  },
+  {
+   "id": "w:Silver Surfer",
+   "name": "Silver Surfer",
+   "title": "Silver Surfer",
+   "tier": "uncommon",
+   "accept": [
+    "silver surfer"
+   ]
+  },
+  {
+   "id": "w:Punisher",
+   "name": "Punisher",
+   "title": "Punisher",
+   "tier": "uncommon",
+   "accept": [
+    "punisher"
+   ]
+  },
+  {
+   "id": "w:Ghost Rider",
+   "name": "Ghost Rider",
+   "title": "Ghost Rider",
+   "tier": "uncommon",
+   "accept": [
+    "ghost rider"
+   ]
+  },
+  {
+   "id": "w:Mr. Fantastic",
+   "name": "Mr. Fantastic",
+   "title": "Mr. Fantastic",
+   "tier": "uncommon",
+   "accept": [
+    "mister fantastic",
+    "mr fantastic",
+    "reed richards"
+   ]
+  },
+  {
+   "id": "w:Human Torch",
+   "name": "Human Torch",
+   "title": "Human Torch",
+   "tier": "uncommon",
+   "accept": [
+    "human torch"
+   ]
+  },
+  {
+   "id": "w:The Thing (comics)",
+   "name": "The Thing",
+   "title": "The Thing (comics)",
+   "tier": "uncommon",
+   "accept": [
+    "thing"
+   ]
+  },
+  {
+   "id": "w:Spawn (character)",
+   "name": "Spawn",
+   "title": "Spawn (character)",
+   "tier": "uncommon",
+   "accept": [
+    "spawn"
+   ]
+  },
+  {
+   "id": "w:Hellboy",
+   "name": "Hellboy",
+   "title": "Hellboy",
+   "tier": "uncommon",
+   "accept": [
+    "hellboy"
+   ]
+  },
+  {
+   "id": "w:Blue Beetle",
+   "name": "Blue Beetle",
+   "title": "Blue Beetle",
+   "tier": "uncommon",
+   "accept": [
+    "blue beetle"
+   ]
+  },
+  {
+   "id": "w:Black Canary",
+   "name": "Black Canary",
+   "title": "Black Canary",
+   "tier": "uncommon",
+   "accept": [
+    "black canary"
+   ]
+  },
+  {
+   "id": "w:Beast Boy",
+   "name": "Beast Boy",
+   "title": "Beast Boy",
+   "tier": "uncommon",
+   "accept": [
+    "beast boy"
+   ]
+  },
+  {
+   "id": "w:Starfire",
+   "name": "Starfire",
+   "title": "Starfire",
+   "tier": "uncommon",
+   "accept": [
+    "starfire"
+   ]
+  },
+  {
+   "id": "w:Martian Manhunter",
+   "name": "Martian Manhunter",
+   "title": "Martian Manhunter",
+   "tier": "rare",
+   "accept": [
+    "martian manhunter"
+   ]
+  },
+  {
+   "id": "w:Hawkman",
+   "name": "Hawkman",
+   "title": "Hawkman",
+   "tier": "rare",
+   "accept": [
+    "hawkman"
+   ]
+  },
+  {
+   "id": "w:Zatanna",
+   "name": "Zatanna",
+   "title": "Zatanna",
+   "tier": "rare",
+   "accept": [
+    "zatanna"
+   ]
+  },
+  {
+   "id": "w:Plastic Man",
+   "name": "Plastic Man",
+   "title": "Plastic Man",
+   "tier": "rare",
+   "accept": [
+    "plastic man"
+   ]
+  },
+  {
+   "id": "w:Booster Gold",
+   "name": "Booster Gold",
+   "title": "Booster Gold",
+   "tier": "rare",
+   "accept": [
+    "booster gold"
+   ]
+  },
+  {
+   "id": "w:Firestorm",
+   "name": "Firestorm",
+   "title": "Firestorm",
+   "tier": "rare",
+   "accept": [
+    "firestorm"
+   ]
+  },
+  {
+   "id": "w:Moon Knight",
+   "name": "Moon Knight",
+   "title": "Moon Knight",
+   "tier": "rare",
+   "accept": [
+    "moon knight"
+   ]
+  },
+  {
+   "id": "w:Luke Cage",
+   "name": "Luke Cage",
+   "title": "Luke Cage",
+   "tier": "rare",
+   "accept": [
+    "luke cage"
+   ]
+  },
+  {
+   "id": "w:Shang-Chi",
+   "name": "Shang-Chi",
+   "title": "Shang-Chi",
+   "tier": "rare",
+   "accept": [
+    "shang chi"
+   ]
+  },
+  {
+   "id": "w:Quicksilver (comics)",
+   "name": "Quicksilver",
+   "title": "Quicksilver (comics)",
+   "tier": "rare",
+   "accept": [
+    "quicksilver"
+   ]
+  },
+  {
+   "id": "w:Colossus (comics)",
+   "name": "Colossus",
+   "title": "Colossus (comics)",
+   "tier": "rare",
+   "accept": [
+    "colossus"
+   ]
+  },
+  {
+   "id": "w:Cable (comics)",
+   "name": "Cable",
+   "title": "Cable (comics)",
+   "tier": "rare",
+   "accept": [
+    "cable"
+   ]
+  },
+  {
+   "id": "w:Iceman (Marvel Comics)",
+   "name": "Iceman",
+   "title": "Iceman (Marvel Comics)",
+   "tier": "rare",
+   "accept": [
+    "iceman"
+   ]
+  },
+  {
+   "id": "w:Jean Grey",
+   "name": "Jean Grey",
+   "title": "Jean Grey",
+   "tier": "rare",
+   "accept": [
+    "jean grey"
+   ]
+  },
+  {
+   "id": "w:Squirrel Girl",
+   "name": "Squirrel Girl",
+   "title": "Squirrel Girl",
+   "tier": "rare",
+   "accept": [
+    "squirrel girl"
+   ]
+  },
+  {
+   "id": "w:Mera (DC Comics)",
+   "name": "Mera",
+   "title": "Mera (DC Comics)",
+   "tier": "rare",
+   "accept": [
+    "mera"
+   ]
+  },
+  {
+   "id": "w:Stargirl",
+   "name": "Stargirl",
+   "title": "Stargirl",
+   "tier": "rare",
+   "accept": [
+    "stargirl"
+   ]
+  },
+  {
+   "id": "w:Dr. Fate",
+   "name": "Dr. Fate",
+   "title": "Dr. Fate",
+   "tier": "buried",
+   "accept": [
+    "doctor fate",
+    "dr fate"
+   ]
+  },
+  {
+   "id": "w:Red Tornado",
+   "name": "Red Tornado",
+   "title": "Red Tornado",
+   "tier": "buried",
+   "accept": [
+    "red tornado"
+   ]
+  },
+  {
+   "id": "w:Elongated Man",
+   "name": "Elongated Man",
+   "title": "Elongated Man",
+   "tier": "buried",
+   "accept": [
+    "elongated man"
+   ]
+  },
+  {
+   "id": "w:Captain Atom",
+   "name": "Captain Atom",
+   "title": "Captain Atom",
+   "tier": "buried",
+   "accept": [
+    "captain atom"
+   ]
+  },
+  {
+   "id": "w:Dazzler",
+   "name": "Dazzler",
+   "title": "Dazzler",
+   "tier": "buried",
+   "accept": [
+    "dazzler"
+   ]
+  },
+  {
+   "id": "w:Longshot (comics)",
+   "name": "Longshot",
+   "title": "Longshot (comics)",
+   "tier": "buried",
+   "accept": [
+    "longshot"
+   ]
+  },
+  {
+   "id": "w:Havok (comics)",
+   "name": "Havok",
+   "title": "Havok (comics)",
+   "tier": "buried",
+   "accept": [
+    "havok"
+   ]
+  },
+  {
+   "id": "w:Cannonball (comics)",
+   "name": "Cannonball",
+   "title": "Cannonball (comics)",
+   "tier": "buried",
+   "accept": [
+    "cannonball"
+   ]
+  },
+  {
+   "id": "w:Banshee (comics)",
+   "name": "Banshee",
+   "title": "Banshee (comics)",
+   "tier": "buried",
+   "accept": [
+    "banshee"
+   ]
+  },
+  {
+   "id": "w:Captain Britain",
+   "name": "Captain Britain",
+   "title": "Captain Britain",
+   "tier": "buried",
+   "accept": [
+    "captain britain"
+   ]
+  },
+  {
+   "id": "w:Howard the Duck",
+   "name": "Howard the Duck",
+   "title": "Howard the Duck",
+   "tier": "gem",
+   "accept": [
+    "howard the duck"
+   ]
+  },
+  {
+   "id": "w:Sleepwalker (comics)",
+   "name": "Sleepwalker",
+   "title": "Sleepwalker (comics)",
+   "tier": "gem",
+   "accept": [
+    "sleepwalker"
+   ]
+  },
+  {
+   "id": "w:Doctor Druid",
+   "name": "Doctor Druid",
+   "title": "Doctor Druid",
+   "tier": "gem",
+   "accept": [
+    "doctor druid"
+   ]
+  },
+  {
+   "id": "w:Pip the Troll",
+   "name": "Pip the Troll",
+   "title": "Pip the Troll",
+   "tier": "gem",
+   "accept": [
+    "pip the troll"
+   ]
+  }
+ ]
+}

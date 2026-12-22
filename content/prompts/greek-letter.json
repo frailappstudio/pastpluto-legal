@@ -1,0 +1,222 @@
+{
+ "id": "greek-letter",
+ "prompt": "Name a letter of the Greek alphabet",
+ "answers": [
+  {
+   "id": "w:Alpha",
+   "name": "Alpha",
+   "title": "Alpha",
+   "tier": "common",
+   "accept": [
+    "alpha"
+   ]
+  },
+  {
+   "id": "w:Beta",
+   "name": "Beta",
+   "title": "Beta",
+   "tier": "common",
+   "accept": [
+    "beta"
+   ]
+  },
+  {
+   "id": "w:Omega",
+   "name": "Omega",
+   "title": "Omega",
+   "tier": "common",
+   "accept": [
+    "omega"
+   ]
+  },
+  {
+   "id": "w:Gamma",
+   "name": "Gamma",
+   "title": "Gamma",
+   "tier": "known",
+   "accept": [
+    "gamma"
+   ]
+  },
+  {
+   "id": "w:Delta (letter)",
+   "name": "Delta",
+   "title": "Delta (letter)",
+   "tier": "known",
+   "accept": [
+    "delta"
+   ]
+  },
+  {
+   "id": "w:Pi (letter)",
+   "name": "Pi",
+   "title": "Pi (letter)",
+   "tier": "known",
+   "accept": [
+    "pi"
+   ]
+  },
+  {
+   "id": "w:Sigma",
+   "name": "Sigma",
+   "title": "Sigma",
+   "tier": "known",
+   "accept": [
+    "sigma"
+   ]
+  },
+  {
+   "id": "w:Theta",
+   "name": "Theta",
+   "title": "Theta",
+   "tier": "uncommon",
+   "accept": [
+    "theta"
+   ]
+  },
+  {
+   "id": "w:Epsilon",
+   "name": "Epsilon",
+   "title": "Epsilon",
+   "tier": "uncommon",
+   "accept": [
+    "epsilon"
+   ]
+  },
+  {
+   "id": "w:Lambda",
+   "name": "Lambda",
+   "title": "Lambda",
+   "tier": "uncommon",
+   "accept": [
+    "lambda"
+   ]
+  },
+  {
+   "id": "w:Phi",
+   "name": "Phi",
+   "title": "Phi",
+   "tier": "uncommon",
+   "accept": [
+    "phi"
+   ]
+  },
+  {
+   "id": "w:Omicron",
+   "name": "Omicron",
+   "title": "Omicron",
+   "tier": "uncommon",
+   "accept": [
+    "omicron"
+   ]
+  },
+  {
+   "id": "w:Zeta",
+   "name": "Zeta",
+   "title": "Zeta",
+   "tier": "rare",
+   "accept": [
+    "zeta"
+   ]
+  },
+  {
+   "id": "w:Kappa",
+   "name": "Kappa",
+   "title": "Kappa",
+   "tier": "rare",
+   "accept": [
+    "kappa"
+   ]
+  },
+  {
+   "id": "w:Psi (Greek)",
+   "name": "Psi",
+   "title": "Psi (Greek)",
+   "tier": "rare",
+   "accept": [
+    "psi"
+   ]
+  },
+  {
+   "id": "w:Eta",
+   "name": "Eta",
+   "title": "Eta",
+   "tier": "rare",
+   "accept": [
+    "eta"
+   ]
+  },
+  {
+   "id": "w:Iota",
+   "name": "Iota",
+   "title": "Iota",
+   "tier": "rare",
+   "accept": [
+    "iota"
+   ]
+  },
+  {
+   "id": "w:Tau",
+   "name": "Tau",
+   "title": "Tau",
+   "tier": "rare",
+   "accept": [
+    "tau"
+   ]
+  },
+  {
+   "id": "w:Rho",
+   "name": "Rho",
+   "title": "Rho",
+   "tier": "rare",
+   "accept": [
+    "rho"
+   ]
+  },
+  {
+   "id": "w:Mu (letter)",
+   "name": "Mu",
+   "title": "Mu (letter)",
+   "tier": "buried",
+   "accept": [
+    "mu"
+   ]
+  },
+  {
+   "id": "w:Chi (letter)",
+   "name": "Chi",
+   "title": "Chi (letter)",
+   "tier": "buried",
+   "accept": [
+    "chi"
+   ]
+  },
+  {
+   "id": "w:Nu (letter)",
+   "name": "Nu",
+   "title": "Nu (letter)",
+   "tier": "gem",
+   "accept": [
+    "nu"
+   ]
+  },
+  {
+   "id": "w:Xi (letter)",
+   "name": "Xi",
+   "title": "Xi (letter)",
+   "tier": "gem",
+   "accept": [
+    "xi"
+   ]
+  },
+  {
+   "id": "w:Upsilon",
+   "name": "Upsilon",
+   "title": "Upsilon",
+   "tier": "gem",
+   "accept": [
+    "upsilon"
+   ]
+  }
+ ]
+}

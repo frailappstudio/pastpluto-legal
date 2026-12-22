@@ -1,0 +1,1091 @@
+{
+ "id": "river",
+ "prompt": "Name a river",
+ "answers": [
+  {
+   "id": "w:Nile",
+   "name": "Nile",
+   "title": "Nile",
+   "tier": "common",
+   "accept": [
+    "nile"
+   ]
+  },
+  {
+   "id": "w:Amazon River",
+   "name": "Amazon River",
+   "title": "Amazon River",
+   "tier": "common",
+   "accept": [
+    "amazon",
+    "amazon river"
+   ]
+  },
+  {
+   "id": "w:Mississippi River",
+   "name": "Mississippi River",
+   "title": "Mississippi River",
+   "tier": "common",
+   "accept": [
+    "mississippi",
+    "mississippi river"
+   ]
+  },
+  {
+   "id": "w:Thames",
+   "name": "Thames",
+   "title": "Thames",
+   "tier": "common",
+   "accept": [
+    "thames"
+   ]
+  },
+  {
+   "id": "w:Yangtze",
+   "name": "Yangtze",
+   "title": "Yangtze",
+   "tier": "common",
+   "accept": [
+    "yangtze"
+   ]
+  },
+  {
+   "id": "w:Ganges",
+   "name": "Ganges",
+   "title": "Ganges",
+   "tier": "common",
+   "accept": [
+    "ganges"
+   ]
+  },
+  {
+   "id": "w:Danube",
+   "name": "Danube",
+   "title": "Danube",
+   "tier": "common",
+   "accept": [
+    "danube"
+   ]
+  },
+  {
+   "id": "w:Rhine",
+   "name": "Rhine",
+   "title": "Rhine",
+   "tier": "common",
+   "accept": [
+    "rhine"
+   ]
+  },
+  {
+   "id": "w:Indus River",
+   "name": "Indus River",
+   "title": "Indus River",
+   "tier": "common",
+   "accept": [
+    "indus",
+    "indus river"
+   ]
+  },
+  {
+   "id": "w:Colorado River",
+   "name": "Colorado River",
+   "title": "Colorado River",
+   "tier": "common",
+   "accept": [
+    "colorado",
+    "colorado river"
+   ]
+  },
+  {
+   "id": "w:Seine",
+   "name": "Seine",
+   "title": "Seine",
+   "tier": "known",
+   "accept": [
+    "seine"
+   ]
+  },
+  {
+   "id": "w:Volga",
+   "name": "Volga",
+   "title": "Volga",
+   "tier": "known",
+   "accept": [
+    "volga"
+   ]
+  },
+  {
+   "id": "w:Congo River",
+   "name": "Congo River",
+   "title": "Congo River",
+   "tier": "known",
+   "accept": [
+    "congo",
+    "congo river"
+   ]
+  },
+  {
+   "id": "w:Mekong",
+   "name": "Mekong",
+   "title": "Mekong",
+   "tier": "known",
+   "accept": [
+    "mekong"
+   ]
+  },
+  {
+   "id": "w:Tigris",
+   "name": "Tigris",
+   "title": "Tigris",
+   "tier": "known",
+   "accept": [
+    "tigris"
+   ]
+  },
+  {
+   "id": "w:Euphrates",
+   "name": "Euphrates",
+   "title": "Euphrates",
+   "tier": "known",
+   "accept": [
+    "euphrates"
+   ]
+  },
+  {
+   "id": "w:Jordan River",
+   "name": "Jordan River",
+   "title": "Jordan River",
+   "tier": "known",
+   "accept": [
+    "jordan",
+    "jordan river"
+   ]
+  },
+  {
+   "id": "w:Hudson River",
+   "name": "Hudson River",
+   "title": "Hudson River",
+   "tier": "known",
+   "accept": [
+    "hudson",
+    "hudson river"
+   ]
+  },
+  {
+   "id": "w:Rio Grande",
+   "name": "Rio Grande",
+   "title": "Rio Grande",
+   "tier": "known",
+   "accept": [
+    "rio bravo",
+    "rio grande"
+   ]
+  },
+  {
+   "id": "w:Yellow River",
+   "name": "Yellow River",
+   "title": "Yellow River",
+   "tier": "known",
+   "accept": [
+    "huang he",
+    "yellow river"
+   ]
+  },
+  {
+   "id": "w:Zambezi",
+   "name": "Zambezi",
+   "title": "Zambezi",
+   "tier": "known",
+   "accept": [
+    "zambezi"
+   ]
+  },
+  {
+   "id": "w:Niger River",
+   "name": "Niger River",
+   "title": "Niger River",
+   "tier": "known",
+   "accept": [
+    "niger",
+    "niger river"
+   ]
+  },
+  {
+   "id": "w:Missouri River",
+   "name": "Missouri River",
+   "title": "Missouri River",
+   "tier": "known",
+   "accept": [
+    "missouri",
+    "missouri river"
+   ]
+  },
+  {
+   "id": "w:Murray River",
+   "name": "Murray River",
+   "title": "Murray River",
+   "tier": "known",
+   "accept": [
+    "murray",
+    "murray river"
+   ]
+  },
+  {
+   "id": "w:Orinoco",
+   "name": "Orinoco",
+   "title": "Orinoco",
+   "tier": "known",
+   "accept": [
+    "orinoco"
+   ]
+  },
+  {
+   "id": "w:Brahmaputra",
+   "name": "Brahmaputra",
+   "title": "Brahmaputra",
+   "tier": "known",
+   "accept": [
+    "brahmaputra"
+   ]
+  },
+  {
+   "id": "w:Irrawaddy",
+   "name": "Irrawaddy",
+   "title": "Irrawaddy",
+   "tier": "known",
+   "accept": [
+    "irrawaddy"
+   ]
+  },
+  {
+   "id": "w:Loire",
+   "name": "Loire",
+   "title": "Loire",
+   "tier": "known",
+   "accept": [
+    "loire"
+   ]
+  },
+  {
+   "id": "w:Rhône",
+   "name": "Rhône",
+   "title": "Rhône",
+   "tier": "known",
+   "accept": [
+    "rhone"
+   ]
+  },
+  {
+   "id": "w:Elbe",
+   "name": "Elbe",
+   "title": "Elbe",
+   "tier": "known",
+   "accept": [
+    "elbe"
+   ]
+  },
+  {
+   "id": "w:Tiber",
+   "name": "Tiber",
+   "title": "Tiber",
+   "tier": "known",
+   "accept": [
+    "tiber"
+   ]
+  },
+  {
+   "id": "w:Shannon",
+   "name": "Shannon",
+   "title": "Shannon",
+   "tier": "known",
+   "accept": [
+    "shannon"
+   ]
+  },
+  {
+   "id": "w:Severn",
+   "name": "Severn",
+   "title": "Severn",
+   "tier": "known",
+   "accept": [
+    "severn"
+   ]
+  },
+  {
+   "id": "w:Mersey",
+   "name": "Mersey",
+   "title": "Mersey",
+   "tier": "known",
+   "accept": [
+    "mersey"
+   ]
+  },
+  {
+   "id": "w:Ohio River",
+   "name": "Ohio River",
+   "title": "Ohio River",
+   "tier": "known",
+   "accept": [
+    "ohio",
+    "ohio river"
+   ]
+  },
+  {
+   "id": "w:Columbia River",
+   "name": "Columbia River",
+   "title": "Columbia River",
+   "tier": "known",
+   "accept": [
+    "columbia",
+    "columbia river"
+   ]
+  },
+  {
+   "id": "w:Potomac River",
+   "name": "Potomac River",
+   "title": "Potomac River",
+   "tier": "known",
+   "accept": [
+    "potomac",
+    "potomac river"
+   ]
+  },
+  {
+   "id": "w:Ob River",
+   "name": "Ob River",
+   "title": "Ob River",
+   "tier": "uncommon",
+   "accept": [
+    "ob river"
+   ]
+  },
+  {
+   "id": "w:Yenisei",
+   "name": "Yenisei",
+   "title": "Yenisei",
+   "tier": "uncommon",
+   "accept": [
+    "yenisei"
+   ]
+  },
+  {
+   "id": "w:Amur",
+   "name": "Amur",
+   "title": "Amur",
+   "tier": "uncommon",
+   "accept": [
+    "amur"
+   ]
+  },
+  {
+   "id": "w:Oder",
+   "name": "Oder",
+   "title": "Oder",
+   "tier": "uncommon",
+   "accept": [
+    "oder"
+   ]
+  },
+  {
+   "id": "w:Vistula",
+   "name": "Vistula",
+   "title": "Vistula",
+   "tier": "uncommon",
+   "accept": [
+    "vistula"
+   ]
+  },
+  {
+   "id": "w:Po (river)",
+   "name": "Po",
+   "title": "Po (river)",
+   "tier": "uncommon",
+   "accept": [
+    "po"
+   ]
+  },
+  {
+   "id": "w:Tyne",
+   "name": "Tyne",
+   "title": "Tyne",
+   "tier": "uncommon",
+   "accept": [
+    "tyne"
+   ]
+  },
+  {
+   "id": "w:Clyde",
+   "name": "Clyde",
+   "title": "Clyde",
+   "tier": "uncommon",
+   "accept": [
+    "clyde"
+   ]
+  },
+  {
+   "id": "w:Avon",
+   "name": "Avon",
+   "title": "Avon",
+   "tier": "uncommon",
+   "accept": [
+    "avon"
+   ]
+  },
+  {
+   "id": "w:Delaware River",
+   "name": "Delaware River",
+   "title": "Delaware River",
+   "tier": "uncommon",
+   "accept": [
+    "delaware",
+    "delaware river"
+   ]
+  },
+  {
+   "id": "w:St. Lawrence River",
+   "name": "St. Lawrence River",
+   "title": "St. Lawrence River",
+   "tier": "uncommon",
+   "accept": [
+    "saint lawrence",
+    "st lawrence",
+    "st lawrence river"
+   ]
+  },
+  {
+   "id": "w:Mackenzie River",
+   "name": "Mackenzie River",
+   "title": "Mackenzie River",
+   "tier": "uncommon",
+   "accept": [
+    "mackenzie",
+    "mackenzie river"
+   ]
+  },
+  {
+   "id": "w:Yukon River",
+   "name": "Yukon River",
+   "title": "Yukon River",
+   "tier": "uncommon",
+   "accept": [
+    "yukon",
+    "yukon river"
+   ]
+  },
+  {
+   "id": "w:Jhelum",
+   "name": "Jhelum",
+   "title": "Jhelum",
+   "tier": "uncommon",
+   "accept": [
+    "jhelum"
+   ]
+  },
+  {
+   "id": "w:Chenab",
+   "name": "Chenab",
+   "title": "Chenab",
+   "tier": "uncommon",
+   "accept": [
+    "chenab"
+   ]
+  },
+  {
+   "id": "w:Ravi",
+   "name": "Ravi",
+   "title": "Ravi",
+   "tier": "uncommon",
+   "accept": [
+    "ravi"
+   ]
+  },
+  {
+   "id": "w:Sutlej",
+   "name": "Sutlej",
+   "title": "Sutlej",
+   "tier": "uncommon",
+   "accept": [
+    "sutlej"
+   ]
+  },
+  {
+   "id": "w:Kaveri",
+   "name": "Kaveri",
+   "title": "Kaveri",
+   "tier": "uncommon",
+   "accept": [
+    "kaveri"
+   ]
+  },
+  {
+   "id": "w:Godavari",
+   "name": "Godavari",
+   "title": "Godavari",
+   "tier": "uncommon",
+   "accept": [
+    "godavari"
+   ]
+  },
+  {
+   "id": "w:Yamuna",
+   "name": "Yamuna",
+   "title": "Yamuna",
+   "tier": "uncommon",
+   "accept": [
+    "yamuna"
+   ]
+  },
+  {
+   "id": "w:Dnieper",
+   "name": "Dnieper",
+   "title": "Dnieper",
+   "tier": "uncommon",
+   "accept": [
+    "dnieper"
+   ]
+  },
+  {
+   "id": "w:Don (river)",
+   "name": "Don",
+   "title": "Don (river)",
+   "tier": "uncommon",
+   "accept": [
+    "don"
+   ]
+  },
+  {
+   "id": "w:Neva",
+   "name": "Neva",
+   "title": "Neva",
+   "tier": "uncommon",
+   "accept": [
+    "neva"
+   ]
+  },
+  {
+   "id": "w:Tagus",
+   "name": "Tagus",
+   "title": "Tagus",
+   "tier": "uncommon",
+   "accept": [
+    "tagus"
+   ]
+  },
+  {
+   "id": "w:Ebro",
+   "name": "Ebro",
+   "title": "Ebro",
+   "tier": "uncommon",
+   "accept": [
+    "ebro"
+   ]
+  },
+  {
+   "id": "w:Douro",
+   "name": "Douro",
+   "title": "Douro",
+   "tier": "uncommon",
+   "accept": [
+    "douro"
+   ]
+  },
+  {
+   "id": "w:Garonne",
+   "name": "Garonne",
+   "title": "Garonne",
+   "tier": "uncommon",
+   "accept": [
+    "garonne"
+   ]
+  },
+  {
+   "id": "w:Meuse",
+   "name": "Meuse",
+   "title": "Meuse",
+   "tier": "uncommon",
+   "accept": [
+    "meuse"
+   ]
+  },
+  {
+   "id": "w:Scheldt",
+   "name": "Scheldt",
+   "title": "Scheldt",
+   "tier": "uncommon",
+   "accept": [
+    "scheldt"
+   ]
+  },
+  {
+   "id": "w:Tay",
+   "name": "Tay",
+   "title": "Tay",
+   "tier": "uncommon",
+   "accept": [
+    "tay"
+   ]
+  },
+  {
+   "id": "w:Trent",
+   "name": "Trent",
+   "title": "Trent",
+   "tier": "uncommon",
+   "accept": [
+    "trent"
+   ]
+  },
+  {
+   "id": "w:Liffey",
+   "name": "Liffey",
+   "title": "Liffey",
+   "tier": "uncommon",
+   "accept": [
+    "liffey"
+   ]
+  },
+  {
+   "id": "w:Orontes",
+   "name": "Orontes",
+   "title": "Orontes",
+   "tier": "uncommon",
+   "accept": [
+    "orontes"
+   ]
+  },
+  {
+   "id": "w:Amu Darya",
+   "name": "Amu Darya",
+   "title": "Amu Darya",
+   "tier": "uncommon",
+   "accept": [
+    "amu darya"
+   ]
+  },
+  {
+   "id": "w:Pearl River",
+   "name": "Pearl River",
+   "title": "Pearl River",
+   "tier": "uncommon",
+   "accept": [
+    "pearl",
+    "pearl river"
+   ]
+  },
+  {
+   "id": "w:Chao Phraya",
+   "name": "Chao Phraya",
+   "title": "Chao Phraya",
+   "tier": "uncommon",
+   "accept": [
+    "chao phraya"
+   ]
+  },
+  {
+   "id": "w:Salween",
+   "name": "Salween",
+   "title": "Salween",
+   "tier": "uncommon",
+   "accept": [
+    "salween"
+   ]
+  },
+  {
+   "id": "w:Limpopo",
+   "name": "Limpopo",
+   "title": "Limpopo",
+   "tier": "uncommon",
+   "accept": [
+    "limpopo"
+   ]
+  },
+  {
+   "id": "w:Orange River",
+   "name": "Orange River",
+   "title": "Orange River",
+   "tier": "uncommon",
+   "accept": [
+    "orange",
+    "orange river"
+   ]
+  },
+  {
+   "id": "w:Okavango",
+   "name": "Okavango",
+   "title": "Okavango",
+   "tier": "uncommon",
+   "accept": [
+    "okavango"
+   ]
+  },
+  {
+   "id": "w:Blue Nile",
+   "name": "Blue Nile",
+   "title": "Blue Nile",
+   "tier": "uncommon",
+   "accept": [
+    "blue nile"
+   ]
+  },
+  {
+   "id": "w:White Nile",
+   "name": "White Nile",
+   "title": "White Nile",
+   "tier": "uncommon",
+   "accept": [
+    "white nile"
+   ]
+  },
+  {
+   "id": "w:Paraná River",
+   "name": "Paraná River",
+   "title": "Paraná River",
+   "tier": "rare",
+   "accept": [
+    "parana",
+    "parana river"
+   ]
+  },
+  {
+   "id": "w:Paraguay River",
+   "name": "Paraguay River",
+   "title": "Paraguay River",
+   "tier": "rare",
+   "accept": [
+    "paraguay",
+    "paraguay river"
+   ]
+  },
+  {
+   "id": "w:São Francisco River",
+   "name": "São Francisco River",
+   "title": "São Francisco River",
+   "tier": "rare",
+   "accept": [
+    "sao francisco",
+    "sao francisco river"
+   ]
+  },
+  {
+   "id": "w:Rio Negro",
+   "name": "Rio Negro",
+   "title": "Rio Negro",
+   "tier": "rare",
+   "accept": [
+    "negro",
+    "rio negro"
+   ]
+  },
+  {
+   "id": "w:Fraser River",
+   "name": "Fraser River",
+   "title": "Fraser River",
+   "tier": "rare",
+   "accept": [
+    "fraser",
+    "fraser river"
+   ]
+  },
+  {
+   "id": "w:Snake River",
+   "name": "Snake River",
+   "title": "Snake River",
+   "tier": "rare",
+   "accept": [
+    "snake",
+    "snake river"
+   ]
+  },
+  {
+   "id": "w:Arkansas River",
+   "name": "Arkansas River",
+   "title": "Arkansas River",
+   "tier": "rare",
+   "accept": [
+    "arkansas",
+    "arkansas river"
+   ]
+  },
+  {
+   "id": "w:Tennessee River",
+   "name": "Tennessee River",
+   "title": "Tennessee River",
+   "tier": "rare",
+   "accept": [
+    "tennessee",
+    "tennessee river"
+   ]
+  },
+  {
+   "id": "w:Platte River",
+   "name": "Platte River",
+   "title": "Platte River",
+   "tier": "rare",
+   "accept": [
+    "platte",
+    "platte river"
+   ]
+  },
+  {
+   "id": "w:Sacramento River",
+   "name": "Sacramento River",
+   "title": "Sacramento River",
+   "tier": "rare",
+   "accept": [
+    "sacramento",
+    "sacramento river"
+   ]
+  },
+  {
+   "id": "w:Susquehanna River",
+   "name": "Susquehanna River",
+   "title": "Susquehanna River",
+   "tier": "rare",
+   "accept": [
+    "susquehanna",
+    "susquehanna river"
+   ]
+  },
+  {
+   "id": "w:Darling River",
+   "name": "Darling River",
+   "title": "Darling River",
+   "tier": "rare",
+   "accept": [
+    "darling",
+    "darling river"
+   ]
+  },
+  {
+   "id": "w:Murrumbidgee River",
+   "name": "Murrumbidgee River",
+   "title": "Murrumbidgee River",
+   "tier": "rare",
+   "accept": [
+    "murrumbidgee",
+    "murrumbidgee river"
+   ]
+  },
+  {
+   "id": "w:Waikato River",
+   "name": "Waikato River",
+   "title": "Waikato River",
+   "tier": "rare",
+   "accept": [
+    "waikato",
+    "waikato river"
+   ]
+  },
+  {
+   "id": "w:Sepik River",
+   "name": "Sepik River",
+   "title": "Sepik River",
+   "tier": "rare",
+   "accept": [
+    "sepik",
+    "sepik river"
+   ]
+  },
+  {
+   "id": "w:Lena (river)",
+   "name": "Lena",
+   "title": "Lena (river)",
+   "tier": "rare",
+   "accept": [
+    "lena"
+   ]
+  },
+  {
+   "id": "w:Kolyma",
+   "name": "Kolyma",
+   "title": "Kolyma",
+   "tier": "rare",
+   "accept": [
+    "kolyma"
+   ]
+  },
+  {
+   "id": "w:Angara",
+   "name": "Angara",
+   "title": "Angara",
+   "tier": "rare",
+   "accept": [
+    "angara"
+   ]
+  },
+  {
+   "id": "w:Ural River",
+   "name": "Ural River",
+   "title": "Ural River",
+   "tier": "rare",
+   "accept": [
+    "ural",
+    "ural river"
+   ]
+  },
+  {
+   "id": "w:Kama",
+   "name": "Kama",
+   "title": "Kama",
+   "tier": "rare",
+   "accept": [
+    "kama"
+   ]
+  },
+  {
+   "id": "w:Cauca River",
+   "name": "Cauca River",
+   "title": "Cauca River",
+   "tier": "buried",
+   "accept": [
+    "cauca",
+    "cauca river"
+   ]
+  },
+  {
+   "id": "w:Magdalena River",
+   "name": "Magdalena River",
+   "title": "Magdalena River",
+   "tier": "buried",
+   "accept": [
+    "magdalena",
+    "magdalena river"
+   ]
+  },
+  {
+   "id": "w:Essequibo River",
+   "name": "Essequibo River",
+   "title": "Essequibo River",
+   "tier": "buried",
+   "accept": [
+    "essequibo",
+    "essequibo river"
+   ]
+  },
+  {
+   "id": "w:Madeira River",
+   "name": "Madeira River",
+   "title": "Madeira River",
+   "tier": "buried",
+   "accept": [
+    "madeira",
+    "madeira river"
+   ]
+  },
+  {
+   "id": "w:Tocantins River",
+   "name": "Tocantins River",
+   "title": "Tocantins River",
+   "tier": "buried",
+   "accept": [
+    "tocantins",
+    "tocantins river"
+   ]
+  },
+  {
+   "id": "w:Xingu River",
+   "name": "Xingu River",
+   "title": "Xingu River",
+   "tier": "buried",
+   "accept": [
+    "xingu",
+    "xingu river"
+   ]
+  },
+  {
+   "id": "w:Gila River",
+   "name": "Gila River",
+   "title": "Gila River",
+   "tier": "buried",
+   "accept": [
+    "gila",
+    "gila river"
+   ]
+  },
+  {
+   "id": "w:Kennebec River",
+   "name": "Kennebec River",
+   "title": "Kennebec River",
+   "tier": "buried",
+   "accept": [
+    "kennebec",
+    "kennebec river"
+   ]
+  },
+  {
+   "id": "w:Penobscot River",
+   "name": "Penobscot River",
+   "title": "Penobscot River",
+   "tier": "buried",
+   "accept": [
+    "penobscot",
+    "penobscot river"
+   ]
+  },
+  {
+   "id": "w:Yarra River",
+   "name": "Yarra River",
+   "title": "Yarra River",
+   "tier": "buried",
+   "accept": [
+    "yarra",
+    "yarra river"
+   ]
+  },
+  {
+   "id": "w:Clutha River",
+   "name": "Clutha River",
+   "title": "Clutha River",
+   "tier": "buried",
+   "accept": [
+    "clutha",
+    "clutha river"
+   ]
+  },
+  {
+   "id": "w:Han River",
+   "name": "Han River",
+   "title": "Han River",
+   "tier": "buried",
+   "accept": [
+    "han",
+    "han river"
+   ]
+  },
+  {
+   "id": "w:Pechora",
+   "name": "Pechora",
+   "title": "Pechora",
+   "tier": "gem",
+   "accept": [
+    "pechora"
+   ]
+  },
+  {
+   "id": "w:Indigirka",
+   "name": "Indigirka",
+   "title": "Indigirka",
+   "tier": "gem",
+   "accept": [
+    "indigirka"
+   ]
+  },
+  {
+   "id": "w:Khatanga",
+   "name": "Khatanga",
+   "title": "Khatanga",
+   "tier": "gem",
+   "accept": [
+    "khatanga"
+   ]
+  },
+  {
+   "id": "w:Anabar",
+   "name": "Anabar",
+   "title": "Anabar",
+   "tier": "gem",
+   "accept": [
+    "anabar"
+   ]
+  }
+ ]
+}
