@@ -121,7 +121,7 @@
   "prompts/tech-company.json": "5ccfdaf3bd308f9050c441f6e5f8a3b96ce6f6064592df55a931fde1e3402e9c",
   "prompts/tennis-player.json": "0a01f3f1b393ea67d5866121a310a5de39f22387be32b2b64fe6e0dba19e679c",
   "prompts/tool.json": "2fe706beb948580febb4850c2086ce924e3e962dbf7dcc3c54b100fc1ad4e337",
-  "prompts/tree.json": "30e377cf01ead94914dc6bf43557887e9f8c5476417c37eb356db47ee923f6ea",
+  "prompts/tree.json": "a54e4633adfaff341d4deb4b2665bd0eb645183d8fe68ecad8a8a1c2d521b976",
   "prompts/tv-show.json": "21a2d89b96a1ee5d96a88a4336a29529678941ee27813ccc1676af024e760d8c",
   "prompts/us-city.json": "de03871a0dedc573da4d6dac528b56dd56cf0ad4cdd37b7bb359f7469b682ed1",
   "prompts/us-president.json": "bf4e1bd448ea81597576d4b9479af9d104b177cd4deeeb06db761c60503747dd",
@@ -134,5 +134,5 @@
   "schedule.json": "0470094b8a04a8908df6ee682758bd1c8ed83fc3448222e6bcb3c63dddc10651"
  },
  "schemaVersion": 1,
- "version": 2
+ "version": 3
 }
