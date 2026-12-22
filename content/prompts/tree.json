@@ -1,6 +1,6 @@
 {
  "id": "tree",
- "prompt": "Name a type of tree",
+ "prompt": "Name a kind of tree (remote test)",
  "answers": [
   {
    "id": "Q12004",
